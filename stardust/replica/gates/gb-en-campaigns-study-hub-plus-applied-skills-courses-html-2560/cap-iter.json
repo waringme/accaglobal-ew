@@ -1,0 +1,265 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T21:20:59.835Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+      "http://127.0.0.1:8791/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+    "http://127.0.0.1:8791/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.root.container > div.cmp-container > div.aem-Grid.aem-Grid--12 > main.container.responsivegrid",
+      "isBody": false,
+      "leaves": 34,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1248,
+        "via": "max-width",
+        "selector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > h1.cmp-teaser__title",
+        "tier": 9,
+        "share": 0.03,
+        "section": 0,
+        "w1": 1024,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 9,
+        "share": 0.03,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#container-1b61e2cc20 > div.text > div.cmp-text",
+        "tier": 9,
+        "share": 0.09,
+        "section": 0,
+        "w1": 656,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#text-23ce2a3e3f",
+        "tier": 9,
+        "share": 0.06,
+        "section": 0,
+        "w1": 547,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 360,
+        "via": "other",
+        "selector": "div.tabs.panelcontainer > div.cmp-tabs > div.cmp-tabs__inner > ol.cmp-tabs__tablist",
+        "tier": 11,
+        "share": 0.12,
+        "section": 0,
+        "w1": 384,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 308,
+        "via": "fixed",
+        "selector": "div.cmp-teaser__content > div.cmp-teaser__text > div.cmp-teaser__person > div.cmp-teaser__person-details",
+        "tier": 11,
+        "share": 0.06,
+        "section": 0,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "other",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.teaser-mega-cta.teaser > div.cmp-teaser > div.cmp-teaser__content",
+        "tier": 8,
+        "share": 0.09,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "div.teaser-mega-cta.teaser > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 9,
+        "share": 0.06,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "832px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1248,
+        "capSelector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > h1.cmp-teaser__title"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.aem-Grid.aem-Grid--12 > div.advertisement.separator",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1248,
+    "contentFrom": "module",
+    "maxCap": 1248,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 133
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 34,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1248,
+        "via": "max-width",
+        "selector": "section.teaser-hero.teaser-hero--red > div.teaser-hero__inner > div.teaser-hero__content > h1.teaser-hero__title",
+        "tier": 5,
+        "share": 0.03,
+        "section": 0,
+        "w1": 1024,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "section.teaser-hero.teaser-hero--red > div.teaser-hero__inner > div.teaser-hero__content > div.teaser-hero__description",
+        "tier": 5,
+        "share": 0.03,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 360,
+        "via": "other",
+        "selector": "section.v-tabs.v-tabs--grey > div.v-tabs__inner > div.v-tabs__body > ol.v-tabs__tablist",
+        "tier": 5,
+        "share": 0.12,
+        "section": 0,
+        "w1": 384,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 308,
+        "via": "fixed",
+        "selector": "figure.teaser-quote__inner > div.teaser-quote__text > figcaption.teaser-quote__person > div.teaser-quote__person-details",
+        "tier": 6,
+        "share": 0.06,
+        "section": 0,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "other",
+        "selector": "div.campaign-main__content > section.mega-cta > div.mega-cta__inner > div.mega-cta__content",
+        "tier": 4,
+        "share": 0.09,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.mega-cta > div.mega-cta__inner > div.mega-cta__content > div.mega-cta__description",
+        "tier": 5,
+        "share": 0.06,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "832px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.campaign-main__content",
+        "px": 1248,
+        "capSelector": "section.teaser-hero.teaser-hero--red > div.teaser-hero__inner > div.teaser-hero__content > h1.teaser-hero__title"
+      },
+      {
+        "index": 1,
+        "selector": "#main > div.ad-wrap",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1248,
+    "contentFrom": "module",
+    "maxCap": 1248,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 90
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1248px = build 1248px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1248px = 1248px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-2560/cap-iter.json"
+}

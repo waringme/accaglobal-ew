@@ -1,0 +1,3541 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T11:05:37.882Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-business-plans-example-cashflow-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T02:10:58.430Z",
+   "contentHash": "sha256:e693b66aead4a8bd5a6879565b44d4abb642e334dcb8529a397bf2b0d8b6585e"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-cashflow.html",
+  "at": "2026-12-16T02:10:58.430Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5275,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5582734"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "n": 997,
+    "level": 2,
+    "text": "example of a cashflow ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 324,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 35,
+    "y": 344,
+    "w": 201,
+    "h": 20,
+    "n": 1007,
+    "text": "business plans and cashflow",
+    "href": "/gb/en/business-finance/business-plans.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 364,
+    "w": 162,
+    "h": 20,
+    "n": 1009,
+    "text": "Example of a cashflow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 490,
+    "w": 322,
+    "h": 288,
+    "n": 1041,
+    "text": "As well as your business plan, a set of financial statements detailing you cashf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 838,
+    "w": 322,
+    "h": 144,
+    "n": 1045,
+    "text": "The needs of a business constantly change and your cashflow will highlight any s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1009,
+    "w": 322,
+    "h": 168,
+    "n": 1046,
+    "text": "Good cashflow management is critical to running a successful business. You must "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1203,
+    "w": 322,
+    "h": 168,
+    "n": 1047,
+    "text": "You're in business to make a profit. It's a simple principle, but one that can o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1398,
+    "w": 322,
+    "h": 192,
+    "n": 1048,
+    "text": "There will probably be a time lag between your business providing its goods or s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1617,
+    "w": 322,
+    "h": 144,
+    "n": 1049,
+    "text": "Even if your business is profitable, there may be times when you are short of ca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1787,
+    "w": 322,
+    "h": 192,
+    "n": 1050,
+    "text": "The general principle of cashflow management is that you should speed up your ca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2006,
+    "w": 322,
+    "h": 168,
+    "n": 1051,
+    "text": "It can be difficult to affect your outflows other than extending your credit ter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2201,
+    "w": 322,
+    "h": 168,
+    "n": 1052,
+    "text": "This could mean billing regularly, chasing bad debt, selling your debt to a thir"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2395,
+    "w": 322,
+    "h": 96,
+    "n": 1053,
+    "text": "Also, as businesses naturally have peaks and troughs, it is important that you p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2518,
+    "w": 322,
+    "h": 240,
+    "n": 1054,
+    "text": "It is a good idea to think about investing in some accounting software to help y"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2798,
+    "w": 322,
+    "h": 72,
+    "n": 1055,
+    "level": 4,
+    "text": "how to use the cashflow forecast template"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2890,
+    "w": 322,
+    "h": 72,
+    "n": 1056,
+    "text": "Our cashflow template will show you how a cashflow works and should be amended t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2989,
+    "w": 322,
+    "h": 120,
+    "n": 1057,
+    "text": "All figures to be entered are actual cash. This includes bank payments and recei"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3135,
+    "w": 322,
+    "h": 72,
+    "n": 1058,
+    "text": "Then complete the shaded area opening balance, which includes bank, loan and cas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3234,
+    "w": 322,
+    "h": 22,
+    "n": 1060,
+    "text": "monthly cashflow forecast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3268,
+    "w": 322,
+    "h": 22,
+    "n": 1061,
+    "text": "monthly actual cashflow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3317,
+    "w": 322,
+    "h": 216,
+    "n": 1062,
+    "text": "This provides the starting point for the rest of the cashflow. Next, input your "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3560,
+    "w": 322,
+    "h": 96,
+    "n": 1063,
+    "text": "Repeat this process for the actual cashflow; here the figures you input are base"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3683,
+    "w": 322,
+    "h": 45,
+    "n": 1065,
+    "text": "monthly cashflow forecast/actual comparison"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3754,
+    "w": 322,
+    "h": 168,
+    "n": 1066,
+    "text": "This is where the real analysis work is done and will determine the accuracy of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3949,
+    "w": 322,
+    "h": 48,
+    "n": 1067,
+    "text": "Download the cashflow template from 'Related documents'."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel__heading > div.related-panel__heading-content > h3.related-panel__title",
+    "x": 105,
+    "y": 4116,
+    "w": 140,
+    "h": 24,
+    "n": 1073,
+    "level": 3,
+    "text": "related documents"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.parDocuments.parsysList > li.related-panel__item.related-panel__item--EXCEL > a.related-panel__item-main-link.downloadLink",
+    "x": 50,
+    "y": 4219,
+    "w": 260,
+    "h": 66,
+    "n": 1076,
+    "text": "download excel 93kb acca cashflow template",
+    "href": "/content/dam/acca/global/business-finance/cashflow.xls"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 4366,
+    "w": 292,
+    "h": 24,
+    "n": 1086,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 4410,
+    "w": 225,
+    "h": 225,
+    "n": 1091,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 4410,
+    "w": 225,
+    "h": 225,
+    "n": 1092,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4807,
+    "w": 324,
+    "h": 48,
+    "n": 1101,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4807,
+    "w": 324,
+    "h": 48,
+    "n": 1101,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4856,
+    "w": 324,
+    "h": 48,
+    "n": 1117,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4856,
+    "w": 324,
+    "h": 48,
+    "n": 1117,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4905,
+    "w": 324,
+    "h": 48,
+    "n": 1136,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4905,
+    "w": 324,
+    "h": 48,
+    "n": 1136,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 5004,
+    "w": 90,
+    "h": 20,
+    "n": 1159,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 5091,
+    "w": 24,
+    "h": 24,
+    "n": 1163,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 5091,
+    "w": 25,
+    "h": 24,
+    "n": 1167,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 5091,
+    "w": 25,
+    "h": 24,
+    "n": 1171,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 5091,
+    "w": 25,
+    "h": 24,
+    "n": 1175,
+    "text": "",
+    "href": "/gb/en/business-finance/business-plans/example-cashflow.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 5091,
+    "w": 24,
+    "h": 24,
+    "n": 1179,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 5149,
+    "w": 86,
+    "h": 20,
+    "n": 1187,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 5149,
+    "w": 96,
+    "h": 20,
+    "n": 1189,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 5185,
+    "w": 181,
+    "h": 20,
+    "n": 1191,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 5185,
+    "w": 79,
+    "h": 20,
+    "n": 1193,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 5221,
+    "w": 61,
+    "h": 20,
+    "n": 1195,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 5221,
+    "w": 75,
+    "h": 20,
+    "n": 1197,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1208,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1210,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1210,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1423,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 44,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/business-plans/example-cashflow",
+  "at": "2026-12-16T11:05:37.794Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 5253,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5599509"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 168,
+    "text": "",
+    "file": "media_14c966929d83fddcfa0f754f84de0cf8b2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#example-of-a-cashflow",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "example of a cashflow ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 324,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 31,
+    "y": 344,
+    "w": 201,
+    "h": 20,
+    "text": "business plans and cashflow",
+    "href": "/gb/en/business-finance/business-plans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 364,
+    "w": 174,
+    "h": 20,
+    "text": "Example of a cashflow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 490,
+    "w": 322,
+    "h": 288,
+    "text": "As well as your business plan, a set of financial statements detailing you cashf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 838,
+    "w": 322,
+    "h": 144,
+    "text": "The needs of a business constantly change and your cashflow will highlight any s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1009,
+    "w": 322,
+    "h": 168,
+    "text": "Good cashflow management is critical to running a successful business. You must "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1203,
+    "w": 322,
+    "h": 168,
+    "text": "You're in business to make a profit. It's a simple principle, but one that can o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1398,
+    "w": 322,
+    "h": 192,
+    "text": "There will probably be a time lag between your business providing its goods or s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1617,
+    "w": 322,
+    "h": 144,
+    "text": "Even if your business is profitable, there may be times when you are short of ca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1787,
+    "w": 322,
+    "h": 192,
+    "text": "The general principle of cashflow management is that you should speed up your ca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2006,
+    "w": 322,
+    "h": 168,
+    "text": "It can be difficult to affect your outflows other than extending your credit ter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2201,
+    "w": 322,
+    "h": 168,
+    "text": "This could mean billing regularly, chasing bad debt, selling your debt to a thir"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2395,
+    "w": 322,
+    "h": 96,
+    "text": "Also, as businesses naturally have peaks and troughs, it is important that you p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2518,
+    "w": 322,
+    "h": 240,
+    "text": "It is a good idea to think about investing in some accounting software to help y"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#how-to-use-the-cashflow-forecast-template",
+    "x": 19,
+    "y": 2798,
+    "w": 322,
+    "h": 72,
+    "level": 4,
+    "text": "how to use the cashflow forecast template"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2890,
+    "w": 322,
+    "h": 72,
+    "text": "Our cashflow template will show you how a cashflow works and should be amended t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2989,
+    "w": 322,
+    "h": 120,
+    "text": "All figures to be entered are actual cash. This includes bank payments and recei"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3135,
+    "w": 322,
+    "h": 72,
+    "text": "Then complete the shaded area opening balance, which includes bank, loan and cas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3234,
+    "w": 322,
+    "h": 22,
+    "text": "monthly cashflow forecast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3268,
+    "w": 322,
+    "h": 22,
+    "text": "monthly actual cashflow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3317,
+    "w": 322,
+    "h": 216,
+    "text": "This provides the starting point for the rest of the cashflow. Next, input your "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3560,
+    "w": 322,
+    "h": 96,
+    "text": "Repeat this process for the actual cashflow; here the figures you input are base"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3683,
+    "w": 322,
+    "h": 45,
+    "text": "monthly cashflow forecast/actual comparison"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3754,
+    "w": 322,
+    "h": 168,
+    "text": "This is where the real analysis work is done and will determine the accuracy of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3949,
+    "w": 322,
+    "h": 48,
+    "text": "Download the cashflow template from 'Related documents'."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel > div.related-panel-heading > h3#related-documents",
+    "x": 105,
+    "y": 4116,
+    "w": 140,
+    "h": 24,
+    "level": 3,
+    "text": "related documents"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.related-panel-items > li.related-panel-item > a.related-panel-item-link",
+    "x": 50,
+    "y": 4199,
+    "w": 260,
+    "h": 64,
+    "text": "download excel 93kb acca cashflow template",
+    "href": "/content/dam/acca/global/business-finance/cashflow.xls"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 4344,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 4388,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 4388,
+    "w": 225,
+    "h": 225,
+    "text": "winning ways",
+    "file": ";libID=5722070"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4785,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4785,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4834,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4834,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4883,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4883,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 4982,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 5069,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 5069,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 5069,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 5069,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/business-plans/example-cashflow"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 5069,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 5127,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 5127,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 5163,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 5163,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 5199,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 5199,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "example of a cashflow .",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 22,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 22,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "related documents",
+   "variable": true,
+   "origin": {
+    "link": 14,
+    "button": 3,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 14,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"related documents\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 85,
+    "y": 184,
+    "w": 189,
+    "h": 39
+   },
+   {
+    "x": 106,
+    "y": 224,
+    "w": 140,
+    "h": 39
+   },
+   {
+    "x": 245,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 324,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 344,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 364,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 494,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 530,
+    "w": 262,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 566,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 602,
+    "w": 262,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 638,
+    "w": 299,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 674,
+    "w": 291,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 710,
+    "w": 307,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 746,
+    "w": 133,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 840,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 864,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 888,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 936,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 960,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1011,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1035,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1059,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1083,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1107,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1131,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1155,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1205,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1229,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1253,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1277,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1301,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1325,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1349,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1400,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1424,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1448,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1472,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1496,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1520,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1544,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1568,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1619,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1643,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1667,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1691,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1715,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1739,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1789,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1813,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1837,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1861,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1885,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1909,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1933,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1957,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2008,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2032,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2056,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2080,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2104,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2128,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2152,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2203,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2227,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2251,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2275,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2299,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2323,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2347,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2397,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2421,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2445,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2469,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2520,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2544,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2568,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2592,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2616,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2640,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2664,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2688,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2712,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2736,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2802,
+    "w": 244,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2838,
+    "w": 175,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2892,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2916,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2940,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2991,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3015,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3039,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3063,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3087,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3137,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3161,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3185,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3235,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3269,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3319,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3343,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3367,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3391,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3415,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3439,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3463,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3487,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3511,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3562,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3586,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3610,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3634,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3684,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3706,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3756,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3780,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3804,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3828,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3852,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3876,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3900,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3951,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3975,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 4118,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4222,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 114,
+    "y": 4222,
+    "w": 82,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 4255,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 4368,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4821,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4870,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4919,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5149,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5149,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5185,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5185,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5221,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5221,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 85,
+    "y": 184,
+    "w": 189,
+    "h": 39
+   },
+   {
+    "x": 110,
+    "y": 224,
+    "w": 130,
+    "h": 39
+   },
+   {
+    "x": 241,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 324,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 344,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 364,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 494,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 530,
+    "w": 262,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 566,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 602,
+    "w": 262,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 638,
+    "w": 299,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 674,
+    "w": 291,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 710,
+    "w": 307,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 746,
+    "w": 133,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 840,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 864,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 888,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 936,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 960,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1011,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1035,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1059,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1083,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1107,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1131,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1155,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1205,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1229,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1253,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1277,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1301,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1325,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1349,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1400,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1424,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1448,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1472,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1496,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1520,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1544,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1568,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1619,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1643,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1667,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1691,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1715,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1739,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1789,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1813,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1837,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1861,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1885,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1909,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1933,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1957,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2008,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2032,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2056,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2080,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2104,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2128,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2152,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2203,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2227,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2251,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2275,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2299,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2323,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2347,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2397,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2421,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2445,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2469,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2520,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2544,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2568,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2592,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2616,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2640,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2664,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2688,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2712,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2736,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2802,
+    "w": 244,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2838,
+    "w": 175,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2892,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2916,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2940,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2991,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3015,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3039,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3063,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3087,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3137,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3161,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3185,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3235,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3269,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3319,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3343,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3367,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3391,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3415,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3439,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3463,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3487,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3511,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3562,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3586,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3610,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3634,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3684,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3706,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3756,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3780,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3804,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3828,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3852,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3876,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3900,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3951,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3975,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 4118,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4202,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 114,
+    "y": 4202,
+    "w": 82,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 4238,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4346,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4799,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4848,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4897,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5127,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5127,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5163,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5163,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5199,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5199,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

@@ -1,0 +1,5837 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:16:00.286Z",
+  "width": 1440,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/gb-en-campaigns-aaa-study-hub-plus-resit-course-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:24:23.685Z",
+   "contentHash": "sha256:dc793df1ad40ce17e485c2f4bb28c9e824067e6ee73b8b7c3e17817ea0dfd267"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course.html",
+  "at": "2026-12-16T06:24:23.685Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6574,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-a67106b2e7 > a.cmp-image__link",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-a67106b2e7 > a.cmp-image__link > img.cmp-image__image",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 64,
+    "y": 256,
+    "w": 896,
+    "h": 48,
+    "n": 38,
+    "text": "ACCA Study Hub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 64,
+    "y": 352,
+    "w": 896,
+    "h": 128,
+    "n": 39,
+    "level": 1,
+    "text": "applied skills and strategic professional resit courses."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-b610dbda00-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "n": 42,
+    "text": "young happy person with eyes closed leaning on white tiled w",
+    "file": "person-wearing-hijab-and-earphones-liste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 160,
+    "n": 45,
+    "text": "ACCA Study Hub+ is a structured online learning programme, designed to help stud"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-b610dbda00-cta-e9666b1380",
+    "x": 64,
+    "y": 736,
+    "w": 294,
+    "h": 58,
+    "n": 48,
+    "text": "apply for resit courses",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-b610dbda00-cta-a10f70f531",
+    "x": 382,
+    "y": 736,
+    "w": 275,
+    "h": 58,
+    "n": 52,
+    "text": "apply for sbl course",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-video.teaser > div#teaser-video-d6d6dfbceb > h2.cmp-teaser__title",
+    "x": 64,
+    "y": 922,
+    "w": 1312,
+    "h": 48,
+    "n": 62,
+    "level": 2,
+    "text": "study hub+ resit courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1018,
+    "w": 640,
+    "h": 32,
+    "n": 69,
+    "text": "Applications for the March 2027 exam session will ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1066,
+    "w": 640,
+    "h": 128,
+    "n": 71,
+    "text": "We offer Resit Courses in both Applied Skills (AA, PM, FR and FM), alongside Str"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1210,
+    "w": 640,
+    "h": 96,
+    "n": 73,
+    "text": "The courses focuse on strengthening technical knowledge, improving exam techniqu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1322,
+    "w": 640,
+    "h": 96,
+    "n": 74,
+    "text": "The resit courses will run from . Fully online, it lets you study at your own pa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1434,
+    "w": 640,
+    "h": 96,
+    "n": 76,
+    "text": "Watch the video for a quick Study Hub+ walkthrough and hear the success stories "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.cmp-teaser__content > p.cmp-teaser__pretitle",
+    "x": 105,
+    "y": 1635,
+    "w": 1230,
+    "h": 24,
+    "n": 82,
+    "text": "Important information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 105,
+    "y": 1667,
+    "w": 1230,
+    "h": 40,
+    "n": 83,
+    "level": 2,
+    "text": "supported exam variants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 105,
+    "y": 1723,
+    "w": 1230,
+    "h": 24,
+    "n": 85,
+    "text": "Fro students siting AAA, this resit course supports students sitting the Advance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-sequence-ccc8d4fa0f > div.cmp-teaser__title-wrapper > h2.cmp-teaser__title",
+    "x": 64,
+    "y": 1916,
+    "w": 1312,
+    "h": 64,
+    "n": 90,
+    "level": 2,
+    "text": "the course at a glance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 127,
+    "y": 2009,
+    "w": 133,
+    "h": 48,
+    "n": 95,
+    "text": "Weekly delivery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 89,
+    "y": 2073,
+    "w": 155,
+    "h": 120,
+    "n": 96,
+    "text": "Flexible, week-by-week content – study at your own pace and fit learning around "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 409,
+    "y": 2009,
+    "w": 127,
+    "h": 48,
+    "n": 100,
+    "text": "On-demand learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 366,
+    "y": 2073,
+    "w": 155,
+    "h": 144,
+    "n": 101,
+    "text": "Instructional videos by ACCA expert tutors, guiding you through the syllabus con"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 686,
+    "y": 2009,
+    "w": 128,
+    "h": 48,
+    "n": 105,
+    "text": "Expert tutor support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 643,
+    "y": 2073,
+    "w": 155,
+    "h": 168,
+    "n": 106,
+    "text": "Revision notes to support your understanding and exam question walkthroughs to d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 963,
+    "y": 2009,
+    "w": 127,
+    "h": 48,
+    "n": 110,
+    "text": "Marked homework"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 919,
+    "y": 2073,
+    "w": 155,
+    "h": 96,
+    "n": 111,
+    "text": "Marked weekly exam standard questions and a marked mock exam."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 1240,
+    "y": 2021,
+    "w": 125,
+    "h": 24,
+    "n": 115,
+    "text": "SH+ assistant"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 1196,
+    "y": 2073,
+    "w": 155,
+    "h": 120,
+    "n": 116,
+    "text": "Your AI assistant for immediate study support, 24/7. It’s like having a tutor in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 184,
+    "y": 2394,
+    "w": 1192,
+    "h": 224,
+    "n": 122,
+    "text": "It gave me exactly what I needed to have in order to pass the exams. It cut stra"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 184,
+    "y": 2642,
+    "w": 224,
+    "h": 28,
+    "n": 125,
+    "text": "Past Study Hub+ student"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-786dbb528a > h2.cmp-title__text",
+    "x": 64,
+    "y": 2802,
+    "w": 1312,
+    "h": 48,
+    "n": 129,
+    "level": 2,
+    "text": "key information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row > div.cmp-table-row__col--heading > h2",
+    "x": 112,
+    "y": 2996,
+    "w": 185,
+    "h": 32,
+    "n": 139,
+    "level": 2,
+    "text": "who is it for?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-1ce4671ea6 > p > b",
+    "x": 426,
+    "y": 2934,
+    "w": 335,
+    "h": 24,
+    "n": 143,
+    "text": "This course is ideal for students who:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-1ce4671ea6 > ul > li",
+    "x": 450,
+    "y": 2986,
+    "w": 430,
+    "h": 32,
+    "n": 145,
+    "text": "have been unsuccessful in their last exam, and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-1ce4671ea6 > ul > li",
+    "x": 450,
+    "y": 3030,
+    "w": 430,
+    "h": 32,
+    "n": 146,
+    "text": "have scored 35 or above in this attempt."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row > div.cmp-table-row__col--heading > h2",
+    "x": 112,
+    "y": 3170,
+    "w": 185,
+    "h": 32,
+    "n": 151,
+    "level": 2,
+    "text": "format"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row__col--content > div#text-ad82d7122f > p",
+    "x": 426,
+    "y": 3126,
+    "w": 454,
+    "h": 64,
+    "n": 154,
+    "text": "6 weeks of on-demand learning with 1 Foundation week (SBL)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row__col--content > div#text-ad82d7122f > p",
+    "x": 426,
+    "y": 3214,
+    "w": 454,
+    "h": 32,
+    "n": 155,
+    "text": "5 weeks of on-demand learning (Resit)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row > div.cmp-table-row__col--heading > h2",
+    "x": 112,
+    "y": 3322,
+    "w": 185,
+    "h": 32,
+    "n": 159,
+    "level": 2,
+    "text": "date"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row__col--content > div#text-971c157b25 > p",
+    "x": 426,
+    "y": 3278,
+    "w": 454,
+    "h": 32,
+    "n": 162,
+    "text": "11 January 2027 to March 2027 exam session (SBL)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-table-row__col--content > div#text-971c157b25 > p",
+    "x": 426,
+    "y": 3334,
+    "w": 454,
+    "h": 64,
+    "n": 163,
+    "text": "26 January 2027 to March 2027 exam session (Resit)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 1001,
+    "y": 2907,
+    "w": 334,
+    "h": 80,
+    "n": 168,
+    "level": 3,
+    "text": "how study hub+ differs from study hub"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3003,
+    "w": 310,
+    "h": 24,
+    "n": 171,
+    "text": "Online structured learning programme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3039,
+    "w": 310,
+    "h": 24,
+    "n": 172,
+    "text": "Technical videos with supporting notes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3075,
+    "w": 310,
+    "h": 24,
+    "n": 173,
+    "text": "Exam technique guidance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3111,
+    "w": 310,
+    "h": 24,
+    "n": 174,
+    "text": "Exam question walkthrough videos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3147,
+    "w": 310,
+    "h": 48,
+    "n": 175,
+    "text": "Weekly marked homework with personalised feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 1025,
+    "y": 3207,
+    "w": 310,
+    "h": 24,
+    "n": 176,
+    "text": "Expert ACCA tutor support"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-outline-7f43a3a71c-image > img.cmp-image__image",
+    "x": 1001,
+    "y": 3295,
+    "w": 148,
+    "h": 148,
+    "n": 179,
+    "text": "study hub+ logo",
+    "file": "study-hub-plus-redtransparent"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--primary > a#button-4f2349436b",
+    "x": 64,
+    "y": 3564,
+    "w": 178,
+    "h": 58,
+    "n": 181,
+    "text": "apply now",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--small > div#title-b62d4c9880 > h2.cmp-title__text",
+    "x": 64,
+    "y": 3686,
+    "w": 1312,
+    "h": 48,
+    "n": 187,
+    "level": 2,
+    "text": "meet your tutors"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-dd1b41c4e8 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 184,
+    "y": 3812,
+    "w": 138,
+    "h": 28,
+    "n": 194,
+    "level": 3,
+    "text": "simon musyoki"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-dd1b41c4e8 > div.cmp-teaser__content > p.cmp-teaser__role",
+    "x": 184,
+    "y": 3848,
+    "w": 138,
+    "h": 16,
+    "n": 195,
+    "text": "Support tutor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-dd1b41c4e8 > div.cmp-teaser__content > p.cmp-teaser__organisation",
+    "x": 184,
+    "y": 3864,
+    "w": 138,
+    "h": 16,
+    "n": 196,
+    "text": "Study Hub+"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-bio-dd1b41c4e8-image > img.cmp-image__image",
+    "x": 64,
+    "y": 3798,
+    "w": 96,
+    "h": 96,
+    "n": 199,
+    "text": "simon musyoki",
+    "file": "simon-musyoki-170-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-f8ab9662b4 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 520,
+    "y": 3812,
+    "w": 143,
+    "h": 28,
+    "n": 203,
+    "level": 3,
+    "text": "maria hampson"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-f8ab9662b4 > div.cmp-teaser__content > p.cmp-teaser__role",
+    "x": 520,
+    "y": 3848,
+    "w": 143,
+    "h": 16,
+    "n": 204,
+    "text": "Support tutor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-f8ab9662b4 > div.cmp-teaser__content > p.cmp-teaser__organisation",
+    "x": 520,
+    "y": 3864,
+    "w": 143,
+    "h": 16,
+    "n": 205,
+    "text": "Study Hub+"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-bio-f8ab9662b4-image > img.cmp-image__image",
+    "x": 400,
+    "y": 3798,
+    "w": 96,
+    "h": 96,
+    "n": 208,
+    "text": "maria hampson",
+    "file": "maria-hampson"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--primary > a#button-cd4102a52f",
+    "x": 64,
+    "y": 3942,
+    "w": 346,
+    "h": 58,
+    "n": 210,
+    "text": "learn more about your tutors",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 184,
+    "y": 4128,
+    "w": 1192,
+    "h": 168,
+    "n": 219,
+    "text": "I’d like to say a big thank you for your guidance. I was part of the resit cours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 184,
+    "y": 4320,
+    "w": 224,
+    "h": 28,
+    "n": 222,
+    "text": "Past Study Hub+ student"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--small > div#title-0fc0f9ca6c > h2.cmp-title__text",
+    "x": 64,
+    "y": 4480,
+    "w": 1312,
+    "h": 48,
+    "n": 228,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-3becfeb41f > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4577,
+    "w": 1312,
+    "h": 80,
+    "n": 232,
+    "level": 3,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-3becfeb41f > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-3becfeb41f-button",
+    "x": 64,
+    "y": 4601,
+    "w": 1312,
+    "h": 32,
+    "n": 233,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-3becfeb41f > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-3becfeb41f-button",
+    "x": 64,
+    "y": 4601,
+    "w": 1312,
+    "h": 32,
+    "n": 233,
+    "label": "trigger",
+    "value": "what is study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-ef85756f9f > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4658,
+    "w": 1312,
+    "h": 80,
+    "n": 241,
+    "level": 3,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-ef85756f9f > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-ef85756f9f-button",
+    "x": 64,
+    "y": 4682,
+    "w": 1312,
+    "h": 32,
+    "n": 242,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-ef85756f9f > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-ef85756f9f-button",
+    "x": 64,
+    "y": 4682,
+    "w": 1312,
+    "h": 32,
+    "n": 242,
+    "label": "trigger",
+    "value": "what subjects are available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-341b474628 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4739,
+    "w": 1312,
+    "h": 80,
+    "n": 263,
+    "level": 3,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-341b474628 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-341b474628-button",
+    "x": 64,
+    "y": 4763,
+    "w": 1312,
+    "h": 32,
+    "n": 264,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-341b474628 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-341b474628-button",
+    "x": 64,
+    "y": 4763,
+    "w": 1312,
+    "h": 32,
+    "n": 264,
+    "label": "trigger",
+    "value": "which regions/countries have study hub+ available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-8f1be8e56e > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4820,
+    "w": 1312,
+    "h": 80,
+    "n": 272,
+    "level": 3,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-8f1be8e56e > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-8f1be8e56e-button",
+    "x": 64,
+    "y": 4844,
+    "w": 1312,
+    "h": 32,
+    "n": 273,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-8f1be8e56e > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-8f1be8e56e-button",
+    "x": 64,
+    "y": 4844,
+    "w": 1312,
+    "h": 32,
+    "n": 273,
+    "label": "trigger",
+    "value": "are there live teaching classes?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-b17d2a85ca > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4901,
+    "w": 1312,
+    "h": 80,
+    "n": 283,
+    "level": 3,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-b17d2a85ca > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-b17d2a85ca-button",
+    "x": 64,
+    "y": 4925,
+    "w": 1312,
+    "h": 32,
+    "n": 284,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-b17d2a85ca > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-b17d2a85ca-button",
+    "x": 64,
+    "y": 4925,
+    "w": 1312,
+    "h": 32,
+    "n": 284,
+    "label": "trigger",
+    "value": "what happens if i don't book the upcoming exam?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-b7cf74eeb2 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 4982,
+    "w": 1312,
+    "h": 80,
+    "n": 292,
+    "level": 3,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-b7cf74eeb2 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-b7cf74eeb2-button",
+    "x": 64,
+    "y": 5006,
+    "w": 1312,
+    "h": 32,
+    "n": 293,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-b7cf74eeb2 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-b7cf74eeb2-button",
+    "x": 64,
+    "y": 5006,
+    "w": 1312,
+    "h": 32,
+    "n": 293,
+    "label": "trigger",
+    "value": "can i join the course midway through the session or defer to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-5f3fba54e2 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5063,
+    "w": 1312,
+    "h": 80,
+    "n": 301,
+    "level": 3,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-5f3fba54e2 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-5f3fba54e2-button",
+    "x": 64,
+    "y": 5087,
+    "w": 1312,
+    "h": 32,
+    "n": 302,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-5f3fba54e2 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-5f3fba54e2-button",
+    "x": 64,
+    "y": 5087,
+    "w": 1312,
+    "h": 32,
+    "n": 302,
+    "label": "trigger",
+    "value": "can i access study hub+ if i am already enrolled in an acca-",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-46ac64ab56 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5144,
+    "w": 1312,
+    "h": 80,
+    "n": 312,
+    "level": 3,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-46ac64ab56 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-46ac64ab56-button",
+    "x": 64,
+    "y": 5168,
+    "w": 1312,
+    "h": 32,
+    "n": 313,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-46ac64ab56 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-46ac64ab56-button",
+    "x": 64,
+    "y": 5168,
+    "w": 1312,
+    "h": 32,
+    "n": 313,
+    "label": "trigger",
+    "value": "can i access study hub+ resources on a mobile device?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-ebbebcb875 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5225,
+    "w": 1312,
+    "h": 80,
+    "n": 321,
+    "level": 3,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-ebbebcb875 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-ebbebcb875-button",
+    "x": 64,
+    "y": 5249,
+    "w": 1312,
+    "h": 32,
+    "n": 322,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-ebbebcb875 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-ebbebcb875-button",
+    "x": 64,
+    "y": 5249,
+    "w": 1312,
+    "h": 32,
+    "n": 322,
+    "label": "trigger",
+    "value": "how long will i have access to study hub+ resources?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-8889f9ab24 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5306,
+    "w": 1312,
+    "h": 80,
+    "n": 330,
+    "level": 3,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-8889f9ab24 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-8889f9ab24-button",
+    "x": 64,
+    "y": 5330,
+    "w": 1312,
+    "h": 32,
+    "n": 331,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-8889f9ab24 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-8889f9ab24-button",
+    "x": 64,
+    "y": 5330,
+    "w": 1312,
+    "h": 32,
+    "n": 331,
+    "label": "trigger",
+    "value": "can i get a refund if i can no longer do the course?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-91664fb218 > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5387,
+    "w": 1312,
+    "h": 80,
+    "n": 339,
+    "level": 3,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-91664fb218 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-91664fb218-button",
+    "x": 64,
+    "y": 5411,
+    "w": 1312,
+    "h": 32,
+    "n": 340,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-91664fb218 > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-91664fb218-button",
+    "x": 64,
+    "y": 5411,
+    "w": 1312,
+    "h": 32,
+    "n": 340,
+    "label": "trigger",
+    "value": "who can i contact if i have more questions or need support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40 > div#accordion-72e4e9ce40-item-5dddbb704a > h3.cmp-accordion__header",
+    "x": 64,
+    "y": 5468,
+    "w": 1312,
+    "h": 80,
+    "n": 349,
+    "level": 3,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-5dddbb704a > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-5dddbb704a-button",
+    "x": 64,
+    "y": 5492,
+    "w": 1312,
+    "h": 32,
+    "n": 350,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-72e4e9ce40-item-5dddbb704a > h3.cmp-accordion__header > button#accordion-72e4e9ce40-item-5dddbb704a-button",
+    "x": 64,
+    "y": 5492,
+    "w": 1312,
+    "h": 32,
+    "n": 350,
+    "label": "trigger",
+    "value": "how is ai used in the study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-fa5bfd19b4 > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 487,
+    "y": 5709,
+    "w": 723,
+    "h": 64,
+    "n": 360,
+    "level": 2,
+    "text": "applications are now closed"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 487,
+    "y": 5781,
+    "w": 723,
+    "h": 32,
+    "n": 362,
+    "text": "Spaces for the March 2027 courses will open soon."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-mega-cta-fa5bfd19b4-image > img.cmp-image__image",
+    "x": 231,
+    "y": 5709,
+    "w": 192,
+    "h": 192,
+    "n": 365,
+    "text": "smiling person wearing scarf looking skywards",
+    "file": "thumbnail-woman-looking-up"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 104,
+    "y": 6005,
+    "w": 1232,
+    "h": 24,
+    "n": 368,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 608,
+    "y": 6045,
+    "w": 225,
+    "h": 231,
+    "n": 374,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 608,
+    "y": 6045,
+    "w": 225,
+    "h": 225,
+    "n": 375,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 1280,
+    "y": 6435,
+    "w": 96,
+    "h": 10,
+    "n": 387,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 64,
+    "y": 6428,
+    "w": 24,
+    "h": 24,
+    "n": 391,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 104,
+    "y": 6428,
+    "w": 25,
+    "h": 24,
+    "n": 395,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 144,
+    "y": 6428,
+    "w": 25,
+    "h": 24,
+    "n": 399,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 184,
+    "y": 6428,
+    "w": 25,
+    "h": 24,
+    "n": 403,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 224,
+    "y": 6428,
+    "w": 24,
+    "h": 24,
+    "n": 406,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 371,
+    "y": 6520,
+    "w": 86,
+    "h": 20,
+    "n": 415,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 481,
+    "y": 6520,
+    "w": 96,
+    "h": 20,
+    "n": 418,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 601,
+    "y": 6520,
+    "w": 181,
+    "h": 20,
+    "n": 421,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 806,
+    "y": 6520,
+    "w": 79,
+    "h": 20,
+    "n": 424,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 909,
+    "y": 6520,
+    "w": 61,
+    "h": 20,
+    "n": 427,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 994,
+    "y": 6520,
+    "w": 75,
+    "h": 20,
+    "n": 430,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 1396,
+    "y": 260,
+    "w": 50,
+    "h": 44,
+    "n": 447,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 449,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 449,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 14,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 648,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 96,
+    "controls": 33,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+  "at": "2026-12-16T10:16:00.209Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6665,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 64,
+    "y": 256,
+    "w": 1312,
+    "h": 48,
+    "text": "ACCA Study Hub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#applied-skills-and-strategic-professional-resit-courses",
+    "x": 64,
+    "y": 352,
+    "w": 896,
+    "h": 128,
+    "level": 1,
+    "text": "applied skills and strategic professional resit courses."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 160,
+    "text": "ACCA Study Hub+ is a structured online learning programme, designed to help stud"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 64,
+    "y": 736,
+    "w": 294,
+    "h": 58,
+    "text": "apply for resit courses",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 382,
+    "y": 736,
+    "w": 275,
+    "h": 58,
+    "text": "apply for sbl course",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "text": "young happy person with eyes closed leaning on white tiled w",
+    "file": "media_1a2b07082bf58337650c380cc0389673fc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-teaser.video > div.teaser-title > h2#study-hub-resit-courses",
+    "x": 64,
+    "y": 922,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "study hub+ resit courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1018,
+    "w": 640,
+    "h": 32,
+    "text": "Applications for the March 2027 exam session will ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1066,
+    "w": 640,
+    "h": 128,
+    "text": "We offer Resit Courses in both Applied Skills (AA, PM, FR and FM), alongside Str"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1210,
+    "w": 640,
+    "h": 96,
+    "text": "The courses focuse on strengthening technical knowledge, improving exam techniqu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1322,
+    "w": 640,
+    "h": 96,
+    "text": "The resit courses will run from . Fully online, it lets you study at your own pa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1434,
+    "w": 640,
+    "h": 96,
+    "text": "Watch the video for a quick Study Hub+ walkthrough and hear the success stories "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#supported-exam-variants",
+    "x": 105,
+    "y": 1683,
+    "w": 1230,
+    "h": 40,
+    "level": 2,
+    "text": "supported exam variants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 105,
+    "y": 1651,
+    "w": 1230,
+    "h": 24,
+    "text": "Important information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 105,
+    "y": 1739,
+    "w": 1230,
+    "h": 24,
+    "text": "Fro students siting AAA, this resit course supports students sitting the Advance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sequence-inner > div.sequence-title > h2#the-course-at-a-glance",
+    "x": 64,
+    "y": 1916,
+    "w": 1312,
+    "h": 64,
+    "level": 2,
+    "text": "the course at a glance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#weekly-delivery",
+    "x": 127,
+    "y": 2013,
+    "w": 125,
+    "h": 48,
+    "level": 3,
+    "text": "weekly delivery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 89,
+    "y": 2073,
+    "w": 155,
+    "h": 120,
+    "text": "Flexible, week-by-week content – study at your own pace and fit learning around "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#on-demand-learning",
+    "x": 409,
+    "y": 2013,
+    "w": 119,
+    "h": 48,
+    "level": 3,
+    "text": "on-demand learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 366,
+    "y": 2073,
+    "w": 155,
+    "h": 144,
+    "text": "Instructional videos by ACCA expert tutors, guiding you through the syllabus con"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#expert-tutor-support",
+    "x": 686,
+    "y": 2013,
+    "w": 120,
+    "h": 48,
+    "level": 3,
+    "text": "expert tutor support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 643,
+    "y": 2073,
+    "w": 155,
+    "h": 168,
+    "text": "Revision notes to support your understanding and exam question walkthroughs to d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#marked-homework",
+    "x": 963,
+    "y": 2013,
+    "w": 119,
+    "h": 48,
+    "level": 3,
+    "text": "marked homework"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 919,
+    "y": 2073,
+    "w": 155,
+    "h": 96,
+    "text": "Marked weekly exam standard questions and a marked mock exam."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#sh-assistant",
+    "x": 1240,
+    "y": 2013,
+    "w": 119,
+    "h": 48,
+    "level": 3,
+    "text": "sh+ assistant"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 1196,
+    "y": 2073,
+    "w": 155,
+    "h": 120,
+    "text": "Your AI assistant for immediate study support, 24/7. It’s like having a tutor in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 184,
+    "y": 2394,
+    "w": 1192,
+    "h": 224,
+    "text": "It gave me exactly what I needed to have in order to pass the exams. It cut stra"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 184,
+    "y": 2642,
+    "w": 1192,
+    "h": 28,
+    "text": "Past Study Hub+ student"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.title > div.text-inner > h2#key-information",
+    "x": 64,
+    "y": 2802,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "key information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-heading > h3#who-is-it-for",
+    "x": 112,
+    "y": 3018,
+    "w": 185,
+    "h": 32,
+    "level": 3,
+    "text": "who is it for?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-content > p > strong",
+    "x": 426,
+    "y": 2966,
+    "w": 335,
+    "h": 24,
+    "text": "This course is ideal for students who:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-content > ul > li",
+    "x": 450,
+    "y": 3018,
+    "w": 430,
+    "h": 32,
+    "text": "have been unsuccessful in their last exam, and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-content > ul > li",
+    "x": 450,
+    "y": 3062,
+    "w": 430,
+    "h": 32,
+    "text": "have scored 35 or above in this attempt."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-heading > h3#format",
+    "x": 112,
+    "y": 3182,
+    "w": 185,
+    "h": 32,
+    "level": 3,
+    "text": "format"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-content > p",
+    "x": 426,
+    "y": 3138,
+    "w": 454,
+    "h": 64,
+    "text": "6 weeks of on-demand learning with 1 Foundation week (SBL)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-content > p",
+    "x": 426,
+    "y": 3226,
+    "w": 454,
+    "h": 32,
+    "text": "5 weeks of on-demand learning (Resit)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-heading > h3#date",
+    "x": 112,
+    "y": 3334,
+    "w": 185,
+    "h": 32,
+    "level": 3,
+    "text": "date"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-content > p",
+    "x": 426,
+    "y": 3290,
+    "w": 454,
+    "h": 32,
+    "text": "11 January 2027 to March 2027 exam session (SBL)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.key-info-row > div.key-info-content > p",
+    "x": 426,
+    "y": 3346,
+    "w": 454,
+    "h": 64,
+    "text": "26 January 2027 to March 2027 exam session (Resit)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#how-study-hub-differs-from-study-hub",
+    "x": 1001,
+    "y": 2939,
+    "w": 334,
+    "h": 80,
+    "level": 3,
+    "text": "how study hub+ differs from study hub"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3035,
+    "w": 310,
+    "h": 24,
+    "text": "Online structured learning programme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3071,
+    "w": 310,
+    "h": 24,
+    "text": "Technical videos with supporting notes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3107,
+    "w": 310,
+    "h": 24,
+    "text": "Exam technique guidance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3143,
+    "w": 310,
+    "h": 24,
+    "text": "Exam question walkthrough videos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3179,
+    "w": 310,
+    "h": 48,
+    "text": "Weekly marked homework with personalised feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-description > ul > li",
+    "x": 1025,
+    "y": 3239,
+    "w": 310,
+    "h": 24,
+    "text": "Expert ACCA tutor support"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1001,
+    "y": 3311,
+    "w": 148,
+    "h": 148,
+    "text": "study hub+ logo",
+    "file": "media_18ee78c6bc650ec1ed2f4a64ee3a061aea"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-inner > p.text-actions > a.text-cta",
+    "x": 64,
+    "y": 3562,
+    "w": 182,
+    "h": 58,
+    "text": "apply now",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bio-inner > div.bio-head > h2#meet-your-tutors",
+    "x": 64,
+    "y": 3684,
+    "w": 1312,
+    "h": 42,
+    "level": 2,
+    "text": "meet your tutors"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bio-image > picture > img",
+    "x": 64,
+    "y": 3774,
+    "w": 96,
+    "h": 96,
+    "text": "simon musyoki",
+    "file": "media_13c3b63c9c07fb41daad1c5a733179edbb"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > h3#simon-musyoki",
+    "x": 184,
+    "y": 3788,
+    "w": 138,
+    "h": 28,
+    "level": 3,
+    "text": "simon musyoki"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > p",
+    "x": 184,
+    "y": 3824,
+    "w": 138,
+    "h": 16,
+    "text": "Support tutor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > p",
+    "x": 184,
+    "y": 3840,
+    "w": 138,
+    "h": 16,
+    "text": "Study Hub+"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bio-image > picture > img",
+    "x": 400,
+    "y": 3774,
+    "w": 96,
+    "h": 96,
+    "text": "maria hampson",
+    "file": "media_197b2a7e74c5ed9cc66e6cb41ff16cb917"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > h3#maria-hampson",
+    "x": 520,
+    "y": 3788,
+    "w": 143,
+    "h": 28,
+    "level": 3,
+    "text": "maria hampson"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > p",
+    "x": 520,
+    "y": 3824,
+    "w": 143,
+    "h": 16,
+    "text": "Support tutor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > p",
+    "x": 520,
+    "y": 3840,
+    "w": 143,
+    "h": 16,
+    "text": "Study Hub+"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-inner > p.text-actions > a.text-cta",
+    "x": 64,
+    "y": 3926,
+    "w": 350,
+    "h": 58,
+    "text": "learn more about your tutors",
+    "href": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 184,
+    "y": 4112,
+    "w": 1192,
+    "h": 168,
+    "text": "I’d like to say a big thank you for your guidance. I was part of the resit cours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 184,
+    "y": 4304,
+    "w": 1192,
+    "h": 28,
+    "text": "Past Study Hub+ student"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-inner > div.accordion-heading > h2#frequently-asked-questions",
+    "x": 64,
+    "y": 4496,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 4593,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-1-button",
+    "x": 64,
+    "y": 4593,
+    "w": 1312,
+    "h": 81,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-1-button",
+    "x": 64,
+    "y": 4593,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "what is study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 4675,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-2-button",
+    "x": 64,
+    "y": 4675,
+    "w": 1312,
+    "h": 81,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-2-button",
+    "x": 64,
+    "y": 4675,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "what subjects are available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 4757,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-3-button",
+    "x": 64,
+    "y": 4757,
+    "w": 1312,
+    "h": 81,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-3-button",
+    "x": 64,
+    "y": 4757,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "which regions/countries have study hub+ available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 4839,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-4-button",
+    "x": 64,
+    "y": 4839,
+    "w": 1312,
+    "h": 81,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-4-button",
+    "x": 64,
+    "y": 4839,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "are there live teaching classes?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 4921,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-5-button",
+    "x": 64,
+    "y": 4921,
+    "w": 1312,
+    "h": 81,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-5-button",
+    "x": 64,
+    "y": 4921,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "what happens if i don't book the upcoming exam?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5003,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-6-button",
+    "x": 64,
+    "y": 5003,
+    "w": 1312,
+    "h": 81,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-6-button",
+    "x": 64,
+    "y": 5003,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "can i join the course midway through the session or defer to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5085,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-7-button",
+    "x": 64,
+    "y": 5085,
+    "w": 1312,
+    "h": 81,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-7-button",
+    "x": 64,
+    "y": 5085,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "can i access study hub+ if i am already enrolled in an acca-",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5167,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-8-button",
+    "x": 64,
+    "y": 5167,
+    "w": 1312,
+    "h": 81,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-8-button",
+    "x": 64,
+    "y": 5167,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "can i access study hub+ resources on a mobile device?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5249,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-9-button",
+    "x": 64,
+    "y": 5249,
+    "w": 1312,
+    "h": 81,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-9-button",
+    "x": 64,
+    "y": 5249,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "how long will i have access to study hub+ resources?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5331,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-10-button",
+    "x": 64,
+    "y": 5331,
+    "w": 1312,
+    "h": 81,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-10-button",
+    "x": 64,
+    "y": 5331,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "can i get a refund if i can no longer do the course?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5413,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-11-button",
+    "x": 64,
+    "y": 5413,
+    "w": 1312,
+    "h": 81,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-11-button",
+    "x": 64,
+    "y": 5413,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "who can i contact if i have more questions or need support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 64,
+    "y": 5495,
+    "w": 1312,
+    "h": 81,
+    "level": 3,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-12-button",
+    "x": 64,
+    "y": 5495,
+    "w": 1312,
+    "h": 81,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-12-button",
+    "x": 64,
+    "y": 5495,
+    "w": 1312,
+    "h": 81,
+    "label": "trigger",
+    "value": "how is ai used in the study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#applications-are-now-closed",
+    "x": 487,
+    "y": 5705,
+    "w": 723,
+    "h": 64,
+    "level": 2,
+    "text": "applications are now closed"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 487,
+    "y": 5777,
+    "w": 723,
+    "h": 32,
+    "text": "Spaces for the March 2027 courses will open soon."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 231,
+    "y": 5705,
+    "w": 192,
+    "h": 192,
+    "text": "smiling person wearing scarf looking skywards",
+    "file": "media_1583da85fc6bb2e7b6b93ed03b2a5de1b3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 104,
+    "y": 6097,
+    "w": 1232,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 608,
+    "y": 6137,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 608,
+    "y": 6137,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5646757"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 1280,
+    "y": 6522,
+    "w": 96,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 64,
+    "y": 6520,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 104,
+    "y": 6520,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 144,
+    "y": 6520,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 184,
+    "y": 6520,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 224,
+    "y": 6520,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 371,
+    "y": 6611,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 481,
+    "y": 6611,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 601,
+    "y": 6611,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 806,
+    "y": 6611,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 909,
+    "y": 6611,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 994,
+    "y": 6611,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 95,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "applied skills and strategic professional resit courses.",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "study hub+ resit courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "supported exam variants",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the course at a glance",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 12,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "key information",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "how study hub+ differs from study hub",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "who is it for?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "format",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "date",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "meet your tutors",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "simon musyoki",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "maria hampson",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "what is study hub+?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "what subjects are available?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "which regions/countries have study hub+ available?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "are there live teaching classes?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "what happens if i don't book the upcoming exam?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "can i join the course midway through the session or defer to a later course?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "can i access study hub+ resources on a mobile device?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 22,
+   "heading": "how long will i have access to study hub+ resources?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 23,
+   "heading": "can i get a refund if i can no longer do the course?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 24,
+   "heading": "who can i contact if i have more questions or need support?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 25,
+   "heading": "how is ai used in the study hub+?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 26,
+   "heading": "applications are now closed",
+   "variable": true,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"weekly delivery\" (y 2013) has no origin heading",
+   "text": "weekly delivery"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"on-demand learning\" (y 2013) has no origin heading",
+   "text": "on-demand learning"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"expert tutor support\" (y 2013) has no origin heading",
+   "text": "expert tutor support"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"marked homework\" (y 2013) has no origin heading",
+   "text": "marked homework"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"sh+ assistant\" (y 2013) has no origin heading",
+   "text": "sh+ assistant"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"the course at a glance\": 12 origin → 7 served visible",
+   "band": 4,
+   "origin": 12,
+   "eds": 7,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"applications are now closed\", no origin link or button",
+   "band": 26,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 5,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 7,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 64,
+    "y": 257,
+    "w": 197,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 349,
+    "w": 708,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 702,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 1009,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 627,
+    "h": 29
+   },
+   {
+    "x": 691,
+    "y": 573,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 613,
+    "w": 289,
+    "h": 29
+   },
+   {
+    "x": 353,
+    "y": 613,
+    "w": 708,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 653,
+    "w": 323,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 753,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 407,
+    "y": 753,
+    "w": 189,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 923,
+    "w": 281,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 1022,
+    "w": 442,
+    "h": 24
+   },
+   {
+    "x": 506,
+    "y": 1022,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 601,
+    "y": 1022,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1070,
+    "w": 575,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1102,
+    "w": 600,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1134,
+    "w": 512,
+    "h": 24
+   },
+   {
+    "x": 576,
+    "y": 1134,
+    "w": 94,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1166,
+    "w": 423,
+    "h": 24
+   },
+   {
+    "x": 487,
+    "y": 1166,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1214,
+    "w": 609,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1246,
+    "w": 620,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1278,
+    "w": 528,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1326,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 332,
+    "y": 1326,
+    "w": 350,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1358,
+    "w": 174,
+    "h": 24
+   },
+   {
+    "x": 238,
+    "y": 1358,
+    "w": 416,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1390,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1438,
+    "w": 186,
+    "h": 24
+   },
+   {
+    "x": 250,
+    "y": 1438,
+    "w": 345,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1470,
+    "w": 597,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1502,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 105,
+    "y": 1637,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 1667,
+    "w": 361,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 1725,
+    "w": 489,
+    "h": 20
+   },
+   {
+    "x": 594,
+    "y": 1725,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 726,
+    "y": 1725,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 1913,
+    "w": 580,
+    "h": 69
+   },
+   {
+    "x": 81,
+    "y": 2013,
+    "w": 34,
+    "h": 39
+   },
+   {
+    "x": 127,
+    "y": 2009,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 127,
+    "y": 2033,
+    "w": 73,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 2075,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2099,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2123,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2147,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2171,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 358,
+    "y": 2013,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 409,
+    "y": 2009,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 409,
+    "y": 2033,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 366,
+    "y": 2075,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2099,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2123,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2147,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2171,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2195,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 635,
+    "y": 2013,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 686,
+    "y": 2009,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 686,
+    "y": 2033,
+    "w": 71,
+    "h": 24
+   },
+   {
+    "x": 643,
+    "y": 2075,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2099,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2123,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2147,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2171,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2195,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2219,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 911,
+    "y": 2013,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 963,
+    "y": 2009,
+    "w": 69,
+    "h": 24
+   },
+   {
+    "x": 963,
+    "y": 2033,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 919,
+    "y": 2075,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2099,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2123,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2147,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 2013,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 1240,
+    "y": 2021,
+    "w": 125,
+    "h": 24
+   },
+   {
+    "x": 1196,
+    "y": 2075,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2099,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2123,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2147,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2171,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 2397,
+    "w": 1066,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2453,
+    "w": 1157,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2509,
+    "w": 1170,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2565,
+    "w": 853,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2644,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2803,
+    "w": 172,
+    "h": 29
+   },
+   {
+    "x": 112,
+    "y": 2997,
+    "w": 141,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 2934,
+    "w": 335,
+    "h": 24
+   },
+   {
+    "x": 450,
+    "y": 2990,
+    "w": 407,
+    "h": 24
+   },
+   {
+    "x": 450,
+    "y": 3034,
+    "w": 352,
+    "h": 24
+   },
+   {
+    "x": 112,
+    "y": 3171,
+    "w": 78,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 3130,
+    "w": 435,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3162,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3218,
+    "w": 335,
+    "h": 24
+   },
+   {
+    "x": 112,
+    "y": 3323,
+    "w": 52,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 3282,
+    "w": 444,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3338,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3370,
+    "w": 52,
+    "h": 24
+   },
+   {
+    "x": 1001,
+    "y": 2907,
+    "w": 243,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2947,
+    "w": 328,
+    "h": 39
+   },
+   {
+    "x": 1025,
+    "y": 3005,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3041,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3077,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3113,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3149,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3173,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3209,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 3581,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3687,
+    "w": 184,
+    "h": 29
+   },
+   {
+    "x": 184,
+    "y": 3814,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 3848,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 184,
+    "y": 3864,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 520,
+    "y": 3814,
+    "w": 143,
+    "h": 24
+   },
+   {
+    "x": 520,
+    "y": 3848,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 520,
+    "y": 3864,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 89,
+    "y": 3959,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 4131,
+    "w": 1123,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4187,
+    "w": 1178,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4243,
+    "w": 743,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4322,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4481,
+    "w": 300,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4602,
+    "w": 216,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4683,
+    "w": 297,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4764,
+    "w": 548,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4845,
+    "w": 331,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4926,
+    "w": 524,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5007,
+    "w": 792,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5088,
+    "w": 1069,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5169,
+    "w": 586,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5250,
+    "w": 564,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5331,
+    "w": 531,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5412,
+    "w": 631,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5493,
+    "w": 361,
+    "h": 29
+   },
+   {
+    "x": 487,
+    "y": 5706,
+    "w": 723,
+    "h": 69
+   },
+   {
+    "x": 487,
+    "y": 5785,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 6007,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6520,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 6520,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 6520,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 6520,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 6520,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 6520,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 1414,
+    "y": 321,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1409,
+    "y": 352,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 64,
+    "y": 257,
+    "w": 197,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 349,
+    "w": 708,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 702,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 1009,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 627,
+    "h": 29
+   },
+   {
+    "x": 691,
+    "y": 573,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 613,
+    "w": 289,
+    "h": 29
+   },
+   {
+    "x": 353,
+    "y": 613,
+    "w": 708,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 653,
+    "w": 323,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 753,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 407,
+    "y": 753,
+    "w": 189,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 923,
+    "w": 281,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 1022,
+    "w": 442,
+    "h": 24
+   },
+   {
+    "x": 506,
+    "y": 1022,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 601,
+    "y": 1022,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1070,
+    "w": 575,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1102,
+    "w": 600,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1134,
+    "w": 512,
+    "h": 24
+   },
+   {
+    "x": 576,
+    "y": 1134,
+    "w": 94,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1166,
+    "w": 423,
+    "h": 24
+   },
+   {
+    "x": 487,
+    "y": 1166,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1214,
+    "w": 609,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1246,
+    "w": 620,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1278,
+    "w": 528,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1326,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 332,
+    "y": 1326,
+    "w": 350,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1358,
+    "w": 174,
+    "h": 24
+   },
+   {
+    "x": 238,
+    "y": 1358,
+    "w": 416,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1390,
+    "w": 190,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1438,
+    "w": 181,
+    "h": 24
+   },
+   {
+    "x": 245,
+    "y": 1438,
+    "w": 350,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1470,
+    "w": 597,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1502,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 105,
+    "y": 1683,
+    "w": 361,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 1653,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 1741,
+    "w": 493,
+    "h": 20
+   },
+   {
+    "x": 598,
+    "y": 1741,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 730,
+    "y": 1741,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 1913,
+    "w": 580,
+    "h": 69
+   },
+   {
+    "x": 81,
+    "y": 2017,
+    "w": 34,
+    "h": 39
+   },
+   {
+    "x": 127,
+    "y": 2013,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 127,
+    "y": 2037,
+    "w": 73,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 2075,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2099,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2123,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2147,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 2171,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 358,
+    "y": 2017,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 409,
+    "y": 2013,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 409,
+    "y": 2037,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 366,
+    "y": 2075,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2099,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2123,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2147,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2171,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 366,
+    "y": 2195,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 635,
+    "y": 2017,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 686,
+    "y": 2013,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 686,
+    "y": 2037,
+    "w": 71,
+    "h": 24
+   },
+   {
+    "x": 643,
+    "y": 2075,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2099,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2123,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2147,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2171,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2195,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 643,
+    "y": 2219,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 911,
+    "y": 2017,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 963,
+    "y": 2013,
+    "w": 69,
+    "h": 24
+   },
+   {
+    "x": 963,
+    "y": 2037,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 919,
+    "y": 2075,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2099,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2123,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 919,
+    "y": 2147,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 2017,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 1240,
+    "y": 2013,
+    "w": 37,
+    "h": 24
+   },
+   {
+    "x": 1240,
+    "y": 2037,
+    "w": 83,
+    "h": 24
+   },
+   {
+    "x": 1196,
+    "y": 2075,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2099,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2123,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2147,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 2171,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 2397,
+    "w": 1066,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2453,
+    "w": 1157,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2509,
+    "w": 1170,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2565,
+    "w": 853,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2644,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2803,
+    "w": 172,
+    "h": 29
+   },
+   {
+    "x": 112,
+    "y": 3019,
+    "w": 141,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 2966,
+    "w": 335,
+    "h": 24
+   },
+   {
+    "x": 450,
+    "y": 3022,
+    "w": 407,
+    "h": 24
+   },
+   {
+    "x": 450,
+    "y": 3066,
+    "w": 352,
+    "h": 24
+   },
+   {
+    "x": 112,
+    "y": 3183,
+    "w": 78,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 3142,
+    "w": 435,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3174,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3230,
+    "w": 335,
+    "h": 24
+   },
+   {
+    "x": 112,
+    "y": 3335,
+    "w": 52,
+    "h": 29
+   },
+   {
+    "x": 426,
+    "y": 3294,
+    "w": 444,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3350,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 426,
+    "y": 3382,
+    "w": 52,
+    "h": 24
+   },
+   {
+    "x": 1001,
+    "y": 2939,
+    "w": 243,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2979,
+    "w": 328,
+    "h": 39
+   },
+   {
+    "x": 1025,
+    "y": 3037,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3073,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3109,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3145,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3181,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3205,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 1025,
+    "y": 3241,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 3579,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3685,
+    "w": 184,
+    "h": 29
+   },
+   {
+    "x": 184,
+    "y": 3790,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 3824,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 184,
+    "y": 3840,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 520,
+    "y": 3790,
+    "w": 143,
+    "h": 24
+   },
+   {
+    "x": 520,
+    "y": 3824,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 520,
+    "y": 3840,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 89,
+    "y": 3943,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 4115,
+    "w": 1123,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4171,
+    "w": 1178,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4227,
+    "w": 733,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 4306,
+    "w": 224,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4497,
+    "w": 300,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4618,
+    "w": 216,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4700,
+    "w": 297,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4782,
+    "w": 548,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4864,
+    "w": 331,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4946,
+    "w": 524,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5028,
+    "w": 792,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5110,
+    "w": 1069,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5192,
+    "w": 586,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5274,
+    "w": 564,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5356,
+    "w": 531,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5438,
+    "w": 631,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 5520,
+    "w": 361,
+    "h": 29
+   },
+   {
+    "x": 487,
+    "y": 5702,
+    "w": 723,
+    "h": 69
+   },
+   {
+    "x": 487,
+    "y": 5781,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 6099,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6611,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 6611,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 6611,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 6611,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 6611,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 6611,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

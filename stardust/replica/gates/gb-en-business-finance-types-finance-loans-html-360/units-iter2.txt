@@ -1,0 +1,32 @@
+origin: the live snapshot stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/live-snapshot.json (frozen 2026-12-15T19:57:42.363Z) — no live navigation
+unit-geometry @ 360px, tol 4px — https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html vs http://localhost:8791/gb-en-business-finance-types-finance-loans-html-proposed.html
+unit 1 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 18,5610 324×49 vs served 18,5610 324×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "our sites" | 0,0 324×48 | 0,0 324×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 18,5659 324×49 vs served 18,5659 324×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "useful links" | 0,0 324×48 | 0,0 324×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 18,5708 324×49 vs served 18,5708 324×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "most popular" | 0,0 324×48 | 0,0 324×48 | 0 | 0 | 0 | 0 | ✓ |
+.section-menu li.sibling=.section-menu li.sibling: no visible unit on the origin side (14 / 14 DOM matches)
+unit 1 of article-body-list-items (required) .body-copy__content ul li=.body-copy__content ul li: origin 19,1263 322×22 vs served 19,1263 322×22 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of article-body-list-items (required) .body-copy__content ul li=.body-copy__content ul li: origin 19,1298 322×22 vs served 19,1298 322×22 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of article-body-list-items (required) .body-copy__content ul li=.body-copy__content ul li: origin 19,1332 322×22 vs served 19,1332 322×22 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of article-body-list-items (required) .body-copy__content ul li=.body-copy__content ul li: origin 19,1366 322×22 vs served 19,1366 322×22 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 5 of article-body-list-items (required) .body-copy__content ul li=.body-copy__content ul li: origin 19,1401 322×22 vs served 19,1401 322×22 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+Units: 8 compared; elements within 3, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/units-iter2.json

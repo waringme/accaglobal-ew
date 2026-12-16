@@ -1,0 +1,484 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-360/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-360/live-snapshot.json (frozen 2026-12-15T21:17:53.307Z) — no live navigation; proto-full.png = stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-360/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE ×8: "proxima-nova" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5499,
+  "textLen": 2136,
+  "images": [
+   {
+    "src": "logo-square-red.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "remote-jobs-50pc.jpeg",
+    "natural": "360x240",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "happy-student-walking-down-hallway-with-other-students-in-the-background.jpeg",
+    "natural": "360x240",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "happy-person-wearing-headphones-laughing-with-two-other-people.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "happy-young-person-with-earphones-around-neck-with-students-sitting-in-background.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "two-happy-colleagues-climbing-staircase.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "young-person-studying-on-laptop-in-kitchen.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "smiling-person-wearing-glasses-and-lanyard-in-classroom.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "happy-young-person-working-on-laptop-in-cafe.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail-woman-looking-up.jpeg",
+    "natural": "270x186",
+    "rendered": "160x160",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ";libID=5104271",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "96x10",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acca-logo.png",
+    "natural": "48x48",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Applied Skills courses",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Still have questions about Study",
+    "color": "rgb(45, 45, 45)",
+    "fontSize": "20px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Applied Skills courses",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Learn more about Study Hub+",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Have your questions answered",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Study Hub+ tutors",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "View terms and conditions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Get ready to pass your next ACCA",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__description",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-teaser__person-details",
+    "width": 308,
+    "left": 24
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5499,
+  "textLen": 2136,
+  "images": [
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-remote-jobs-50pc.jpeg",
+    "natural": "784x523",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-happy-student-walking-down-hallway-with-other-students-in-the-background.jpeg",
+    "natural": "784x523",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-happy-person-wearing-headphones-laughing-with-two-other-people.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-happy-young-person-with-earphones-around-neck-with-students-sitting-in-background.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-two-happy-colleagues-climbing-staircase.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-young-person-studying-on-laptop-in-kitchen.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-smiling-person-wearing-glasses-and-lanyard-in-classroom.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-happy-young-person-working-on-laptop-in-cafe.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shp-thumbnail-woman-looking-up.jpeg",
+    "natural": "360x248",
+    "rendered": "160x160",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ad-side-b.gif",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "96x10",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Applied Skills courses",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Still have questions about Study",
+    "color": "rgb(45, 45, 45)",
+    "fontSize": "20px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Applied Skills courses",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Learn more about Study Hub+",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Have your questions answered",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Study Hub+ tutors",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "View terms and conditions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Get ready to pass your next ACCA",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser-hero__description",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "text-block",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "text-block",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "v-tabs__inner",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "outline-grid__head",
+    "width": 344,
+    "left": 8
+   },
+   {
+    "sel": "audience-card__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "audience-card__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "audience-card__description",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "teaser-quote__quote",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "teaser-quote__person-details",
+    "width": 308,
+    "left": 24
+   },
+   {
+    "sel": "mega-cta__description",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ }
+}

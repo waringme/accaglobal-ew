@@ -1,0 +1,58 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-story",
+  "title": "story",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "heading"
+    },
+    {
+      "name": "stories",
+      "type": "list",
+      "part": "story",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "tag",
+          "type": "text"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".candidate-story-title",
+      "description": "section heading"
+    },
+    {
+      "part": "feature",
+      "selector": ".story-feature",
+      "description": "feature story: image, tag, headline, description, CTA"
+    },
+    {
+      "part": "story",
+      "selector": ".story",
+      "repeats": true,
+      "description": "image story: tag + headline link; landscape image runs wide"
+    }
+  ]
+}

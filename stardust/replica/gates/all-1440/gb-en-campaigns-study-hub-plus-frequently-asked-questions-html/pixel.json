@@ -1,0 +1,256 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2347,
+    "mode": "overlap"
+  },
+  "heightDelta": -28,
+  "differingPixels": 79090,
+  "pct": 2.63,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/diff.png",
+  "masks": [
+    {
+      "yA": 1792,
+      "h": 256,
+      "yB": 1792
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 6.73,
+  "textBoxes": 29,
+  "textPixels": 339735,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2347,
+      "pct": 2.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.21,
+    "differingPixels": 67001,
+    "compared": {
+      "width": 1440,
+      "height": 2107,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 653,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 734,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 816,
+        "shift": 2,
+        "cumulative": 4
+      },
+      {
+        "y": 977,
+        "shift": 1,
+        "cumulative": 5
+      },
+      {
+        "y": 1058,
+        "shift": 1,
+        "cumulative": 6
+      },
+      {
+        "y": 1139,
+        "shift": 1,
+        "cumulative": 7
+      },
+      {
+        "y": 1220,
+        "shift": 1,
+        "cumulative": 8
+      },
+      {
+        "y": 1301,
+        "shift": 1,
+        "cumulative": 9
+      },
+      {
+        "y": 1382,
+        "shift": 1,
+        "cumulative": 10
+      },
+      {
+        "y": 1463,
+        "shift": 1,
+        "cumulative": 11
+      },
+      {
+        "y": 1544,
+        "shift": 1,
+        "cumulative": 12
+      },
+      {
+        "y": 2347,
+        "shift": 16,
+        "cumulative": 28
+      }
+    ],
+    "maxOffset": 28,
+    "totalShift": 28,
+    "insertedRows": 28,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2347,
+        "pct": 7.6,
+        "unaligned": 2.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 23,
+    "totalShift": 28,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 28px total — +1px at y=653, +1px at y=734, +2px at y=816, +1px at y=977, +1px at y=1058, +1px at y=1139, … 6 more (bound 23px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.23%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "b87bee7064dda9fa",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "58730268afa851bb",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d824b89784405e48",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-accordion": "f0c56eedabd7890f",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 25,
+          "controls": 28,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 27,
+          "controls": 31,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:20:48.289Z"
+  }
+}

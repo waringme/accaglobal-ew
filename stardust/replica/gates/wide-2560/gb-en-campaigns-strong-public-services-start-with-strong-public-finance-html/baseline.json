@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T12:02:50.266Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 8442,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8442,
+    "pct": 0.21,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8442,
+    8442
+  ],
+  "noiseFloor": 0.19,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 7852,
+      "h": 256,
+      "pct": 8.4
+    }
+  ],
+  "variableShare": 3.03,
+  "maskArg": "7852:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T12:03:43.280Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T12:02:44.398Z",
+    "contentHash": "sha256:6063aa422d0fb5d6a8cb736523c414c947616e5f7353ca93a19341939349d76c"
+  }
+}

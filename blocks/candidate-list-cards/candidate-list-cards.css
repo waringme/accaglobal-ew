@@ -1,0 +1,256 @@
+/* candidate-list-cards — campaign band of text cards (program + campaign templates).
+ * Page side padding --cards-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600). */
+
+.candidate-list-cards {
+  --cards-pad: 24px;
+  --cards-accent: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+  --cards-fg: #000;
+
+  display: flow-root;
+  margin-bottom: 32px;
+  padding: 0 var(--cards-pad);
+  color: var(--cards-fg);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-list-cards.grey {
+  background-color: #f2f2f2;
+}
+
+.candidate-list-cards.black {
+  --cards-fg: #fff;
+
+  margin-bottom: 0;
+  background-color: #000;
+}
+
+.candidate-list-cards .cards-inner {
+  padding: 32px 0;
+}
+
+.candidate-list-cards .cards-head {
+  margin-bottom: 32px;
+}
+
+.candidate-list-cards .cards-head :is(h2, h3, p) {
+  margin: 0;
+  color: var(--cards-fg);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-list-cards .cards-head :is(h2, h3, p)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--cards-accent);
+}
+
+.candidate-list-cards .cards-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-list-cards.black .cards-list {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.candidate-list-cards.black .cards-item {
+  flex: 0 0 288px;
+  margin-right: 32px;
+}
+
+.candidate-list-cards .cards-title :is(h2, h3, h4, p) {
+  margin: 0 0 12px;
+  color: var(--cards-fg);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-list-cards .cards-description {
+  margin-bottom: 12px;
+}
+
+.candidate-list-cards .cards-description p {
+  margin: 0;
+  color: var(--cards-fg);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-list-cards .cards-actions p {
+  margin: 0;
+}
+
+.candidate-list-cards a.cards-link:any-link {
+  display: inline-block;
+  padding: 4px 0;
+  color: var(--cards-fg);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: underline 2px dotted currentcolor;
+}
+
+.candidate-list-cards a.cards-link:any-link:hover {
+  color: #c80000;
+}
+
+.candidate-list-cards .cards-more {
+  margin-top: 32px;
+}
+
+.candidate-list-cards .cards-more p {
+  margin: 0;
+}
+
+.candidate-list-cards a.cards-more-button:any-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #000;
+  background-color: #fff;
+  color: #000;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.candidate-list-cards a.cards-more-button:any-link:hover {
+  background-color: #f2f2f2;
+}
+
+@media (width >= 768px) {
+  .candidate-list-cards {
+    --cards-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .candidate-list-cards .cards-list,
+  .candidate-list-cards.black .cards-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    overflow: visible;
+  }
+
+  .candidate-list-cards.black .cards-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .candidate-list-cards.black .cards-item {
+    margin: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-list-cards {
+    --cards-pad: 64px;
+
+    margin-bottom: 64px;
+  }
+
+  .candidate-list-cards.black {
+    margin-bottom: 0;
+  }
+
+  .candidate-list-cards .cards-inner {
+    padding: 64px 0;
+  }
+
+  .candidate-list-cards .cards-head {
+    margin-bottom: 48px;
+  }
+
+  .candidate-list-cards .cards-head :is(h2, h3, p) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-list-cards .cards-head :is(h2, h3, p)::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-list-cards .cards-more {
+    margin-top: 48px;
+  }
+
+  .candidate-list-cards a.cards-more-button:any-link {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-list-cards {
+    --cards-pad: 144px;
+  }
+}
+
+/* ---------- cols-3 (cluster-campaign): white, three text cards to a row from 1024, larger type
+ * (source gap container of text components) */
+.candidate-list-cards.cols-3 .cards-inner {
+  padding: 16px 0 0;
+}
+
+.candidate-list-cards.cols-3 .cards-head {
+  margin-bottom: 32px;
+}
+
+.candidate-list-cards.cols-3 .cards-title :is(h2, h3, h4, p) {
+  margin-bottom: 24px;
+  color: #2d2d2d;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 28px;
+}
+
+.candidate-list-cards.cols-3 .cards-description {
+  margin-bottom: 24px;
+}
+
+.candidate-list-cards.cols-3 .cards-description p {
+  color: #2d2d2d;
+}
+
+@media (width >= 1024px) {
+  .candidate-list-cards.cols-3 .cards-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-list-cards.cols-3 .cards-inner {
+    padding: 16px 0 0;
+  }
+
+  .candidate-list-cards.cols-3 .cards-head {
+    margin-bottom: 32px;
+  }
+
+  .candidate-list-cards.cols-3 .cards-title :is(h2, h3, h4, p) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-list-cards.cols-3 .cards-description p,
+  .candidate-list-cards.cols-3 a.cards-link:any-link {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}

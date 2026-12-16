@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-15T19:59:05.252Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-15T20:02:41.494Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-15T23-00-39-328Z",
+          "at": "2026-12-15T23:01:58.579Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-15T23-02-46-612Z",
+          "at": "2026-12-15T23:04:04.459Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T04-36-12-288Z",
+          "at": "2026-12-16T04:52:14.295Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T08-11-17-084Z",
+          "at": "2026-12-16T08:32:44.502Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T09-53-41-121Z",
+          "at": "2026-12-16T10:12:57.546Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "published 1440 row PASS (aligned 1.34%, 1 step 24px within bound 42 / height-tol 5%): the EDS pipeline trims the source's trailing &nbsp; after 'long-term purchases.' (authored, tested with a trailing <br>: also trimmed), so that line no longer wraps (-24px at y~1324). Pipeline delta, no honest content/CSS fix; 360 unaffected (Δh 0). Evidence: stardust/replica/gates/all-1440/gb-en-business-finance-types-finance-loans-html/pixel.json",
+          "at": "2026-12-15T23:08:37.339Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

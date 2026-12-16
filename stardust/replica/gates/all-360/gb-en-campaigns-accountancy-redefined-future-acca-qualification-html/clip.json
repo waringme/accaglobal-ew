@@ -1,0 +1,107 @@
+{
+ "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+ "at": "2026-12-16T10:55:09.832Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 7,
+  "offPage": 18,
+  "textNodes": 81,
+  "controls": 45,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.cards-list",
+   "path": "ul.cards-list > li.cards-item > div.cards-title > h3#read-detailed-transition-guidance",
+   "text": "read detailed transition guidance",
+   "cutMin": 199,
+   "cutMax": 199
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.cards-list",
+   "path": "ul.cards-list > li.cards-item > div.cards-description > p",
+   "text": "understand how decisions you make today could affect your jo",
+   "cutMin": 260,
+   "cutMax": 260
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.cards-list",
+   "path": "li.cards-item > div.cards-actions > p > a.cards-link",
+   "text": "read transition guidance",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.cards-list",
+   "path": "li.cards-item > div.cards-actions > p > a.cards-link",
+   "text": "read transition guidance",
+   "cutMin": 164,
+   "cutMax": 164
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "div.list-item-content > div.list-item-title > h3#learning-providers > a.list-item-anchor",
+   "text": "learning providers",
+   "cutMin": 150,
+   "cutMax": 150
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "div.list-item-content > div.list-item-title > h3#learning-providers > a.list-item-anchor",
+   "text": "learning providers",
+   "cutMin": 150,
+   "cutMax": 150
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+   "text": "by placing more focus on career success with the introductio",
+   "cutMin": 205,
+   "cutMax": 205
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 18,
+   "textNodes": 83,
+   "controls": 47,
+   "total": 0
+  }
+ }
+}

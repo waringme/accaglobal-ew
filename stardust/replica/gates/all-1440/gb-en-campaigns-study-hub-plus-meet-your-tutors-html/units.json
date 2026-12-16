@@ -1,0 +1,579 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T07:22:49.613Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/meet-your-tutors.html",
+  "at": "2026-12-16T06:30:00.563Z",
+  "docH": 4329
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+  "at": "2026-12-16T07:22:49.564Z",
+  "docH": 4328
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-07bf9c439e-item-1f5b5749e3-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "aa tutors",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 320,
+       "h": 28,
+       "absY": 612,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "700",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "text:aa tutors"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 592,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 592,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-07bf9c439e-item-6d1c7b582e-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-1"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "pm tutors",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 320,
+       "h": 28,
+       "absY": 680,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:pm tutors"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 660,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 660,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-07bf9c439e-item-33aadb8227-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-2"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "fm tutors",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 320,
+       "h": 28,
+       "absY": 748,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:fm tutors"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 728,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 728,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-07bf9c439e-item-c6190a8555-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-3"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "fr tutors",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 320,
+       "h": 28,
+       "absY": 816,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:fr tutors"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 796,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 796,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-0c0a9a329e"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:have questions?",
+       "role": "heading",
+       "text": "have questions?",
+       "edsText": "have questions?",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 558,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 558,
+        "h": 40,
+        "sel": "h3#have-questions",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:visit our faq page for answers to common",
+       "role": "text",
+       "text": "visit our faq page for answers to commonly asked questions a",
+       "edsText": "visit our faq page for answers to commonly asked questions a",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 558,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 558,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 3328,
+       "w": 640,
+       "h": 280
+      },
+      "eds": {
+       "x": 64,
+       "y": 3328,
+       "w": 640,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-caf5863727"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:explore studyhub+ courses",
+       "role": "heading",
+       "text": "explore studyhub+ courses",
+       "edsText": "explore studyhub+ courses",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 558,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 558,
+        "h": 40,
+        "sel": "h3#explore-studyhub-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:return to the study hub+ homepage to exp",
+       "role": "text",
+       "text": "return to the study hub+ homepage to explore our courses and",
+       "edsText": "return to the study hub+ homepage to explore our courses and",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 558,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 558,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 3328,
+       "w": 640,
+       "h": 280
+      },
+      "eds": {
+       "x": 736,
+       "y": 3328,
+       "w": 640,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 0
+ }
+}

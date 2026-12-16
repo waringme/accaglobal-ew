@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:37:43.668Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/business-credit.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 3324,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3324,
+    "pct": 0.52,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3324,
+    3324
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:38:17.079Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:37:39.060Z",
+    "contentHash": "sha256:f6f5b5a3fd4da9e03b7e7641014b4b1130e96e808df3de4e80b60a1b95155898"
+  }
+}

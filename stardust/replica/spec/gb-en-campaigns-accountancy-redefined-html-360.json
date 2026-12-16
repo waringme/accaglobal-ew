@@ -1,0 +1,254 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T20:22:06.731Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "width": 360,
+  "main": "main#main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 6383,
+  "scrollWidth": 360,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "proxima-nova, Arial, sans-serif",
+    "n": 53
+   }
+  ],
+  "loadedFaces": [
+   "proxima-nova 400 normal",
+   "proxima-nova 700 normal",
+   "proxima-nova 800 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 25,
+    "roles": {
+     "p": 13,
+     "div": 1,
+     "link": 11
+    },
+    "sample": "Introducing the future ACCA Qualification - keeping you ahead in a changed worl…"
+   },
+   {
+    "key": "24/32 700 proxima-nova",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h2": 1,
+     "h3": 7
+    },
+    "sample": "New transition guidance released"
+   },
+   {
+    "key": "20/28 700 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h2": 2,
+     "div": 1,
+     "li": 4,
+     "p": 1
+    },
+    "sample": "We’re redesigning our qualification for a redefined profession"
+   },
+   {
+    "key": "16/24 700 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 5,
+     "button": 3
+    },
+    "sample": "Use our transition tool"
+   },
+   {
+    "key": "32/40 800 proxima-nova",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Accountancy redefined"
+   },
+   {
+    "key": "32/48 400 proxima-nova",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Sustainability is a global agenda, and we as finance professionals are at the f…"
+   },
+   {
+    "key": "20/24 800 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Sustainability and social impact"
+   },
+   {
+    "key": "20/28 400 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Manager, Deloitte & Touche"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 24
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 15
+   },
+   {
+    "color": "rgb(45, 45, 45)",
+    "n": 11
+   },
+   {
+    "color": "rgb(250, 250, 250)",
+    "n": 2
+   },
+   {
+    "color": "rgb(63, 63, 63)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 24,
+    "n": 20
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":80,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.experiencefragment.aem-GridColumn","firstText":""},
+  {"i":1,"region":"main","y":80,"h":5402,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Accountancy redefined"},
+  {"i":2,"region":"main","y":5482,"h":366,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.advertisement.separator","firstText":"Advertisement"},
+  {"i":3,"region":"footer","y":5848,"h":535,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.experiencefragment.aem-GridColumn","firstText":"Our sites"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"ACCA Global - Logo","x":24,"y":0,"w":64,"h":64,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[112,112],"src":"https://www.accaglobal.com/content/experience-fragments/accarelaunch/us/en/site/header/master/_jcr_content/root/header/logo.coreimg.svg/1742372759438/logo-square-red.svg","href":"/gb/en.html"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Accountancy redefined","x":24,"y":208,"w":312,"h":80,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":40,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Introducing the future ACCA Qualification - keeping you ahead in a changed worl…","x":24,"y":304,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Use our transition tool","x":49,"y":397,"w":161,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/future-acca-qualification-transition-tool.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":80,"w":360,"h":402,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,123],"src":"https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/_jcr_content/root/container/container/teaser_hero_copy_cop.coreimg.85.480.jpeg/1790959024754/young-person-in-forest-holding-tablet.jpeg"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Current students and affiliates","x":24,"y":506,"w":312,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"New transition guidance released","x":24,"y":534,"w":312,"h":64,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We've published new transitional guidance on the future ACCA Qualification. Tak…","x":24,"y":602,"w":312,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"View transition guidance","x":49,"y":703,"w":134,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"/gb/en/campaigns/accountancy-redefined/future-acca-qualification/supporting-your-transition.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":256,"y":684,"w":80,"h":80,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[270,186],"src":"https://www.accaglobal.com/content/experience-fragments/accarelaunch/teaser_promos/ILA/transition-guidance/transition-guidance/_jcr_content/root/teaser_promo_copy_co.coreimg.85.480.jpeg/1796123068770…"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"We’re redesigning our qualification for a redefined profession","x":24,"y":820,"w":312,"h":94,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"iframe","role":null,"text":"","x":24,"y":938,"w":312,"h":176,"fit":"fill","shape":{"pos":"50% 50%"},"src":"https://play.webvideocore.net/html5.html?p=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined.html&clipId=4sslooad3hk4"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Accountancy is changing. Accountants are driving sustainability, promoting soci…","x":24,"y":1146,"w":312,"h":144,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"So we’re redesigning our forward-looking ACCA Qualification to equip the next g…","x":24,"y":1306,"w":312,"h":192,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":8},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn what’s changing and when","x":24,"y":1514,"w":266,"h":32,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What does this mean for you?","x":24,"y":1610,"w":312,"h":38,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"ACCA students","x":49,"y":1721,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Find out more about the changes and how they’ll help your future career.","x":49,"y":1769,"w":262,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"ACCA affiliates","x":49,"y":2000,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Find out why now is the best time to transition to membership.","x":49,"y":2048,"w":262,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"ACCA members","x":49,"y":2255,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Keeping your qualification cutting-edge boosts your continued success.","x":49,"y":2303,"w":262,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Employers","x":49,"y":2510,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We’re developing the talent with the skills you need for success now and in the…","x":49,"y":2558,"w":262,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Learning providers","x":49,"y":2789,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The future ACCA Qualification will enhance your business and keep you in demand.","x":49,"y":2837,"w":262,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Considering joining us?","x":49,"y":3068,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Get a flying start with the qualification for a changed world.","x":49,"y":3116,"w":262,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"What is accountancy redefined?","x":24,"y":3330,"w":312,"h":38,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Sustainability and social impact","x":24,"y":3400,"w":312,"h":96,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"A force for good in a changed world","x":24,"y":3496,"w":312,"h":96,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Pioneering AI and tech","x":24,"y":3592,"w":312,"h":68,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"New and expanding roles","x":24,"y":3660,"w":312,"h":68,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Sustainability and social impact","x":24,"y":3760,"w":312,"h":24,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":24,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Financial success remains critically important, but a new way of business is em…","x":24,"y":3800,"w":312,"h":240,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":10},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Read the report","x":49,"y":4069,"w":113,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://stories.accaglobal.com/accountancy-redefined"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Sustainability is a global agenda, and we as finance professionals are at the f…","x":24,"y":4282,"w":312,"h":672,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":14},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Danish Sange, United Arab Emirates","x":24,"y":4978,"w":312,"h":56,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Manager, Deloitte & Touche","x":24,"y":5038,"w":312,"h":28,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Use our helpful transition tool","x":49,"y":5139,"w":262,"h":64,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Already on your ACCA study journey or starting soon? Find out what the changes …","x":49,"y":5207,"w":262,"h":144,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Use the tool","x":74,"y":5380,"w":84,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"/future-acca-qualification-transition-tool.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Happy person using a tablet and drinking coffee in urban office or cafe","x":231,"y":5361,"w":80,"h":80,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[210,210],"src":"https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/_jcr_content/root/container/container/teaser_promo_copy.coreimg.85.480.jpeg/1750341631181/happy-person-using-a-tablet-and-drinking-cof…"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Advertisement","x":48,"y":5514,"w":264,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(63, 63, 63)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":68,"y":5554,"w":225,"h":225,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[224,224],"src":"https://servedbyadbutler.com/getad.img/;libID=5727081","href":"https://servedbyadbutler.com/redirect.spark?MID=177208&plid=4103024&setID=389775&channelID=0&CID=2092511&banID=525242880&PID=0&textadID=0&tc=1&rnd=8713266&scheduleID=4419685&placementScheduleId=4419685&adItemScheduleId=0&adSize=225x225&metadata=%5B%5D&mt=1797366107640423&sw=360&sh=900&spr=1&referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined.html&request_uuid=8088c695-ab21-488f-815b-836585335ed1&hc=7da2e3f19eafc706863858b70a57af12e66a99cd&location="},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Our sites","x":24,"y":5880,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Useful links","x":24,"y":5929,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Most popular","x":24,"y":5978,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"ACCA Global - Footer Logo","x":132,"y":6076,"w":96,"h":10,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[96,10],"src":"https://www.accaglobal.com/content/experience-fragments/accarelaunch/us/en/site/footer/master/_jcr_content/root/footer/logo.coreimg.svg/1742373094450/logo-think-ahead.svg","href":"/gb/en.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":88,"y":6151,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/company/acca"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":128,"y":6151,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://twitter.com/ACCAOfficial"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":168,"y":6151,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.youtube.com/user/accaofficial"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":208,"y":6151,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.tiktok.com/@accaglobal"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":248,"y":6151,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.facebook.com/ACCA.Official"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":83,"y":6209,"w":86,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/access.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal policies","x":181,"y":6209,"w":96,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/legal.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data protection & cookies","x":44,"y":6245,"w":181,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/privacy.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Advertising","x":237,"y":6245,"w":79,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/advertising.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site map","x":106,"y":6281,"w":61,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/site-map.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":179,"y":6281,"w":75,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/contact-us.html"}
+ ]
+}

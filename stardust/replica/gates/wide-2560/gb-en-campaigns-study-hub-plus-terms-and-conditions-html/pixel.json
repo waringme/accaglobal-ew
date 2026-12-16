@@ -1,0 +1,131 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2093,
+    "mode": "overlap"
+  },
+  "heightDelta": -31,
+  "differingPixels": 372301,
+  "pct": 7.92,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/diff.png",
+  "masks": [
+    {
+      "yA": 1512,
+      "h": 256,
+      "yB": 1512
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 21.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2093,
+      "pct": 2.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.28,
+    "differingPixels": 357003,
+    "compared": {
+      "width": 2560,
+      "height": 1916,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 21,
+        "shift": -48,
+        "cumulative": -48
+      },
+      {
+        "y": 986,
+        "shift": 32,
+        "cumulative": -16
+      },
+      {
+        "y": 1468,
+        "shift": 16,
+        "cumulative": 0
+      },
+      {
+        "y": 1768,
+        "shift": 31,
+        "cumulative": 31
+      }
+    ],
+    "maxOffset": 48,
+    "totalShift": 127,
+    "insertedRows": 79,
+    "deletedRows": 48,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 10.4,
+        "unaligned": 21.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7,
+        "unaligned": 2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.5,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2093,
+        "pct": 1.9,
+        "unaligned": 2.9
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 21,
+    "totalShift": 127,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 127px total — −48px at y=21, +32px at y=986, +16px at y=1468, +31px at y=1768 (bound 21px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.85%)"
+}

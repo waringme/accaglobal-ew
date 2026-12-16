@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-15T18:47:01.468Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-15T18:49:35.752Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-15T18:53:43.048Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-15T19:44:24.946Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-12-15T19:46:09.722Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter6",
+          "at": "2026-12-15T19:48:12.305Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "canon2",
+          "at": "2026-12-15T20:03:28.979Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter3 failed only on setup gates, not fidelity: header contract NOT COMPARED at that stage and no units.json (evidence: stardust/replica/gates/gb-en-html-1440/header-contract-iter3.txt); pixel 0.16%, 0 red, chrome-parity quiet. Contract now recorded and classed; units declared.",
+          "at": "2026-12-15T19:43:41.673Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-15T21-56-37-113Z",
+          "at": "2026-12-15T21:57:46.596Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-15T22-11-01-636Z",
+          "at": "2026-12-15T22:12:11.359Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-15T22-24-17-830Z",
+          "at": "2026-12-15T22:25:27.738Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-15T23-05-55-606Z",
+          "at": "2026-12-15T23:07:06.252Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T08-11-17-084Z",
+          "at": "2026-12-16T08:43:25.049Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T09-53-41-121Z",
+          "at": "2026-12-16T10:22:03.614Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

@@ -1,0 +1,3170 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:44:04.651Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T04:02:22.198Z",
+   "contentHash": "sha256:7adc6fef5b9972ff22cd1039f2faa86c29f9aa856731261bfefd85403ef20056"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html",
+  "at": "2026-12-16T04:02:22.198Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4412,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5724222"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "n": 997,
+    "level": 2,
+    "text": "tax reliefs and incentives ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 324,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 35,
+    "y": 344,
+    "w": 242,
+    "h": 20,
+    "n": 1007,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 364,
+    "w": 182,
+    "h": 20,
+    "n": 1009,
+    "text": "Tax reliefs and incentives"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 490,
+    "w": 322,
+    "h": 360,
+    "n": 1061,
+    "text": "Although not a driver for obtaining finance, tax reliefs and incentives can infl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 910,
+    "w": 322,
+    "h": 72,
+    "n": 1065,
+    "text": "Here we look at the most appropriate tax reliefs and incentives available in the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1022,
+    "w": 322,
+    "h": 36,
+    "n": 1066,
+    "level": 4,
+    "text": "entrepreneurs’ relief (er)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1078,
+    "w": 322,
+    "h": 240,
+    "n": 1067,
+    "text": "Introduced on 6 April 2008 as the successor to Business Asset Taper Relief. In i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1345,
+    "w": 322,
+    "h": 144,
+    "n": 1068,
+    "text": "At the introduction of ER the lifetime relief was £1,000,000, which has since gr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1515,
+    "w": 322,
+    "h": 48,
+    "n": 1069,
+    "text": "You can obtain further details from your accountant."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1603,
+    "w": 322,
+    "h": 72,
+    "n": 1070,
+    "level": 4,
+    "text": "seed enterprise investment scheme (seis)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1695,
+    "w": 322,
+    "h": 240,
+    "n": 1071,
+    "text": "Introduced on 6 April 2012, SEIS was developed to run alongside the existing Ent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1962,
+    "w": 322,
+    "h": 144,
+    "n": 1072,
+    "text": "The maximum amount an individual can invest through SEIS is £100,000 per tax yea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2133,
+    "w": 322,
+    "h": 48,
+    "n": 1073,
+    "text": "See ACCA’s for more details, or talk to your accountant."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 105,
+    "y": 2135,
+    "w": 96,
+    "h": 20,
+    "n": 1074,
+    "text": "guide to seis",
+    "href": "/gb/en/technical-activities/technical-resources-search/2012/july/guide-business-finance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2221,
+    "w": 322,
+    "h": 72,
+    "n": 1075,
+    "level": 4,
+    "text": "enterprise investment scheme (eis)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2313,
+    "w": 322,
+    "h": 216,
+    "n": 1076,
+    "text": "EIS has existed in various guises since the early 1980s. In its current form it "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2555,
+    "w": 322,
+    "h": 144,
+    "n": 1077,
+    "text": "The maximum amount an individual can invest through EIS is £1,000,000 per tax ye"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2726,
+    "w": 322,
+    "h": 96,
+    "n": 1078,
+    "text": "See ACCA’s and for more details, or talk to your accountant."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 2728,
+    "w": 296,
+    "h": 44,
+    "n": 1079,
+    "text": "guide to eis – the tax reliefs condensed",
+    "href": "/gb/en/technical-activities/technical-resources-search/2011/january/guide-eis-tax-reflief.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 2752,
+    "w": 290,
+    "h": 44,
+    "n": 1081,
+    "text": "guide to eis – the rules condensed",
+    "href": "/gb/en/technical-activities/technical-resources-search/2012/july/guide-eis-rules.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2862,
+    "w": 322,
+    "h": 36,
+    "n": 1082,
+    "level": 4,
+    "text": "venture capital trust (vct)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2918,
+    "w": 322,
+    "h": 168,
+    "n": 1083,
+    "text": "Introduced in 1995 a VCT is effectively an extension of EIS. It invests in a num"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3113,
+    "w": 322,
+    "h": 120,
+    "n": 1084,
+    "text": "For a company to qualify for a VCT its total assets cannot exceed £15,000,000 be"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3259,
+    "w": 322,
+    "h": 144,
+    "n": 1085,
+    "text": "An individual can invest a maximum of £200,000 per tax year, and investors can c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 3503,
+    "w": 292,
+    "h": 24,
+    "n": 1090,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 3547,
+    "w": 225,
+    "h": 225,
+    "n": 1095,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 3547,
+    "w": 225,
+    "h": 225,
+    "n": 1096,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3944,
+    "w": 324,
+    "h": 48,
+    "n": 1105,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3944,
+    "w": 324,
+    "h": 48,
+    "n": 1105,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3993,
+    "w": 324,
+    "h": 48,
+    "n": 1121,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3993,
+    "w": 324,
+    "h": 48,
+    "n": 1121,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4042,
+    "w": 324,
+    "h": 48,
+    "n": 1140,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4042,
+    "w": 324,
+    "h": 48,
+    "n": 1140,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 4141,
+    "w": 90,
+    "h": 20,
+    "n": 1163,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "n": 1167,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 4228,
+    "w": 25,
+    "h": 24,
+    "n": 1171,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 4228,
+    "w": 25,
+    "h": 24,
+    "n": 1175,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 4228,
+    "w": 25,
+    "h": 24,
+    "n": 1179,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "n": 1183,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 4286,
+    "w": 86,
+    "h": 20,
+    "n": 1191,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 4286,
+    "w": 96,
+    "h": 20,
+    "n": 1193,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 4322,
+    "w": 181,
+    "h": 20,
+    "n": 1195,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 4322,
+    "w": 79,
+    "h": 20,
+    "n": 1197,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 4358,
+    "w": 61,
+    "h": 20,
+    "n": 1199,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 4358,
+    "w": 75,
+    "h": 20,
+    "n": 1201,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1214,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1216,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1216,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1427,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/right-finance/tax-reliefs-and-incentives",
+  "at": "2026-12-16T10:44:04.601Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 4412,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 168,
+    "text": "",
+    "file": "media_1b0a909eaf76900cb24310c1f3cb3c0650"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#tax-reliefs-and-incentives",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "tax reliefs and incentives ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 324,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 31,
+    "y": 344,
+    "w": 242,
+    "h": 20,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 364,
+    "w": 195,
+    "h": 20,
+    "text": "Tax reliefs and incentives"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 490,
+    "w": 322,
+    "h": 360,
+    "text": "Although not a driver for obtaining finance, tax reliefs and incentives can infl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 910,
+    "w": 322,
+    "h": 72,
+    "text": "Here we look at the most appropriate tax reliefs and incentives available in the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#entrepreneurs-relief-er",
+    "x": 19,
+    "y": 1022,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "entrepreneurs’ relief (er)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1078,
+    "w": 322,
+    "h": 240,
+    "text": "Introduced on 6 April 2008 as the successor to Business Asset Taper Relief. In i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1345,
+    "w": 322,
+    "h": 144,
+    "text": "At the introduction of ER the lifetime relief was £1,000,000, which has since gr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1515,
+    "w": 322,
+    "h": 48,
+    "text": "You can obtain further details from your accountant."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#seed-enterprise-investment-scheme-seis",
+    "x": 19,
+    "y": 1603,
+    "w": 322,
+    "h": 72,
+    "level": 4,
+    "text": "seed enterprise investment scheme (seis)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1695,
+    "w": 322,
+    "h": 240,
+    "text": "Introduced on 6 April 2012, SEIS was developed to run alongside the existing Ent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1962,
+    "w": 322,
+    "h": 144,
+    "text": "The maximum amount an individual can invest through SEIS is £100,000 per tax yea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2133,
+    "w": 322,
+    "h": 48,
+    "text": "See ACCA’s for more details, or talk to your accountant."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 105,
+    "y": 2135,
+    "w": 96,
+    "h": 20,
+    "text": "guide to seis",
+    "href": "/gb/en/technical-activities/technical-resources-search/2012/july/guide-business-finance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#enterprise-investment-scheme-eis",
+    "x": 19,
+    "y": 2221,
+    "w": 322,
+    "h": 72,
+    "level": 4,
+    "text": "enterprise investment scheme (eis)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2313,
+    "w": 322,
+    "h": 216,
+    "text": "EIS has existed in various guises since the early 1980s. In its current form it "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2555,
+    "w": 322,
+    "h": 144,
+    "text": "The maximum amount an individual can invest through EIS is £1,000,000 per tax ye"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2726,
+    "w": 322,
+    "h": 96,
+    "text": "See ACCA’s and for more details, or talk to your accountant."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 2728,
+    "w": 296,
+    "h": 44,
+    "text": "guide to eis – the tax reliefs condensed",
+    "href": "/gb/en/technical-activities/technical-resources-search/2011/january/guide-eis-tax-reflief.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 2752,
+    "w": 290,
+    "h": 44,
+    "text": "guide to eis – the rules condensed",
+    "href": "/gb/en/technical-activities/technical-resources-search/2012/july/guide-eis-rules.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#venture-capital-trust-vct",
+    "x": 19,
+    "y": 2862,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "venture capital trust (vct)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2918,
+    "w": 322,
+    "h": 168,
+    "text": "Introduced in 1995 a VCT is effectively an extension of EIS. It invests in a num"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3113,
+    "w": 322,
+    "h": 120,
+    "text": "For a company to qualify for a VCT its total assets cannot exceed £15,000,000 be"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3259,
+    "w": 322,
+    "h": 144,
+    "text": "An individual can invest a maximum of £200,000 per tax year, and investors can c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 3503,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 3547,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 3547,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3944,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3944,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3993,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3993,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4042,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4042,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 4141,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 4228,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 4286,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 4286,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 4322,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 4322,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 4358,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 4358,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 40,
+    "controls": 26,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "tax reliefs and incentives .",
+   "variable": true,
+   "origin": {
+    "link": 19,
+    "button": 3,
+    "text": 16,
+    "image": 1
+   },
+   "eds": {
+    "link": 19,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 16,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"tax reliefs and incentives .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 73,
+    "y": 184,
+    "w": 214,
+    "h": 39
+   },
+   {
+    "x": 101,
+    "y": 224,
+    "w": 150,
+    "h": 39
+   },
+   {
+    "x": 251,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 324,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 344,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 364,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 494,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 530,
+    "w": 282,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 566,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 602,
+    "w": 291,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 638,
+    "w": 254,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 674,
+    "w": 316,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 710,
+    "w": 239,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 746,
+    "w": 306,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 782,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 818,
+    "w": 166,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 936,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 960,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1026,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1080,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1104,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1128,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1152,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1176,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1200,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1224,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1248,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1272,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1296,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1347,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1371,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1395,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1419,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1443,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1467,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1517,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1541,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1607,
+    "w": 275,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1643,
+    "w": 144,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1697,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1721,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1745,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1769,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1793,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1817,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1841,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1865,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1889,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1913,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1964,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1988,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2012,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2036,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2060,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2084,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2135,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2135,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 201,
+    "y": 2135,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2159,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2225,
+    "w": 305,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2261,
+    "w": 45,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2315,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2339,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2363,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2387,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2411,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2435,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2459,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2483,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2507,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2557,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2581,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2605,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2629,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2653,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2677,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2728,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2728,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2752,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 104,
+    "y": 2752,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 135,
+    "y": 2752,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2776,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 100,
+    "y": 2776,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2800,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2866,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2920,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2944,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2968,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2992,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3016,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3040,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3064,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3115,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3139,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3163,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3187,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3211,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3261,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3285,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3309,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3333,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3357,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3381,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 3505,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3958,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4007,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4056,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4286,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4286,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4322,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4322,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4358,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4358,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 73,
+    "y": 184,
+    "w": 214,
+    "h": 39
+   },
+   {
+    "x": 101,
+    "y": 224,
+    "w": 150,
+    "h": 39
+   },
+   {
+    "x": 251,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 324,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 344,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 364,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 494,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 530,
+    "w": 282,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 566,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 602,
+    "w": 291,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 638,
+    "w": 254,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 674,
+    "w": 316,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 710,
+    "w": 239,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 746,
+    "w": 306,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 782,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 818,
+    "w": 166,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 936,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 960,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1026,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1080,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1104,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1128,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1152,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1176,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1200,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1224,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1248,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1272,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1296,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1347,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1371,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1395,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1419,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1443,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1467,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1517,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1541,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1607,
+    "w": 275,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1643,
+    "w": 144,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1697,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1721,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1745,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1769,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1793,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1817,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1841,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1865,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1889,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1913,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1964,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1988,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2012,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2036,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2060,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2084,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2135,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2135,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 201,
+    "y": 2135,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2159,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2225,
+    "w": 305,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2261,
+    "w": 45,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2315,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2339,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2363,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2387,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2411,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2435,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2459,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2483,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2507,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2557,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2581,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2605,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2629,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2653,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2677,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2728,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2728,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2752,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 100,
+    "y": 2752,
+    "w": 35,
+    "h": 20
+   },
+   {
+    "x": 135,
+    "y": 2752,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2776,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 100,
+    "y": 2776,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2800,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2866,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2920,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2944,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2968,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2992,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3016,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3040,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3064,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3115,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3139,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3163,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3187,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3211,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3261,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3285,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3309,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3333,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3357,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3381,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 3505,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3958,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4007,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4056,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4286,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4286,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4322,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4322,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4358,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4358,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

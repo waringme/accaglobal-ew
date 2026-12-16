@@ -1,0 +1,183 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-applying-finance-business-angels-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-applying-finance-business-angels-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2374,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 61729,
+  "pct": 1.4,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-applying-finance-business-angels-html/diff.png",
+  "masks": [
+    {
+      "yA": 252,
+      "h": 396,
+      "yB": 252
+    },
+    {
+      "yA": 772,
+      "h": 256,
+      "yB": 772
+    }
+  ],
+  "maskedRows": 652,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2374,
+      "pct": 1.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.4,
+    "differingPixels": 61729,
+    "compared": {
+      "width": 2560,
+      "height": 2374,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2374,
+        "pct": 1.5,
+        "unaligned": 1.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 2.19,
+      "steps": 2,
+      "totalShift": 20
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 13.7%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/applying-finance/business-angels",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/applying-finance/business-angels",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/business-angels.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "d4ab473fdfec2d97",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "5724ef8d618c6047",
+      "instruments": "5014c7b0f991df80",
+      "page content": "0883f1d6087fe74d",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 76,
+          "controls": 72,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T11:09:54.321Z"
+  }
+}

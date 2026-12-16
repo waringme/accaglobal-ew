@@ -1,0 +1,67 @@
+{
+ "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/in-practice",
+ "at": "2026-12-16T10:56:51.858Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 9,
+  "offPage": 9,
+  "textNodes": 99,
+  "controls": 57,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "ul.list-items.list-rest",
+   "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+   "text": "reasonable care when relying on an adviser",
+   "cutMin": 185,
+   "cutMax": 234
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "ul.list-items.list-rest",
+   "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+   "text": "reasonable care when relying on an adviser",
+   "cutMin": 185,
+   "cutMax": 234
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "ul.list-items.list-rest",
+   "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+   "text": "tribunal highlights that professional advice is not always a",
+   "cutMin": 223,
+   "cutMax": 236
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 9,
+   "textNodes": 101,
+   "controls": 60,
+   "total": 0
+  }
+ }
+}

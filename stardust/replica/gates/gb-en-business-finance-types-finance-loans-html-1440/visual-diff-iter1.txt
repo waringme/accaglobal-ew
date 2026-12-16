@@ -1,0 +1,180 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-1440/live-snapshot.json (frozen 2026-12-15T19:57:39.881Z) — no live navigation; proto-full.png = stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-1440/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE: <h2> "Bank loans." is 64px Liberation Sans in build vs 64px proxima-nova in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3886,
+  "textLen": 6432,
+  "images": [
+   {
+    "src": ";libID=5722069",
+    "natural": "728x90",
+    "rendered": "728x90",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ";libID=5710208",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "82x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acca-logo.png",
+    "natural": "48x48",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Bank loans.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-hero-banner",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "grid-row",
+    "width": 1075,
+    "left": 290
+   },
+   {
+    "sel": "cmp-footer__top",
+    "width": 1260,
+    "left": 90
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3886,
+  "textLen": 6432,
+  "images": [
+   {
+    "src": "ad-leaderboard-a.gif",
+    "natural": "728x90",
+    "rendered": "728x90",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ad-side-b.gif",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "82x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Bank loans.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-hero-banner",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "grid-row",
+    "width": 1075,
+    "left": 290
+   },
+   {
+    "sel": "cmp-footer__top",
+    "width": 1260,
+    "left": 90
+   }
+  ]
+ }
+}

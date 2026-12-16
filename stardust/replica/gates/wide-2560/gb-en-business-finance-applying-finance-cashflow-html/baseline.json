@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:10:32.936Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/cashflow.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 2482,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2482,
+    "pct": 11.35,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2482,
+    2482
+  ],
+  "noiseFloor": 0.69,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 872,
+      "h": 256,
+      "pct": 8.2
+    }
+  ],
+  "variableShare": 10.31,
+  "maskArg": "872:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:11:06.150Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:10:28.059Z",
+    "contentHash": "sha256:b4c80dac1bb3cdb808678fd0f46190a22969a2011a8b90dd0f9bfb06f3e9f67e"
+  }
+}

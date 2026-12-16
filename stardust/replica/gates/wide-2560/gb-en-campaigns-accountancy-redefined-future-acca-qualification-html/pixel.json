@@ -1,0 +1,272 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6891,
+    "mode": "overlap"
+  },
+  "heightDelta": 716,
+  "differingPixels": 7059178,
+  "pct": 40.72,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff.png",
+  "masks": [
+    {
+      "yA": 6772,
+      "h": 256,
+      "yB": 6772
+    }
+  ],
+  "maskedRows": 119,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 12.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 40.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 69
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 47.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 17
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 59.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 90.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 42.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 37.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 50.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 33.1
+    },
+    {
+      "y0": 6500,
+      "y1": 6891,
+      "pct": 24.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 32.99,
+    "differingPixels": 6337304,
+    "compared": {
+      "width": 2560,
+      "height": 7503,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 156,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 323,
+        "shift": -25,
+        "cumulative": -31
+      },
+      {
+        "y": 943,
+        "shift": -65,
+        "cumulative": -96
+      },
+      {
+        "y": 1180,
+        "shift": -42,
+        "cumulative": -138
+      },
+      {
+        "y": 1302,
+        "shift": -30,
+        "cumulative": -168
+      },
+      {
+        "y": 2826,
+        "shift": -63,
+        "cumulative": -231
+      },
+      {
+        "y": 3446,
+        "shift": -128,
+        "cumulative": -359
+      },
+      {
+        "y": 4625,
+        "shift": 261,
+        "cumulative": -98
+      },
+      {
+        "y": 6024,
+        "shift": -148,
+        "cumulative": -246
+      },
+      {
+        "y": 7137,
+        "shift": -470,
+        "cumulative": -716
+      }
+    ],
+    "maxOffset": 716,
+    "totalShift": 1238,
+    "insertedRows": 261,
+    "deletedRows": 977,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 9.1,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 15.2,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 22.6,
+        "unaligned": 40.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.9,
+        "unaligned": 24.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.9,
+        "unaligned": 69
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 19,
+        "unaligned": 47.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 15.4,
+        "unaligned": 17
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 18,
+        "unaligned": 59.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 29.9,
+        "unaligned": 90.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 59.9,
+        "unaligned": 42.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 37,
+        "unaligned": 37.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 49.3,
+        "unaligned": 50.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 56.9,
+        "unaligned": 33.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 34.6,
+        "unaligned": null
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 100,
+        "unaligned": null
+      },
+      {
+        "y0": 7500,
+        "y1": 7607,
+        "pct": 100,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 76,
+    "totalShift": 1238,
+    "pass": false
+  },
+  "reason": "pixel aligned 32.99% (unaligned 40.72%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.24%)"
+}

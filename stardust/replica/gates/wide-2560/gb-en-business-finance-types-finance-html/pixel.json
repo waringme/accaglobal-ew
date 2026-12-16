@@ -1,0 +1,184 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2484,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 63411,
+  "pct": 1.35,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-html/diff.png",
+  "masks": [
+    {
+      "yA": 252,
+      "h": 396,
+      "yB": 252
+    },
+    {
+      "yA": 932,
+      "h": 256,
+      "yB": 932
+    }
+  ],
+  "maskedRows": 652,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2484,
+      "pct": 1.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.35,
+    "differingPixels": 63411,
+    "compared": {
+      "width": 2560,
+      "height": 2484,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2484,
+        "pct": 1.3,
+        "unaligned": 1.3
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 2.09,
+      "steps": 2,
+      "totalShift": 20
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 10.13%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/types-finance.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "98232f1c09e171d2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "4f2dc5bf588bef8f",
+      "instruments": "5014c7b0f991df80",
+      "page content": "556ff882707fcc62",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-related-panel": "36d4fe8e1bd7210b",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 88,
+          "controls": 88,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T11:44:07.269Z"
+  }
+}

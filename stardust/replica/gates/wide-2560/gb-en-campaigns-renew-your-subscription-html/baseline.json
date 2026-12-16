@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T12:00:41.630Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/renew-your-subscription.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 5434,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5434,
+    "pct": 0.23,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5434,
+    5434
+  ],
+  "noiseFloor": 0.32,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4852,
+      "h": 256,
+      "pct": 8.5
+    }
+  ],
+  "variableShare": 4.71,
+  "maskArg": "4852:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T12:01:24.447Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T12:00:37.715Z",
+    "contentHash": "sha256:e0aa1aa7b7267f703bb0ce0912fd28778e3284e48202d2b382474418733e9381"
+  }
+}

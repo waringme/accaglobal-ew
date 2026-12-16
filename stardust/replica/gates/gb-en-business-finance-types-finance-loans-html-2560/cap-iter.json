@@ -1,0 +1,356 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T20:04:05.089Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+      "http://localhost:8791/gb-en-business-finance-types-finance-loans-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+    "http://localhost:8791/gb-en-business-finance-types-finance-loans-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 90,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 728,
+        "via": "max-width",
+        "selector": "div.advert-container.advert-container--top-page > div.advert-container__frame > div.advert-container__frame-inner > div.advert.advert--top-page",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 728,
+        "maxWidth": "728px"
+      },
+      {
+        "kind": "other",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "div.iparys_inherited > div.cmp-header.cmp-header__scrolled--down > div.cmp-header__content > div.cmp-header-controls",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "other",
+        "px": 695,
+        "via": "fixed",
+        "selector": "div.cmp-header.cmp-header__scrolled--down > div.cmp-header__content > div.cmp-header-controls > div.cmp-header-controls--right",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 695,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 320,
+        "via": "fixed",
+        "selector": "div.cmp-header__content > div.cmp-header-controls > div.cmp-header-controls--right > div.cmp-header__search.rf-header-search",
+        "tier": 8,
+        "share": 0,
+        "section": -1,
+        "w1": 320,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 312,
+        "via": "max-width",
+        "selector": "#searchbar > div.sc-eqUAAy.rOwZW > div.sc-fqkvVR.sc-dcJsrY",
+        "tier": 11,
+        "share": 0,
+        "section": -1,
+        "w1": 312,
+        "maxWidth": "312px"
+      },
+      {
+        "kind": "module",
+        "px": 429,
+        "via": "other",
+        "selector": "#main > div.cmp-hero-banner > div.hero-banner-inner",
+        "tier": 2,
+        "share": 0.02,
+        "section": 0,
+        "w1": 344,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "#main > div.page-main__content-area.grid-container",
+        "tier": 1,
+        "share": 0.61,
+        "section": 2,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "module",
+        "px": 1075,
+        "via": "fixed",
+        "selector": "#main > div.page-main__content-area.grid-container > div.grid-row > div.main.grid-col",
+        "tier": 3,
+        "share": 0.42,
+        "section": 2,
+        "w1": 1075,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 717,
+        "via": "fixed",
+        "selector": "div.grid-row > div.main.grid-col > div.grid-row > div.main__left.grid-col",
+        "tier": 5,
+        "share": 0.41,
+        "section": 2,
+        "w1": 717,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 358,
+        "via": "fixed",
+        "selector": "div.grid-row > div.main.grid-col > div.grid-row > div.main__right.grid-col",
+        "tier": 5,
+        "share": 0.01,
+        "section": 2,
+        "w1": 358,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "#main > div.iparys_inherited > div.cmp-footer > div.footer-row__outer.grid-container",
+        "tier": 3,
+        "share": 0.32,
+        "section": 3,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.cmp-hero-banner",
+        "px": 429,
+        "capSelector": "#main > div.cmp-hero-banner > div.hero-banner-inner"
+      },
+      {
+        "index": 1,
+        "selector": "#main > section.cmp-breadcrumb-container",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.page-main__content-area.grid-container",
+        "px": 1400,
+        "capSelector": "#main > div.page-main__content-area.grid-container"
+      },
+      {
+        "index": 3,
+        "selector": "#main > div.iparys_inherited",
+        "px": 1400,
+        "capSelector": "#main > div.iparys_inherited > div.cmp-footer > div.footer-row__outer.grid-container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1400,
+    "contentFrom": "module",
+    "maxCap": 1400,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 89
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 90,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 728,
+        "via": "max-width",
+        "selector": "body > div.advert-container.advert-container--top-page > div.advert-container__frame-inner > div.advert.advert--top-page",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 728,
+        "maxWidth": "728px"
+      },
+      {
+        "kind": "module",
+        "px": 429,
+        "via": "other",
+        "selector": "#main > div.cmp-hero-banner > div.hero-banner-inner",
+        "tier": 2,
+        "share": 0.02,
+        "section": 0,
+        "w1": 344,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "#main > div.page-main__content-area.grid-container",
+        "tier": 1,
+        "share": 0.61,
+        "section": 2,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "module",
+        "px": 1075,
+        "via": "fixed",
+        "selector": "#main > div.page-main__content-area.grid-container > div.grid-row > div.main.grid-col",
+        "tier": 3,
+        "share": 0.42,
+        "section": 2,
+        "w1": 1075,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 717,
+        "via": "fixed",
+        "selector": "div.grid-row > div.main.grid-col > div.grid-row.grid-row--inside > div.main__left.grid-col",
+        "tier": 5,
+        "share": 0.41,
+        "section": 2,
+        "w1": 717,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 358,
+        "via": "fixed",
+        "selector": "div.grid-row > div.main.grid-col > div.grid-row.grid-row--inside > div.main__right.grid-col",
+        "tier": 5,
+        "share": 0.01,
+        "section": 2,
+        "w1": 358,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "#main > div.cmp-footer > div.grid-container",
+        "tier": 2,
+        "share": 0.32,
+        "section": 3,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "module",
+        "px": 1146,
+        "via": "fixed",
+        "selector": "div.grid-container > div.cmp-footer__middle > div.cmp-footer__middle-content > ul.cmp-footer__social",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 1146,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.cmp-hero-banner",
+        "px": 429,
+        "capSelector": "#main > div.cmp-hero-banner > div.hero-banner-inner"
+      },
+      {
+        "index": 1,
+        "selector": "#main > nav.cmp-breadcrumb-container",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.page-main__content-area.grid-container",
+        "px": 1400,
+        "capSelector": "#main > div.page-main__content-area.grid-container"
+      },
+      {
+        "index": 3,
+        "selector": "#main > div.cmp-footer",
+        "px": 1400,
+        "capSelector": "#main > div.cmp-footer > div.grid-container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1400,
+    "contentFrom": "module",
+    "maxCap": 1400,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 73
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1400px = build 1400px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "429px = 429px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/4",
+        "detail": "1400px = 1400px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/4",
+        "detail": "1400px = 1400px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-2560/cap-iter.json"
+}

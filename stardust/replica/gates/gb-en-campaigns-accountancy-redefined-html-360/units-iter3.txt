@@ -1,0 +1,63 @@
+unit-geometry @ 360px, tol 4px — https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html vs http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html
+unit 1 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 24,5880 312×49 vs served 24,5880 312×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "our sites" | 0,0 312×48 | 0,0 312×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 24,5929 312×49 vs served 24,5929 312×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "useful links" | 0,0 312×48 | 0,0 312×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of footer-columns (required) .cmp-footer__top-item=.cmp-footer__top-item: origin 24,5978 312×49 vs served 24,5978 312×49 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "most popular" | 0,0 312×48 | 0,0 312×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,1696 312×247 vs served 24,1696 312×247 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "acca students" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "find out more about the changes and " | 25,73 262×72 | 25,73 262×72 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,145 24×72 | 25,145 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,1975 312×223 vs served 24,1975 312×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "acca affiliates" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "find out why now is the best time to" | 25,73 262×48 | 25,73 262×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,121 24×72 | 25,121 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,2230 312×223 vs served 24,2230 312×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "acca members" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "keeping your qualification cutting-e" | 25,73 262×48 | 25,73 262×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,121 24×72 | 25,121 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,2485 312×247 vs served 24,2485 312×247 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "employers" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "we’re developing the talent with the" | 25,73 262×72 | 25,73 262×72 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,145 24×72 | 25,145 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,2764 312×247 vs served 24,2764 312×247 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "learning providers" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "the future acca qualification will e" | 25,73 262×72 | 25,73 262×72 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,145 24×72 | 25,145 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of program-audience-cards (required) .teaser-outline .cmp-teaser=.audience-card__box: origin 24,3043 312×223 vs served 24,3043 312×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "considering joining us?" | 25,25 262×32 | 25,25 262×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "get a flying start with the qualific" | 25,73 262×48 | 25,73 262×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 25,121 24×72 | 25,121 24×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 24,3400 312×96 vs served 24,3400 312×96 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 24,3496 312×96 vs served 24,3496 312×96 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 24,3592 312×68 vs served 24,3592 312×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 24,3660 312×68 vs served 24,3660 312×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+Units: 13 compared; elements within 21, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/units-iter3.json

@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 4437,
+  "chunks": 5,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 13,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T20:41:12.843Z",
+    "contentHash": "sha256:4384b6c8bc2c805f358417f92e7e37c4b0ab1b32f29714fa3b876f70544e2477"
+  },
+  "at": "2026-12-15T20:41:35.005Z"
+}

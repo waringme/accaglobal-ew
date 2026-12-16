@@ -1,0 +1,469 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T07:27:59.481Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus.html",
+  "at": "2026-12-16T06:45:00.230Z",
+  "docH": 5892
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus",
+  "at": "2026-12-16T07:27:59.422Z",
+  "docH": 5989
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-aeb46ed560"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:have your questions answered",
+       "role": "heading",
+       "text": "have your questions answered",
+       "edsText": "have your questions answered",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64,
+        "sel": "h3#have-your-questions-answered",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:visit our faq page for answers to common",
+       "role": "text",
+       "text": "visit our faq page for answers to common questions.",
+       "edsText": "visit our faq page for answers to common questions.",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 105,
+        "w": 262,
+        "h": 48
+       },
+       "eds": {
+        "x": 25,
+        "y": 105,
+        "w": 262,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 153,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 153,
+        "w": 24,
+        "h": 72,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2738,
+       "w": 312,
+       "h": 255
+      },
+      "eds": {
+       "x": 24,
+       "y": 2802,
+       "w": 312,
+       "h": 255
+      },
+      "dx": 0,
+      "dy": 64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-3e1be5de87"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:meet study hub+ tutors",
+       "role": "heading",
+       "text": "meet study hub+ tutors",
+       "edsText": "meet study hub+ tutors",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3#meet-study-hub-tutors",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:meet the expert tutors that will inspire",
+       "role": "text",
+       "text": "meet the expert tutors that will inspire, support, and guide",
+       "edsText": "meet the expert tutors that will inspire, support, and guide",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3057,
+       "w": 312,
+       "h": 247
+      },
+      "eds": {
+       "x": 24,
+       "y": 3121,
+       "w": 312,
+       "h": 247
+      },
+      "dx": 0,
+      "dy": 64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-ad171b89b6"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:view terms and conditions",
+       "role": "heading",
+       "text": "view terms and conditions",
+       "edsText": "view terms and conditions",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64,
+        "sel": "h3#view-terms-and-conditions",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:our terms & conditions page outline the ",
+       "role": "text",
+       "text": "our terms & conditions page outline the rules and guidelines",
+       "edsText": "our terms & conditions page outline the rules and guidelines",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 105,
+        "w": 262,
+        "h": 120
+       },
+       "eds": {
+        "x": 25,
+        "y": 105,
+        "w": 262,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 225,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 225,
+        "w": 24,
+        "h": 72,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3368,
+       "w": 312,
+       "h": 327
+      },
+      "eds": {
+       "x": 24,
+       "y": 3432,
+       "w": 312,
+       "h": 327
+      },
+      "dx": 0,
+      "dy": 64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 9,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 0
+ }
+}

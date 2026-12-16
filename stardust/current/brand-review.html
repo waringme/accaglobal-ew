@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACCA Global · Current-state brand review</title>
+<link rel="icon" href="assets/favicon.ico">
+<style>
+@font-face { font-family: 'proxima-nova'; src: url('assets/fonts/ProximaNova-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'proxima-nova'; src: url('assets/fonts/ProximaNova-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'proxima-nova'; src: url('assets/fonts/ProximaNova-ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+:root {
+  /* All values from _brand-extraction.json. --primary = most-frequent saturated palette colour (#c80000).
+     --primary-dark: no lower-luminance palette entry within 30deg hue -> #c80000 darkened ~30%.
+     --accent: no saturated entry >60deg from primary, no role=secondary -> falls back to --primary. */
+  --primary: #c80000;
+  --primary-dark: #8c0000;
+  --accent: #c80000;
+  --secondary: #e50068;
+  --text: #2d2d2d;
+  --heading: #000000;
+  --text-muted: #595959;
+  --surface: #ffffff;
+  --surface-alt: #f2f2f2;
+  --border: #dcdcdc;
+  --display: 'proxima-nova', Arial, sans-serif;
+  --body: 'proxima-nova', Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius: 2px;
+  --gap: 24px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--surface); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+h1, h2, h3, h4 { font-family: var(--display); color: var(--heading); margin: 0 0 16px; line-height: 1.1; }
+h2 { font-size: 32px; font-weight: 800; }
+h2::after { content: "."; color: var(--primary); }
+h3 { font-size: 22px; font-weight: 700; }
+h4 { font-size: 18px; font-weight: 700; }
+a { color: var(--primary); }
+code, .mono { font-family: var(--mono); font-size: 13px; }
+.topnav { position: sticky; top: 0; z-index: 10; background: var(--primary-dark); color: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 10px 24px; font-family: var(--display); text-transform: uppercase; letter-spacing: 1.5px; font-size: 12px; }
+.topnav strong { margin-right: 16px; font-weight: 800; }
+.topnav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 150px; }
+.topnav a:hover, .topnav a:focus-visible { background: rgba(255,255,255,0.18); }
+main { max-width: 1280px; margin: 0 auto; padding: 0 24px 64px; }
+section { padding: 48px 0; border-top: 1px solid var(--border); }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin-bottom: 24px; }
+.sec-head h2 { margin: 0; }
+.badge, .pill, .tag { font-family: var(--display); font-size: 12px; font-weight: 700; letter-spacing: .5px; display: inline-block; padding: 3px 10px; border-radius: var(--radius); }
+.badge { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); }
+.badge.observed, .badge.cross-page { background: var(--primary); color: #fff; border-color: var(--primary); }
+.badge.home-only { background: #fff; color: var(--primary); border-color: var(--primary); }
+.badge.inferred { background: #fff; color: var(--text-muted); border-style: dashed; }
+.badge.synthesized { background: var(--heading); color: #fff; border-color: var(--heading); }
+.pill { background: var(--surface-alt); border: 1px solid var(--border); color: var(--text); font-weight: 400; }
+.muted { color: var(--text-muted); }
+.note { color: var(--text-muted); font-size: 14px; }
+/* masthead */
+.masthead { position: relative; color: #fff; background: linear-gradient(143.57deg, rgb(200, 0, 0) 31.5%, rgb(229, 0, 104)); margin: 0 -24px; padding: 56px 48px 48px; display: flex; gap: 32px; align-items: center; }
+.masthead img { width: 112px; height: 112px; background: #fff; flex: none; }
+.masthead h1 { color: #fff; font-size: 64px; font-weight: 800; margin: 0 0 8px; }
+.masthead .hero-line { color: #fff; font-family: var(--display); font-size: 26px; font-weight: 700; margin: 0 0 12px; }
+.masthead .hero-line::after { content: "."; }
+.masthead p { margin: 0 0 8px; max-width: 760px; }
+.masthead .mono { color: #fff; }
+/* coverage */
+.stats { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.stat { flex: 1; min-width: 220px; background: var(--surface-alt); padding: 24px; border-top: 4px solid var(--primary); }
+.stat .num { font-family: var(--display); font-size: 40px; font-weight: 800; color: var(--heading); line-height: 1; }
+.stat .lbl { font-family: var(--display); font-weight: 700; font-size: 14px; margin-top: 8px; }
+.stat p { margin: 8px 0 0; font-size: 14px; }
+.fail { color: var(--accent); }
+/* pages */
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+@media (min-width: 1024px) { .thumbs { grid-template-columns: repeat(4, 1fr); } }
+.thumbs figure { margin: 0; border: 1px solid var(--border); background: #fff; }
+.thumbs img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: var(--surface-alt); }
+.thumbs figcaption { padding: 8px 10px; font-size: 13px; line-height: 1.3; }
+.thumbs figcaption b { font-family: var(--display); display: block; }
+.thumbs figcaption .mono { font-size: 12px; color: var(--text-muted); word-break: break-all; }
+.thumbs .type { float: right; font-size: 12px; text-transform: uppercase; color: var(--primary); font-weight: 700; font-family: var(--display); }
+/* palette */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--gap); }
+@media (min-width: 960px) { .swatches { grid-template-columns: repeat(4, 1fr); } }
+.swatch { border: 1px solid var(--border); padding: 16px; min-height: 200px; }
+.chip { width: 96px; height: 96px; border: 1px solid var(--border); margin-bottom: 12px; }
+.swatch .role { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; font-size: 13px; }
+.swatch ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 12px; }
+.swatch li { font-family: var(--mono); color: var(--text-muted); word-break: break-all; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+/* type */
+.spec { border-bottom: 1px solid var(--border); padding: 16px 0; }
+.spec .label { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-bottom: 6px; }
+.spec .sample { font-family: var(--display); color: var(--heading); line-height: 1.1; overflow-wrap: anywhere; }
+.spec .sample .stop { color: var(--primary); }
+/* voice */
+.vcard { background: var(--surface-alt); padding: 24px; margin-bottom: 16px; }
+.vcard .tag { background: var(--primary); color: #fff; margin-bottom: 8px; }
+.vcard blockquote { margin: 0; font-size: 20px; }
+/* tensions */
+.tensions { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
+@media (min-width: 720px) { .tensions { grid-template-columns: 1fr 1fr; } }
+.tension { border-left: 4px solid var(--accent); background: var(--surface-alt); padding: 20px 24px; }
+.tension .tag { background: var(--accent); color: #fff; }
+.tension h3 { font-size: 18px; font-weight: 700; margin: 10px 0 8px; }
+.tension p { margin: 0 0 8px; }
+.tension footer { font-family: var(--mono); font-size: 12px; color: var(--text-muted); }
+/* motifs */
+.motifs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--gap); }
+.mcard { border: 1px solid var(--border); padding: 20px; }
+.mbox { width: 120px; height: 72px; background: var(--primary); margin-bottom: 12px; }
+.mcard .lbl { font-family: var(--display); font-weight: 700; }
+/* components */
+.clist { list-style: none; padding: 0; margin: 0 0 24px; }
+.clist li { border-left: 3px solid var(--primary); padding: 8px 16px; margin-bottom: 12px; }
+.clist b { font-family: var(--display); }
+.btn-demo { display: inline-block; background: #c80000; color: #fff; border-radius: 2px; padding: 12px 24px; font-weight: 700; font-family: var(--display); box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 6px 0px; text-decoration: none; }
+.card-demo { background: #fff; border: 1px solid #dcdcdc; border-radius: 0; padding: 24px; max-width: 320px; }
+.input-demo { border: 1px solid #dcdcdc; border-radius: 2px; padding: 8px 12px; font-family: var(--body); font-size: 16px; width: 260px; }
+.demo-row { display: flex; flex-wrap: wrap; gap: var(--gap); align-items: flex-start; }
+/* logo */
+.logo-row { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.logo-row img { max-width: 280px; width: 160px; border: 1px solid var(--border); padding: 16px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 0; }
+dt { font-family: var(--display); font-weight: 700; }
+dd { margin: 0; }
+/* spacing */
+.bars { display: flex; align-items: flex-end; gap: 16px; height: 96px; margin-bottom: 8px; }
+.bars div { width: 40px; background: var(--primary); }
+.bar-labels { display: flex; gap: 16px; font-family: var(--mono); font-size: 12px; }
+.bar-labels span { width: 40px; text-align: center; }
+.radii { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.radii span { background: var(--primary); color: #fff; padding: 8px 16px; font-family: var(--display); font-weight: 700; font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { font-family: var(--display); text-align: left; border-bottom: 2px solid var(--heading); padding: 8px; }
+td { border-bottom: 1px solid var(--border); padding: 8px; vertical-align: top; }
+.site-foot { background: #000; color: #fff; margin: 0 -24px; padding: 40px 48px; }
+.site-foot h2 { color: #fff; }
+.site-foot a { color: #fff; }
+.site-foot .badge { margin-right: 6px; }
+@media print {
+  .topnav { position: static; }
+  section { break-inside: auto; }
+  .swatch, .tension, .mcard, .thumbs figure, .vcard { break-inside: avoid; }
+  .masthead, .site-foot { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Review sections">
+  <strong>ACCA Global · Current state</strong>
+  <a href="#coverage">Coverage</a>
+  <a href="#pages">Pages</a>
+  <a href="#palette">Palette</a>
+  <a href="#typography">Typography</a>
+  <a href="#voice">Voice</a>
+  <a href="#tensions">Tensions</a>
+  <a href="#motifs">Motifs</a>
+  <a href="#components">Components</a>
+  <a href="#system">System components</a>
+  <a href="#logo">Logo</a>
+  <a href="#spacing">Spacing &amp; shape</a>
+  <a href="#footer">Provenance</a>
+</nav>
+<main>
+<header class="masthead" id="top">
+  <img src="assets/logo.svg" alt="ACCA Global logo" width="112" height="112">
+  <div>
+    <h1>ACCA Global</h1>
+    <p class="hero-line">Accountancy redefined</p>
+    <p>ACCA (the Association of Chartered Certified Accountants) is the global body for professional accountants.</p>
+    <p class="mono">https://www.accaglobal.com</p>
+  </div>
+</header>
+
+<section id="coverage">
+  <div class="sec-head"><h2>Coverage</h2><span class="badge cross-page">cross-page</span></div>
+  <div class="stats">
+    <div class="stat"><div class="num">83</div><div class="lbl">Pages extracted</div><p>1 landing · 61 article · 8 program · 13 campaign. All from one origin (www.accaglobal.com). Vision check: 81 ok, 2 recaptured.</p></div>
+    <div class="stat"><div class="num">5000 ms</div><div class="lbl">Wait strategy: slow</div><p>Playwright render, consent handled automatically; page timeout 120000 ms. Latest run: 0 failures, 0 degraded, 0 redirects.</p></div>
+    <div class="stat"><div class="num">8</div><div class="lbl">Brand-surface summary</div><p>8 palette colours · 1 family (proxima-nova 400/700/800) · 3 radii · 2 shadows · 6 patterns · 5 system components · 1 logo variant.</p></div>
+  </div>
+  <p class="fail">Earlier crawl runs hit 12 HTTP 404s (e.g. /gb/en/learning-provider/virtual-classrooms.html and its 7 children, /gb/en/campaigns/international-assembly-nominations.html, the build-your-future-in-finance-with-acca-in-egypt campaign and 2 children) plus 1 failed fetch of /gb/en/business-finance/types-finance/bartering.html; none are in the 83-page inventory.</p>
+  <p class="note">Not available in the extraction and therefore omitted: voice table (CTA frequency, repeated headings, tone metrics), cross-promo block, embed-dominance data, landmark/nav data (T-nav-conflict), link text (T-link-content-free), captured line-heights.</p>
+</section>
+
+<section id="pages">
+  <div class="sec-head"><h2>Pages</h2><span class="badge cross-page">cross-page</span><span class="muted">83 viewport captures, grouped landing → program → campaign → article</span></div>
+  <div class="thumbs">
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-html-thumb.png" alt="Screenshot of Home"><figcaption><span class="type">landing</span><b>Home</b><span class="mono">/gb/en.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-html-thumb.png" alt="Screenshot of Campaigns"><figcaption><span class="type">program</span><b>Campaigns</b><span class="mono">/gb/en/campaigns.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html-thumb.png" alt="Screenshot of Meet your tutors | ACCA Study Hub+"><figcaption><span class="type">program</span><b>Meet your tutors | ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html-thumb.png" alt="Screenshot of Terms and conditions | ACCA Study Hub+"><figcaption><span class="type">program</span><b>Terms and conditions | ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-accountancy-redefined-html-thumb.png" alt="Screenshot of Accountancy redefined | ACCA"><figcaption><span class="type">program</span><b>Accountancy redefined | ACCA</b><span class="mono">/gb/en/campaigns/accountancy-redefined.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-accountancy-redefined-audiences-html-thumb.png" alt="Screenshot of Audiences"><figcaption><span class="type">program</span><b>Audiences</b><span class="mono">/gb/en/campaigns/accountancy-redefined/audiences.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-accountancy-redefined-exam-artefacts-html-thumb.png" alt="Screenshot of Guidance packs | ACCA"><figcaption><span class="type">program</span><b>Guidance packs | ACCA</b><span class="mono">/gb/en/campaigns/accountancy-redefined/exam-artefacts.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html-thumb.png" alt="Screenshot of The future ACCA Qualification explained"><figcaption><span class="type">program</span><b>The future ACCA Qualification explained</b><span class="mono">/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-in-practice-html-thumb.png" alt="Screenshot of In practice"><figcaption><span class="type">program</span><b>In practice</b><span class="mono">/gb/en/campaigns/in-practice.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-aaa-study-hub-plus-resit-course-html-thumb.png" alt="Screenshot of ACCA Study Hub+ | Resit Courses"><figcaption><span class="type">campaign</span><b>ACCA Study Hub+ | Resit Courses</b><span class="mono">/gb/en/campaigns/aaa-study-hub-plus-resit-course.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-renew-your-subscription-html-thumb.png" alt="Screenshot of Renew your subscription | ACCA"><figcaption><span class="type">campaign</span><b>Renew your subscription | ACCA</b><span class="mono">/gb/en/campaigns/renew-your-subscription.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html-thumb.png" alt="Screenshot of Strong public services start with strong public finance."><figcaption><span class="type">campaign</span><b>Strong public services start with strong public finance.</b><span class="mono">/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html-thumb.png" alt="Screenshot of Talking series"><figcaption><span class="type">campaign</span><b>Talking series</b><span class="mono">/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html-thumb.png" alt="Screenshot of The Resilient Advocate: Lessons from UK Public Sector Leaders"><figcaption><span class="type">campaign</span><b>The Resilient Advocate: Lessons from UK Public Sector Leaders</b><span class="mono">/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-html-thumb.png" alt="Screenshot of ACCA Study Hub+"><figcaption><span class="type">campaign</span><b>ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/study-hub-plus.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-thumb.png" alt="Screenshot of Applied Skills courses | ACCA StudyHub+"><figcaption><span class="type">campaign</span><b>Applied Skills courses | ACCA StudyHub+</b><span class="mono">/gb/en/campaigns/study-hub-plus/applied-skills-courses.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html-thumb.png" alt="Screenshot of Frequently asked questions | ACCA Study Hub+"><figcaption><span class="type">campaign</span><b>Frequently asked questions | ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-meet-your-tutors-html-thumb.png" alt="Screenshot of Meet your tutors | ACCA StudyHub+"><figcaption><span class="type">campaign</span><b>Meet your tutors | ACCA StudyHub+</b><span class="mono">/gb/en/campaigns/study-hub-plus/meet-your-tutors.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html-thumb.png" alt="Screenshot of Strategic Professional courses | ACCA Study Hub+"><figcaption><span class="type">campaign</span><b>Strategic Professional courses | ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-study-hub-plus-terms-and-conditions-html-thumb.png" alt="Screenshot of Terms and conditions | ACCA Study Hub+"><figcaption><span class="type">campaign</span><b>Terms and conditions | ACCA Study Hub+</b><span class="mono">/gb/en/campaigns/study-hub-plus/terms-and-conditions.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-tariffs-insights-html-thumb.png" alt="Screenshot of Tariffs turmoil: Explore our perspectives, insights and resources"><figcaption><span class="type">campaign</span><b>Tariffs turmoil: Explore our perspectives, insights and resources</b><span class="mono">/gb/en/campaigns/tariffs-insights.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-campaigns-tariffs-html-thumb.png" alt="Screenshot of Staying true to our values amid tariffs turmoil"><figcaption><span class="type">campaign</span><b>Staying true to our values amid tariffs turmoil</b><span class="mono">/gb/en/campaigns/tariffs.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-html-thumb.png" alt="Screenshot of Business finance | ACCA"><figcaption><span class="type">article</span><b>Business finance | ACCA</b><span class="mono">/gb/en/business-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-html-thumb.png" alt="Screenshot of Applying for finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Applying for finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/applying-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-bank-loans-html-thumb.png" alt="Screenshot of Bank loans"><figcaption><span class="type">article</span><b>Bank loans</b><span class="mono">/gb/en/business-finance/applying-finance/bank-loans.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-barter-html-thumb.png" alt="Screenshot of Barter"><figcaption><span class="type">article</span><b>Barter</b><span class="mono">/gb/en/business-finance/applying-finance/Barter.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-business-angels-html-thumb.png" alt="Screenshot of Business Angels | Applying for finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Business Angels | Applying for finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/applying-finance/business-angels.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-business-credit-cards-html-thumb.png" alt="Screenshot of Business credit cards"><figcaption><span class="type">article</span><b>Business credit cards</b><span class="mono">/gb/en/business-finance/applying-finance/Business-Credit-Cards.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-cashflow-html-thumb.png" alt="Screenshot of Cashflow finance / invoice factoring"><figcaption><span class="type">article</span><b>Cashflow finance / invoice factoring</b><span class="mono">/gb/en/business-finance/applying-finance/cashflow.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-eis-html-thumb.png" alt="Screenshot of EIS | Applying for finance | Business finance | ACCA"><figcaption><span class="type">article</span><b>EIS | Applying for finance | Business finance | ACCA</b><span class="mono">/gb/en/business-finance/applying-finance/EIS.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-friends-family-html-thumb.png" alt="Screenshot of Friends and family"><figcaption><span class="type">article</span><b>Friends and family</b><span class="mono">/gb/en/business-finance/applying-finance/friends-family.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-grants-html-thumb.png" alt="Screenshot of Grants"><figcaption><span class="type">article</span><b>Grants</b><span class="mono">/gb/en/business-finance/applying-finance/grants.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-applying-finance-hp-leasing-html-thumb.png" alt="Screenshot of Hire Purchase / Leasing | Applying for finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Hire Purchase / Leasing | Applying for finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/applying-finance/hp-leasing.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-business-plans-html-thumb.png" alt="Screenshot of Business plans and cashflow | Business Finance"><figcaption><span class="type">article</span><b>Business plans and cashflow | Business Finance</b><span class="mono">/gb/en/business-finance/business-plans.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-business-plans-business-plan-html-thumb.png" alt="Screenshot of Writing your business plan | Business plans | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Writing your business plan | Business plans | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/business-plans/business-plan.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-business-plans-example-cashflow-html-thumb.png" alt="Screenshot of Example of a cashflow | Business plans | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Example of a cashflow | Business plans | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/business-plans/example-cashflow.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-business-plans-example-plan-html-thumb.png" alt="Screenshot of Example of a business plan | Business plans | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Example of a business plan | Business plans | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/business-plans/example-plan.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-html-thumb.png" alt="Screenshot of The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-costs-finance-html-thumb.png" alt="Screenshot of Costs of finance | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Costs of finance | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/costs-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-equity-finance-html-thumb.png" alt="Screenshot of Equity finance"><figcaption><span class="type">article</span><b>Equity finance</b><span class="mono">/gb/en/business-finance/right-finance/equity-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-gate-inn-html-thumb.png" alt="Screenshot of Gate Inn"><figcaption><span class="type">article</span><b>Gate Inn</b><span class="mono">/gb/en/business-finance/right-finance/gate-inn.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-large-businesses-html-thumb.png" alt="Screenshot of Large businesses | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Large businesses | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/large-businesses.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-lending-code-html-thumb.png" alt="Screenshot of The Lending Code | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>The Lending Code | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/lending-code.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-lsi-gifts-html-thumb.png" alt="Screenshot of LSi Gifts"><figcaption><span class="type">article</span><b>LSi Gifts</b><span class="mono">/gb/en/business-finance/right-finance/lsi-gifts.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-medium-sized-html-thumb.png" alt="Screenshot of Medium-sized businesses | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Medium-sized businesses | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/medium-sized.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-mg-engineering-html-thumb.png" alt="Screenshot of MG Engineering"><figcaption><span class="type">article</span><b>MG Engineering</b><span class="mono">/gb/en/business-finance/right-finance/mg-engineering.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-mg-stores-html-thumb.png" alt="Screenshot of M&amp;G Stores"><figcaption><span class="type">article</span><b>M&amp;G Stores</b><span class="mono">/gb/en/business-finance/right-finance/mg-stores.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-micro-businesses-html-thumb.png" alt="Screenshot of Micro businesses | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Micro businesses | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/micro-businesses.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-need-use-html-thumb.png" alt="Screenshot of Need/use | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Need/use | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/need-use.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-security-html-thumb.png" alt="Screenshot of Security | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Security | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/security.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-sky-chinese-html-thumb.png" alt="Screenshot of Sky Chinese"><figcaption><span class="type">article</span><b>Sky Chinese</b><span class="mono">/gb/en/business-finance/right-finance/sky-chinese.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-small-businesses-html-thumb.png" alt="Screenshot of Small businesses | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Small businesses | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/small-businesses.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-start-ups-html-thumb.png" alt="Screenshot of Start-ups | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Start-ups | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/start-ups.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-starting-business-html-thumb.png" alt="Screenshot of Starting a business"><figcaption><span class="type">article</span><b>Starting a business</b><span class="mono">/gb/en/business-finance/right-finance/starting-business.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html-thumb.png" alt="Screenshot of Tax reliefs and incentives"><figcaption><span class="type">article</span><b>Tax reliefs and incentives</b><span class="mono">/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-right-finance-timing-html-thumb.png" alt="Screenshot of Timing | The right finance for your business | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Timing | The right finance for your business | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/right-finance/timing.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-html-thumb.png" alt="Screenshot of Types of finance | Business finance | ACCA"><figcaption><span class="type">article</span><b>Types of finance | Business finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-bartering-html-thumb.png" alt="Screenshot of Barter"><figcaption><span class="type">article</span><b>Barter</b><span class="mono">/gb/en/business-finance/types-finance/bartering.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-business-angels-html-thumb.png" alt="Screenshot of Business Angels | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Business Angels | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/business-angels.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-business-credit-html-thumb.png" alt="Screenshot of Business credit cards | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Business credit cards | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/business-credit.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-cashflow-invoice-html-thumb.png" alt="Screenshot of Cashflow finance and invoice factoring | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Cashflow finance and invoice factoring | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/cashflow-invoice.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-eis-html-thumb.png" alt="Screenshot of EIS | Types of Finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>EIS | Types of Finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/EIS.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-friends-family-html-thumb.png" alt="Screenshot of Friends and family | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Friends and family | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/friends-family.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-grants-html-thumb.png" alt="Screenshot of Grants | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Grants | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/grants.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-hire-purchase-html-thumb.png" alt="Screenshot of Hire purchase and leasing | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Hire purchase and leasing | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/hire-purchase.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-loans-html-thumb.png" alt="Screenshot of Bank loans | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Bank loans | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/loans.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-options-html-thumb.png" alt="Screenshot of Options | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Options | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/options.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-overdraft-html-thumb.png" alt="Screenshot of Overdraft | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Overdraft | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/overdraft.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-peer-to-peer-finance-html-thumb.png" alt="Screenshot of Peer-to-peer finance"><figcaption><span class="type">article</span><b>Peer-to-peer finance</b><span class="mono">/gb/en/business-finance/types-finance/peer-to-peer-finance.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-stock-market-html-thumb.png" alt="Screenshot of Stock market listing | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Stock market listing | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/stock-market.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-trade-credit-html-thumb.png" alt="Screenshot of Trade credit | Types of finance | Business finance | ACCA"><figcaption><span class="type">article</span><b>Trade credit | Types of finance | Business finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/trade-credit.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-business-finance-types-finance-trade-loans-html-thumb.png" alt="Screenshot of Trade loans | Types of finance | Business Finance | ACCA"><figcaption><span class="type">article</span><b>Trade loans | Types of finance | Business Finance | ACCA</b><span class="mono">/gb/en/business-finance/types-finance/trade-loans.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-learningproviders-exemptions-html-thumb.png" alt="Screenshot of Exemption accreditation | Learning providers | ACCA"><figcaption><span class="type">article</span><b>Exemption accreditation | Learning providers | ACCA</b><span class="mono">/gb/en/learning-provider/learningproviders-exemptions.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html-thumb.png" alt="Screenshot of Apply for exemption accreditation"><figcaption><span class="type">article</span><b>Apply for exemption accreditation</b><span class="mono">/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html-thumb.png" alt="Screenshot of Benefits of exemption accreditation and resources to help"><figcaption><span class="type">article</span><b>Benefits of exemption accreditation and resources to help</b><span class="mono">/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html-thumb.png" alt="Screenshot of Information about the exemption accreditation programme"><figcaption><span class="type">article</span><b>Information about the exemption accreditation programme</b><span class="mono">/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html-thumb.png" alt="Screenshot of Recognition of ACCA qualifications | Exemption accreditation | Learning providers | ACCA"><figcaption><span class="type">article</span><b>Recognition of ACCA qualifications | Exemption accreditation | Learning providers | ACCA</b><span class="mono">/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-university-partnership-programme-accelerate-html-thumb.png" alt="Screenshot of University partnerships"><figcaption><span class="type">article</span><b>University partnerships</b><span class="mono">/gb/en/learning-provider/university-partnership-programme-accelerate.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html-thumb.png" alt="Screenshot of How an embedded ACCA Master's works"><figcaption><span class="type">article</span><b>How an embedded ACCA Master's works</b><span class="mono">/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html-thumb.png" alt="Screenshot of Resources and support, every step of the way"><figcaption><span class="type">article</span><b>Resources and support, every step of the way</b><span class="mono">/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html-thumb.png" alt="Screenshot of Ways to partner with us"><figcaption><span class="type">article</span><b>Ways to partner with us</b><span class="mono">/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-why-partner-with-acca-html-thumb.png" alt="Screenshot of University partnerships"><figcaption><span class="type">article</span><b>University partnerships</b><span class="mono">/gb/en/learning-provider/why-partner-with-acca.html</span></figcaption></figure>
+    <figure><img loading="lazy" src="assets/screenshots/gb-en-learning-provider-why-partner-with-acca-benefits-html-thumb.png" alt="Screenshot of Benefits of an ACCA partnership"><figcaption><span class="type">article</span><b>Benefits of an ACCA partnership</b><span class="mono">/gb/en/learning-provider/why-partner-with-acca/benefits.html</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="palette">
+  <div class="sec-head"><h2>Color palette</h2><span class="badge observed">observed</span><span class="badge cross-page">cross-page</span></div>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#ffffff"></div><div class="role">background</div><code>#ffffff</code><div class="note">3,647 occurrences</div><div class="chips"><span class="pill">text</span><span class="pill">background</span><span class="pill">border</span></div><ul><li>/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html</li><li>/gb/en/campaigns.html</li><li>/gb/en/campaigns/accountancy-redefined.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#2d2d2d"></div><div class="role">text-primary</div><code>#2d2d2d</code><div class="note">10,198 occurrences</div><div class="chips"><span class="pill">text</span></div><ul><li>/gb/en.html</li><li>/gb/en/business-finance.html</li><li>/gb/en/business-finance/applying-finance.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#c80000"></div><div class="role">primary</div><code>#c80000</code><div class="note">2,503 occurrences</div><div class="chips"><span class="pill">text</span><span class="pill">border</span><span class="pill">background</span></div><ul><li>/gb/en/business-finance/right-finance.html</li><li>/gb/en/business-finance/types-finance.html</li><li>/gb/en/business-finance/right-finance/costs-finance.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#000000"></div><div class="role">heading</div><code>#000000</code><div class="note">6,297 occurrences</div><div class="chips"><span class="pill">text</span><span class="pill">border</span><span class="pill">background</span></div><ul><li>/gb/en/campaigns/in-practice.html</li><li>/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html</li><li>/gb/en/campaigns.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#dcdcdc"></div><div class="role">border</div><code>#dcdcdc</code><div class="note">7,066 occurrences</div><div class="chips"><span class="pill">border</span><span class="pill">background</span><span class="pill">text</span></div><ul><li>/gb/en.html</li><li>/gb/en/business-finance.html</li><li>/gb/en/business-finance/applying-finance.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#f2f2f2"></div><div class="role">surface</div><code>#f2f2f2</code><div class="note">376 occurrences</div><div class="chips"><span class="pill">background</span></div><ul><li>/gb/en.html</li><li>/gb/en/learning-provider/why-partner-with-acca.html</li><li>/gb/en/campaigns.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#595959"></div><div class="role">text-secondary</div><code>#595959</code><div class="note">2,218 occurrences</div><div class="chips"><span class="pill">text</span><span class="pill">border</span></div><ul><li>/gb/en/business-finance/right-finance/starting-business.html</li><li>/gb/en/business-finance/types-finance/EIS.html</li><li>/gb/en/business-finance/right-finance/costs-finance.html</li></ul></div>
+    <div class="swatch"><div class="chip" style="background:#e50068"></div><div class="role">accent-1</div><code>#e50068</code><div class="note">122 occurrences</div><div class="chips"><span class="pill">text</span></div><ul><li>/gb/en/business-finance.html</li><li>/gb/en/business-finance/applying-finance.html</li><li>/gb/en/business-finance/applying-finance/Barter.html</li></ul></div>
+  </div>
+  <p class="note">Palette capped at 8. Dropped by extract: #b9b9b9 (borders), #747678 (share buttons), #6aaae4 (OneTrust consent button, not brand), #3f3f3f, #a8a9aa, #1a1a1a, and translucent scrims #ffffff26 / #000000b3 / #00000080. Brand gradient (hero scrim): <code>linear-gradient(143.57deg, #c80000 31.5%, #e50068)</code>.</p>
+</section>
+
+<section id="typography">
+  <div class="sec-head"><h2>Typography</h2><span class="badge observed">observed</span><span class="badge synthesized">No modular scale</span></div>
+  <p class="muted">One family for headings and body: <code>'proxima-nova', Arial, sans-serif</code>, self-hosted (Regular 400, Bold 700, ExtraBold 800). Line-heights were not captured; letter-spacing is <code>normal</code> throughout.</p>
+  <div class="spec"><div class="label">H1 · proxima-nova 800 / 64px / line-height not captured · 10 instances</div><div class="sample" style="font-size:64px;font-weight:800">Accountancy redefined<span class="stop">.</span></div></div>
+  <div class="spec"><div class="label">H2 · proxima-nova 800 / 64px / line-height not captured · 62 instances</div><div class="sample" style="font-size:64px;font-weight:800">Start your career in finance with ACCA</div></div>
+  <div class="spec"><div class="label">Heading size 56px · 24 heading instances (sizeCensus)</div><div class="sample" style="font-size:56px;font-weight:800">Accountancy redefined</div></div>
+  <div class="spec"><div class="label">Heading size 32px · 162 heading instances (sizeCensus)</div><div class="sample" style="font-size:32px;font-weight:700">Accountancy redefined</div></div>
+  <div class="spec"><div class="label">H3 · proxima-nova 700 / 26px / line-height not captured · 112 instances</div><div class="sample" style="font-size:26px;font-weight:700">The agentic shift</div></div>
+  <div class="spec"><div class="label">H4 · proxima-nova 700 / 22px / line-height not captured · 258 instances</div><div class="sample" style="font-size:22px;font-weight:700">Common use</div></div>
+  <div class="spec"><div class="label">Body · proxima-nova 400 / 16px · 1,234 text instances (also 14px, 20px)</div><div class="sample" style="font-family:var(--body);font-size:16px;font-weight:400;line-height:1.5;color:var(--text);max-width:720px">Being introduced in 2027, the future ACCA Qualification gets you ready for now – and for what comes next. In a world transformed by AI and rapid change, we’ve redefined what accountants can be, do and achieve – opening up a world of possibility.</div></div>
+  <p class="note">Scale audit: <code>ad-hoc</code>, ratios 1.14 · 1.75 · 1.23 · 1.18 across 64 → 56 → 32 → 26 → 22px. Full size census also records 40, 38, 34, 24, 20, 18, 14 and 12px. Hero titles end with a brand-red full stop (motif pattern <code>hero-with-image</code>).</p>
+</section>
+
+<section id="voice">
+  <div class="sec-head"><h2>Voice</h2><span class="badge home-only">home-only</span><span class="badge inferred">tone: institutional, future-facing</span></div>
+  <div class="vcard"><span class="tag">Hero headline</span><blockquote>Accountancy redefined</blockquote></div>
+  <div class="vcard"><span class="tag">Tagline</span><blockquote>ACCA (the Association of Chartered Certified Accountants) is the global body for professional accountants.</blockquote></div>
+  <div class="vcard"><span class="tag">First paragraph</span><blockquote>Being introduced in 2027, the future ACCA Qualification gets you ready for now – and for what comes next. In a world transformed by AI and rapid change, we’ve redefined what accountants can be, do and achieve – opening up a world of possibility.</blockquote></div>
+  <p>Home CTA labels: <span class="pill">Apply now</span> <span class="pill">Explore the future ACCA qualification</span> <span class="pill">Find out more</span></p>
+  <p class="note"><code>voiceTable</code> is empty in the extraction, so the CTA frequency table, repeated-heading list and tone metrics are omitted.</p>
+</section>
+
+<section id="tensions">
+  <div class="sec-head"><h2>Tensions</h2><span class="badge synthesized">synthesized</span><span class="muted">Descriptive, not prescriptive: the decision agenda for direct.</span></div>
+  <div class="tensions">
+    <article class="tension"><span class="tag">T-scale · observed</span><h3>Type scale is ad-hoc</h3><p>Type scale is ad-hoc (64 → 56 → 32 → 26 → 22px, no consistent ratio; ratios 1.14 · 1.75 · 1.23 · 1.18). Direct will need to decide whether the target adopts a modular scale.</p><footer>Source: _brand-extraction.json § type.scaleAudit</footer></article>
+    <article class="tension"><span class="tag">T-logo-variants · observed</span><h3>Single logo variant captured</h3><p>Only one logo variant captured (img, <code>header .cmp-image__image[alt="ACCA Global - Logo"]</code>, logo-square-RED.svg). The redesign will need a monochrome / inverted / SVG variant set; direct should plan that.</p><footer>Source: _brand-extraction.json § logo</footer></article>
+    <article class="tension"><span class="tag">T-color-imbalance · observed</span><h3>Color #f2f2f2 (surface) appears as background only</h3><p>Color #f2f2f2 (surface) appears as background only, never as text or border. Direct will need to decide: drop, expand, or keep as accent.</p><footer>Source: _brand-extraction.json § palette[role=surface].usedAs</footer></article>
+    <article class="tension"><span class="tag">T-color-imbalance · observed</span><h3>Color #e50068 (accent-1) appears as text only</h3><p>Color #e50068 (accent-1) appears as text only, never as background or border (it does appear in the hero-scrim gradient). Direct will need to decide: drop, expand, or keep as accent.</p><footer>Source: _brand-extraction.json § palette[role=accent-1].usedAs</footer></article>
+  </div>
+  <p class="note">Not fired: T-radius-vocab (only 2px ×172 and 6px ×124 below 16px), T-cta-vocab (one label per bucket: "Read more" ×1, "Contact us" ×18), T-no-tokens / T-tokens-unused (17 custom properties, none of --primary/--secondary/--success/--info/--warning/--danger), T-img-alt-empty (139 of 486 images empty = 28.6%, under 30%), T-img-alt-generic (0), T-embed-dominance (0 pages), T-temporal-mark (no match), T-contrast (#2d2d2d on #ffffff passes AA). Skipped for missing data: T-link-content-free (links captured as URLs without text), T-nav-conflict (no landmark data).</p>
+</section>
+
+<section id="motifs">
+  <div class="sec-head"><h2>Motifs</h2><span class="badge observed">observed</span><span class="badge cross-page">cross-page</span></div>
+  <div class="motifs">
+    <div class="mcard"><div class="mbox" style="border-radius:100px"></div><div class="lbl">100px · pill</div><div class="note">332 occurrences. Extract notes this comes from the OneTrust floating consent button, not the brand.</div></div>
+    <div class="mcard"><div class="mbox" style="border-radius:2px"></div><div class="lbl">2px · primary</div><div class="note">172 occurrences. Buttons and inputs; the brand radius.</div></div>
+    <div class="mcard"><div class="mbox" style="border-radius:6px"></div><div class="lbl">6px</div><div class="note">124 occurrences.</div></div>
+    <div class="mcard"><div class="mbox" style="background:#fff;border:1px solid var(--border);box-shadow:rgba(0, 0, 0, 0.2) 0px 4px 8px 0px"></div><div class="lbl">Shadow · buttons</div><code>rgba(0,0,0,.2) 0 4px 8px 0</code></div>
+    <div class="mcard"><div class="mbox" style="background:#fff;border:1px solid var(--border);box-shadow:rgba(0, 0, 0, 0.16) 0px 1px 6px 0px"></div><div class="lbl">Shadow · buttons</div><code>rgba(0,0,0,.16) 0 1px 6px 0</code></div>
+    <div class="mcard"><div class="mbox" style="background:linear-gradient(143.57deg, rgb(200, 0, 0) 31.5%, rgb(229, 0, 104))"></div><div class="lbl">Gradient · hero scrim</div><div class="note">Red to magenta at 143.57deg. Photo heroes use a 50% black scrim instead.</div></div>
+  </div>
+</section>
+
+<section id="components">
+  <div class="sec-head"><h2>Components</h2><span class="badge cross-page">cross-page</span></div>
+  <ul class="clist">
+    <li><b>hero-with-image</b>: cmp-hero-banner on 61 guide pages, full-bleed photo, white 64px/800 title with a brand-red full stop.</li>
+    <li><b>section-menu</b>: left section menu with back link on 61 guide pages.</li>
+    <li><b>card-grid</b>: home story boxes and campaign teasers.</li>
+    <li><b>cta-band</b>: home generic-cta row (Members CPD hub / Plan or book exams / Make a payment).</li>
+    <li><b>footer-mega</b>: three link columns, social row and legal row on every global page.</li>
+    <li><b>nav-mega</b>: global header with 8 top-level items and dropdown panels.</li>
+  </ul>
+  <h3>Captured component styles</h3>
+  <div class="demo-row">
+    <div><a class="btn-demo" href="#components">Apply now</a><p class="note">Primary button: #c80000 / #fff, radius 2px, 12px 24px, 700. Hover: background #d33333, border #a00000.</p></div>
+    <div class="card-demo"><h4>Card</h4><p class="note">#ffffff, 1px solid #dcdcdc, radius 0, padding 24px, no shadow.</p></div>
+    <div><input class="input-demo" type="text" placeholder="Input" aria-label="Input specimen"><p class="note">Input: 1px solid #dcdcdc, radius 2px, 8px 12px. No focus ring captured.</p></div>
+  </div>
+  <p class="note">Icon font: icomoon (20 glyph classes mapped, e.g. icon-right U+E907, icon-arrow-down U+E912, social icons). Font file not captured.</p>
+</section>
+
+<section id="system">
+  <div class="sec-head"><h2>System components</h2><span class="badge cross-page">cross-page</span></div>
+  <table>
+    <thead><tr><th>Kind</th><th>Pages</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill">site-header</span></td><td>All global pages</td><td>cmp-header with utility bar, search, Apply now, MyACCA, Global</td></tr>
+      <tr><td><span class="pill">campaign-header</span></td><td>Campaign pages</td><td>Logo-only header from the accarelaunch experience fragment</td></tr>
+      <tr><td><span class="pill">site-footer</span></td><td>All</td><td>cmp-footer</td></tr>
+      <tr><td><span class="pill">breadcrumb</span></td><td>Guide pages</td><td>cmp-breadcrumb-container</td></tr>
+      <tr><td><span class="pill">advert-sidebar</span></td><td>Guide pages + home</td><td>advert-container--side-bar</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The extraction records page scope and evidence only; occurrence counts and heading sequences per component were not captured.</p>
+</section>
+
+<section id="logo">
+  <div class="sec-head"><h2>Logo &amp; favicon</h2><span class="badge home-only">home-only</span></div>
+  <div class="logo-row">
+    <img src="assets/logo.svg" alt="ACCA Global logo" width="160" height="160">
+    <dl>
+      <dt>Source</dt><dd><code>img</code> · <code>header .cmp-image__image[alt="ACCA Global - Logo"]</code></dd>
+      <dt>File</dt><dd>SVG, 112 × 112 intrinsic (rendered 64 × 64) · <span class="mono">logo-square-RED.svg</span></dd>
+      <dt>Variants captured</dt><dd>1: square red mark</dd>
+      <dt>Variants not captured</dt><dd>Monochrome, inverted (white-on-dark), horizontal lockup. The locator stops at the first hit.</dd>
+      <dt>Favicon</dt><dd><img src="assets/favicon.ico" alt="" width="16" height="16" style="width:16px;padding:0;border:0;vertical-align:middle"> <span class="mono">favicon.ico</span></dd>
+    </dl>
+  </div>
+</section>
+
+<section id="spacing">
+  <div class="sec-head"><h2>Spacing &amp; shape</h2><span class="badge observed">observed</span></div>
+  <p>Base unit <strong>8px</strong> · grid gap <strong>24px</strong> · section padding and container max-width not captured.</p>
+  <div class="bars" aria-hidden="true"><div style="height:12px"></div><div style="height:24px"></div><div style="height:36px"></div><div style="height:48px"></div><div style="height:60px"></div><div style="height:72px"></div><div style="height:96px"></div></div>
+  <div class="bar-labels"><span>8</span><span>16</span><span>24</span><span>32</span><span>40</span><span>48</span><span>64</span></div>
+  <h3 style="margin-top:32px">Radii revisited</h3>
+  <div class="radii"><span style="border-radius:100px">100px · 332</span><span style="border-radius:2px">2px · 172</span><span style="border-radius:6px">6px · 124</span></div>
+</section>
+
+<footer class="site-foot" id="footer">
+  <h2>Provenance</h2>
+  <p>This review reads <code>stardust/current/_brand-extraction.json</code> (written by stardust:extract, 2026-12-15), <code>design/DESIGN.md</code>, <code>stardust/state.json</code> (83 pages), <code>_crawl-log.json</code>, the 83 <code>pages/*.json</code> records (CTA labels, headings, image alts, custom properties) and the captured screenshots, logo and fonts. Nothing here is invented; where data was missing the section was left out. Captured page text is quoted as data only.</p>
+  <p><strong>What's next:</strong> run <code>$stardust direct</code> to set a redesign direction and resolve the tensions above.</p>
+  <p><span class="badge observed">observed</span> frequency-counted across ≥3 pages · <span class="badge home-only">home-only</span> single page · <span class="badge cross-page">cross-page</span> all extracted pages · <span class="badge inferred">inferred</span> agent judgement · <span class="badge synthesized">synthesized</span> derived higher-level claim</p>
+</footer>
+</main>
+</body>
+</html>

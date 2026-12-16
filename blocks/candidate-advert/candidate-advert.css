@@ -1,0 +1,84 @@
+.candidate-advert .advert-container-x {
+  font-size: 0;
+  line-height: 1;
+  text-align: center;
+  background-color: var(--c-grey-bg);
+}
+.candidate-advert .advert-container-frame-inner { padding: 20px 15px; overflow: hidden; }
+.candidate-advert .advert-container-top-page .advert-container-frame-inner { padding: 10px 15px; }
+.candidate-advert .advert img { display: inline-block; }
+
+/* ---- Sidebar advert module ---- */
+.candidate-advert .advert-legend {
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  color: var(--c-body);
+  margin: 0 0 20px;
+  text-align: center;
+}
+.candidate-advert .candidate-advert-side-bar .advert { height: 225px; width: 225px; margin: 0 auto; }
+
+@media (width >= 1400px) {
+  .candidate-advert .candidate-advert-side-bar .advert-container-frame-inner { padding: 40px 30px; }
+}
+
+
+.candidate-advert .advert-legend p {
+  font: inherit;
+  color: inherit;
+}
+
+.candidate-advert .advert a {
+  display: block;
+}
+
+.candidate-advert .advert p {
+  margin: 0;
+}
+
+.candidate-advert .advert :is(picture, img) {
+  display: inline-block;
+  width: 225px;
+  height: 225px;
+}
+
+/* ---- Variant article: the sidebar column of the article layout supplies the container ---- */
+.candidate-advert.article .grid-container {
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.candidate-advert.article .grid-row {
+  margin: 0;
+}
+
+/* ---- Variant leaderboard: 728x90 at the foot of a hub column (source .advert-container) ---- */
+.candidate-advert.leaderboard .grid-container {
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.candidate-advert.leaderboard .grid-row {
+  margin: 0;
+}
+
+.candidate-advert .candidate-advert-leaderboard .advert {
+  max-width: 728px;
+  margin: 0 auto;
+}
+
+.candidate-advert .candidate-advert-leaderboard .advert :is(picture, img) {
+  display: block;
+  width: 100%;
+  max-width: 728px;
+  height: auto;
+  aspect-ratio: 728 / 90;
+}
+
+@media (width >= 768px) {
+  .candidate-advert .candidate-advert-leaderboard .advert-container-frame-inner {
+    padding: 40px 30px;
+  }
+}

@@ -1,0 +1,192 @@
+/* ---- Related panel (source .related-panel: links / documents / additional info) ---- */
+.candidate-related-panel .related-panel {
+  border: 1px solid #e5e5e5;
+  background-color: #fff;
+}
+
+.candidate-related-panel .related-panel-heading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 101px;
+  padding: 30px 30px 30px 85px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.candidate-related-panel .related-panel-heading .related-panel-icon {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  width: 40px;
+  height: 40px;
+  color: #000;
+  font-size: 4rem;
+  line-height: 40px;
+}
+
+.candidate-related-panel .related-panel-icon::after {
+  font-family: icomoon, sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  -webkit-font-smoothing: antialiased;
+}
+
+.candidate-related-panel .icon-related-link::after { content: "\e923"; }
+.candidate-related-panel .icon-related-document::after { content: "\e94a"; }
+.candidate-related-panel .icon-info::after { content: "\e91b"; }
+.candidate-related-panel .icon-download::after { content: "\e945"; }
+
+.candidate-related-panel .related-panel-title {
+  margin: 0;
+  color: #000;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+
+.candidate-related-panel .related-panel-content {
+  margin: 20px 30px;
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+
+.candidate-related-panel .related-panel-empty {
+  margin-bottom: 0;
+}
+
+.candidate-related-panel .related-panel-content :is(ul, ol) {
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-related-panel .related-panel-content li {
+  position: relative;
+  margin-top: 5px;
+  padding-left: 30px;
+  color: #c80000;
+}
+
+.candidate-related-panel .related-panel-content li::before {
+  content: "•";
+  position: absolute;
+  top: 2px;
+  left: 15px;
+  display: block;
+  color: #000;
+  font-size: 1.2rem;
+}
+
+.candidate-related-panel .related-panel-content a:any-link,
+.candidate-related-panel .related-panel-content a:hover {
+  color: #c80000;
+}
+
+.candidate-related-panel .related-panel-items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-related-panel .related-panel-item {
+  position: relative;
+  padding: 20px 30px;
+}
+
+.candidate-related-panel .related-panel-item + .related-panel-item {
+  border-top: 1px solid #e5e5e5;
+}
+
+.candidate-related-panel a.related-panel-item-link,
+.candidate-related-panel a.related-panel-item-link:hover {
+  display: block;
+  color: #000;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-related-panel .related-panel-item-stamp {
+  margin: 0;
+  color: #a8a9aa;
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+
+.candidate-related-panel .related-panel-item-stamp-name {
+  color: #c80000;
+  font-weight: 700;
+}
+
+.candidate-related-panel .related-panel-item-name {
+  position: static;
+  display: flex;
+  align-items: center;
+  min-height: 30px;
+  margin: 10px 0 0;
+  padding: 0 30px 0 0;
+  color: #000;
+}
+
+.candidate-related-panel .related-panel-item-name .related-panel-icon {
+  position: absolute;
+  right: 30px;
+  bottom: 20px;
+  width: 30px;
+  height: 30px;
+  font-size: 3rem;
+  line-height: 30px;
+}
+
+.candidate-related-panel .related-panel-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* sidebar: panels stack above the advert, 40px apart (source .related-panel + *) */
+.related-panel-sidebar > .candidate-related-panel + * {
+  margin-top: 40px;
+}
+
+/* in the article column the panel follows the body copy (source .article-container > *) */
+.candidate-related-panel-wrapper {
+  margin-top: 40px;
+}
+
+/* ---- Variant info (source .related-panel--additional-info): description + full-width button ---- */
+.candidate-related-panel.info .related-panel-description-container {
+  margin: 0 30px;
+  padding-top: 28px;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-related-panel.info .related-panel-description {
+  margin: 0;
+}
+
+.candidate-related-panel.info .related-panel-description + .related-panel-description {
+  margin-top: 20px;
+}
+
+.candidate-related-panel.info .related-panel-button-container {
+  margin: 20px 30px;
+}
+
+.candidate-related-panel.info a.related-panel-button:any-link {
+  display: block;
+  padding: 15px;
+  border: 1px solid #c80000;
+  background-color: #c80000;
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1.96rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.candidate-related-panel.info a.related-panel-button:hover {
+  border-color: #a00000;
+  background-color: #a00000;
+}

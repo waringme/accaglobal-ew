@@ -1,0 +1,7 @@
+{
+ "gb-en-learning-provider-why-partner-with-acca-benefits-html": {
+  "verdict": "pass",
+  "reason": "source markup defect, not a build defect: the source page leaves .main__left unclosed (its .main__right and the page footer render nested inside the article grid), so at 360 the source footer columns are inset 9px each side (origin x27 w306 vs x18 w324 on every other article page, run 2026-12-16T04:31 units.json, 3/3 footer units dx -9 dw +18, no text or order change). The footer block is frozen (foundation-freeze.json) and correct for every other page; reproducing the nesting would mean breaking the shared footer. Pixel, height, content and the article layout pass.",
+  "waives": ["units"]
+ }
+}

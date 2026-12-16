@@ -1,0 +1,315 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:migrate phase 1 plan (replica flow, hands-off)",
+  "writtenAt": "2026-12-15T21:31:04Z",
+  "state": "stardust/state.json",
+  "canonCss": "stardust/prototypes/canon.css",
+  "output": "stardust/migrated/ + _meta.json sidecars",
+  "idempotentSkip": true
+ },
+ "units": {
+  "plan": {
+   "status": "done",
+   "kind": "plan",
+   "templates": [
+    "landing",
+    "article",
+    "program",
+    "campaign"
+   ],
+   "pages": 83,
+   "startedAt": "2026-12-15T21:30:00Z",
+   "endedAt": "2026-12-15T21:31:04Z",
+   "verdict": "83 pages in scope: Path A 4 archetypes (1 render unit, next), Path A-prime 79 siblings in 11 clusters <=8 (program 1, article 8, campaign 2) pending until each archetype is live+gated; Path B 0; variance probe deferred to C-deliver (needs archetype live URL); preconditions pass (4/4 gated, dynamic-features.md present, 0 path collisions)"
+  },
+  "archetypes": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "landing",
+    "article",
+    "program",
+    "campaign"
+   ],
+   "pages": 4,
+   "startedAt": "2026-12-15T21:31:42Z",
+   "endedAt": "2026-12-15T21:32:20Z",
+   "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0",
+   "branch": "A (approved, fidelityTier archetype)",
+   "slugs": [
+    "gb-en-html",
+    "gb-en-business-finance-types-finance-loans-html",
+    "gb-en-campaigns-accountancy-redefined-html",
+    "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+   ],
+   "after": "plan; before rollout A-inventory (rollout inventories stardust/migrated/ + _meta.json, archetypes-only mode)",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-html gb-en-business-finance-types-finance-loans-html gb-en-campaigns-accountancy-redefined-html gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+  },
+  "program": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "program"
+   ],
+   "pages": 7,
+   "startedAt": "2026-12-15T23:03:00Z",
+   "endedAt": "2026-12-16T00:58:09Z",
+   "verdict": "rendered 0, unchanged 0, refused 7, passthrough 0 — no per-sibling source; cluster-program converted the 7 pages directly from current/pages captures with the archetype encoder",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-campaigns-accountancy-redefined-html",
+   "slugs": [
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+    "gb-en-campaigns-accountancy-redefined-audiences-html",
+    "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+    "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+    "gb-en-campaigns-html",
+    "gb-en-campaigns-in-practice-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-campaigns-accountancy-redefined-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first program cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html gb-en-campaigns-accountancy-redefined-audiences-html gb-en-campaigns-accountancy-redefined-exam-artefacts-html gb-en-campaigns-accountancy-redefined-future-acca-qualification-html gb-en-campaigns-html gb-en-campaigns-in-practice-html"
+  },
+  "article-1": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 8,
+   "startedAt": "2026-12-15T23:16:00Z",
+   "endedAt": "2026-12-16T00:58:09Z",
+   "verdict": "rendered 7, unchanged 1, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-applying-finance-bank-loans-html",
+    "gb-en-business-finance-applying-finance-barter-html",
+    "gb-en-business-finance-applying-finance-business-angels-html",
+    "gb-en-business-finance-applying-finance-business-credit-cards-html",
+    "gb-en-business-finance-applying-finance-cashflow-html",
+    "gb-en-business-finance-applying-finance-eis-html",
+    "gb-en-business-finance-applying-finance-friends-family-html",
+    "gb-en-business-finance-applying-finance-grants-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-applying-finance-bank-loans-html gb-en-business-finance-applying-finance-barter-html gb-en-business-finance-applying-finance-business-angels-html gb-en-business-finance-applying-finance-business-credit-cards-html gb-en-business-finance-applying-finance-cashflow-html gb-en-business-finance-applying-finance-eis-html gb-en-business-finance-applying-finance-friends-family-html gb-en-business-finance-applying-finance-grants-html"
+  },
+  "article-2": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 8,
+   "startedAt": "2026-12-15T23:16:00Z",
+   "endedAt": "2026-12-16T00:58:09Z",
+   "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-applying-finance-hp-leasing-html",
+    "gb-en-business-finance-applying-finance-html",
+    "gb-en-business-finance-business-plans-business-plan-html",
+    "gb-en-business-finance-business-plans-example-cashflow-html",
+    "gb-en-business-finance-business-plans-example-plan-html",
+    "gb-en-business-finance-business-plans-html",
+    "gb-en-business-finance-html",
+    "gb-en-business-finance-right-finance-costs-finance-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-applying-finance-hp-leasing-html gb-en-business-finance-applying-finance-html gb-en-business-finance-business-plans-business-plan-html gb-en-business-finance-business-plans-example-cashflow-html gb-en-business-finance-business-plans-example-plan-html gb-en-business-finance-business-plans-html gb-en-business-finance-html gb-en-business-finance-right-finance-costs-finance-html"
+  },
+  "article-3": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 8,
+   "startedAt": "2026-12-15T23:16:00Z",
+   "endedAt": "2026-12-16T00:58:09Z",
+   "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-right-finance-equity-finance-html",
+    "gb-en-business-finance-right-finance-gate-inn-html",
+    "gb-en-business-finance-right-finance-html",
+    "gb-en-business-finance-right-finance-large-businesses-html",
+    "gb-en-business-finance-right-finance-lending-code-html",
+    "gb-en-business-finance-right-finance-lsi-gifts-html",
+    "gb-en-business-finance-right-finance-medium-sized-html",
+    "gb-en-business-finance-right-finance-mg-engineering-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-right-finance-equity-finance-html gb-en-business-finance-right-finance-gate-inn-html gb-en-business-finance-right-finance-html gb-en-business-finance-right-finance-large-businesses-html gb-en-business-finance-right-finance-lending-code-html gb-en-business-finance-right-finance-lsi-gifts-html gb-en-business-finance-right-finance-medium-sized-html gb-en-business-finance-right-finance-mg-engineering-html"
+  },
+  "article-4": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 8,
+   "startedAt": "2026-12-15T23:16:00Z",
+   "endedAt": "2026-12-16T00:58:09Z",
+   "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-right-finance-mg-stores-html",
+    "gb-en-business-finance-right-finance-micro-businesses-html",
+    "gb-en-business-finance-right-finance-need-use-html",
+    "gb-en-business-finance-right-finance-security-html",
+    "gb-en-business-finance-right-finance-sky-chinese-html",
+    "gb-en-business-finance-right-finance-small-businesses-html",
+    "gb-en-business-finance-right-finance-start-ups-html",
+    "gb-en-business-finance-right-finance-starting-business-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-right-finance-mg-stores-html gb-en-business-finance-right-finance-micro-businesses-html gb-en-business-finance-right-finance-need-use-html gb-en-business-finance-right-finance-security-html gb-en-business-finance-right-finance-sky-chinese-html gb-en-business-finance-right-finance-small-businesses-html gb-en-business-finance-right-finance-start-ups-html gb-en-business-finance-right-finance-starting-business-html"
+  },
+  "article-5": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 7,
+   "startedAt": "2026-12-16T03:23:41Z",
+   "endedAt": "2026-12-16T03:23:41Z",
+   "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+    "gb-en-business-finance-right-finance-timing-html",
+    "gb-en-business-finance-types-finance-bartering-html",
+    "gb-en-business-finance-types-finance-business-angels-html",
+    "gb-en-business-finance-types-finance-business-credit-html",
+    "gb-en-business-finance-types-finance-cashflow-invoice-html",
+    "gb-en-business-finance-types-finance-eis-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html gb-en-business-finance-right-finance-timing-html gb-en-business-finance-types-finance-bartering-html gb-en-business-finance-types-finance-business-angels-html gb-en-business-finance-types-finance-business-credit-html gb-en-business-finance-types-finance-cashflow-invoice-html gb-en-business-finance-types-finance-eis-html"
+  },
+  "article-6": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 7,
+   "startedAt": "2026-12-16T03:23:41Z",
+   "endedAt": "2026-12-16T03:23:41Z",
+   "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-types-finance-friends-family-html",
+    "gb-en-business-finance-types-finance-grants-html",
+    "gb-en-business-finance-types-finance-hire-purchase-html",
+    "gb-en-business-finance-types-finance-html",
+    "gb-en-business-finance-types-finance-options-html",
+    "gb-en-business-finance-types-finance-overdraft-html",
+    "gb-en-business-finance-types-finance-peer-to-peer-finance-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-types-finance-friends-family-html gb-en-business-finance-types-finance-grants-html gb-en-business-finance-types-finance-hire-purchase-html gb-en-business-finance-types-finance-html gb-en-business-finance-types-finance-options-html gb-en-business-finance-types-finance-overdraft-html gb-en-business-finance-types-finance-peer-to-peer-finance-html"
+  },
+  "article-7": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 7,
+   "startedAt": "2026-12-16T03:23:41Z",
+   "endedAt": "2026-12-16T03:23:41Z",
+   "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-business-finance-types-finance-stock-market-html",
+    "gb-en-business-finance-types-finance-trade-credit-html",
+    "gb-en-business-finance-types-finance-trade-loans-html",
+    "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+    "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+    "gb-en-learning-provider-learningproviders-exemptions-html",
+    "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-business-finance-types-finance-stock-market-html gb-en-business-finance-types-finance-trade-credit-html gb-en-business-finance-types-finance-trade-loans-html gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html gb-en-learning-provider-learningproviders-exemptions-html gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html"
+  },
+  "article-8": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "article"
+   ],
+   "pages": 7,
+   "startedAt": "2026-12-16T03:23:41Z",
+   "endedAt": "2026-12-16T03:23:41Z",
+   "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (with --source per page; siblings advanced to directed)",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-business-finance-types-finance-loans-html",
+   "slugs": [
+    "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+    "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+    "gb-en-learning-provider-why-partner-with-acca-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-business-finance-types-finance-loans-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first article cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html gb-en-learning-provider-university-partnership-programme-accelerate-html gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html gb-en-learning-provider-why-partner-with-acca-benefits-html gb-en-learning-provider-why-partner-with-acca-html"
+  },
+  "campaign-1": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "campaign"
+   ],
+   "pages": 6,
+   "startedAt": "2026-12-16T05:25:03Z",
+   "endedAt": "2026-12-16T07:46:42Z",
+   "verdict": "rendered 0, unchanged 0, refused 6, passthrough 0 — no per-sibling source; cluster-campaign converted the 6 pages directly from current/pages captures with the archetype encoder",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+   "slugs": [
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+    "gb-en-campaigns-renew-your-subscription-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+    "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-campaigns-study-hub-plus-applied-skills-courses-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first campaign cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-campaigns-aaa-study-hub-plus-resit-course-html gb-en-campaigns-renew-your-subscription-html gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html gb-en-campaigns-study-hub-plus-frequently-asked-questions-html"
+  },
+  "campaign-2": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "campaign"
+   ],
+   "pages": 6,
+   "startedAt": "2026-12-16T05:25:03Z",
+   "endedAt": "2026-12-16T07:46:42Z",
+   "verdict": "rendered 0, unchanged 0, refused 6, passthrough 0 — no per-sibling source; cluster-campaign converted the 6 pages directly from current/pages captures with the archetype encoder",
+   "branch": "A-prime (sibling)",
+   "archetype": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+   "slugs": [
+    "gb-en-campaigns-study-hub-plus-html",
+    "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+    "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+    "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+    "gb-en-campaigns-tariffs-html",
+    "gb-en-campaigns-tariffs-insights-html"
+   ],
+   "after": "rollout C-archetype unit for gb-en-campaigns-study-hub-plus-applied-skills-courses-html live + gated on the published origin; then variance probe once per template (sibling-variance.mjs <archetype-live-url> <sibling-urls> --width 1440) before the first campaign cluster renders",
+   "command": "node stardust/scripts/migrate/migrate.mjs render gb-en-campaigns-study-hub-plus-html gb-en-campaigns-study-hub-plus-meet-your-tutors-html gb-en-campaigns-study-hub-plus-strategic-professional-courses-html gb-en-campaigns-study-hub-plus-terms-and-conditions-html gb-en-campaigns-tariffs-html gb-en-campaigns-tariffs-insights-html"
+  }
+ }
+}

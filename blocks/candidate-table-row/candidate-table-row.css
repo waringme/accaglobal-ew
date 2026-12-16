@@ -1,0 +1,140 @@
+/* candidate-table-row — key facts in a grey box (AEM table-row). Measured on the live source at
+ * 360 / 1440 (gb/en/campaigns/aaa-study-hub-plus-resit-course). */
+
+.candidate-table-row {
+  --table-row-pad: 24px;
+
+  display: flow-root;
+  margin-bottom: 32px;
+  padding: 0 var(--table-row-pad);
+  color: #000;
+}
+
+.candidate-table-row .key-info-head :is(h1, h2, h3, h4) {
+  margin: 0 0 24px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-table-row .key-info-rows {
+  padding: 32px 24px;
+  background-color: #f2f2f2;
+}
+
+.candidate-table-row .key-info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.candidate-table-row .key-info-row + .key-info-row {
+  margin-top: 0;
+}
+
+.candidate-table-row .key-info-heading :is(h1, h2, h3, h4, p) {
+  margin: 0;
+  color: #c80000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.candidate-table-row .key-info-content {
+  padding-bottom: 24px;
+}
+
+.candidate-table-row .key-info-content p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-table-row .key-info-content ul {
+  margin: 0 0 16px;
+  padding-left: 24px;
+  list-style: none;
+}
+
+.candidate-table-row .key-info-content li {
+  position: relative;
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-table-row .key-info-content li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -18px;
+  width: 6px;
+  height: 6px;
+  background: #000;
+}
+
+.candidate-table-row .key-info-content > :last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .candidate-table-row {
+    --table-row-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .candidate-table-row .key-info-rows {
+    padding: 48px;
+  }
+
+  .candidate-table-row .key-info-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 64px;
+  }
+
+  .candidate-table-row .key-info-heading {
+    flex: 0 0 185px;
+  }
+
+  .candidate-table-row .key-info-content {
+    flex: 1 1 auto;
+    padding: 16px 0 16px 64px;
+    border-left: 1px solid #000;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-table-row {
+    --table-row-pad: 64px;
+
+    margin-bottom: 64px;
+  }
+
+  .candidate-table-row .key-info-heading :is(h1, h2, h3, h4, p) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-table-row .key-info-content p {
+    margin-bottom: 24px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-table-row .key-info-content li {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-table-row .key-info-content li::before {
+    top: 13px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-table-row {
+    --table-row-pad: 144px;
+  }
+}

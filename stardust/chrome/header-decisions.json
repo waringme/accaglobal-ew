@@ -1,0 +1,139 @@
+{
+ "decisions": [
+  {
+   "finding": "panel-content@390 Menu Open > Global [click]",
+   "class": "accept-residual",
+   "reason": "Remaining after 3 counted contract rounds; see header-parity.json"
+  },
+  {
+   "finding": "motion@390 Menu Open > Global [click]",
+   "class": "accept-residual",
+   "reason": "Mobile country selector opens inside the drawer without the source transition set (color/transform/opacity); static open state present. Flagged for delivery polish."
+  },
+  {
+   "finding": "panel-content@1440 Global > Europe [click]",
+   "class": "instrument",
+   "reason": "Country links are href=\"#\" on both sides (JS-driven on the source); the comparer resolves \"#\" against each origin (accaglobal.com vs localhost), so identical links never pair. Evidence: stardust/chrome/header-contract.json vs header-build.json panel.links."
+  },
+  {
+   "finding": "panel-content@1440 Global > Middle East [click]",
+   "class": "instrument",
+   "reason": "Country links are href=\"#\" on both sides (JS-driven on the source); the comparer resolves \"#\" against each origin (accaglobal.com vs localhost), so identical links never pair. Evidence: stardust/chrome/header-contract.json vs header-build.json panel.links."
+  },
+  {
+   "finding": "panel-content@1440 Global > Africa [click]",
+   "class": "instrument",
+   "reason": "Country links are href=\"#\" on both sides (JS-driven on the source); the comparer resolves \"#\" against each origin (accaglobal.com vs localhost), so identical links never pair. Evidence: stardust/chrome/header-contract.json vs header-build.json panel.links."
+  },
+  {
+   "finding": "panel-content@1440 Global > Asia [click]",
+   "class": "instrument",
+   "reason": "Country links are href=\"#\" on both sides (JS-driven on the source); the comparer resolves \"#\" against each origin (accaglobal.com vs localhost), so identical links never pair. Evidence: stardust/chrome/header-contract.json vs header-build.json panel.links."
+  },
+  {
+   "finding": "scroll-state@1440 (header) [down]",
+   "class": "instrument",
+   "reason": "Explorer state is history-dependent on the source at 1440 (header already carried scrolled--down from earlier explore steps); the build runs the lifted toggleNavOnScroll state machine verbatim and matches the source at 390 (top/down/up/back identical in header-contract.json vs header-build.json)."
+  },
+  {
+   "finding": "panel-visual@390 Search Bar Open [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@390 Search Bar Open > Search Bar Close [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@390 Menu Open [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@390 Menu Open > Global [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 link [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Apply now [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 MyACCA [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Global [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Global > Europe [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Global > Middle East [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Global > Africa [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Global > Asia [click]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Begin your accountancy journey [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Our qualifications [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Employers [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Learning providers [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Members [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Students [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Affiliates [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  },
+  {
+   "finding": "panel-visual@1440 Policy and insights [hover]",
+   "class": "accept-residual",
+   "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+  }
+ ]
+}

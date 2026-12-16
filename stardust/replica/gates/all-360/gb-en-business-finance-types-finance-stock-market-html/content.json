@@ -1,0 +1,4627 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:51:26.141Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-stock-market-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T04:17:34.364Z",
+   "contentHash": "sha256:f6a82e384d4cffd453816eec711a43d10fe189888aa2c6396cf61bfcc1256d81"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/stock-market.html",
+  "at": "2026-12-16T04:17:34.364Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 7053,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5722187"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 29,
+    "y": 184,
+    "w": 302,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "stock market listing ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "n": 1007,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 304,
+    "w": 143,
+    "h": 20,
+    "n": 1009,
+    "text": "Stock market listing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 144,
+    "n": 1065,
+    "text": "Stock market listing is a way of raising long-term equity finance for your compa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 634,
+    "w": 322,
+    "h": 384,
+    "n": 1069,
+    "text": "Listing on a stock market is unlikely to be suitable for smaller businesses, as "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1058,
+    "w": 322,
+    "h": 36,
+    "n": 1072,
+    "level": 4,
+    "text": "common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1114,
+    "w": 322,
+    "h": 432,
+    "n": 1073,
+    "text": "A stock market listing is normally used to raise capital for a business’s consol"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1586,
+    "w": 322,
+    "h": 36,
+    "n": 1078,
+    "level": 4,
+    "text": "costs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1642,
+    "w": 322,
+    "h": 216,
+    "n": 1080,
+    "text": "The flotation process has demanding legal, regulatory, financial and marketing a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1885,
+    "w": 322,
+    "h": 22,
+    "n": 1084,
+    "text": "corporate adviser"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1919,
+    "w": 322,
+    "h": 22,
+    "n": 1085,
+    "text": "stockbroker"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1953,
+    "w": 322,
+    "h": 22,
+    "n": 1086,
+    "text": "corporate lawyer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1988,
+    "w": 322,
+    "h": 22,
+    "n": 1087,
+    "text": "accountant"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 2022,
+    "w": 322,
+    "h": 22,
+    "n": 1088,
+    "text": "public relations firm (for large listings)."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2071,
+    "w": 322,
+    "h": 1944,
+    "n": 1089,
+    "text": "The corporate adviser guides a company through the flotation process, starting b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 4055,
+    "w": 322,
+    "h": 36,
+    "n": 1108,
+    "level": 4,
+    "text": "timeframe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 4111,
+    "w": 322,
+    "h": 456,
+    "n": 1110,
+    "text": "A stock market listing is a complex process, which sometimes needs to be precede"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 4607,
+    "w": 322,
+    "h": 36,
+    "n": 1115,
+    "level": 4,
+    "text": "advantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4663,
+    "w": 322,
+    "h": 45,
+    "n": 1117,
+    "text": "access to additional equity capital to consolidate or develop business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4720,
+    "w": 322,
+    "h": 90,
+    "n": 1118,
+    "text": "facilitating owner managers and other investors in the realisation of their inve"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4822,
+    "w": 322,
+    "h": 22,
+    "n": 1119,
+    "text": "higher public profile for the company"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4856,
+    "w": 322,
+    "h": 45,
+    "n": 1120,
+    "text": "providing incentives to employees by granting share options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4913,
+    "w": 322,
+    "h": 45,
+    "n": 1121,
+    "text": "providing added reassurance to customers and suppliers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4970,
+    "w": 322,
+    "h": 67,
+    "n": 1122,
+    "text": "improving the ability to acquire other businesses by issuing shares as well as c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 5077,
+    "w": 322,
+    "h": 36,
+    "n": 1123,
+    "level": 4,
+    "text": "disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5133,
+    "w": 322,
+    "h": 67,
+    "n": 1125,
+    "text": "high cost of listing and subsequent higher costs of compliance with specific reg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5212,
+    "w": 322,
+    "h": 22,
+    "n": 1126,
+    "text": "uncertain timing of listing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5246,
+    "w": 322,
+    "h": 67,
+    "n": 1127,
+    "text": "burden of additional regulatory requirements and compliance with strict standard"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5325,
+    "w": 322,
+    "h": 45,
+    "n": 1128,
+    "text": "loss of control over the company, which may eventually be taken over"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5382,
+    "w": 322,
+    "h": 67,
+    "n": 1129,
+    "text": "possible loss of management focus following listing, due to dealing with investo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5461,
+    "w": 322,
+    "h": 67,
+    "n": 1130,
+    "text": "shift of focus from owner-manager objectives to interests of other shareholders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 5541,
+    "w": 322,
+    "h": 45,
+    "n": 1131,
+    "text": "possible demotivation of employees who are not offered shares."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 5625,
+    "w": 322,
+    "h": 36,
+    "n": 1132,
+    "level": 4,
+    "text": "other options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 5681,
+    "w": 322,
+    "h": 96,
+    "n": 1133,
+    "text": "The section gives examples of financial structures that are suitable for differe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 50,
+    "y": 5683,
+    "w": 211,
+    "h": 20,
+    "n": 1134,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 5804,
+    "w": 322,
+    "h": 240,
+    "n": 1135,
+    "text": "If a business, such as a smaller entity, is not suitable for stock market listin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 5854,
+    "w": 294,
+    "h": 44,
+    "n": 1136,
+    "text": "business angels",
+    "href": "/gb/en/business-finance/types-finance/business-angels.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 6144,
+    "w": 292,
+    "h": 24,
+    "n": 1144,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 6188,
+    "w": 225,
+    "h": 225,
+    "n": 1149,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 6188,
+    "w": 225,
+    "h": 225,
+    "n": 1150,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6585,
+    "w": 324,
+    "h": 48,
+    "n": 1159,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6585,
+    "w": 324,
+    "h": 48,
+    "n": 1159,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6634,
+    "w": 324,
+    "h": 48,
+    "n": 1175,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6634,
+    "w": 324,
+    "h": 48,
+    "n": 1175,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6683,
+    "w": 324,
+    "h": 48,
+    "n": 1194,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 6683,
+    "w": 324,
+    "h": 48,
+    "n": 1194,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 6782,
+    "w": 90,
+    "h": 20,
+    "n": 1217,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "n": 1221,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 6869,
+    "w": 25,
+    "h": 24,
+    "n": 1225,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 6869,
+    "w": 25,
+    "h": 24,
+    "n": 1229,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 6869,
+    "w": 25,
+    "h": 24,
+    "n": 1233,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/stock-market.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "n": 1237,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 6927,
+    "w": 86,
+    "h": 20,
+    "n": 1245,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 6927,
+    "w": 96,
+    "h": 20,
+    "n": 1247,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 6963,
+    "w": 181,
+    "h": 20,
+    "n": 1249,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 6963,
+    "w": 79,
+    "h": 20,
+    "n": 1251,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 6999,
+    "w": 61,
+    "h": 20,
+    "n": 1253,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 6999,
+    "w": 75,
+    "h": 20,
+    "n": 1255,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1267,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1269,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1269,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1481,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 70,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/stock-market",
+  "at": "2026-12-16T10:51:26.064Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 7053,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_1b0a909eaf76900cb24310c1f3cb3c0650"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#stock-market-listing",
+    "x": 29,
+    "y": 184,
+    "w": 302,
+    "h": 40,
+    "level": 1,
+    "text": "stock market listing ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 304,
+    "w": 156,
+    "h": 20,
+    "text": "Stock market listing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 144,
+    "text": "Stock market listing is a way of raising long-term equity finance for your compa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 634,
+    "w": 322,
+    "h": 384,
+    "text": "Listing on a stock market is unlikely to be suitable for smaller businesses, as "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#common-use",
+    "x": 19,
+    "y": 1058,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1114,
+    "w": 322,
+    "h": 432,
+    "text": "A stock market listing is normally used to raise capital for a business’s consol"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#costs",
+    "x": 19,
+    "y": 1586,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "costs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1642,
+    "w": 322,
+    "h": 216,
+    "text": "The flotation process has demanding legal, regulatory, financial and marketing a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1885,
+    "w": 322,
+    "h": 22,
+    "text": "corporate adviser"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1919,
+    "w": 322,
+    "h": 22,
+    "text": "stockbroker"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1953,
+    "w": 322,
+    "h": 22,
+    "text": "corporate lawyer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1988,
+    "w": 322,
+    "h": 22,
+    "text": "accountant"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 2022,
+    "w": 322,
+    "h": 22,
+    "text": "public relations firm (for large listings)."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2071,
+    "w": 322,
+    "h": 1944,
+    "text": "The corporate adviser guides a company through the flotation process, starting b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#timeframe",
+    "x": 19,
+    "y": 4055,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "timeframe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 4111,
+    "w": 322,
+    "h": 456,
+    "text": "A stock market listing is a complex process, which sometimes needs to be precede"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#advantages",
+    "x": 19,
+    "y": 4607,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "advantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4663,
+    "w": 322,
+    "h": 45,
+    "text": "access to additional equity capital to consolidate or develop business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4720,
+    "w": 322,
+    "h": 90,
+    "text": "facilitating owner managers and other investors in the realisation of their inve"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4822,
+    "w": 322,
+    "h": 22,
+    "text": "higher public profile for the company"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4856,
+    "w": 322,
+    "h": 45,
+    "text": "providing incentives to employees by granting share options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4913,
+    "w": 322,
+    "h": 45,
+    "text": "providing added reassurance to customers and suppliers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4970,
+    "w": 322,
+    "h": 67,
+    "text": "improving the ability to acquire other businesses by issuing shares as well as c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#disadvantages",
+    "x": 19,
+    "y": 5077,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5133,
+    "w": 322,
+    "h": 67,
+    "text": "high cost of listing and subsequent higher costs of compliance with specific reg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5212,
+    "w": 322,
+    "h": 22,
+    "text": "uncertain timing of listing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5246,
+    "w": 322,
+    "h": 67,
+    "text": "burden of additional regulatory requirements and compliance with strict standard"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5325,
+    "w": 322,
+    "h": 45,
+    "text": "loss of control over the company, which may eventually be taken over"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5382,
+    "w": 322,
+    "h": 67,
+    "text": "possible loss of management focus following listing, due to dealing with investo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5461,
+    "w": 322,
+    "h": 67,
+    "text": "shift of focus from owner-manager objectives to interests of other shareholders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 5541,
+    "w": 322,
+    "h": 45,
+    "text": "possible demotivation of employees who are not offered shares."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#other-options",
+    "x": 19,
+    "y": 5625,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "other options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 5681,
+    "w": 322,
+    "h": 96,
+    "text": "The section gives examples of financial structures that are suitable for differe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 50,
+    "y": 5683,
+    "w": 211,
+    "h": 20,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 5804,
+    "w": 322,
+    "h": 240,
+    "text": "If a business, such as a smaller entity, is not suitable for stock market listin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 5854,
+    "w": 294,
+    "h": 44,
+    "text": "business angels",
+    "href": "/gb/en/business-finance/types-finance/business-angels"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 6144,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 6188,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 6188,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6585,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6585,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6634,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6634,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6683,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 6683,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 6782,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/stock-market"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 6869,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 6927,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 6927,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 6963,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 6963,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 6999,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 6999,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 68,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "stock market listing .",
+   "variable": true,
+   "origin": {
+    "link": 18,
+    "button": 3,
+    "text": 28,
+    "image": 1
+   },
+   "eds": {
+    "link": 18,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 28,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"stock market listing .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 29,
+    "y": 184,
+    "w": 293,
+    "h": 39
+   },
+   {
+    "x": 322,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 307,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 316,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 288,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 636,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 660,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 684,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 732,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 780,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 804,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 828,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 852,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 900,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 924,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 948,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 972,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 996,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1062,
+    "w": 132,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1116,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1140,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1164,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1188,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1212,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1236,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1284,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1308,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1332,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1356,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1380,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1404,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1428,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1452,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1500,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1524,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1590,
+    "w": 56,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1644,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1668,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1692,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1716,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1740,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1764,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1788,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1836,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1886,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1920,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1954,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1989,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2023,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2073,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2097,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2121,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2145,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2169,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2193,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2217,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2241,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2265,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2289,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2313,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2337,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2361,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2385,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2433,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2457,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2481,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2505,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2529,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2553,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2577,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2601,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2649,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2673,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2697,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2721,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2745,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2769,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2793,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2817,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2841,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2889,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2913,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2937,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2961,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3009,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3033,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3057,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3081,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3129,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3153,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3177,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3225,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3249,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3273,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3297,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3345,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3369,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3393,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3417,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3441,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3465,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3489,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3513,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3537,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3561,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3609,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3633,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3657,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3681,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3705,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3753,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3777,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3801,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3825,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3849,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3873,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3897,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3921,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3945,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3969,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3993,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4059,
+    "w": 107,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 4113,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4137,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4161,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4185,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4209,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4257,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4281,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4305,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4329,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4377,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4401,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4425,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4449,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4473,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4497,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4521,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4545,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4611,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 49,
+    "y": 4664,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4687,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4721,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4743,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4766,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4788,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4823,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4857,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4879,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4914,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4936,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4971,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4993,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5015,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5081,
+    "w": 148,
+    "h": 27
+   },
+   {
+    "x": 49,
+    "y": 5134,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5156,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5179,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5213,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5247,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5270,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5292,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5326,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5349,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5383,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5406,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5428,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5462,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5485,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5507,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5542,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5564,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5629,
+    "w": 137,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 5683,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5683,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 5683,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5707,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5731,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5755,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5806,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5830,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5854,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 251,
+    "y": 5854,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5878,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 5878,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5902,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5950,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5974,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5998,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 6022,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 6146,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6599,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6648,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6697,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 6927,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 6927,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 6963,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 6963,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6999,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6999,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 29,
+    "y": 184,
+    "w": 293,
+    "h": 39
+   },
+   {
+    "x": 322,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 307,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 316,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 288,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 636,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 660,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 684,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 732,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 780,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 804,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 828,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 852,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 900,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 924,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 948,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 972,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 996,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1062,
+    "w": 132,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1116,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1140,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1164,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1188,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1212,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1236,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1284,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1308,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1332,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1356,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1380,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1404,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1428,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1452,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1500,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1524,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1590,
+    "w": 56,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1644,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1668,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1692,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1716,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1740,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1764,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1788,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1836,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1886,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1920,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1954,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1989,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2023,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2073,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2097,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2121,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2145,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2169,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2193,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2217,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2241,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2265,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2289,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2313,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2337,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2361,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2385,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2433,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2457,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2481,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2505,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2529,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2553,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2577,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2601,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2649,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2673,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2697,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2721,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2745,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2769,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2793,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2817,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2841,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2889,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2913,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2937,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2961,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3009,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3033,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3057,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3081,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3129,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3153,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3177,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3225,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3249,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3273,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3297,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3345,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3369,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3393,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3417,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3441,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3465,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3489,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3513,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3537,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3561,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3609,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3633,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3657,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3681,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3705,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3753,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3777,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3801,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3825,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3849,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3873,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3897,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3921,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3945,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3969,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3993,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4059,
+    "w": 107,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 4113,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4137,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4161,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4185,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4209,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4257,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4281,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4305,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4329,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4377,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4401,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4425,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4449,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4473,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4497,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4521,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4545,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4611,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 49,
+    "y": 4664,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4687,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4721,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4743,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4766,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4788,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4823,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4857,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4879,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4914,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4936,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4971,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4993,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5015,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5081,
+    "w": 148,
+    "h": 27
+   },
+   {
+    "x": 49,
+    "y": 5134,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5156,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5179,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5213,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5247,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5270,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5292,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5326,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5349,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5383,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5406,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5428,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5462,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5485,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5507,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5542,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5564,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5629,
+    "w": 137,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 5683,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5683,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 5683,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5707,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5731,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5755,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5806,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5830,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5854,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 251,
+    "y": 5854,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5878,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 5878,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5902,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5950,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5974,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5998,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 6022,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 6146,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6599,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6648,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6697,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 6927,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 6927,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 6963,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 6963,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6999,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6999,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

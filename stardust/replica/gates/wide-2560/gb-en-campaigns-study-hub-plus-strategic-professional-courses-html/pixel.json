@@ -1,0 +1,186 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4524,
+    "mode": "overlap"
+  },
+  "heightDelta": 175,
+  "differingPixels": 1349355,
+  "pct": 12.35,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html/diff.png",
+  "masks": [
+    {
+      "yA": 4112,
+      "h": 256,
+      "yB": 4112
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 16.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 38.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.8
+    },
+    {
+      "y0": 4500,
+      "y1": 4524,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 11.22,
+    "differingPixels": 1254518,
+    "compared": {
+      "width": 2560,
+      "height": 4367,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 546,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 2425,
+        "shift": -96,
+        "cumulative": -86
+      },
+      {
+        "y": 4455,
+        "shift": -88,
+        "cumulative": -174
+      },
+      {
+        "y": 4698,
+        "shift": -1,
+        "cumulative": -175
+      }
+    ],
+    "maxOffset": 175,
+    "totalShift": 195,
+    "insertedRows": 10,
+    "deletedRows": 185,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 16.5,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.8,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 14.9,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 15.4,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.2,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 16.4,
+        "unaligned": 38.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.7,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 31.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 4500,
+        "y1": 4699,
+        "pct": 22.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 195,
+    "pass": false
+  },
+  "reason": "pixel aligned 11.22% (unaligned 12.35%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.38%)"
+}

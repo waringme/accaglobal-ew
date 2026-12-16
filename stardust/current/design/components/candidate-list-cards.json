@@ -1,0 +1,18 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-list-cards",
+  "title": "list-cards",
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

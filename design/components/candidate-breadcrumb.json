@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-breadcrumb",
+  "title": "Breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "trail",
+      "selector": ".breadcrumb-list li",
+      "repeats": true,
+      "description": "crumbs separated by a CSS slash; the item without a link is the current page (bold white)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "trail",
+      "type": "list",
+      "part": "trail",
+      "required": true,
+      "of": [
+        {
+          "name": "crumb",
+          "type": "link"
+        }
+      ],
+      "description": "one list: ancestor links, then the current page as plain text"
+    }
+  ]
+}

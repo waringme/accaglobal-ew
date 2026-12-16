@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:19:59.546Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lending-code.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3048,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3048,
+    "pct": 5.85,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3048,
+    3048
+  ],
+  "noiseFloor": 5.85,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 156,
+      "pct": 84.9
+    },
+    {
+      "y": 2172,
+      "h": 256,
+      "pct": 53.9
+    }
+  ],
+  "variableShare": 13.52,
+  "maskArg": "132:156,2172:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:20:30.079Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:19:54.910Z",
+    "contentHash": "sha256:0c1c968b2766aeecdbf91306a5b16d4c334a1db3b74bb8dd6c2065093ea3b1e7"
+  }
+}

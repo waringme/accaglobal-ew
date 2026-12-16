@@ -1,0 +1,553 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica phase 4 (hands-off)",
+    "writtenAt": "2026-12-15T21:25:28.255Z"
+  },
+  "types": {
+    "gb-en-html": {
+      "pageType": "landing",
+      "archetype": "gb-en-html",
+      "url": "https://www.accaglobal.com/gb/en.html",
+      "prototype": "stardust/prototypes/gb-en-html-proposed.html",
+      "canon": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/CANON.md"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "2 justified",
+            "pixelPct": 0.69,
+            "heightDelta": -2,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×12 proxima-nova → Liberation Sans",
+              "why": "build stack declares the Linux metric fallback after the brand face (fonts policy); both captures report every declared face loaded and pixel 0.16%/0.69% shows proxima-nova renders — the probe reports the fallback name"
+            },
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH \"Start your career in finance with ACCA\"",
+              "why": "two headings share this text (white CTA-band h2, black body-copy h3); the probe pairs the wrong instances"
+            },
+            {
+              "probe": "content",
+              "flag": "ICON DIFF ×5 social icons",
+              "why": "same SVG files rehosted under the prototype origin (url() rehost policy); accepted in stardust/replica/accepted.json",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header (ad band)",
+              "cause": "third-party leaderboard creative rotates per load (adbutler); reference masks the self-varying rows; outside the ad the header crop differs 0.38% (1440) / 0.00% (360)",
+              "flaggedFor": "user"
+            },
+            {
+              "region": "header interactions",
+              "cause": "header contract capped at 3 rounds, 27 errors classed (5 instrument: country links href=# resolved per origin, scroll-state history at 1440; 22 accept-residual: open-state panel crops 3–68% vs 2% bar, mobile country selector transition) in stardust/chrome/header-decisions.json",
+              "parity": "stardust/chrome/header-parity.json",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 5000–5500",
+              "pct": 3.5,
+              "cause": "≈1 px horizontal offset of the body-copy column (percentage grid rounding) and −2 px step at y=5595",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "leaderboard (728x90/320x40) and sidebar (225x225) ads shown as one static creative each; rows masked as self-varying by the frozen reference",
+              "where": "advert-container--top-page, advert-container--side-bar",
+              "restoreAtDelivery": "adbutler placements 389773 (leaderboard) and 389775 (sidebar) rotate a creative per page load"
+            },
+            {
+              "what": "timers ≥2 s held on both sides (gate default)",
+              "where": "hero chevron",
+              "restoreAtDelivery": "chevronBounce 1 s ease every 2 s after a 400 ms delay (implemented in gb-en-html.js)"
+            }
+          ],
+          "chromeParity": "quiet (2 advisory)",
+          "crop": {
+            "footer": "99.94% PASS",
+            "header": "51.9% — ad creative only"
+          },
+          "rounds": "2 counted, 1 free confirmation"
+        },
+        "1440": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "2 justified",
+            "pixelPct": 0.16,
+            "heightDelta": -1,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×12 proxima-nova → Liberation Sans",
+              "why": "build stack declares the Linux metric fallback after the brand face (fonts policy); both captures report every declared face loaded and pixel 0.16%/0.69% shows proxima-nova renders — the probe reports the fallback name"
+            },
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH \"Start your career in finance with ACCA\"",
+              "why": "two headings share this text (white CTA-band h2, black body-copy h3); the probe pairs the wrong instances"
+            },
+            {
+              "probe": "content",
+              "flag": "ICON DIFF ×5 social icons",
+              "why": "same SVG files rehosted under the prototype origin (url() rehost policy); accepted in stardust/replica/accepted.json",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header (ad band)",
+              "cause": "third-party leaderboard creative rotates per load (adbutler); reference masks the self-varying rows; outside the ad the header crop differs 0.38% (1440) / 0.00% (360)",
+              "flaggedFor": "user"
+            },
+            {
+              "region": "header interactions",
+              "cause": "header contract capped at 3 rounds, 27 errors classed (5 instrument: country links href=# resolved per origin, scroll-state history at 1440; 22 accept-residual: open-state panel crops 3–68% vs 2% bar, mobile country selector transition) in stardust/chrome/header-decisions.json",
+              "parity": "stardust/chrome/header-parity.json",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 3500–4000",
+              "pct": 0.7,
+              "cause": "1 px offset step at y=3542 (body-copy stacked buttons)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "leaderboard (728x90/320x40) and sidebar (225x225) ads shown as one static creative each; rows masked as self-varying by the frozen reference",
+              "where": "advert-container--top-page, advert-container--side-bar",
+              "restoreAtDelivery": "adbutler placements 389773 (leaderboard) and 389775 (sidebar) rotate a creative per page load"
+            },
+            {
+              "what": "timers ≥2 s held on both sides (gate default)",
+              "where": "hero chevron",
+              "restoreAtDelivery": "chevronBounce 1 s ease every 2 s after a 400 ms delay (implemented in gb-en-html.js)"
+            }
+          ],
+          "capProbe": "PASS at 2560 (0 of 9 rows failed)",
+          "chromeParity": "quiet (1 advisory: region offset)",
+          "crop": {
+            "footer": "99.98% PASS",
+            "header": "75.3% — ad creative only"
+          },
+          "rounds": "4 counted (1 extension: setup-gate failure on iter3), 2 free confirmations"
+        }
+      },
+      "motion": {
+        "observed": "live: header scroll state machine (fixed/hidden/scrolled--down/up/inverted), chevronBounce (400 ms + every 2 s), s10 audience filter, country selector click, mega/dropdown menus on hover (500 ms), hovers: wtd item colour, rf-btn icon +8px, link-list colour + icon +15px, nav colour, apply-now bg, footer link colour, story padding-bottom 200ms",
+        "implemented": "canon.js header state machine (lifted toggleNavOnScroll), hover-inversion + menus + click-outside, country selector classes, mobile drawer/search/toolbar; gb-en-html.js s10 filter + chevron bounce; CSS hovers as measured. motion-compare: 28 parity, 2 missing (mobile-only country class name, idle chevron sample), 1 extra (advisory header morph sample)",
+        "dead": [
+          ".cmp-generic-cta .button hover (no change)",
+          "s10 filter / country trigger track samples (no geometry motion)"
+        ]
+      },
+      "registers": [
+        "R-01 fonts deferred",
+        "R-03 s10-wtd 1184 cap kept"
+      ]
+    },
+    "gb-en-business-finance-types-finance-loans-html": {
+      "pageType": "article",
+      "archetype": "gb-en-business-finance-types-finance-loans-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+      "prototype": "stardust/prototypes/gb-en-business-finance-types-finance-loans-html-proposed.html",
+      "canon": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/gb-en-business-finance-types-finance-loans-html.css"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 1.67,
+            "heightDelta": 0,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×1 proxima-nova → Liberation Sans (\"Bank loans.\" h2)",
+              "why": "same as gb-en-html: the probe reports the declared metric fallback name; both captures report every declared face loaded and pixel parity shows proxima-nova renders"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 5 (auto)",
+              "why": "look-neutral auto-accepted changes (rehosted social icon URLs etc.), 0 red / 0 nothing-lost"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 140–268 (hero)",
+              "pct": 72.9,
+              "cause": "capture-state: live hero shows a client-side rotated banner (shutterstock_574677025.jpg) in all three reference captures; prototype authors the server-declared 003_… image — 33.6k of the 35.0k differing pixels",
+              "flaggedFor": "delivery"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero banner background image is swapped client-side among a rotating set (server HTML + extract crawl: 003_54970_UP55311505779f0_541067236.jpg; browser loads observed: shutterstock_574677025.jpg and others — 1440 reference rows 252–588 varied across captures and are masked)",
+              "where": ".cmp-hero-banner",
+              "restoreAtDelivery": "author the server-declared image (003_…); the live rotation is a client-side swap — reproduce only if the owner wants the rotating set (dynamics triage)"
+            },
+            {
+              "what": "leaderboard + sidebar ads are third-party rotating creatives (adbutler); prototype carries one captured creative each",
+              "where": ".advert-container--top-page, .advert-container--side-bar",
+              "restoreAtDelivery": "adbutler placements (setID 389773 leaderboard, 389775 sidebar) per the dynamics triage"
+            }
+          ],
+          "chromeParity": "quiet (1 advisory: rest-state panels)",
+          "crop": {
+            "header": "0.00% (y0+140)",
+            "footer": "0.06% (y5578+500)"
+          },
+          "units": "8 compared, 0 off (section-menu family not declared: the live menu collapses to 0 height below 960)",
+          "clipped": 0,
+          "overflow": "none on build (live itself overflows: scrollWidth 720 at 360)",
+          "rounds": "3 counted (first + 2 fix; iter3 = --full confirmation)",
+          "evidence": "stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/verdict-iter3.json"
+        },
+        "1440": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.58,
+            "heightDelta": 0,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×1 proxima-nova → Liberation Sans (\"Bank loans.\" h2)",
+              "why": "same as gb-en-html: the probe reports the declared metric fallback name; both captures report every declared face loaded and pixel parity shows proxima-nova renders"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 5 (auto)",
+              "why": "look-neutral auto-accepted changes (rehosted social icon URLs etc.), 0 red / 0 nothing-lost"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 252–588 (hero + breadcrumb)",
+              "pct": null,
+              "cause": "masked by the reference freeze: live hero image rotates client-side between loads",
+              "flaggedFor": "delivery"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero banner background image is swapped client-side among a rotating set (server HTML + extract crawl: 003_54970_UP55311505779f0_541067236.jpg; browser loads observed: shutterstock_574677025.jpg and others — 1440 reference rows 252–588 varied across captures and are masked)",
+              "where": ".cmp-hero-banner",
+              "restoreAtDelivery": "author the server-declared image (003_…); the live rotation is a client-side swap — reproduce only if the owner wants the rotating set (dynamics triage)"
+            },
+            {
+              "what": "leaderboard + sidebar ads are third-party rotating creatives (adbutler); prototype carries one captured creative each",
+              "where": ".advert-container--top-page, .advert-container--side-bar",
+              "restoreAtDelivery": "adbutler placements (setID 389773 leaderboard, 389775 sidebar) per the dynamics triage"
+            }
+          ],
+          "capProbe": "PASS at 2560 (0 of 5 rows failed)",
+          "chromeParity": "quiet (1 advisory: rest-state panels); canon fix: inverted logo hidden on solid header",
+          "crop": {
+            "header": "0.45% (y0+272)",
+            "footer": "0.02% (y3677+481)"
+          },
+          "units": "13 compared, 0 off",
+          "clipped": 0,
+          "overflow": "none",
+          "rounds": "2 counted (first + 1 fix; iter2 = --full confirmation)",
+          "evidence": "stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-1440/verdict-iter2.json"
+        }
+      },
+      "motion": {
+        "observed": "header scroll state machine (cmp-header fixed/hidden/inverted/relative/scrolled--down/up, transform 200ms); hover colour on section-menu sibling links + body links (#c80000→#d33333) and share buttons (#b9b9b9→#000); section-menu back-link icon margin transition 200ms",
+        "implemented": "canon.js header state machine (unchanged); page CSS hover rules for the three fired families + .fa-icon-container margin transition",
+        "dead": [
+          "hover .section-menu li.up a colour (stays #c80000)",
+          "hover breadcrumb links (stay #e5e5e5)"
+        ],
+        "compare": "12 parity, 0 missing, 1 extra (header scroll-morph probe finds no <header> on live — same as gb-en-html)",
+        "evidence": "stardust/replica/motion/gb-en-business-finance-types-finance-loans-html-compare.json"
+      },
+      "registers": []
+    },
+    "gb-en-campaigns-accountancy-redefined-html": {
+      "pageType": "program",
+      "archetype": "gb-en-campaigns-accountancy-redefined-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+      "prototype": "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html-proposed.html",
+      "canon": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html.css",
+        "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html.js"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 2.44,
+            "heightDelta": -1,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×15 proxima-nova → Liberation Sans",
+              "why": "same as gb-en-html / article: the probe reports the declared metric fallback name; both captures report every declared face loaded (register R-01) and chrome-parity pairs every text at proxima-nova metrics"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 9 (auto)",
+              "why": "look-neutral auto-accepted changes, 0 red / 0 nothing-lost; advisory ICON KIND lines are canon mobile-button mask icons vs live empty icon boxes (hidden at rest)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 998–1174 (video embed)",
+              "pct": 18.2,
+              "cause": "capture-state: third-party video iframe paints its poster on live, black on the prototype origin — the whole hot band 1000–1500 (18.2%); every other band ≤0.3% aligned",
+              "flaggedFor": "delivery"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "third-party video player (play.webvideocore.net html5 iframe, clipId 4sslooad3hk4) renders its poster + controls only when embedded on the accaglobal origin; the prototype embeds the same iframe src and it paints black off-origin",
+              "where": ".teaser-video__media iframe",
+              "restoreAtDelivery": "embed the same player on the delivered origin (dynamics triage: third-party media) — poster renders there"
+            },
+            {
+              "what": "secondary advertisement is a third-party rotating adbutler creative (setID 389775, 225×225); prototype carries one captured creative",
+              "where": ".ad-slot",
+              "restoreAtDelivery": "adbutler placement per the dynamics triage (rows masked as self-varying by the reference freeze)"
+            }
+          ],
+          "chromeParity": "quiet (1 advisory: rest-state panels)",
+          "crop": {
+            "header": "0.00% (y0+80)",
+            "footer": "1.11% (y5848/5847+535)"
+          },
+          "units": "13 compared, 0 off (footer-columns, program-audience-cards, program-vertical-tabs)",
+          "clipped": 0,
+          "overflow": "none",
+          "rounds": "3 counted (iter1 first: pixels 2.44% pass but content-diff 12 red — mobile drawer overview links, icon names; iter2 fix pass; iter3 --full confirmation after the motion pass)",
+          "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/verdict-iter3.json"
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 3.72,
+            "heightDelta": -1,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×15 proxima-nova → Liberation Sans",
+              "why": "same as gb-en-html / article: the probe reports the declared metric fallback name; both captures report every declared face loaded (register R-01) and chrome-parity pairs every text at proxima-nova metrics"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 7 (auto)",
+              "why": "look-neutral auto-accepted changes, 0 red / 0 nothing-lost; advisory ICON KIND lines are canon mobile-button mask icons vs live empty icon boxes (hidden at rest)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 1062–1422 (video embed)",
+              "pct": 29.7,
+              "cause": "capture-state: third-party video iframe paints its poster on live, black on the prototype origin — the only hot band (1000–1500, 29.7%)",
+              "flaggedFor": "delivery"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "third-party video player (play.webvideocore.net html5 iframe, clipId 4sslooad3hk4) renders its poster + controls only when embedded on the accaglobal origin; the prototype embeds the same iframe src and it paints black off-origin",
+              "where": ".teaser-video__media iframe",
+              "restoreAtDelivery": "embed the same player on the delivered origin (dynamics triage: third-party media) — poster renders there"
+            },
+            {
+              "what": "secondary advertisement is a third-party rotating adbutler creative (setID 389775, 225×225); prototype carries one captured creative",
+              "where": ".ad-slot",
+              "restoreAtDelivery": "adbutler placement per the dynamics triage (rows masked as self-varying by the reference freeze)"
+            }
+          ],
+          "capProbe": "PASS at 2560 (0 of 4 rows failed) after lifting the ≥1600 hero scale (title max-width 1248)",
+          "chromeParity": "quiet (1 advisory: rest-state panels); campaign chrome deltas page-scoped (no canon change)",
+          "crop": {
+            "header": "0.64% (y0+162)",
+            "footer": "0.57% (y3999/3998+438)"
+          },
+          "units": "13 compared, 0 off",
+          "clipped": 0,
+          "overflow": "none",
+          "rounds": "3 counted (iter1 first: pixels 3.72% pass, content-diff 10 red + chrome-parity 25 deltas; iter2 fix pass; iter3 --full confirmation after the motion pass)",
+          "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/verdict-iter3.json"
+        }
+      },
+      "motion": {
+        "observed": "no header scroll-morph (outer header static through the traversal); back-to-top is-visible class past ~2 viewports (opacity/transform 200ms, visibility 0ms); tab click swaps cmp-tabs__tab--active / cmp-tabs__tabpanel--active (no transition); hovers: outline CTAs bg → rgba(255,255,255,.16) 250ms, video link + icon → #c80000, outline card body → #c80000 with white title/description/arrow, footer links → #c80000, Request info bg → #f2f2f2 250ms",
+        "implemented": "page JS: tabs (click + arrow keys) with the live state classes, back-to-top is-visible at scrollY > 2×innerHeight (live: hidden at 1200, shown at 2000); page CSS hover rules for every fired family; canon.js scroll machine neutralised by page CSS (header stays static as live)",
+        "dead": [
+          "tab hover (no measured change)",
+          "tab click motion (no sampled transition)",
+          "header scroll-morph (static on live)"
+        ],
+        "compare": "20 parity, 0 missing, 0 extra, 5 advisory (canon.js header class churn — neutralised in CSS, no visual state change; flagged for canon back-port)",
+        "evidence": "stardust/replica/motion/gb-en-campaigns-accountancy-redefined-html-compare.txt"
+      },
+      "registers": []
+    },
+    "gb-en-campaigns-study-hub-plus-applied-skills-courses-html": {
+      "pageType": "campaign",
+      "archetype": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+      "prototype": "stardust/prototypes/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html",
+      "canon": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html.css",
+        "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html.js",
+        "stardust/prototypes/gb-en-campaigns-study-hub-plus-applied-skills-courses-html.css"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.16,
+            "heightDelta": 0,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×8 proxima-nova → Liberation Sans",
+              "why": "same as gb-en-html / article / program: the probe reports the declared metric fallback name; both captures report every declared face loaded (register R-01) and chrome-parity pairs every text at proxima-nova metrics"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 6 (auto)",
+              "why": "look-neutral auto-accepted changes, 0 red / 0 nothing-lost, 0 advisory"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "secondary advertisement is a third-party rotating adbutler creative (placement 389775, 225×225); prototype carries one captured creative",
+              "where": ".ad-slot",
+              "restoreAtDelivery": "adbutler placement per the dynamics triage (rows masked as self-varying by the reference freeze)"
+            },
+            {
+              "what": "YouTube webinar embed (hgShpKdaPWA) is a third-party iframe; the prototype embeds the same src (renders identically off-origin, band within 0.07%/0.16% page diff)",
+              "where": ".video-embed iframe",
+              "restoreAtDelivery": "embed the same YouTube player on the delivered origin (dynamics triage: third-party media)"
+            },
+            {
+              "what": "three inactive course tab panels (FM, FR, PM) are authored and hidden at rest, as live",
+              "where": ".v-tabs__panel[hidden]",
+              "restoreAtDelivery": "tab switching (page JS, live state classes) — already implemented"
+            }
+          ],
+          "chromeParity": "quiet (simplified Study Hub+ header/footer; deltas page-scoped, no canon change)",
+          "crop": {
+            "header": "0.00% (y0+80)",
+            "footer": "0.00% (y5579+291)"
+          },
+          "units": "9 compared, 0 off (program-vertical-tabs, campaign-course-cards, campaign-outline-teasers)",
+          "clipped": 0,
+          "overflow": "none",
+          "rounds": "2 counted + 1 free confirmation (iter1 first: pixels pass, content-diff 2 red — header back-button / Contact us empty icon boxes — and nothing-lost hidden \"11 Nov 2026\" dates; iter2 fix pass; iter3 --full confirmation after the motion pass)",
+          "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-360/verdict-iter3.json"
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "visualFlags": "1 justified",
+            "pixelPct": 0.07,
+            "heightDelta": -1,
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE ×8 proxima-nova → Liberation Sans",
+              "why": "same as gb-en-html / article / program: the probe reports the declared metric fallback name; both captures report every declared face loaded (register R-01) and chrome-parity pairs every text at proxima-nova metrics"
+            },
+            {
+              "probe": "content",
+              "flag": "accepted 🟢 6 (auto)",
+              "why": "look-neutral auto-accepted changes, 0 red / 0 nothing-lost, 0 advisory"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "secondary advertisement is a third-party rotating adbutler creative (placement 389775, 225×225); prototype carries one captured creative",
+              "where": ".ad-slot",
+              "restoreAtDelivery": "adbutler placement per the dynamics triage (rows masked as self-varying by the reference freeze)"
+            },
+            {
+              "what": "YouTube webinar embed (hgShpKdaPWA) is a third-party iframe; the prototype embeds the same src (renders identically off-origin, band within 0.07%/0.16% page diff)",
+              "where": ".video-embed iframe",
+              "restoreAtDelivery": "embed the same YouTube player on the delivered origin (dynamics triage: third-party media)"
+            },
+            {
+              "what": "three inactive course tab panels (FM, FR, PM) are authored and hidden at rest, as live",
+              "where": ".v-tabs__panel[hidden]",
+              "restoreAtDelivery": "tab switching (page JS, live state classes) — already implemented"
+            }
+          ],
+          "capProbe": "PASS at 2560 (0 of 3 rows failed)",
+          "chromeParity": "quiet (simplified Study Hub+ header/footer; deltas page-scoped, no canon change)",
+          "crop": {
+            "header": "0.00% (y0+80)",
+            "footer": "0.56% (y3648+193)"
+          },
+          "units": "9 compared, 0 off (program-vertical-tabs, campaign-course-cards, campaign-outline-teasers)",
+          "clipped": 0,
+          "overflow": "none",
+          "rounds": "2 counted + 1 free confirmation (iter1 first: pixels pass, content-diff 2 red — header back-button / Contact us empty icon boxes — and nothing-lost hidden \"11 Nov 2026\" dates; iter2 fix pass; iter3 --full confirmation after the motion pass)",
+          "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/verdict-iter3.json"
+        }
+      },
+      "motion": {
+        "observed": "no header scroll-morph (static through the traversal); tab click swaps cmp-tabs__tab--active / cmp-tabs__tabpanel--active (no transition); hovers: hero Apply now bg → #f2f2f2 250ms, course card (stretched anchor) image scale 1.05 over .5s + title color .2s, outline card body → #c80000 with white title/description/arrow, Contact us bg → #f2f2f2 250ms",
+        "implemented": "program JS reused (tabs click + arrow keys with the live state classes); page CSS: course-card stretched anchor + :has(anchor:hover) image scale(1.05) .5s and title #c80000 underline (.2s); hero/header/outline hovers from the program layer and page CSS; canon.js scroll machine neutralised by the program layer CSS",
+        "dead": [
+          "tab hover (no measured change)",
+          "tab click motion (no sampled transition)",
+          "header scroll-morph (static on live)",
+          "footer utility / social link hover (no measured change)"
+        ],
+        "compare": "13 parity, 0 missing, 0 extra, 6 advisory (canon.js header class churn — neutralised in CSS, no visual state change; flagged for canon back-port)",
+        "evidence": "stardust/replica/motion/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-compare.txt"
+      },
+      "registers": []
+    }
+  }
+}

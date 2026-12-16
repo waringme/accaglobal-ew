@@ -1,0 +1,115 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2278,
+    "mode": "overlap"
+  },
+  "heightDelta": -9,
+  "differingPixels": 610754,
+  "pct": 11.8,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-html/diff.png",
+  "masks": [
+    {
+      "yA": 1252,
+      "h": 256,
+      "yB": 1252
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 29.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 15.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2278,
+      "pct": 1.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 11.8,
+    "differingPixels": 610754,
+    "compared": {
+      "width": 2560,
+      "height": 2278,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 29.4,
+        "unaligned": 29.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 15.7,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2278,
+        "pct": 1.3,
+        "unaligned": 1.3
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 11.99,
+      "steps": 2,
+      "totalShift": 11
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 11.8% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.66%)"
+}

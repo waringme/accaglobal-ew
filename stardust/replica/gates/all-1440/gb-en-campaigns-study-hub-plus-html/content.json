@@ -1,0 +1,2880 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:20:56.961Z",
+  "width": 1440,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:29:27.948Z",
+   "contentHash": "sha256:f299739a9e74b9b9a319d137190a5d1658ef0b349e827191edc2ed36dc3af42c"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus.html",
+  "at": "2026-12-16T06:29:27.948Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4005,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-77b0575692 > a.cmp-image__link",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-77b0575692 > a.cmp-image__link > img.cmp-image__image",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button > a#button-6bd31d8a35",
+    "x": 1248,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "n": 27,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 64,
+    "y": 416,
+    "w": 896,
+    "h": 64,
+    "n": 40,
+    "level": 1,
+    "text": "acca study hub+"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-2c45de7fde-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "n": 43,
+    "text": "",
+    "file": "bsc-hero-1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 80,
+    "n": 46,
+    "text": "Study Hub+ is an online structured learning program, designed to help you achiev"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 624,
+    "w": 1024,
+    "h": 80,
+    "n": 47,
+    "text": "It offers study support, expert tutor guidance, and high-quality learning resour"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-2c45de7fde-cta-6348e14411",
+    "x": 64,
+    "y": 752,
+    "w": 358,
+    "h": 58,
+    "n": 49,
+    "text": "apply for march 2027 courses",
+    "href": "/e/8PkJc9weD9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-2c45de7fde-cta-fbb1c1cd0b",
+    "x": 446,
+    "y": 752,
+    "w": 390,
+    "h": 58,
+    "n": 53,
+    "text": "apply for sbl march 2027 course",
+    "href": "/e/wsGaPgy5ai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-video.teaser > div#teaser-video-fd692ebebe > h2.cmp-teaser__title",
+    "x": 64,
+    "y": 906,
+    "w": 1312,
+    "h": 48,
+    "n": 63,
+    "level": 2,
+    "text": "welcome to study hub+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1002,
+    "w": 640,
+    "h": 128,
+    "n": 70,
+    "text": "Created by ACCA in collaboration with expert tutors, Study Hub+ combines expert-"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1146,
+    "w": 640,
+    "h": 96,
+    "n": 71,
+    "text": "Whether you’re approaching a new exam or aiming for success in a resit, Study Hu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 1258,
+    "w": 640,
+    "h": 64,
+    "n": 72,
+    "text": "Study Hub+ courses are not available in all countries. Students eligible to join"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > a",
+    "x": 64,
+    "y": 1342,
+    "w": 277,
+    "h": 24,
+    "n": 75,
+    "text": "apply for march 2027 courses",
+    "href": "/e/8PkJc9weD9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 64,
+    "y": 1390,
+    "w": 344,
+    "h": 24,
+    "n": 78,
+    "text": "apply for the sbl march 2027 course",
+    "href": "/e/wsGaPgy5ai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--medium > div#title-11d878466f > h2.cmp-title__text",
+    "x": 64,
+    "y": 1546,
+    "w": 1312,
+    "h": 48,
+    "n": 84,
+    "level": 2,
+    "text": "choose your level"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-list-3ca0e61603-image > img.cmp-image__image",
+    "x": 64,
+    "y": 1658,
+    "w": 308,
+    "h": 205,
+    "n": 95,
+    "text": "happy young person with earphones around neck with students ",
+    "file": "happy-young-person-with-earphones-around"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 396,
+    "y": 1658,
+    "w": 308,
+    "h": 28,
+    "n": 98,
+    "text": "Applied Skills courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 396,
+    "y": 1698,
+    "w": 308,
+    "h": 144,
+    "n": 102,
+    "text": "Study Hub+ has recently launched new courses to support students sitting Applied"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 396,
+    "y": 1842,
+    "w": 24,
+    "h": 54,
+    "n": 103,
+    "text": "",
+    "href": "/gb/en/campaigns/study-hub-plus/applied-skills-courses.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-list-3ca0e61603-image > img.cmp-image__image",
+    "x": 736,
+    "y": 1658,
+    "w": 308,
+    "h": 205,
+    "n": 111,
+    "text": "young professional wearing pink blazer standing at the top o",
+    "file": "young-professional-wearing-pink-blazer-s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 1068,
+    "y": 1658,
+    "w": 308,
+    "h": 28,
+    "n": 114,
+    "text": "Strategic Professional courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 1068,
+    "y": 1698,
+    "w": 308,
+    "h": 144,
+    "n": 118,
+    "text": "Study Hub+ now supports all Strategic Professional exams, offering tuition desig"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 1068,
+    "y": 1842,
+    "w": 24,
+    "h": 54,
+    "n": 119,
+    "text": "",
+    "href": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-a5b7b7cf02 > h2.cmp-title__text",
+    "x": 64,
+    "y": 2056,
+    "w": 1312,
+    "h": 48,
+    "n": 124,
+    "level": 2,
+    "text": "learn more about study hub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 105,
+    "y": 2161,
+    "w": 334,
+    "h": 80,
+    "n": 132,
+    "level": 3,
+    "text": "have your questions answered"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 105,
+    "y": 2257,
+    "w": 334,
+    "h": 48,
+    "n": 134,
+    "text": "Visit our FAQ page for answers to common questions."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 105,
+    "y": 2305,
+    "w": 24,
+    "h": 88,
+    "n": 136,
+    "text": "have your questions answered",
+    "href": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 553,
+    "y": 2161,
+    "w": 334,
+    "h": 80,
+    "n": 141,
+    "level": 3,
+    "text": "meet study hub+ tutors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 553,
+    "y": 2257,
+    "w": 334,
+    "h": 48,
+    "n": 143,
+    "text": "Meet the expert tutors that will inspire, support, and guide you to exam success"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 553,
+    "y": 2305,
+    "w": 24,
+    "h": 88,
+    "n": 145,
+    "text": "meet study hub+ tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 1001,
+    "y": 2161,
+    "w": 334,
+    "h": 80,
+    "n": 150,
+    "level": 3,
+    "text": "view terms and conditions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 1001,
+    "y": 2257,
+    "w": 334,
+    "h": 96,
+    "n": 152,
+    "text": "Our terms & conditions page outline the rules and guidelines for accessing and u"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 1001,
+    "y": 2353,
+    "w": 24,
+    "h": 88,
+    "n": 154,
+    "text": "view terms and conditions",
+    "href": "/gb/en/campaigns/study-hub-plus/terms-and-conditions.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 184,
+    "y": 2632,
+    "w": 1192,
+    "h": 224,
+    "n": 160,
+    "text": "I am delighted to inform you that I passed with a score of 65%. I want to expres"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 184,
+    "y": 2880,
+    "w": 308,
+    "h": 28,
+    "n": 163,
+    "text": "Anonymous"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__subtitle",
+    "x": 184,
+    "y": 2912,
+    "w": 308,
+    "h": 28,
+    "n": 164,
+    "text": "Study Hub+ student based in Africa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-8ad84e1bfc > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 432,
+    "y": 3100,
+    "w": 832,
+    "h": 128,
+    "n": 168,
+    "level": 2,
+    "text": "get ready to pass your next acca exam."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 432,
+    "y": 3236,
+    "w": 832,
+    "h": 64,
+    "n": 170,
+    "text": "Expert tuition for and students – whether you’re sitting an exam for the first t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > a",
+    "x": 582,
+    "y": 3240,
+    "w": 125,
+    "h": 24,
+    "n": 172,
+    "text": "applied skills",
+    "href": "/gb/en/campaigns/study-hub-plus/applied-skills-courses.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > b > a",
+    "x": 750,
+    "y": 3240,
+    "w": 202,
+    "h": 24,
+    "n": 174,
+    "text": "strategic professional",
+    "href": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-mega-cta-8ad84e1bfc-image > img.cmp-image__image",
+    "x": 176,
+    "y": 3100,
+    "w": 192,
+    "h": 192,
+    "n": 177,
+    "text": "smiling person wearing scarf looking skywards",
+    "file": "thumbnail-woman-looking-up"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 104,
+    "y": 3436,
+    "w": 1232,
+    "h": 24,
+    "n": 180,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 608,
+    "y": 3476,
+    "w": 225,
+    "h": 231,
+    "n": 186,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 608,
+    "y": 3476,
+    "w": 225,
+    "h": 225,
+    "n": 187,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 1280,
+    "y": 3866,
+    "w": 96,
+    "h": 10,
+    "n": 199,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 64,
+    "y": 3859,
+    "w": 24,
+    "h": 24,
+    "n": 203,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 104,
+    "y": 3859,
+    "w": 25,
+    "h": 24,
+    "n": 207,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 144,
+    "y": 3859,
+    "w": 25,
+    "h": 24,
+    "n": 211,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 184,
+    "y": 3859,
+    "w": 25,
+    "h": 24,
+    "n": 215,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 224,
+    "y": 3859,
+    "w": 24,
+    "h": 24,
+    "n": 218,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 371,
+    "y": 3951,
+    "w": 86,
+    "h": 20,
+    "n": 227,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 481,
+    "y": 3951,
+    "w": 96,
+    "h": 20,
+    "n": 230,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 601,
+    "y": 3951,
+    "w": 181,
+    "h": 20,
+    "n": 233,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 806,
+    "y": 3951,
+    "w": 79,
+    "h": 20,
+    "n": 236,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 909,
+    "y": 3951,
+    "w": 61,
+    "h": 20,
+    "n": 239,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 994,
+    "y": 3951,
+    "w": 75,
+    "h": 20,
+    "n": 242,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 1396,
+    "y": 260,
+    "w": 50,
+    "h": 44,
+    "n": 259,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 261,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 261,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 14,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 460,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus",
+  "at": "2026-12-16T10:20:56.878Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4045,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls-right > div.cmp-header-actions > a.cmp-header-apply",
+    "x": 1224,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#acca-study-hub",
+    "x": 64,
+    "y": 416,
+    "w": 896,
+    "h": 64,
+    "level": 1,
+    "text": "acca study hub+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 80,
+    "text": "Study Hub+ is an online structured learning program, designed to help you achiev"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 624,
+    "w": 1024,
+    "h": 80,
+    "text": "It offers study support, expert tutor guidance, and high-quality learning resour"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 64,
+    "y": 752,
+    "w": 358,
+    "h": 58,
+    "text": "apply for march 2027 courses",
+    "href": "/e/8PkJc9weD9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 446,
+    "y": 752,
+    "w": 390,
+    "h": 58,
+    "text": "apply for sbl march 2027 course",
+    "href": "/e/wsGaPgy5ai"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "text": "",
+    "file": "media_172b018e767fadb7589de6732b25127295"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-teaser.video > div.teaser-title > h2#welcome-to-study-hub",
+    "x": 64,
+    "y": 906,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "welcome to study hub+"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1002,
+    "w": 640,
+    "h": 128,
+    "text": "Created by ACCA in collaboration with expert tutors, Study Hub+ combines expert-"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1146,
+    "w": 640,
+    "h": 96,
+    "text": "Whether you’re approaching a new exam or aiming for success in a resit, Study Hu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 1258,
+    "w": 640,
+    "h": 64,
+    "text": "Study Hub+ courses are not available in all countries. Students eligible to join"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p.button-wrapper > a.primary.teaser-cta-link",
+    "x": 64,
+    "y": 1346,
+    "w": 308,
+    "h": 40,
+    "text": "apply for march 2027 courses",
+    "href": "/e/8PkJc9weD9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-link",
+    "x": 64,
+    "y": 1386,
+    "w": 374,
+    "h": 40,
+    "text": "apply for the sbl march 2027 course",
+    "href": "/e/wsGaPgy5ai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > h2#choose-your-level",
+    "x": 64,
+    "y": 1554,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "choose your level"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-image > picture > img",
+    "x": 64,
+    "y": 1650,
+    "w": 308,
+    "h": 205,
+    "text": "happy young person with earphones around neck with students ",
+    "file": "media_1c2957f7b544f104e884450b46008b768e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#applied-skills-courses",
+    "x": 396,
+    "y": 1650,
+    "w": 308,
+    "h": 28,
+    "level": 3,
+    "text": "applied skills courses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#applied-skills-courses > a.list-item-anchor",
+    "x": 396,
+    "y": 1652,
+    "w": 201,
+    "h": 24,
+    "text": "applied skills courses",
+    "href": "/gb/en/campaigns/study-hub-plus/applied-skills-courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 396,
+    "y": 1690,
+    "w": 308,
+    "h": 144,
+    "text": "Study Hub+ has recently launched new courses to support students sitting Applied"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-image > picture > img",
+    "x": 736,
+    "y": 1650,
+    "w": 308,
+    "h": 205,
+    "text": "young professional wearing pink blazer standing at the top o",
+    "file": "media_1c8733d544bbf6657ab306f7658b76cb32"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#strategic-professional-courses",
+    "x": 1068,
+    "y": 1650,
+    "w": 308,
+    "h": 28,
+    "level": 3,
+    "text": "strategic professional courses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#strategic-professional-courses > a.list-item-anchor",
+    "x": 1068,
+    "y": 1652,
+    "w": 279,
+    "h": 24,
+    "text": "strategic professional courses",
+    "href": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 1068,
+    "y": 1690,
+    "w": 308,
+    "h": 144,
+    "text": "Study Hub+ now supports all Strategic Professional exams, offering tuition desig"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#learn-more-about-study-hub",
+    "x": 64,
+    "y": 2017,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "learn more about study hub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#have-your-questions-answered",
+    "x": 105,
+    "y": 2138,
+    "w": 334,
+    "h": 80,
+    "level": 3,
+    "text": "have your questions answered"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 105,
+    "y": 2234,
+    "w": 334,
+    "h": 48,
+    "text": "Visit our FAQ page for answers to common questions."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 105,
+    "y": 2282,
+    "w": 24,
+    "h": 88,
+    "text": "have your questions answered",
+    "href": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#meet-study-hub-tutors",
+    "x": 553,
+    "y": 2138,
+    "w": 334,
+    "h": 80,
+    "level": 3,
+    "text": "meet study hub+ tutors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 553,
+    "y": 2234,
+    "w": 334,
+    "h": 48,
+    "text": "Meet the expert tutors that will inspire, support, and guide you to exam success"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 553,
+    "y": 2282,
+    "w": 24,
+    "h": 88,
+    "text": "meet study hub+ tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#view-terms-and-conditions",
+    "x": 1001,
+    "y": 2138,
+    "w": 334,
+    "h": 80,
+    "level": 3,
+    "text": "view terms and conditions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 1001,
+    "y": 2234,
+    "w": 334,
+    "h": 96,
+    "text": "Our terms & conditions page outline the rules and guidelines for accessing and u"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 1001,
+    "y": 2330,
+    "w": 24,
+    "h": 88,
+    "text": "view terms and conditions",
+    "href": "/gb/en/campaigns/study-hub-plus/terms-and-conditions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 184,
+    "y": 2609,
+    "w": 1192,
+    "h": 224,
+    "text": "I am delighted to inform you that I passed with a score of 65%. I want to expres"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 184,
+    "y": 2857,
+    "w": 1192,
+    "h": 28,
+    "text": "Anonymous"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-role > p",
+    "x": 184,
+    "y": 2889,
+    "w": 1192,
+    "h": 28,
+    "text": "Study Hub+ student based in Africa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#get-ready-to-pass-your-next-acca-exam",
+    "x": 432,
+    "y": 3077,
+    "w": 832,
+    "h": 128,
+    "level": 2,
+    "text": "get ready to pass your next acca exam."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 432,
+    "y": 3213,
+    "w": 832,
+    "h": 64,
+    "text": "Expert tuition for and students – whether you’re sitting an exam for the first t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > a",
+    "x": 582,
+    "y": 3217,
+    "w": 123,
+    "h": 24,
+    "text": "applied skills",
+    "href": "/gb/en/campaigns/study-hub-plus/applied-skills-courses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > a",
+    "x": 748,
+    "y": 3217,
+    "w": 198,
+    "h": 24,
+    "text": "strategic professional",
+    "href": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 176,
+    "y": 3077,
+    "w": 192,
+    "h": 192,
+    "text": "smiling person wearing scarf looking skywards",
+    "file": "media_1583da85fc6bb2e7b6b93ed03b2a5de1b3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 104,
+    "y": 3477,
+    "w": 1232,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 608,
+    "y": 3517,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 608,
+    "y": 3517,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 1280,
+    "y": 3902,
+    "w": 96,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 64,
+    "y": 3900,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 104,
+    "y": 3900,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 144,
+    "y": 3900,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 184,
+    "y": 3900,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 224,
+    "y": 3900,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 371,
+    "y": 3991,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 481,
+    "y": 3991,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 601,
+    "y": 3991,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 806,
+    "y": 3991,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 909,
+    "y": 3991,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 994,
+    "y": 3991,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 41,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "acca study hub+",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "welcome to study hub+",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "choose your level",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 4,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "learn more about study hub+",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "have your questions answered",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "meet study hub+ tutors",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "view terms and conditions",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "get ready to pass your next acca exam.",
+   "variable": true,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"applied skills courses\" (y 1650) has no origin heading",
+   "text": "applied skills courses"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"strategic professional courses\" (y 1650) has no origin heading",
+   "text": "strategic professional courses"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"applied skills courses\" served in band \"choose your level\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "applied skills courses"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"strategic professional courses\" served in band \"choose your level\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "strategic professional courses"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"get ready to pass your next acca exam.\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 2,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 3,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1273,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 468,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 932,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 90,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 629,
+    "w": 1006,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 669,
+    "w": 327,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 769,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 471,
+    "y": 769,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 907,
+    "w": 260,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 1006,
+    "w": 563,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1038,
+    "w": 580,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1070,
+    "w": 607,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1102,
+    "w": 327,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1150,
+    "w": 634,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1182,
+    "w": 638,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1214,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1262,
+    "w": 635,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1294,
+    "w": 411,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1342,
+    "w": 277,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1390,
+    "w": 344,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1547,
+    "w": 195,
+    "h": 29
+   },
+   {
+    "x": 396,
+    "y": 1660,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 396,
+    "y": 1700,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1724,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1748,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1772,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1796,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1820,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1660,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 1068,
+    "y": 1700,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1724,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1748,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1772,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1796,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1820,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 2057,
+    "w": 325,
+    "h": 29
+   },
+   {
+    "x": 105,
+    "y": 2161,
+    "w": 297,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 2201,
+    "w": 141,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 2259,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2283,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 553,
+    "y": 2161,
+    "w": 250,
+    "h": 39
+   },
+   {
+    "x": 553,
+    "y": 2201,
+    "w": 85,
+    "h": 39
+   },
+   {
+    "x": 553,
+    "y": 2259,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 553,
+    "y": 2283,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2161,
+    "w": 226,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2201,
+    "w": 151,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2259,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2283,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2307,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2331,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 2635,
+    "w": 1106,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2691,
+    "w": 1184,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2747,
+    "w": 1027,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2803,
+    "w": 1129,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2882,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 2914,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 3097,
+    "w": 706,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 3161,
+    "w": 321,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 3240,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 582,
+    "y": 3240,
+    "w": 125,
+    "h": 24
+   },
+   {
+    "x": 707,
+    "y": 3240,
+    "w": 43,
+    "h": 24
+   },
+   {
+    "x": 750,
+    "y": 3240,
+    "w": 202,
+    "h": 24
+   },
+   {
+    "x": 952,
+    "y": 3240,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 3272,
+    "w": 399,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 3438,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 3951,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 3951,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 3951,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 3951,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 3951,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 3951,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 1414,
+    "y": 321,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1409,
+    "y": 352,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 1249,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 468,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 932,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 90,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 629,
+    "w": 1006,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 669,
+    "w": 327,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 769,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 471,
+    "y": 769,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 907,
+    "w": 260,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 1006,
+    "w": 563,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1038,
+    "w": 580,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1070,
+    "w": 607,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1102,
+    "w": 327,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1150,
+    "w": 634,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1182,
+    "w": 638,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1214,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1262,
+    "w": 635,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1294,
+    "w": 411,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1354,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1394,
+    "w": 338,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1555,
+    "w": 195,
+    "h": 29
+   },
+   {
+    "x": 396,
+    "y": 1652,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 396,
+    "y": 1692,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1716,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1740,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1764,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1788,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 1812,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1652,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 1068,
+    "y": 1692,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1716,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1740,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1764,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1788,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 1068,
+    "y": 1812,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 2018,
+    "w": 325,
+    "h": 29
+   },
+   {
+    "x": 105,
+    "y": 2138,
+    "w": 297,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 2178,
+    "w": 141,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 2236,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2260,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 553,
+    "y": 2138,
+    "w": 250,
+    "h": 39
+   },
+   {
+    "x": 553,
+    "y": 2178,
+    "w": 85,
+    "h": 39
+   },
+   {
+    "x": 553,
+    "y": 2236,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 553,
+    "y": 2260,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2138,
+    "w": 226,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2178,
+    "w": 151,
+    "h": 39
+   },
+   {
+    "x": 1001,
+    "y": 2236,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2260,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2284,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 1001,
+    "y": 2308,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 2612,
+    "w": 1106,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2668,
+    "w": 1184,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2724,
+    "w": 1027,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2780,
+    "w": 1129,
+    "h": 49
+   },
+   {
+    "x": 184,
+    "y": 2859,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 184,
+    "y": 2891,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 3074,
+    "w": 706,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 3138,
+    "w": 321,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 3217,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 582,
+    "y": 3217,
+    "w": 123,
+    "h": 24
+   },
+   {
+    "x": 704,
+    "y": 3217,
+    "w": 43,
+    "h": 24
+   },
+   {
+    "x": 748,
+    "y": 3217,
+    "w": 198,
+    "h": 24
+   },
+   {
+    "x": 946,
+    "y": 3217,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 3249,
+    "w": 399,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 3479,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 3991,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 3991,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 3991,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 3991,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 3991,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 3991,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

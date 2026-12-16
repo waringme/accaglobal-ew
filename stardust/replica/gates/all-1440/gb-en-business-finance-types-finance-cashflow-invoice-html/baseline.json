@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:34:24.792Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/cashflow-invoice.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 3459,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3459,
+    "pct": 0.88,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3459,
+    3459
+  ],
+  "noiseFloor": 5.45,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 336,
+      "pct": 70.1
+    },
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 14.8
+    }
+  ],
+  "variableShare": 17.11,
+  "maskArg": "252:336,712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:34:58.222Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:34:19.604Z",
+    "contentHash": "sha256:962fed5c2685f6960b7d99e55edb52f93bed5be55b191002de7d77c03e21c5b9"
+  }
+}

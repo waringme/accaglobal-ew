@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T06:43:32.838Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html",
+  "width": 360,
+  "vh": 900,
+  "height": 1075,
+  "settle": true,
+  "chunks": 2,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 1075,
+    "pct": 11.24,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    1075,
+    1075
+  ],
+  "noiseFloor": 10.85,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 472,
+      "h": 256,
+      "pct": 59.8
+    }
+  ],
+  "variableShare": 23.81,
+  "maskArg": "472:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T06:43:57.652Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T06:43:29.758Z",
+    "contentHash": "sha256:a8c3eac13f6abc5133d9b8fe06c48d85affadc2811c8e9399ef0e1e6de89f123"
+  }
+}

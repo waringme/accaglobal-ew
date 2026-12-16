@@ -1,0 +1,7562 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:56:51.858Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-campaigns-in-practice-html/live-snapshot.json",
+   "capturedAt": "2026-12-15T23:51:45.732Z",
+   "contentHash": "sha256:dd7ae31aea85f7d324f58e5d50d1476a036e391ec6dcb883a9a8f59723838abc"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/in-practice.html",
+  "at": "2026-12-15T23:51:45.732Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 12328,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-19a7462b03 > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-19a7462b03 > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 244,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 300,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 228,
+    "w": 312,
+    "h": 38,
+    "n": 954,
+    "text": "Winter Edition"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 290,
+    "w": 312,
+    "h": 40,
+    "n": 955,
+    "level": 1,
+    "text": "in practice"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-05fccb0db2-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "n": 958,
+    "text": "person smiling at a tablet",
+    "file": "in-practice-web-banner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 354,
+    "w": 312,
+    "h": 224,
+    "n": 961,
+    "text": "Read the latest news, guidance and CPD for practitioners in the Winter Edition o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 690,
+    "w": 312,
+    "h": 38,
+    "n": 967,
+    "text": "Professional development"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 793,
+    "w": 262,
+    "h": 64,
+    "n": 977,
+    "level": 2,
+    "text": "cpd events for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 873,
+    "w": 262,
+    "h": 48,
+    "n": 979,
+    "text": "Top up your CPD via live or our on-demand events"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 921,
+    "w": 24,
+    "h": 72,
+    "n": 981,
+    "text": "cpd events for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/CPD-events-for-practitioners.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 1096,
+    "w": 262,
+    "h": 64,
+    "n": 986,
+    "level": 2,
+    "text": "technical webinars for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 1176,
+    "w": 262,
+    "h": 72,
+    "n": 988,
+    "text": "Our Autumn series of free technical webinars for practitioners is now under way"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 1248,
+    "w": 24,
+    "h": 72,
+    "n": 990,
+    "text": "technical webinars for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Technical-webinars-for-practitioners.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 1423,
+    "w": 262,
+    "h": 64,
+    "n": 995,
+    "level": 2,
+    "text": "technical webinars for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 1503,
+    "w": 262,
+    "h": 48,
+    "n": 997,
+    "text": "Register for our AML Insights webinar series"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 1551,
+    "w": 24,
+    "h": 72,
+    "n": 999,
+    "text": "technical webinars for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Technical-webinars-for-practitioners0.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 1726,
+    "w": 262,
+    "h": 64,
+    "n": 1004,
+    "level": 2,
+    "text": "pricing for accountancy practices."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 1806,
+    "w": 262,
+    "h": 48,
+    "n": 1006,
+    "text": "Watch our free webinar series on demand"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 1854,
+    "w": 24,
+    "h": 72,
+    "n": 1008,
+    "text": "pricing for accountancy practices.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Pricing-for-accountancy-practices.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 24,
+    "y": 2132,
+    "w": 312,
+    "h": 192,
+    "n": 1014,
+    "text": "New forms and experience requirements from 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 2348,
+    "w": 312,
+    "h": 56,
+    "n": 1017,
+    "text": "Practising Certificate application changes."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > div.cmp-teaser__action-container > a#teaser-quote-4ed1d9fdfb-cta-00562b3b81",
+    "x": 24,
+    "y": 2424,
+    "w": 139,
+    "h": 50,
+    "n": 1020,
+    "text": "pc changes",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Practising-Certificate-application-changes.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-default.list-default--grey > div#policy-and-technical > div.cmp-list-default__headline",
+    "x": 24,
+    "y": 2538,
+    "w": 312,
+    "h": 38,
+    "n": 1024,
+    "text": "Policy and technical"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 2608,
+    "w": 312,
+    "h": 120,
+    "n": 1032,
+    "text": "New lease accounting treatments"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 2740,
+    "w": 312,
+    "h": 48,
+    "n": 1036,
+    "text": "New treatments under FRS 102 have begun to take effect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 2821,
+    "w": 24,
+    "h": 20,
+    "n": 1037,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/New-lease-accounting-treatments.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 2906,
+    "w": 266,
+    "h": 56,
+    "n": 1047,
+    "text": "Ten common tax elections and claims"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 2974,
+    "w": 266,
+    "h": 72,
+    "n": 1051,
+    "text": "Which of these could benefit your clients when it comes to self-assessment?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 3046,
+    "w": 24,
+    "h": 53,
+    "n": 1052,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Ten-common-tax-elections-and-claims.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 314,
+    "y": 2906,
+    "w": 266,
+    "h": 56,
+    "n": 1060,
+    "text": "Reasonable care when relying on an adviser"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 314,
+    "y": 2974,
+    "w": 266,
+    "h": 72,
+    "n": 1064,
+    "text": "Tribunal highlights that professional advice is not always a reasonable excuse f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 314,
+    "y": 3046,
+    "w": 24,
+    "h": 53,
+    "n": 1065,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Reasonable-care-when-relying-on-an-adviser.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 3224,
+    "w": 262,
+    "h": 64,
+    "n": 1088,
+    "level": 2,
+    "text": "23 aml questions you should be asking."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3304,
+    "w": 262,
+    "h": 48,
+    "n": 1090,
+    "text": "Our checklist provides a practical assessment of your firm’s compliance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 3352,
+    "w": 24,
+    "h": 72,
+    "n": 1092,
+    "text": "23 aml questions you should be asking.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/23-AML-questions-you-should-be-asking.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 3511,
+    "w": 262,
+    "h": 64,
+    "n": 1097,
+    "level": 2,
+    "text": "tax returns for directors of close companies."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3591,
+    "w": 262,
+    "h": 48,
+    "n": 1099,
+    "text": "Ignorance of reporting changes will cost money"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 3639,
+    "w": 24,
+    "h": 72,
+    "n": 1101,
+    "text": "tax returns for directors of close companies.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Tax-returns-for-directors-of-close-companies.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 3798,
+    "w": 262,
+    "h": 64,
+    "n": 1106,
+    "level": 2,
+    "text": "budget 2026: large-scale disappointment."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3878,
+    "w": 262,
+    "h": 48,
+    "n": 1108,
+    "text": "ACCA’s survey of members delivered some revealing insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 3926,
+    "w": 24,
+    "h": 72,
+    "n": 1110,
+    "text": "budget 2026: large-scale disappointment.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Budget-2026-large-scale-disappointment.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 4101,
+    "w": 262,
+    "h": 96,
+    "n": 1115,
+    "level": 2,
+    "text": "prepare for the carbon border adjustment mechanism."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 4213,
+    "w": 262,
+    "h": 48,
+    "n": 1117,
+    "text": "HMRC updates guidance for some imported goods"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 4261,
+    "w": 24,
+    "h": 72,
+    "n": 1119,
+    "text": "prepare for the carbon border adjustment mechanism.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Prepare-for-the-carbon-border-adjustment-mechanism.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 4411,
+    "w": 312,
+    "h": 80,
+    "n": 1129,
+    "text": "HMRC tax adviser agent registration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 4503,
+    "w": 312,
+    "h": 48,
+    "n": 1133,
+    "text": "Next deadline approaches for payroll service providers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 4584,
+    "w": 24,
+    "h": 20,
+    "n": 1134,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/HMRC-tax-adviser-agent-registration.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 4669,
+    "w": 266,
+    "h": 28,
+    "n": 1144,
+    "text": "HMRC Agent updates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 4709,
+    "w": 266,
+    "h": 48,
+    "n": 1148,
+    "text": "CGT measures announced in the Budget 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 4757,
+    "w": 24,
+    "h": 53,
+    "n": 1149,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/HMRC-Agent-updates.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 314,
+    "y": 4669,
+    "w": 266,
+    "h": 56,
+    "n": 1157,
+    "text": "Preparation of mandatory reporting of benefits in kind"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 314,
+    "y": 4737,
+    "w": 266,
+    "h": 72,
+    "n": 1161,
+    "text": "HMRC has updated guidance on real time payrolling of benefits from April 2027"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 314,
+    "y": 4809,
+    "w": 24,
+    "h": 53,
+    "n": 1162,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Preparation-mandatory-reporting-benefits-in-kind.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-32f7e20c13 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 24,
+    "y": 4983,
+    "w": 312,
+    "h": 160,
+    "n": 1186,
+    "level": 3,
+    "text": "visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-32f7e20c13-cta-765a91ba21",
+    "x": 24,
+    "y": 5173,
+    "w": 208,
+    "h": 50,
+    "n": 1188,
+    "text": "budget guide",
+    "href": "/uk/en/cam/Autumn-Budget-2026.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-32f7e20c13-image > img.cmp-image__image",
+    "x": 256,
+    "y": 5143,
+    "w": 80,
+    "h": 80,
+    "n": 1193,
+    "text": "",
+    "file": "ip-jan26-frs102"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-default.list-default--grey > div#practice-support > div.cmp-list-default__headline",
+    "x": 24,
+    "y": 5279,
+    "w": 312,
+    "h": 38,
+    "n": 1196,
+    "text": "Practice support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 5349,
+    "w": 312,
+    "h": 80,
+    "n": 1204,
+    "text": "How to attract more ideal clients"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 5441,
+    "w": 312,
+    "h": 48,
+    "n": 1208,
+    "text": "Employ a matrix approach to better understand your client base"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 5522,
+    "w": 24,
+    "h": 20,
+    "n": 1209,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/How-to-attract-more-ideal-clients.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 24,
+    "y": 5607,
+    "w": 266,
+    "h": 56,
+    "n": 1219,
+    "text": "Less admin. More impact. Roadshows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 24,
+    "y": 5675,
+    "w": 266,
+    "h": 48,
+    "n": 1223,
+    "text": "Don’t miss these face-to-face roadshows with Sage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 24,
+    "y": 5723,
+    "w": 24,
+    "h": 53,
+    "n": 1224,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Less-admin-More-impact-Roadshows.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 314,
+    "y": 5607,
+    "w": 266,
+    "h": 56,
+    "n": 1232,
+    "text": "Embedded accounting is growing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 314,
+    "y": 5675,
+    "w": 266,
+    "h": 48,
+    "n": 1236,
+    "text": "The need for professional advice is also growing in tandem"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 314,
+    "y": 5723,
+    "w": 24,
+    "h": 53,
+    "n": 1237,
+    "text": "",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Embedded-accounting-is-growing.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 5849,
+    "w": 262,
+    "h": 96,
+    "n": 1260,
+    "level": 2,
+    "text": "national mission on work experience pledge."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 5961,
+    "w": 262,
+    "h": 48,
+    "n": 1262,
+    "text": "Working to support young people into successful careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 6009,
+    "w": 24,
+    "h": 72,
+    "n": 1264,
+    "text": "national mission on work experience pledge.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/National-Mission-on-Work-Experience-Pledge.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 6168,
+    "w": 262,
+    "h": 96,
+    "n": 1269,
+    "level": 2,
+    "text": "professional indemnity cover that’s got your back."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 6280,
+    "w": 262,
+    "h": 48,
+    "n": 1271,
+    "text": "ACCA partner AXA has the low-down on what you need to know about PII"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 6328,
+    "w": 24,
+    "h": 72,
+    "n": 1273,
+    "text": "professional indemnity cover that’s got your back.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Professional-indemnity-cover-thats-got-your-back.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 6487,
+    "w": 262,
+    "h": 96,
+    "n": 1278,
+    "level": 2,
+    "text": "discover opportunities in india: a practical guide for exporters."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 6599,
+    "w": 262,
+    "h": 48,
+    "n": 1280,
+    "text": "UK-India FTA creates new opportunities for UK businesses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 6647,
+    "w": 24,
+    "h": 72,
+    "n": 1282,
+    "text": "discover opportunities in india: a practical guide for exporters.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Discover-opportunities-in-India-a-practical-guide-for-exporters.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 6806,
+    "w": 262,
+    "h": 64,
+    "n": 1287,
+    "level": 2,
+    "text": "get the low-down on ai in practice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 6886,
+    "w": 262,
+    "h": 48,
+    "n": 1289,
+    "text": "Join the latest in the Big Conversations webinars series"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 6934,
+    "w": 24,
+    "h": 72,
+    "n": 1291,
+    "text": "get the low-down on ai in practice.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Get-the-low-down-on-AI-in-practice.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-aeb4240278 > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 24,
+    "y": 7205,
+    "w": 312,
+    "h": 96,
+    "n": 1301,
+    "level": 2,
+    "text": "multi-factor authentication now live on all agent accounts."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 7305,
+    "w": 312,
+    "h": 48,
+    "n": 1303,
+    "text": "HMRC provides update and guidance on MFA to all registered agents"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-aeb4240278-cta-f90752ab79",
+    "x": 24,
+    "y": 7383,
+    "w": 208,
+    "h": 50,
+    "n": 1305,
+    "text": "guidance",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/October/Multi-factor-authentication-now-live-on-all-agent-accounts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-aeb4240278-image > img.cmp-image__image",
+    "x": 256,
+    "y": 7353,
+    "w": 80,
+    "h": 80,
+    "n": 1310,
+    "text": "",
+    "file": "ip-jan26-frs102"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-2d2b067db2 > h2.cmp-title__text",
+    "x": 24,
+    "y": 7489,
+    "w": 312,
+    "h": 38,
+    "n": 1316,
+    "level": 2,
+    "text": "in case you missed it"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 7568,
+    "w": 262,
+    "h": 64,
+    "n": 1324,
+    "level": 2,
+    "text": "updated: anti-money laundering guidance."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 7648,
+    "w": 262,
+    "h": 48,
+    "n": 1326,
+    "text": "CCAB updates its guidance for accountants"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 7696,
+    "w": 24,
+    "h": 72,
+    "n": 1328,
+    "text": "updated: anti-money laundering guidance.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/september/Updated-anti-money-laundering-guidance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 7855,
+    "w": 262,
+    "h": 64,
+    "n": 1333,
+    "level": 2,
+    "text": "mtd for itsa exemptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 7935,
+    "w": 262,
+    "h": 48,
+    "n": 1335,
+    "text": "HMRC is now inviting applications ahead of the April 2027 tax year"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 7983,
+    "w": 24,
+    "h": 72,
+    "n": 1337,
+    "text": "mtd for itsa exemptions.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/september/MTD-for-ITSA-exemptions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 8142,
+    "w": 262,
+    "h": 32,
+    "n": 1342,
+    "level": 2,
+    "text": "pii and run-off cover ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 8190,
+    "w": 262,
+    "h": 24,
+    "n": 1344,
+    "text": "What is it and why is it important?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 8214,
+    "w": 24,
+    "h": 72,
+    "n": 1346,
+    "text": "pii and run-off cover .",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/PII-and-run-off-cover.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 8389,
+    "w": 262,
+    "h": 96,
+    "n": 1351,
+    "level": 2,
+    "text": "the ethical and appropriate use of ai in accountancy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 8501,
+    "w": 262,
+    "h": 48,
+    "n": 1353,
+    "text": "Watch our new AI mini-series on YouTube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 8549,
+    "w": 24,
+    "h": 72,
+    "n": 1355,
+    "text": "the ethical and appropriate use of ai in accountancy.",
+    "href": "/uk/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/October/AI-mini-series-what-actually-works.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 24,
+    "y": 8827,
+    "w": 312,
+    "h": 288,
+    "n": 1361,
+    "text": "Reforms being considered aim to simplify the current system with a principles-ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 9139,
+    "w": 236,
+    "h": 28,
+    "n": 1364,
+    "text": "Reporting set for overhaul"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > div.cmp-teaser__action-container > a#teaser-quote-6765a2a39e-cta-633163b1c9",
+    "x": 24,
+    "y": 9187,
+    "w": 224,
+    "h": 50,
+    "n": 1367,
+    "text": "read the ab article now",
+    "href": "/global/articles/2026/nov/technical/reporting-set-for-overhaul.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-c1d20334b2 > h2.cmp-title__text",
+    "x": 24,
+    "y": 9301,
+    "w": 312,
+    "h": 66,
+    "n": 1374,
+    "level": 2,
+    "text": "accounting and business magazine"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 9440,
+    "w": 262,
+    "h": 64,
+    "n": 1379,
+    "level": 2,
+    "text": "reporting set for overhaul"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 9520,
+    "w": 262,
+    "h": 72,
+    "n": 1381,
+    "text": "Reforms being considered aim to simplify the current system with a principles-ba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 9592,
+    "w": 24,
+    "h": 72,
+    "n": 1383,
+    "text": "reporting set for overhaul",
+    "href": "/global/articles/2026/nov/technical/reporting-set-for-overhaul.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 9751,
+    "w": 262,
+    "h": 32,
+    "n": 1388,
+    "level": 2,
+    "text": "know your seo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 9799,
+    "w": 262,
+    "h": 72,
+    "n": 1390,
+    "text": "Practices are losing out on clients by failing to understand the new world of on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 9871,
+    "w": 24,
+    "h": 72,
+    "n": 1392,
+    "text": "know your seo",
+    "href": "/global/articles/2026/nov/practice/know-your-seo.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 10030,
+    "w": 262,
+    "h": 64,
+    "n": 1397,
+    "level": 2,
+    "text": "software platforms enter new chapter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 10110,
+    "w": 262,
+    "h": 72,
+    "n": 1399,
+    "text": "The relationship between businesses and tech providers evolves in a predictable "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 10182,
+    "w": 24,
+    "h": 72,
+    "n": 1401,
+    "text": "software platforms enter new chapter",
+    "href": "/global/articles/2026/oct/practice/software-platforms-enter-new-chapter.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 49,
+    "y": 10357,
+    "w": 262,
+    "h": 64,
+    "n": 1406,
+    "level": 2,
+    "text": "how to deliver negative feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 10437,
+    "w": 262,
+    "h": 72,
+    "n": 1408,
+    "text": "Transmitting your message effectively can make a difference to behaviour and per"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 10509,
+    "w": 24,
+    "h": 72,
+    "n": 1410,
+    "text": "how to deliver negative feedback",
+    "href": "/global/articles/2026/nov/careers/how-to-deliver-negative-feedback.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-db44f32dbd > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 24,
+    "y": 10667,
+    "w": 312,
+    "h": 32,
+    "n": 1414,
+    "level": 3,
+    "text": "subscribe to in practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 10703,
+    "w": 312,
+    "h": 48,
+    "n": 1416,
+    "text": "Receive an In Practice email each time we post a new issue"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-db44f32dbd-cta-ae820fca17",
+    "x": 24,
+    "y": 10767,
+    "w": 208,
+    "h": 74,
+    "n": 1418,
+    "text": "subscribe to in practice ezine",
+    "href": "/content/forms/af/subscriptions/in-practice.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-db44f32dbd-image > img.cmp-image__image",
+    "x": 256,
+    "y": 10761,
+    "w": 80,
+    "h": 80,
+    "n": 1424,
+    "text": "acca test",
+    "file": "14march-tech-clifford-ie--g1337928487-pr"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-ce1eb9ce1e > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 11121,
+    "w": 312,
+    "h": 80,
+    "n": 1428,
+    "level": 1,
+    "text": "looking for something else?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-ce1eb9ce1e > div.cmp-teaser__content > div.cmp-teaser__description",
+    "x": 24,
+    "y": 11209,
+    "w": 312,
+    "h": 96,
+    "n": 1429,
+    "text": "Access past In Practice ezine articles and commentary on the latest developments"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-mega-cta-ce1eb9ce1e-cta-75e60fabda",
+    "x": 24,
+    "y": 11329,
+    "w": 246,
+    "h": 50,
+    "n": 1431,
+    "text": "visit the in practice hub",
+    "href": "/uk/en/technical-activities/uk-tech/in-practice-ezine-archive.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-mega-cta-ce1eb9ce1e-image > img.cmp-image__image",
+    "x": 100,
+    "y": 10913,
+    "w": 160,
+    "h": 160,
+    "n": 1437,
+    "text": "person climbing red stairs",
+    "file": "tile-woman-on-stairs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 11459,
+    "w": 264,
+    "h": 24,
+    "n": 1440,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 11499,
+    "w": 225,
+    "h": 230,
+    "n": 1446,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 11499,
+    "w": 225,
+    "h": 225,
+    "n": 1447,
+    "text": "",
+    "file": ";libID=5599508"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-1a8386304a > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11825,
+    "w": 312,
+    "h": 48,
+    "n": 1462,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-1a8386304a > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11825,
+    "w": 312,
+    "h": 48,
+    "n": 1462,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-c15da28f2c > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11874,
+    "w": 312,
+    "h": 48,
+    "n": 1483,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-c15da28f2c > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11874,
+    "w": 312,
+    "h": 48,
+    "n": 1483,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-541b94b7f6 > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11923,
+    "w": 312,
+    "h": 48,
+    "n": 1504,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-541b94b7f6 > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 11923,
+    "w": 312,
+    "h": 48,
+    "n": 1504,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-19cfe87809 > a.cmp-image__link",
+    "x": 132,
+    "y": 12021,
+    "w": 96,
+    "h": 10,
+    "n": 1528,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-0f1b5d1359",
+    "x": 88,
+    "y": 12096,
+    "w": 24,
+    "h": 24,
+    "n": 1532,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-edeb33f59f",
+    "x": 128,
+    "y": 12096,
+    "w": 25,
+    "h": 24,
+    "n": 1536,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-32b3a8c249",
+    "x": 168,
+    "y": 12096,
+    "w": 25,
+    "h": 24,
+    "n": 1540,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-146154796c",
+    "x": 208,
+    "y": 12096,
+    "w": 25,
+    "h": 24,
+    "n": 1544,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-29eccd6ebf",
+    "x": 248,
+    "y": 12096,
+    "w": 24,
+    "h": 24,
+    "n": 1548,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 12154,
+    "w": 86,
+    "h": 20,
+    "n": 1557,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 12154,
+    "w": 96,
+    "h": 20,
+    "n": 1560,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 12190,
+    "w": 181,
+    "h": 20,
+    "n": 1563,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 12190,
+    "w": 79,
+    "h": 20,
+    "n": 1566,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 12226,
+    "w": 61,
+    "h": 20,
+    "n": 1569,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 12226,
+    "w": 75,
+    "h": 20,
+    "n": 1572,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1587,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1589,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1589,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1790,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 6,
+    "offPage": 9,
+    "textNodes": 101,
+    "controls": 60,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "li.cmp-list-default__item",
+     "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+     "text": "reasonable care when relying on an adviser",
+     "cutMin": 161,
+     "cutMax": 218
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "li.cmp-list-default__item",
+     "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+     "text": "tribunal highlights that professional advice is not always a",
+     "cutMin": 199,
+     "cutMax": 220
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/in-practice",
+  "at": "2026-12-16T10:56:51.776Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 12186,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 232,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 288,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 288,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 24,
+    "y": 228,
+    "w": 312,
+    "h": 38,
+    "text": "Winter Edition"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#in-practice",
+    "x": 24,
+    "y": 290,
+    "w": 312,
+    "h": 40,
+    "level": 1,
+    "text": "in practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 354,
+    "w": 312,
+    "h": 224,
+    "text": "Read the latest news, guidance and CPD for practitioners in the Winter Edition o"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "text": "person smiling at a tablet",
+    "file": "media_13281cac8b3c2190da7beb872f03bf5a32"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.title > div.text-inner > h2#professional-development",
+    "x": 24,
+    "y": 642,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "professional development"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#cpd-events-for-practitioners",
+    "x": 49,
+    "y": 745,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "cpd events for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 825,
+    "w": 262,
+    "h": 48,
+    "text": "Top up your CPD via live or our on-demand events"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 873,
+    "w": 24,
+    "h": 72,
+    "text": "cpd events for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/CPD-events-for-practitioners.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#technical-webinars-for-practitioners",
+    "x": 49,
+    "y": 1048,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "technical webinars for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 1128,
+    "w": 262,
+    "h": 72,
+    "text": "Our Autumn series of free technical webinars for practitioners is now under way"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 1200,
+    "w": 24,
+    "h": 72,
+    "text": "technical webinars for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Technical-webinars-for-practitioners.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#technical-webinars-for-practitioners-1",
+    "x": 49,
+    "y": 1375,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "technical webinars for practitioners."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 1455,
+    "w": 262,
+    "h": 48,
+    "text": "Register for our AML Insights webinar series"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 1503,
+    "w": 24,
+    "h": 72,
+    "text": "technical webinars for practitioners.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Technical-webinars-for-practitioners0.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#pricing-for-accountancy-practices",
+    "x": 49,
+    "y": 1678,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "pricing for accountancy practices."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 1758,
+    "w": 262,
+    "h": 48,
+    "text": "Watch our free webinar series on demand"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 1806,
+    "w": 24,
+    "h": 72,
+    "text": "pricing for accountancy practices.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Pricing-for-accountancy-practices.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 24,
+    "y": 2084,
+    "w": 312,
+    "h": 192,
+    "text": "New forms and experience requirements from 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 24,
+    "y": 2300,
+    "w": 312,
+    "h": 56,
+    "text": "Practising Certificate application changes."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 2376,
+    "w": 163,
+    "h": 50,
+    "text": "pc changes",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Practising-Certificate-application-changes.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > h2#policy-and-technical",
+    "x": 24,
+    "y": 2490,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "policy and technical"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#new-lease-accounting-treatments",
+    "x": 24,
+    "y": 2560,
+    "w": 312,
+    "h": 120,
+    "level": 3,
+    "text": "new lease accounting treatments"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#new-lease-accounting-treatments > a.list-item-anchor",
+    "x": 24,
+    "y": 2560,
+    "w": 164,
+    "h": 119,
+    "text": "new lease accounting treatments",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/New-lease-accounting-treatments.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 2692,
+    "w": 312,
+    "h": 48,
+    "text": "New treatments under FRS 102 have begun to take effect"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#ten-common-tax-elections-and-claims",
+    "x": 24,
+    "y": 2826,
+    "w": 266,
+    "h": 56,
+    "level": 3,
+    "text": "ten common tax elections and claims"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#ten-common-tax-elections-and-claims > a.list-item-anchor",
+    "x": 24,
+    "y": 2828,
+    "w": 240,
+    "h": 52,
+    "text": "ten common tax elections and claims",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Ten-common-tax-elections-and-claims.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 2894,
+    "w": 266,
+    "h": 72,
+    "text": "Which of these could benefit your clients when it comes to self-assessment?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser",
+    "x": 314,
+    "y": 2826,
+    "w": 266,
+    "h": 56,
+    "level": 3,
+    "text": "reasonable care when relying on an adviser"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+    "x": 314,
+    "y": 2828,
+    "w": 207,
+    "h": 52,
+    "text": "reasonable care when relying on an adviser",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Reasonable-care-when-relying-on-an-adviser.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 314,
+    "y": 2894,
+    "w": 266,
+    "h": 72,
+    "text": "Tribunal highlights that professional advice is not always a reasonable excuse f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#aml-questions-you-should-be-asking",
+    "x": 49,
+    "y": 3144,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "23 aml questions you should be asking."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3224,
+    "w": 262,
+    "h": 48,
+    "text": "Our checklist provides a practical assessment of your firm’s compliance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3272,
+    "w": 24,
+    "h": 72,
+    "text": "23 aml questions you should be asking.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/23-AML-questions-you-should-be-asking.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#tax-returns-for-directors-of-close-companies",
+    "x": 49,
+    "y": 3447,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "tax returns for directors of close companies."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3527,
+    "w": 262,
+    "h": 48,
+    "text": "Ignorance of reporting changes will cost money"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3575,
+    "w": 24,
+    "h": 72,
+    "text": "tax returns for directors of close companies.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Tax-returns-for-directors-of-close-companies.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#budget-2026-large-scale-disappointment",
+    "x": 49,
+    "y": 3750,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "budget 2026: large-scale disappointment."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3830,
+    "w": 262,
+    "h": 48,
+    "text": "ACCA’s survey of members delivered some revealing insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3878,
+    "w": 24,
+    "h": 72,
+    "text": "budget 2026: large-scale disappointment.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Budget-2026-large-scale-disappointment.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#prepare-for-the-carbon-border-adjustment-mechanism",
+    "x": 49,
+    "y": 4053,
+    "w": 262,
+    "h": 96,
+    "level": 2,
+    "text": "prepare for the carbon border adjustment mechanism."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 4165,
+    "w": 262,
+    "h": 48,
+    "text": "HMRC updates guidance for some imported goods"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 4213,
+    "w": 24,
+    "h": 72,
+    "text": "prepare for the carbon border adjustment mechanism.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Prepare-for-the-carbon-border-adjustment-mechanism.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#hmrc-tax-adviser-agent-registration",
+    "x": 24,
+    "y": 4363,
+    "w": 312,
+    "h": 80,
+    "level": 3,
+    "text": "hmrc tax adviser agent registration"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#hmrc-tax-adviser-agent-registration > a.list-item-anchor",
+    "x": 24,
+    "y": 4363,
+    "w": 264,
+    "h": 79,
+    "text": "hmrc tax adviser agent registration",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/HMRC-tax-adviser-agent-registration.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 4455,
+    "w": 312,
+    "h": 48,
+    "text": "Next deadline approaches for payroll service providers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#hmrc-agent-updates",
+    "x": 24,
+    "y": 4589,
+    "w": 266,
+    "h": 28,
+    "level": 3,
+    "text": "hmrc agent updates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#hmrc-agent-updates > a.list-item-anchor",
+    "x": 24,
+    "y": 4591,
+    "w": 200,
+    "h": 24,
+    "text": "hmrc agent updates",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/HMRC-Agent-updates.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 4629,
+    "w": 266,
+    "h": 48,
+    "text": "CGT measures announced in the Budget 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#preparation-of-mandatory-reporting-of-benefits-in-kind",
+    "x": 314,
+    "y": 4589,
+    "w": 266,
+    "h": 56,
+    "level": 3,
+    "text": "preparation of mandatory reporting of benefits in kind"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#preparation-of-mandatory-reporting-of-benefits-in-kind > a.list-item-anchor",
+    "x": 314,
+    "y": 4591,
+    "w": 256,
+    "h": 52,
+    "text": "preparation of mandatory reporting of benefits in kind",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Preparation-mandatory-reporting-benefits-in-kind.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 314,
+    "y": 4657,
+    "w": 266,
+    "h": 72,
+    "text": "HMRC has updated guidance on real time payrolling of benefits from April 2027"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#visit-accas-autumn-budget-2026-for-our-budget-guide-analysis-and-tax-tables---updated-for-draft-scottish-budget",
+    "x": 24,
+    "y": 4854,
+    "w": 312,
+    "h": 160,
+    "level": 3,
+    "text": "visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 5048,
+    "w": 208,
+    "h": 50,
+    "text": "budget guide",
+    "href": "/uk/en/cam/Autumn-Budget-2026.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 256,
+    "y": 5018,
+    "w": 80,
+    "h": 80,
+    "text": "",
+    "file": "media_1371f316fd52a84c5cc1e4e29421c13908"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > h2#practice-support",
+    "x": 24,
+    "y": 5154,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "practice support"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#how-to-attract-more-ideal-clients",
+    "x": 24,
+    "y": 5224,
+    "w": 312,
+    "h": 80,
+    "level": 3,
+    "text": "how to attract more ideal clients"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#how-to-attract-more-ideal-clients > a.list-item-anchor",
+    "x": 24,
+    "y": 5224,
+    "w": 296,
+    "h": 79,
+    "text": "how to attract more ideal clients",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/How-to-attract-more-ideal-clients.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 5316,
+    "w": 312,
+    "h": 48,
+    "text": "Employ a matrix approach to better understand your client base"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#less-admin-more-impact-roadshows",
+    "x": 24,
+    "y": 5450,
+    "w": 266,
+    "h": 56,
+    "level": 3,
+    "text": "less admin. more impact. roadshows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#less-admin-more-impact-roadshows > a.list-item-anchor",
+    "x": 24,
+    "y": 5452,
+    "w": 235,
+    "h": 52,
+    "text": "less admin. more impact. roadshows",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Less-admin-More-impact-Roadshows.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 24,
+    "y": 5518,
+    "w": 266,
+    "h": 48,
+    "text": "Don’t miss these face-to-face roadshows with Sage"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#embedded-accounting-is-growing",
+    "x": 314,
+    "y": 5450,
+    "w": 266,
+    "h": 56,
+    "level": 3,
+    "text": "embedded accounting is growing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#embedded-accounting-is-growing > a.list-item-anchor",
+    "x": 314,
+    "y": 5452,
+    "w": 226,
+    "h": 52,
+    "text": "embedded accounting is growing",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Embedded-accounting-is-growing.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 314,
+    "y": 5518,
+    "w": 266,
+    "h": 48,
+    "text": "The need for professional advice is also growing in tandem"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#national-mission-on-work-experience-pledge",
+    "x": 49,
+    "y": 5692,
+    "w": 262,
+    "h": 96,
+    "level": 2,
+    "text": "national mission on work experience pledge."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 5804,
+    "w": 262,
+    "h": 48,
+    "text": "Working to support young people into successful careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 5852,
+    "w": 24,
+    "h": 72,
+    "text": "national mission on work experience pledge.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/National-Mission-on-Work-Experience-Pledge.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#professional-indemnity-cover-thats-got-your-back",
+    "x": 49,
+    "y": 6027,
+    "w": 262,
+    "h": 96,
+    "level": 2,
+    "text": "professional indemnity cover that’s got your back."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 6139,
+    "w": 262,
+    "h": 48,
+    "text": "ACCA partner AXA has the low-down on what you need to know about PII"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 6187,
+    "w": 24,
+    "h": 72,
+    "text": "professional indemnity cover that’s got your back.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Professional-indemnity-cover-thats-got-your-back.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#discover-opportunities-in-india-a-practical-guide-for-exporters",
+    "x": 49,
+    "y": 6362,
+    "w": 262,
+    "h": 96,
+    "level": 2,
+    "text": "discover opportunities in india: a practical guide for exporters."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 6474,
+    "w": 262,
+    "h": 48,
+    "text": "UK-India FTA creates new opportunities for UK businesses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 6522,
+    "w": 24,
+    "h": 72,
+    "text": "discover opportunities in india: a practical guide for exporters.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Discover-opportunities-in-India-a-practical-guide-for-exporters.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#get-the-low-down-on-ai-in-practice",
+    "x": 49,
+    "y": 6697,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "get the low-down on ai in practice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 6777,
+    "w": 262,
+    "h": 48,
+    "text": "Join the latest in the Big Conversations webinars series"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 6825,
+    "w": 24,
+    "h": 72,
+    "text": "get the low-down on ai in practice.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/Get-the-low-down-on-AI-in-practice.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#multi-factor-authentication-now-live-on-all-agent-accounts",
+    "x": 24,
+    "y": 6983,
+    "w": 312,
+    "h": 96,
+    "level": 2,
+    "text": "multi-factor authentication now live on all agent accounts."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 7083,
+    "w": 312,
+    "h": 48,
+    "text": "HMRC provides update and guidance on MFA to all registered agents"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 7161,
+    "w": 208,
+    "h": 50,
+    "text": "guidance",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/October/Multi-factor-authentication-now-live-on-all-agent-accounts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 256,
+    "y": 7131,
+    "w": 80,
+    "h": 80,
+    "text": "",
+    "file": "media_1371f316fd52a84c5cc1e4e29421c13908"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#in-case-you-missed-it",
+    "x": 24,
+    "y": 7251,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "in case you missed it"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#updated-anti-money-laundering-guidance",
+    "x": 49,
+    "y": 7362,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "updated: anti-money laundering guidance."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 7442,
+    "w": 262,
+    "h": 48,
+    "text": "CCAB updates its guidance for accountants"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 7490,
+    "w": 24,
+    "h": 72,
+    "text": "updated: anti-money laundering guidance.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/september/Updated-anti-money-laundering-guidance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#mtd-for-itsa-exemptions",
+    "x": 49,
+    "y": 7665,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "mtd for itsa exemptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 7745,
+    "w": 262,
+    "h": 48,
+    "text": "HMRC is now inviting applications ahead of the April 2027 tax year"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 7793,
+    "w": 24,
+    "h": 72,
+    "text": "mtd for itsa exemptions.",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/september/MTD-for-ITSA-exemptions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#pii-and-run-off-cover-",
+    "x": 49,
+    "y": 7968,
+    "w": 262,
+    "h": 32,
+    "level": 2,
+    "text": "pii and run-off cover ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 8016,
+    "w": 262,
+    "h": 24,
+    "text": "What is it and why is it important?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 8040,
+    "w": 24,
+    "h": 72,
+    "text": "pii and run-off cover .",
+    "href": "/gb/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/November-December/PII-and-run-off-cover.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#the-ethical-and-appropriate-use-of-ai-in-accountancy",
+    "x": 49,
+    "y": 8215,
+    "w": 262,
+    "h": 96,
+    "level": 2,
+    "text": "the ethical and appropriate use of ai in accountancy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 8327,
+    "w": 262,
+    "h": 48,
+    "text": "Watch our new AI mini-series on YouTube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 8375,
+    "w": 24,
+    "h": 72,
+    "text": "the ethical and appropriate use of ai in accountancy.",
+    "href": "/uk/en/technical-activities/uk-tech/in-practice-ezine-archive/In-Practice-archive-2026/October/AI-mini-series-what-actually-works.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 24,
+    "y": 8653,
+    "w": 312,
+    "h": 288,
+    "text": "Reforms being considered aim to simplify the current system with a principles-ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 24,
+    "y": 8965,
+    "w": 312,
+    "h": 28,
+    "text": "Reporting set for overhaul"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 9013,
+    "w": 248,
+    "h": 50,
+    "text": "read the ab article now",
+    "href": "/global/articles/2026/nov/technical/reporting-set-for-overhaul.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#accounting-and-business-magazine",
+    "x": 24,
+    "y": 9111,
+    "w": 312,
+    "h": 66,
+    "level": 2,
+    "text": "accounting and business magazine"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#reporting-set-for-overhaul",
+    "x": 49,
+    "y": 9250,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "reporting set for overhaul"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 9330,
+    "w": 262,
+    "h": 72,
+    "text": "Reforms being considered aim to simplify the current system with a principles-ba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 9402,
+    "w": 24,
+    "h": 72,
+    "text": "reporting set for overhaul",
+    "href": "/global/articles/2026/nov/technical/reporting-set-for-overhaul.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#know-your-seo",
+    "x": 49,
+    "y": 9577,
+    "w": 262,
+    "h": 32,
+    "level": 2,
+    "text": "know your seo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 9625,
+    "w": 262,
+    "h": 72,
+    "text": "Practices are losing out on clients by failing to understand the new world of on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 9697,
+    "w": 24,
+    "h": 72,
+    "text": "know your seo",
+    "href": "/global/articles/2026/nov/practice/know-your-seo.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#software-platforms-enter-new-chapter",
+    "x": 49,
+    "y": 9872,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "software platforms enter new chapter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 9952,
+    "w": 262,
+    "h": 72,
+    "text": "The relationship between businesses and tech providers evolves in a predictable "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 10024,
+    "w": 24,
+    "h": 72,
+    "text": "software platforms enter new chapter",
+    "href": "/global/articles/2026/oct/practice/software-platforms-enter-new-chapter.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h2#how-to-deliver-negative-feedback",
+    "x": 49,
+    "y": 10199,
+    "w": 262,
+    "h": 64,
+    "level": 2,
+    "text": "how to deliver negative feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 10279,
+    "w": 262,
+    "h": 72,
+    "text": "Transmitting your message effectively can make a difference to behaviour and per"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 10351,
+    "w": 24,
+    "h": 72,
+    "text": "how to deliver negative feedback",
+    "href": "/global/articles/2026/nov/careers/how-to-deliver-negative-feedback.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#subscribe-to-in-practice",
+    "x": 24,
+    "y": 10509,
+    "w": 312,
+    "h": 32,
+    "level": 3,
+    "text": "subscribe to in practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 10545,
+    "w": 312,
+    "h": 48,
+    "text": "Receive an In Practice email each time we post a new issue"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 10609,
+    "w": 208,
+    "h": 74,
+    "text": "subscribe to in practice ezine",
+    "href": "/content/forms/af/subscriptions/in-practice.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 256,
+    "y": 10603,
+    "w": 80,
+    "h": 80,
+    "text": "acca test",
+    "file": "media_15208f3b21698498318776d9c14ce01202"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#looking-for-something-else",
+    "x": 24,
+    "y": 10963,
+    "w": 312,
+    "h": 80,
+    "level": 2,
+    "text": "looking for something else?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 11051,
+    "w": 312,
+    "h": 96,
+    "text": "Access past In Practice ezine articles and commentary on the latest developments"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 11171,
+    "w": 246,
+    "h": 50,
+    "text": "visit the in practice hub",
+    "href": "/uk/en/technical-activities/uk-tech/in-practice-ezine-archive.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 100,
+    "y": 10755,
+    "w": 160,
+    "h": 160,
+    "text": "person climbing red stairs",
+    "file": "media_10075682596619941f382d5d74849aae61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 11317,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 11357,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 11357,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5727081"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11684,
+    "w": 312,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11684,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11733,
+    "w": 312,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11733,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11782,
+    "w": 312,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 11782,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 11879,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 11954,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 11954,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 11954,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 11954,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 11954,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 12012,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 12012,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 12048,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 12048,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 12084,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 12084,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 9,
+    "offPage": 9,
+    "textNodes": 99,
+    "controls": 57,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "ul.list-items.list-rest",
+     "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+     "text": "reasonable care when relying on an adviser",
+     "cutMin": 185,
+     "cutMax": 234
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "ul.list-items.list-rest",
+     "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+     "text": "reasonable care when relying on an adviser",
+     "cutMin": 185,
+     "cutMax": 234
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "ul.list-items.list-rest",
+     "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+     "text": "tribunal highlights that professional advice is not always a",
+     "cutMin": 223,
+     "cutMax": 236
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 185,
+     "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+     "text": "reasonable care when relying on an adviser",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 2828,
+      "r": 521,
+      "b": 2880,
+      "w": 207,
+      "h": 52
+     },
+     "clip": {
+      "l": 24,
+      "t": 2826,
+      "r": 336,
+      "b": 3071,
+      "w": 312,
+      "h": 245
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 185,
+     "path": "div.list-item-content > div.list-item-title > h3#reasonable-care-when-relying-on-an-adviser > a.list-item-anchor",
+     "text": "reasonable care when relying on an adviser",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 2828,
+      "r": 521,
+      "b": 2852,
+      "w": 207,
+      "h": 24
+     },
+     "clip": {
+      "l": 24,
+      "t": 2826,
+      "r": 336,
+      "b": 3071,
+      "w": 312,
+      "h": 245
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 226,
+     "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+     "text": "tribunal highlights that professional advice is not always a",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 2896,
+      "r": 562,
+      "b": 2916,
+      "w": 248,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 2826,
+      "r": 336,
+      "b": 3071,
+      "w": 312,
+      "h": 245
+     },
+     "lines": 3
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 234,
+     "path": "div.list-item-content > div.list-item-title > h3#preparation-of-mandatory-reporting-of-benefits-in-kind > a.list-item-anchor",
+     "text": "preparation of mandatory reporting of benefits in kind",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 4591,
+      "r": 570,
+      "b": 4643,
+      "w": 256,
+      "h": 52
+     },
+     "clip": {
+      "l": 24,
+      "t": 4589,
+      "r": 336,
+      "b": 4782,
+      "w": 312,
+      "h": 193
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 234,
+     "path": "div.list-item-content > div.list-item-title > h3#preparation-of-mandatory-reporting-of-benefits-in-kind > a.list-item-anchor",
+     "text": "preparation of mandatory reporting of benefits in kind",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 4591,
+      "r": 551,
+      "b": 4615,
+      "w": 237,
+      "h": 24
+     },
+     "clip": {
+      "l": 24,
+      "t": 4589,
+      "r": 336,
+      "b": 4782,
+      "w": 312,
+      "h": 193
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 236,
+     "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+     "text": "hmrc has updated guidance on real time payrolling of benefit",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 4659,
+      "r": 572,
+      "b": 4679,
+      "w": 258,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 4589,
+      "r": 336,
+      "b": 4782,
+      "w": 312,
+      "h": 193
+     },
+     "lines": 3
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 204,
+     "path": "div.list-item-content > div.list-item-title > h3#embedded-accounting-is-growing > a.list-item-anchor",
+     "text": "embedded accounting is growing",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 5452,
+      "r": 540,
+      "b": 5504,
+      "w": 226,
+      "h": 52
+     },
+     "clip": {
+      "l": 24,
+      "t": 5450,
+      "r": 336,
+      "b": 5619,
+      "w": 312,
+      "h": 169
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 204,
+     "path": "div.list-item-content > div.list-item-title > h3#embedded-accounting-is-growing > a.list-item-anchor",
+     "text": "embedded accounting is growing",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 5452,
+      "r": 540,
+      "b": 5476,
+      "w": 226,
+      "h": 24
+     },
+     "clip": {
+      "l": 24,
+      "t": 5450,
+      "r": 336,
+      "b": 5619,
+      "w": 312,
+      "h": 169
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 223,
+     "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+     "text": "the need for professional advice is also growing in tandem",
+     "clipper": "ul.list-items.list-rest",
+     "rect": {
+      "l": 314,
+      "t": 5520,
+      "r": 559,
+      "b": 5540,
+      "w": 245,
+      "h": 20
+     },
+     "clip": {
+      "l": 24,
+      "t": 5450,
+      "r": 336,
+      "b": 5619,
+      "w": 312,
+      "h": 169
+     },
+     "lines": 2
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "in practice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "cpd events for practitioners.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "technical webinars for practitioners.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "technical webinars for practitioners.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "pricing for accountancy practices.",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "23 aml questions you should be asking.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "tax returns for directors of close companies.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "budget 2026: large-scale disappointment.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "prepare for the carbon border adjustment mechanism.",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 7,
+    "image": 1
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "national mission on work experience pledge.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "professional indemnity cover that’s got your back.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "discover opportunities in india: a practical guide for exporters.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "get the low-down on ai in practice.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "multi-factor authentication now live on all agent accounts.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "in case you missed it",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "updated: anti-money laundering guidance.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "mtd for itsa exemptions.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "pii and run-off cover .",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "the ethical and appropriate use of ai in accountancy.",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "accounting and business magazine",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 22,
+   "heading": "reporting set for overhaul",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 23,
+   "heading": "know your seo",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 24,
+   "heading": "software platforms enter new chapter",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 25,
+   "heading": "how to deliver negative feedback",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 26,
+   "heading": "subscribe to in practice",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 27,
+   "heading": "looking for something else?",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"professional development\" (y 642) has no origin heading",
+   "text": "professional development"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"policy and technical\" (y 2490) has no origin heading",
+   "text": "policy and technical"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"new lease accounting treatments\" (y 2560) has no origin heading",
+   "text": "new lease accounting treatments"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"ten common tax elections and claims\" (y 2826) has no origin heading",
+   "text": "ten common tax elections and claims"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"reasonable care when relying on an adviser\" (y 2826) has no origin heading",
+   "text": "reasonable care when relying on an adviser"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"hmrc tax adviser agent registration\" (y 4363) has no origin heading",
+   "text": "hmrc tax adviser agent registration"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"hmrc agent updates\" (y 4589) has no origin heading",
+   "text": "hmrc agent updates"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"preparation of mandatory reporting of benefits in kind\" (y 4589) has no origin heading",
+   "text": "preparation of mandatory reporting of benefits in kind"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"practice support\" (y 5154) has no origin heading",
+   "text": "practice support"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"how to attract more ideal clients\" (y 5224) has no origin heading",
+   "text": "how to attract more ideal clients"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"less admin. more impact. roadshows\" (y 5450) has no origin heading",
+   "text": "less admin. more impact. roadshows"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"embedded accounting is growing\" (y 5450) has no origin heading",
+   "text": "embedded accounting is growing"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"new lease accounting treatments\" served in band \"pricing for accountancy practices.\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "new lease accounting treatments"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"ten common tax elections and claims\" served in band \"pricing for accountancy practices.\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "ten common tax elections and claims"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"reasonable care when relying on an adviser\" served in band \"pricing for accountancy practices.\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "reasonable care when relying on an adviser"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"pricing for accountancy practices.\": 10 origin → 6 served visible",
+   "band": 5,
+   "origin": 10,
+   "eds": 6,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hmrc tax adviser agent registration\" served in band \"prepare for the carbon border adjustment mechanism.\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "hmrc tax adviser agent registration"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hmrc agent updates\" served in band \"prepare for the carbon border adjustment mechanism.\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "hmrc agent updates"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"preparation of mandatory reporting of benefits in kind\" served in band \"prepare for the carbon border adjustment mechanism.\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "preparation of mandatory reporting of benefits in kind"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"how to attract more ideal clients\" served in band \"visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "how to attract more ideal clients"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"less admin. more impact. roadshows\" served in band \"visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "less admin. more impact. roadshows"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"embedded accounting is growing\" served in band \"visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "embedded accounting is growing"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"visit acca's autumn budget 2026 for our budget guide, analysis and tax tables - updated for draft scottish budget\": 7 origin → 3 served visible",
+   "band": 10,
+   "origin": 7,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"looking for something else?\", no origin link or button",
+   "band": 27,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 12,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 10,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 24,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 230,
+    "w": 128,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 358,
+    "w": 311,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 422,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 454,
+    "w": 275,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 486,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 518,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 550,
+    "w": 204,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 692,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 794,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 826,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 875,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 899,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1097,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1129,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1178,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1202,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1226,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1424,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1456,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1505,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1529,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1727,
+    "w": 256,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1759,
+    "w": 105,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1808,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1832,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2136,
+    "w": 212,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2184,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2232,
+    "w": 258,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2280,
+    "w": 73,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2350,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2378,
+    "w": 82,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 2439,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2540,
+    "w": 180,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2608,
+    "w": 151,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2648,
+    "w": 164,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2688,
+    "w": 162,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2742,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2766,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2908,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2936,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2976,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3000,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3024,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 2908,
+    "w": 207,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 2936,
+    "w": 192,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 2976,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 3000,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 3024,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3225,
+    "w": 242,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3257,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3306,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3330,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3512,
+    "w": 260,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3544,
+    "w": 215,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3593,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3617,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3799,
+    "w": 218,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3831,
+    "w": 238,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3880,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3904,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4102,
+    "w": 245,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4134,
+    "w": 201,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4166,
+    "w": 131,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4215,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4239,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4411,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4451,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4505,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4529,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4671,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4711,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4735,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4671,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 4699,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 4739,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4763,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4787,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4984,
+    "w": 311,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5016,
+    "w": 294,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5048,
+    "w": 259,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5080,
+    "w": 279,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5112,
+    "w": 79,
+    "h": 29
+   },
+   {
+    "x": 67,
+    "y": 5188,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5281,
+    "w": 148,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5349,
+    "w": 296,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 5389,
+    "w": 176,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 5443,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5467,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5609,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5637,
+    "w": 105,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5677,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5701,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 5609,
+    "w": 226,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 5637,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 5677,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 5701,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5850,
+    "w": 215,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5882,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5914,
+    "w": 82,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5963,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5987,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6169,
+    "w": 249,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6201,
+    "w": 223,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6233,
+    "w": 58,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6282,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6306,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6488,
+    "w": 246,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6520,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6552,
+    "w": 213,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6601,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6625,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6807,
+    "w": 255,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6839,
+    "w": 119,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6888,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6912,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7206,
+    "w": 289,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7238,
+    "w": 224,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7270,
+    "w": 104,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7307,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7331,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 7398,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7491,
+    "w": 188,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 7569,
+    "w": 228,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7601,
+    "w": 229,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7650,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7674,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7856,
+    "w": 146,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7888,
+    "w": 131,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7937,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7961,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 8143,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8192,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 8390,
+    "w": 167,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8422,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8454,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8503,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 8527,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8831,
+    "w": 203,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8879,
+    "w": 251,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8927,
+    "w": 267,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8975,
+    "w": 190,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 9023,
+    "w": 231,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 9071,
+    "w": 98,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 9141,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 9202,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9303,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9331,
+    "w": 88,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 9441,
+    "w": 182,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9473,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9522,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9546,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9570,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9752,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9801,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9825,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9849,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10031,
+    "w": 207,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10063,
+    "w": 198,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10112,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10136,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10160,
+    "w": 133,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10358,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10390,
+    "w": 100,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10439,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10463,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10487,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10668,
+    "w": 257,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 10705,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10729,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 10782,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 10806,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11121,
+    "w": 167,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 11161,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 11211,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11235,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11259,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11283,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 11344,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 11461,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11839,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11888,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11937,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 12154,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 12154,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 12190,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 12190,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 12226,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 12226,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 230,
+    "w": 128,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 358,
+    "w": 311,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 422,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 454,
+    "w": 275,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 486,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 518,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 550,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 644,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 746,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 778,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 827,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 851,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1049,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1081,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1130,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1154,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1178,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1376,
+    "w": 243,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1408,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1457,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1481,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1679,
+    "w": 256,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1711,
+    "w": 105,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1760,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1784,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2088,
+    "w": 212,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2136,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2184,
+    "w": 258,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2232,
+    "w": 73,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2302,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2330,
+    "w": 82,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 2391,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2492,
+    "w": 180,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2560,
+    "w": 151,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2600,
+    "w": 164,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2640,
+    "w": 162,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2694,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2718,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2828,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2856,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2896,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2920,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2944,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 2828,
+    "w": 207,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 2856,
+    "w": 192,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 2896,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 2920,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 2944,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3145,
+    "w": 242,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3177,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3226,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3250,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3448,
+    "w": 260,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3480,
+    "w": 215,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3529,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3553,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3751,
+    "w": 218,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3783,
+    "w": 238,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3832,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3856,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4054,
+    "w": 245,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4086,
+    "w": 201,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4118,
+    "w": 131,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4167,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4191,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4363,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4403,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4457,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4481,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4591,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4631,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4655,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4591,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 4619,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 4659,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4683,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 4707,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4855,
+    "w": 311,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4887,
+    "w": 294,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4919,
+    "w": 259,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4951,
+    "w": 279,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4983,
+    "w": 79,
+    "h": 29
+   },
+   {
+    "x": 67,
+    "y": 5063,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5156,
+    "w": 148,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5224,
+    "w": 296,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 5264,
+    "w": 176,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 5318,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5342,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5452,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5480,
+    "w": 105,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5520,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5544,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 5452,
+    "w": 226,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 5480,
+    "w": 76,
+    "h": 24
+   },
+   {
+    "x": 314,
+    "y": 5520,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 314,
+    "y": 5544,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5693,
+    "w": 215,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5725,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5757,
+    "w": 82,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5806,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5830,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6028,
+    "w": 249,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6060,
+    "w": 223,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6092,
+    "w": 58,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6141,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6165,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6363,
+    "w": 246,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6395,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6427,
+    "w": 213,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6476,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6500,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6698,
+    "w": 255,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6730,
+    "w": 119,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 6779,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 6803,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6984,
+    "w": 289,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7016,
+    "w": 224,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7048,
+    "w": 104,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7085,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7109,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 7176,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7253,
+    "w": 188,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 7363,
+    "w": 228,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7395,
+    "w": 229,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7444,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7468,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7666,
+    "w": 146,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7698,
+    "w": 131,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 7747,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7771,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 7969,
+    "w": 233,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8018,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 8216,
+    "w": 167,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8248,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8280,
+    "w": 143,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 8329,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 8353,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8657,
+    "w": 203,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8705,
+    "w": 251,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8753,
+    "w": 267,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8801,
+    "w": 190,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8849,
+    "w": 231,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8897,
+    "w": 98,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 8967,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 9028,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9113,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9141,
+    "w": 88,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 9251,
+    "w": 182,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9283,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9332,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9356,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9380,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9578,
+    "w": 169,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9627,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9651,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9675,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9873,
+    "w": 207,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9905,
+    "w": 198,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 9954,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 9978,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10002,
+    "w": 133,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10200,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10232,
+    "w": 100,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 10281,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10305,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 10329,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10510,
+    "w": 257,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 10547,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10571,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 10624,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 10648,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10963,
+    "w": 167,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 11003,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 11053,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11077,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11101,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11125,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 11186,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 11319,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11698,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11747,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 11796,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 12012,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 12012,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 12048,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 12048,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 12084,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 12084,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

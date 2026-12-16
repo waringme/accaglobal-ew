@@ -1,0 +1,211 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-bartering-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-bartering-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3932,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 720415,
+  "pct": 7.66,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-types-finance-bartering-html/diff.png",
+  "masks": [
+    {
+      "yA": 772,
+      "h": 256,
+      "yB": 772
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 30.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 18.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.7
+    },
+    {
+      "y0": 3500,
+      "y1": 3932,
+      "pct": 1.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 7.66,
+    "differingPixels": 720415,
+    "compared": {
+      "width": 2560,
+      "height": 3932,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 30.6,
+        "unaligned": 30.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 18.5,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 3500,
+        "y1": 3932,
+        "pct": 1.5,
+        "unaligned": 1.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 7.99,
+      "steps": 2,
+      "totalShift": 20
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.41%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/bartering",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/bartering",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "ffad28d023187d93",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b23640a2553d58a2",
+      "instruments": "5014c7b0f991df80",
+      "page content": "486d2bef623cb69f",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 106,
+          "controls": 70,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T11:37:07.060Z"
+  }
+}

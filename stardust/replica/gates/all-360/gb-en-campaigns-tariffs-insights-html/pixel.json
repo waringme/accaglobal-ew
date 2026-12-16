@@ -1,0 +1,304 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-tariffs-insights-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-tariffs-insights-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5399,
+    "mode": "overlap"
+  },
+  "heightDelta": -73,
+  "differingPixels": 241083,
+  "pct": 13.02,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-tariffs-insights-html/diff.png",
+  "masks": [
+    {
+      "yA": 4792,
+      "h": 256,
+      "yB": 4792
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 19.99,
+  "textBoxes": 76,
+  "textPixels": 299266,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 25.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 11.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5399,
+      "pct": 12
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.24,
+    "differingPixels": 98156,
+    "compared": {
+      "width": 360,
+      "height": 5200,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 80,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 986,
+        "shift": -4,
+        "cumulative": -28
+      },
+      {
+        "y": 1458,
+        "shift": 12,
+        "cumulative": -16
+      },
+      {
+        "y": 1954,
+        "shift": 12,
+        "cumulative": -4
+      },
+      {
+        "y": 2510,
+        "shift": 12,
+        "cumulative": 8
+      },
+      {
+        "y": 3006,
+        "shift": 12,
+        "cumulative": 20
+      },
+      {
+        "y": 3492,
+        "shift": 12,
+        "cumulative": 32
+      },
+      {
+        "y": 3970,
+        "shift": 12,
+        "cumulative": 44
+      },
+      {
+        "y": 5048,
+        "shift": 29,
+        "cumulative": 73
+      }
+    ],
+    "maxOffset": 73,
+    "totalShift": 129,
+    "insertedRows": 101,
+    "deletedRows": 28,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 19.2,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.9,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.7,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.7,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.7,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.7,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.4,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 15.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 11,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5399,
+        "pct": 7.6,
+        "unaligned": 12
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-tariffs-insights-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 129,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 129px total — −24px at y=80, −4px at y=986, +12px at y=1458, +12px at y=1954, +12px at y=2510, +12px at y=3006, … 3 more (bound 54px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 2.08%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/tariffs-insights",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/tariffs-insights",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/tariffs-insights.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "9581e25ee0b33ab2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "348dd8eb7df896c4",
+      "instruments": "5014c7b0f991df80",
+      "page content": "dfedf56ccb391840",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-teaser": "6fe67a0a7fd51a99"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 42,
+          "controls": 22,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 44,
+          "controls": 25,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:59:12.560Z"
+  }
+}

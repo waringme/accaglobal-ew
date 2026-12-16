@@ -1,0 +1,67 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-hub-grid",
+  "title": "Hub tile grid",
+  "looks": [
+    {
+      "name": "default",
+      "description": "tiles alternate wide | narrow, narrow | wide (the source trio rhythm)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "tile",
+      "selector": ".hub-grid-tile",
+      "description": "64% (wide) or 31% tile with 1% margins, 35% tall from 768px; 300px stacked below"
+    },
+    {
+      "part": "image",
+      "selector": ".hub-grid-image",
+      "description": "cover photo behind the tile"
+    },
+    {
+      "part": "tag",
+      "selector": ".hub-grid-tag",
+      "description": "translucent black label above the title box"
+    },
+    {
+      "part": "title",
+      "selector": ".hub-grid-title",
+      "description": "white title box at the tile foot (arrow on tagged link tiles)"
+    },
+    {
+      "part": "red",
+      "selector": ".hub-grid-red",
+      "description": "red text tile: heading + call to action at the foot"
+    },
+    {
+      "part": "video",
+      "selector": ".hub-grid-video",
+      "description": "play glyph; click swaps in the embedded player"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "tag",
+      "type": "text",
+      "part": "tag"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "part": "title",
+      "description": "the tile title and target; a video player URL makes a video tile"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "red",
+      "description": "red tile heading"
+    }
+  ]
+}

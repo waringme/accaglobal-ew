@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-section-menu",
+  "title": "section-menu",
+  "properties": [
+    {
+      "name": "back",
+      "type": "link"
+    },
+    {
+      "name": "current",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "siblings",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2091,
+    "mode": "overlap"
+  },
+  "heightDelta": -29,
+  "differingPixels": 146820,
+  "pct": 4.88,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.47,
+  "textBoxes": 50,
+  "textPixels": 275440,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4
+    },
+    {
+      "y0": 2000,
+      "y1": 2091,
+      "pct": 2.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.88,
+    "differingPixels": 146820,
+    "compared": {
+      "width": 1440,
+      "height": 2091,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.4,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 2000,
+        "y1": 2091,
+        "pct": 2.6,
+        "unaligned": 2.6
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 5.78,
+      "steps": 1,
+      "totalShift": 29
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "8a9d0203c520c6bb",
+      "reference": "22566b469ff4d372",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "61837854bf109775",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7515422714f851e9",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 47,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 49,
+          "controls": 45,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:16:46.287Z"
+  }
+}

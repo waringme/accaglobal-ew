@@ -1,0 +1,263 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4331,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 16463,
+  "pct": 0.29,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-html/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 108,
+      "yB": 0
+    },
+    {
+      "yA": 3012,
+      "h": 256,
+      "yB": 3012
+    }
+  ],
+  "maskedRows": 364,
+  "textPct": 2.02,
+  "textBoxes": 111,
+  "textPixels": 564065,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4331,
+      "pct": 1.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.16,
+    "differingPixels": 9197,
+    "compared": {
+      "width": 1440,
+      "height": 3968,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3542,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4332,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/gb-en-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.16%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+      "source": "https://www.accaglobal.com/gb/en.html",
+      "masks": "74234e98afe7498f",
+      "presence": "1fce265e2c5791ca",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2275d2cefde82d2f",
+      "options": "8a9d0203c520c6bb",
+      "reference": "71a4281af9cae37e",
+      "archetype": "e5c970f7b38fbf4c",
+      "captures": "b3fb23b95a4596bf",
+      "instruments": "5014c7b0f991df80",
+      "page content": "efc1f79a5ec572c0",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-story": "84be276988c5e0ee",
+      "block cta-band": "2ff5589ca7995cfe",
+      "block page-hero": "ab5d4b9e78134cd7",
+      "block panel-list": "49b527775ba89ed7",
+      "block wtd": "1b780a696a6de0df"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 10,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 91,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 91,
+          "controls": 65,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 13,
+          "within": 51,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:22:03.616Z"
+  }
+}

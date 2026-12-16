@@ -1,0 +1,52 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-table-row",
+  "title": "Key facts table",
+  "properties": [
+    {
+      "name": "rows",
+      "type": "list",
+      "part": "rows",
+      "required": true,
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "part": "heading"
+        },
+        {
+          "name": "content",
+          "type": "richtext",
+          "part": "content"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".key-info-head",
+      "description": "optional block title"
+    },
+    {
+      "part": "rows",
+      "selector": ".key-info-rows",
+      "description": "grey #f2f2f2 box, 48 px padding from 1024"
+    },
+    {
+      "part": "heading",
+      "selector": ".key-info-heading",
+      "description": "red 24/32 bold fact heading (185 px column from 1024)"
+    },
+    {
+      "part": "content",
+      "selector": ".key-info-content",
+      "description": "20/32 copy and square-bullet lists, left rule from 1024"
+    }
+  ]
+}

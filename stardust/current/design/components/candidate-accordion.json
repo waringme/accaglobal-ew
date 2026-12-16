@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-accordion",
+  "title": "accordion",
+  "properties": [
+    {
+      "name": "item-titles",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "item-bodies",
+      "type": "richtext",
+      "required": true
+    }
+  ]
+}

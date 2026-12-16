@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-advert",
+  "title": "advert",
+  "properties": [
+    {
+      "name": "legend",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "link",
+      "type": "link"
+    }
+  ]
+}

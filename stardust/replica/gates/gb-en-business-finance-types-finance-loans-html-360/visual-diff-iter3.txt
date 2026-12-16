@@ -1,0 +1,210 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/live-snapshot.json (frozen 2026-12-15T19:57:42.363Z) — no live navigation; proto-full.png = stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE: <h2> "Bank loans." is 32px Liberation Sans in build vs 32px proxima-nova in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5938,
+  "textLen": 5939,
+  "images": [
+   {
+    "src": ";libID=5646759",
+    "natural": "728x90",
+    "rendered": "320x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ";libID=5724248",
+    "natural": "224x224",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "90x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acca-logo.png",
+    "natural": "48x48",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Bank loans.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-hero-banner",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "body-copy__content",
+    "width": 322,
+    "left": 19
+   },
+   {
+    "sel": "advert-container__frame-inner",
+    "width": 322,
+    "left": 19
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5938,
+  "textLen": 6181,
+  "images": [
+   {
+    "src": "ad-mobile-leaderboard.jpg",
+    "natural": "2184x270",
+    "rendered": "320x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ad-side-b.gif",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "90x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Bank loans.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-hero-banner",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "body-copy__content",
+    "width": 322,
+    "left": 19
+   },
+   {
+    "sel": "advert-container__frame-inner",
+    "width": 322,
+    "left": 19
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "cmp-footer__top-item",
+    "width": 324,
+    "left": 18
+   }
+  ]
+ }
+}

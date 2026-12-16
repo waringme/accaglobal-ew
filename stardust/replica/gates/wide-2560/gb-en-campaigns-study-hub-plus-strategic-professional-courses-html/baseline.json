@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T12:08:28.948Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 4699,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4699,
+    "pct": 0.23,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4699,
+    4699
+  ],
+  "noiseFloor": 0.38,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4112,
+      "h": 256,
+      "pct": 8.6
+    }
+  ],
+  "variableShare": 5.45,
+  "maskArg": "4112:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T12:09:07.568Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T12:08:24.784Z",
+    "contentHash": "sha256:98c5735b2a777f969283bee1e595da4ca17c31983e82e98d3fef1770253cbdde"
+  }
+}

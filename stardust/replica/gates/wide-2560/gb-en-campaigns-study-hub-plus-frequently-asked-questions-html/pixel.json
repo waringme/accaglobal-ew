@@ -1,0 +1,115 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2475,
+    "mode": "overlap"
+  },
+  "heightDelta": 156,
+  "differingPixels": 678497,
+  "pct": 11.94,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/diff.png",
+  "masks": [
+    {
+      "yA": 2032,
+      "h": 256,
+      "yB": 2032
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 43.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2475,
+      "pct": 0.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 11.94,
+    "differingPixels": 678497,
+    "compared": {
+      "width": 2560,
+      "height": 2475,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 43.7,
+        "unaligned": 43.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2475,
+        "pct": 0.9,
+        "unaligned": 0.9
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 17.67,
+      "steps": 2,
+      "totalShift": 156
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 11.94% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.65%)"
+}

@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html
+  modules  3 sections: capped 1248 ×1 · full-bleed ×2
+  contentMaxWidth 1248px (module) · shellMaxWidth fluid · root #container-b73f9e4fbc > div.aem-Grid.aem-Grid--12 > main.container.responsivegrid
+build  http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html
+  modules  3 sections: capped 1248 ×1 · full-bleed ×2
+  contentMaxWidth 1248px (module) · shellMaxWidth fluid · root #main
+rows
+  ✓ content cap: live 1248px = build 1248px (±20, shared module cap)
+  ✓ module 1/3: 1248px = 1248px
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-2560/cap-iter.json)

@@ -1,0 +1,228 @@
+/* ---- Section menu (source nav.section-menu) ---- */
+.candidate-section-menu .section-menu {
+  position: relative;
+  margin-bottom: 50px;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.candidate-section-menu .section-menu-items :is(ul, ol) {
+  line-height: 18px;
+}
+
+.candidate-section-menu .section-menu :is(li, .section-menu-back) a {
+  display: block;
+  padding: 12px 10px 12px 15px;
+  border-style: solid;
+  border-color: #e5e5e5;
+  border-width: 0 4px 1px 0;
+  color: #000;
+}
+
+.candidate-section-menu .section-menu li:not(:has(a)),
+.candidate-section-menu .section-menu .section-menu-current {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-right: -1px;
+  padding: 12px 11px 12px 15px;
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #e5e5e5;
+  color: #000;
+  font-weight: 700;
+}
+
+.candidate-section-menu .section-menu .section-menu-back a {
+  border-right-width: 1px;
+  color: var(--c-red);
+  line-height: 24px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.candidate-section-menu .section-menu li a:hover {
+  color: var(--c-red-hover);
+}
+
+.candidate-section-menu .section-menu-back .fa-icon-container {
+  margin-right: 10px;
+  transition: margin 0.2s;
+}
+
+.candidate-section-menu .section-menu-back a:hover .fa-icon-container {
+  margin-left: -10px;
+  margin-right: 20px;
+}
+
+.candidate-section-menu .section-menu-back strong {
+  display: block;
+  font-size: 21px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.candidate-section-menu .section-menu-back .icon-left {
+  display: inline-block;
+  font-family: icomoon, sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.candidate-section-menu .section-menu-back .icon-left::after {
+  content: "\e906";
+}
+
+/* an expanded current item's own pages (source .section-menu li li a) */
+.candidate-section-menu .section-menu .section-menu-items li li a {
+  padding-left: 25px;
+  border-right-width: 1px;
+  color: #747678;
+}
+
+.candidate-section-menu .section-menu .section-menu-items li li a:hover {
+  color: var(--c-red-hover);
+}
+
+.candidate-section-menu .section-menu-items :is(ul, ol) :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (width < 960px) {
+  /* the live menu collapses to zero height below 960 (no toggle is rendered) */
+  .candidate-section-menu .section-menu-back,
+  .candidate-section-menu .section-menu-items {
+    display: none;
+  }
+}
+
+@media (width >= 960px) {
+  .candidate-section-menu .section-menu {
+    margin-bottom: 0;
+  }
+}
+
+/* ---- Article layout: the section holding the menu becomes the source's float grid,
+   rail (menu + share) | article (every other block / default content) | sidebar (advert).
+   Source: .page-main__content-area.grid-container > .grid-row > .aside + .main.
+   --article-rail / --article-side are fractions of the row (unitless). ---- */
+main > .section.candidate-section-menu-container {
+  /* below 960 the nested source rows/cols (-2.5 % / 2.5 %) leave the article 99.5 % wide */
+  --article-gutter: 0.25%;
+  --article-rail: 0;
+  --article-side: 0;
+  --article-pad: var(--container-pad);
+
+  position: relative;
+  display: flow-root;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 20px var(--article-pad) 40px;
+}
+
+main > .section.candidate-section-menu-container > div {
+  padding: 0 var(--article-gutter);
+}
+
+main > .section.candidate-section-menu-container > .candidate-advert-wrapper {
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+@media (width >= 768px) {
+  main > .section.candidate-section-menu-container {
+    --article-gutter: 0.0625%;
+  }
+}
+
+@media (width >= 960px) {
+  main > .section.candidate-section-menu-container {
+    --article-gutter: 12px;
+    --article-rail: 0.25;
+    --article-pad: calc(var(--container-pad) - var(--article-gutter));
+  }
+
+  main > .section.candidate-section-menu-container > div {
+    margin-left: calc(100% * var(--article-rail));
+  }
+
+  main > .section.candidate-section-menu-container > :is(
+    .candidate-section-menu-wrapper,
+    .candidate-page-share-wrapper
+  ) {
+    float: left;
+    clear: left;
+    width: calc(100% * var(--article-rail));
+    margin-left: 0;
+  }
+}
+
+@media (width >= 1000px) {
+  main > .section.candidate-section-menu-container {
+    --article-gutter: 15px;
+    --article-side: calc((1 - var(--article-rail)) * 5 / 12);
+  }
+
+  main > .section.candidate-section-menu-container > div {
+    margin-right: calc(100% * var(--article-side));
+  }
+
+  main > .section.candidate-section-menu-container > :is(
+    .candidate-section-menu-wrapper,
+    .candidate-page-share-wrapper
+  ) {
+    margin-right: 0;
+  }
+
+  /* the sidebar sits beside the article, top-aligned (source float column) */
+  main > .section.candidate-section-menu-container > .candidate-advert-wrapper {
+    position: absolute;
+    top: 20px;
+    right: var(--article-pad);
+    left: calc(var(--article-pad) + (100% - 2 * var(--article-pad)) * (1 - var(--article-side)));
+    margin: 0;
+  }
+}
+
+@media (width >= 1200px) {
+  main > .section.candidate-section-menu-container {
+    --article-rail: calc(1 / 6);
+  }
+}
+
+@media (width >= 1400px) {
+  main > .section.candidate-section-menu-container {
+    --article-side: calc((1 - var(--article-rail)) / 3);
+  }
+}
+
+/* ---- Section style `wide` (hub pages, source .main without .main__right): no sidebar column —
+   the content runs the full main width and the advert sits in the flow at the foot. ---- */
+main > .section.candidate-section-menu-container.wide > .candidate-advert-wrapper {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+@media (width >= 1000px) {
+  main > .section.candidate-section-menu-container.wide > div {
+    margin-right: 0;
+  }
+
+  main > .section.candidate-section-menu-container.wide > .candidate-advert-wrapper {
+    position: static;
+    margin-left: calc(100% * var(--article-rail));
+  }
+}
+
+/* ---- Section style `advert-inline` (source: a .main__right nested inside .main__left, so the
+   sidebar advert renders under the article in a third of the article column) ---- */
+@media (width >= 1000px) {
+  main > .section.candidate-section-menu-container.advert-inline > .candidate-advert-wrapper {
+    position: static;
+    width: calc((100% * (1 - var(--article-rail) - var(--article-side)) - 2 * var(--article-gutter)) / 3);
+    margin: 0 0 0 calc(100% * var(--article-rail) + var(--article-gutter));
+  }
+}

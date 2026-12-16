@@ -1,0 +1,625 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T10:37:13.781Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance.html",
+  "at": "2026-12-16T02:18:17.254Z",
+  "docH": 3136
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/right-finance",
+  "at": "2026-12-16T10:37:13.729Z",
+  "docH": 3114
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:our sites",
+       "role": "button",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 2668,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 2646,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:useful links",
+       "role": "button",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 2717,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 2695,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:most popular",
+       "role": "button",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 2766,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 2744,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".body-copy__content ul li=.body-copy__content ul li, .candidate-body-copy.article .body-copy-content ul li",
+   "family": null,
+   "required": true,
+   "originMatches": 18,
+   "edsMatches": 18,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:start-ups",
+       "role": "link",
+       "text": "start-ups",
+       "edsText": "start-ups",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 62,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 62,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 830,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 808,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:micro businesses",
+       "role": "link",
+       "text": "micro businesses",
+       "edsText": "micro businesses",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 121,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 121,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 864,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 842,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:small businesses",
+       "role": "link",
+       "text": "small businesses",
+       "edsText": "small businesses",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 120,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 120,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 899,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 877,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:medium-sized business",
+       "role": "link",
+       "text": "medium-sized business",
+       "edsText": "medium-sized business",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 164,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 164,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 933,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 911,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:large businesses",
+       "role": "link",
+       "text": "large businesses",
+       "edsText": "large businesses",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 122,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 122,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 968,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 946,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -22,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

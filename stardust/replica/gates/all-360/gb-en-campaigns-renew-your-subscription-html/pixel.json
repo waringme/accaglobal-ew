@@ -1,0 +1,289 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-renew-your-subscription-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-renew-your-subscription-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5322,
+    "mode": "overlap"
+  },
+  "heightDelta": 63,
+  "differingPixels": 167438,
+  "pct": 10,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-renew-your-subscription-html/diff.png",
+  "masks": [
+    {
+      "yA": 1226,
+      "h": 416,
+      "yB": 1226
+    },
+    {
+      "yA": 4792,
+      "h": 256,
+      "yB": 4792
+    }
+  ],
+  "maskedRows": 672,
+  "textPct": 16.97,
+  "textBoxes": 90,
+  "textPixels": 412376,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 21.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 14.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5322,
+      "pct": 5.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.92,
+    "differingPixels": 118620,
+    "compared": {
+      "width": 360,
+      "height": 4761,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1689,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 2890,
+        "shift": -32,
+        "cumulative": -48
+      },
+      {
+        "y": 4792,
+        "shift": 48,
+        "cumulative": 0
+      },
+      {
+        "y": 5063,
+        "shift": -63,
+        "cumulative": -63
+      }
+    ],
+    "maxOffset": 63,
+    "totalShift": 159,
+    "insertedRows": 48,
+    "deletedRows": 111,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.1,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.5,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.7,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.4,
+        "unaligned": 8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.4,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.7,
+        "unaligned": 5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 30,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5385,
+        "pct": 18.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-renew-your-subscription-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 159,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 159px total — −16px at y=1689, −32px at y=2890, +48px at y=4792, −63px at y=5063 (bound 54px)",
+  "maskReason": "two embedded third-party players (play.webvideocore.net iframes) render differently per capture: at 1440 the source frames stay unpainted (blank band) while the build paints the player, at 360 the source paints poster frames that the build's frame has not loaded — the player band (y 1226, 416 rows) is masked; the player links are checked by content-presence; self-varying rows of the frozen reference (noise floor 2.17%)",
+  "capturesDropped": {
+    "masks": [
+      "1226:416"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/renew-your-subscription",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/renew-your-subscription",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/renew-your-subscription.html",
+      "masks": "a9fb7933c6e6f4f9",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "a36bf61bcbb40632",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9cc009f095c995b5",
+      "instruments": "5014c7b0f991df80",
+      "page content": "c06505c5e18c1d82",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-tabs": "d5bd29e7822fd997",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b",
+      "block split-row": "c756d45a629563cb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 42,
+          "controls": 30,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 42,
+          "controls": 31,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:57:14.958Z"
+  }
+}

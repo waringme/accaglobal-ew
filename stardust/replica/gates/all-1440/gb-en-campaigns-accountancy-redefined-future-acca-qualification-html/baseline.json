@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T23:40:28.316Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 6454,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 14,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6454,
+    "pct": 0.49,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6454,
+    6454
+  ],
+  "noiseFloor": 0.49,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5672,
+      "h": 256,
+      "pct": 15.1
+    }
+  ],
+  "variableShare": 3.97,
+  "maskArg": "5672:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-15T23:41:11.400Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T23:39:55.629Z",
+    "contentHash": "sha256:8ab1b8e380903c2d99b9455f1165e39c7b54cb87caa5a19ddd34a47e9b1ac283"
+  }
+}

@@ -1,0 +1,15 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html (live side from the live snapshot stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/live-snapshot.json, frozen 2026-12-15T19:57:42.363Z — no live navigation)
+  build: http://localhost:8791/gb-en-business-finance-types-finance-loans-html-proposed.html
+
+■ header: 1 delta(s) — 0 paired of 0/0 texts, 1/2 icons
+  region live:  div.cmp-header — given by --region, box 0,-20 360×80
+  region build: header.cmp-header — given by --region, box 0,-20 360×80
+  advisory     REST STATE: 85 live / 16 build text(s) inside panels not shown at rest left out (live: opacity:0 85; build: opacity:0 16) — --strict-names counts them
+  ICONS        1 live vs 2 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 0,5578 360×500
+  region build: div.cmp-footer — given by --region, box 0,5578 360×500
+
+✗ 1 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

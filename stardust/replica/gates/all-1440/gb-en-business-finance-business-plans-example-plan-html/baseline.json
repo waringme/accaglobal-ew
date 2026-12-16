@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T00:04:34.494Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-plan.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 2197,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2197,
+    "pct": 1.36,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2197,
+    2197
+  ],
+  "noiseFloor": 9.45,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 336,
+      "pct": 91.1
+    },
+    {
+      "y": 1392,
+      "h": 256,
+      "pct": 14.9
+    }
+  ],
+  "variableShare": 26.95,
+  "maskArg": "252:336,1392:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T00:05:05.567Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T00:04:28.754Z",
+    "contentHash": "sha256:6e6162861b3bf2113dc621e2f0223991231f83be69f052d12bd93cb12582983a"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-teaser",
+  "title": "Campaign teaser",
+  "looks": [
+    {
+      "name": "hero",
+      "class": "hero",
+      "description": "full-bleed image under a 66% black overlay, h1 with the pink full stop, outline CTA"
+    },
+    {
+      "name": "promo",
+      "class": "promo",
+      "description": "image + pretitle, title, description and outline CTA with arrow"
+    },
+    {
+      "name": "red",
+      "class": "red",
+      "description": "promo on the red gradient band; with hero: no image, gradient band, dark full stop, white solid CTA with arrow"
+    },
+    {
+      "name": "dark",
+      "class": "dark",
+      "description": "promo as a boxed black card with a white border"
+    },
+    {
+      "name": "full",
+      "class": "full",
+      "description": "band escapes the page padding (full bleed)"
+    },
+    {
+      "name": "video",
+      "class": "video",
+      "description": "section title, embedded player (authored as the player link), copy, dotted text CTA"
+    },
+    {
+      "name": "outline",
+      "class": "outline",
+      "description": "grey band: section title + outline cards (heading link + description), red on hover"
+    },
+    {
+      "name": "quote",
+      "class": "quote",
+      "description": "red quote mark, quotation, person (name, role)"
+    },
+    {
+      "name": "white",
+      "class": "white",
+      "description": "outline cards on white in the page padding (no grey band), one per row, three from 1320"
+    },
+    {
+      "name": "black",
+      "class": "black",
+      "description": "quote on a black band: white quote mark and quotation"
+    },
+    {
+      "name": "mega",
+      "class": "mega",
+      "description": "mega CTA: square image beside a large headline and description (image on top below 768)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".teaser-media",
+      "description": "image (hero background / promo thumbnail) or the video embed"
+    },
+    {
+      "part": "pretitle",
+      "selector": ".teaser-pretitle",
+      "description": "eyebrow paragraph(s) before the title"
+    },
+    {
+      "part": "title",
+      "selector": ".teaser-title",
+      "description": "the heading (h1 on hero, section title with accent bar on video)"
+    },
+    {
+      "part": "description",
+      "selector": ".teaser-description",
+      "description": "body copy"
+    },
+    {
+      "part": "actions",
+      "selector": ".teaser-actions",
+      "description": "lone-link paragraphs rendered as outline CTAs (text link on video)"
+    },
+    {
+      "part": "head",
+      "selector": ".teaser-head",
+      "description": "outline look: the section title row (a row without a link)"
+    },
+    {
+      "part": "card",
+      "selector": ".teaser-card",
+      "description": "outline look: one card per row, stretched link from the heading link"
+    },
+    {
+      "part": "quote",
+      "selector": ".teaser-quote-text",
+      "description": "quote look: the quotation (every row but the last)"
+    },
+    {
+      "part": "person",
+      "selector": ".teaser-person",
+      "description": "quote look: last row, first line name, the rest role"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "media"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "part": "media"
+    },
+    {
+      "name": "pretitle",
+      "type": "text",
+      "part": "pretitle"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "part": "description"
+    },
+    {
+      "name": "actions",
+      "type": "link",
+      "part": "actions"
+    },
+    {
+      "name": "cards",
+      "type": "richtext",
+      "part": "card"
+    },
+    {
+      "name": "quote",
+      "type": "richtext",
+      "part": "quote"
+    },
+    {
+      "name": "person",
+      "type": "richtext",
+      "part": "person"
+    }
+  ]
+}

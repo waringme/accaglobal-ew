@@ -1,0 +1,288 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4471,
+    "mode": "overlap"
+  },
+  "heightDelta": 65,
+  "differingPixels": 299525,
+  "pct": 19.74,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-html/diff.png",
+  "masks": [
+    {
+      "yA": 3492,
+      "h": 256,
+      "yB": 3492
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 20.05,
+  "textBoxes": 81,
+  "textPixels": 350425,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 21.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 19.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 21
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 21.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 31.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 27.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4471,
+      "pct": 6.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.43,
+    "differingPixels": 52379,
+    "compared": {
+      "width": 360,
+      "height": 4248,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 414,
+        "shift": -12,
+        "cumulative": -12
+      },
+      {
+        "y": 582,
+        "shift": -12,
+        "cumulative": -24
+      },
+      {
+        "y": 2599,
+        "shift": -16,
+        "cumulative": -40
+      },
+      {
+        "y": 3788,
+        "shift": -32,
+        "cumulative": -72
+      },
+      {
+        "y": 4050,
+        "shift": 8,
+        "cumulative": -64
+      },
+      {
+        "y": 4179,
+        "shift": -1,
+        "cumulative": -65
+      }
+    ],
+    "maxOffset": 72,
+    "totalShift": 81,
+    "insertedRows": 8,
+    "deletedRows": 73,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.1,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.4,
+        "unaligned": 21.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 21
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.2,
+        "unaligned": 31.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.1,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 26.5,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.9,
+        "unaligned": null
+      },
+      {
+        "y0": 4500,
+        "y1": 4536,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 45,
+    "totalShift": 81,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 81px total — −12px at y=414, −12px at y=582, −16px at y=2599, −32px at y=3788, +8px at y=4050, −1px at y=4179 (bound 45px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 2.67%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns",
+      "source": "https://www.accaglobal.com/gb/en/campaigns.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "bf5047b0a5c65691",
+      "reference": "a6303254a5f17b6f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6e44ec19f326e180",
+      "instruments": "5014c7b0f991df80",
+      "page content": "dcdcdeb654a0e683",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-list-cards": "ecacb6b16308d42f",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-tabs": "d5bd29e7822fd997",
+      "block candidate-teaser": "6fe67a0a7fd51a99"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 4,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 45,
+          "controls": 32,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 47,
+          "controls": 35,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:56:34.435Z"
+  }
+}

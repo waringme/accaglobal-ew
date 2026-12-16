@@ -1,0 +1,3697 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:42:51.709Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-right-finance-small-businesses-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T02:29:39.551Z",
+   "contentHash": "sha256:28aa582962524b3756fc03cdbab56956c12c5cfdc618523935bfb1301bcca72a"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/small-businesses.html",
+  "at": "2026-12-16T02:29:39.551Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4851,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 45,
+    "y": 184,
+    "w": 270,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "small businesses ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 35,
+    "y": 304,
+    "w": 242,
+    "h": 20,
+    "n": 1007,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 324,
+    "w": 124,
+    "h": 20,
+    "n": 1009,
+    "text": "Small businesses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 450,
+    "w": 322,
+    "h": 216,
+    "n": 1061,
+    "text": "A small business is defined within the Companies Act 2006 as a business with up "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 726,
+    "w": 322,
+    "h": 144,
+    "n": 1065,
+    "text": "A small business may require additional finance for a variety of reasons, includ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 897,
+    "w": 322,
+    "h": 216,
+    "n": 1066,
+    "text": "Small businesses should periodically reassess the suitability of their current f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1139,
+    "w": 322,
+    "h": 192,
+    "n": 1067,
+    "text": "A will make it easier to raise finance. It should outline how the business will "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 33,
+    "y": 1141,
+    "w": 96,
+    "h": 20,
+    "n": 1068,
+    "text": "business plan",
+    "href": "/gb/en/business-finance/business-plans.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1358,
+    "w": 322,
+    "h": 48,
+    "n": 1069,
+    "text": "Small businesses should consider the following finance options:"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1446,
+    "w": 322,
+    "h": 36,
+    "n": 1070,
+    "level": 4,
+    "text": "business angels"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1502,
+    "w": 322,
+    "h": 288,
+    "n": 1071,
+    "text": "often provide between £25,000 and £750,000. This type of investment is common wh"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 1504,
+    "w": 113,
+    "h": 20,
+    "n": 1072,
+    "text": "business angels",
+    "href": "/gb/en/business-finance/types-finance/business-angels.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1830,
+    "w": 322,
+    "h": 72,
+    "n": 1073,
+    "level": 4,
+    "text": "cashflow finance/invoice factoring"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1922,
+    "w": 322,
+    "h": 240,
+    "n": 1074,
+    "text": "Businesses ideally suited for are those that provide tangible goods or services."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 1924,
+    "w": 264,
+    "h": 44,
+    "n": 1075,
+    "text": "cashflow finance/invoice factoring",
+    "href": "/gb/en/business-finance/types-finance/cashflow-invoice.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2202,
+    "w": 322,
+    "h": 36,
+    "n": 1076,
+    "level": 4,
+    "text": "friends and family"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2258,
+    "w": 322,
+    "h": 192,
+    "n": 1077,
+    "text": "Finance from is often used to finance start-ups or relatively new businesses. Th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 114,
+    "y": 2260,
+    "w": 124,
+    "h": 20,
+    "n": 1078,
+    "text": "friends and family",
+    "href": "/gb/en/business-finance/types-finance/friends-family.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2490,
+    "w": 322,
+    "h": 36,
+    "n": 1079,
+    "level": 4,
+    "text": "grants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2546,
+    "w": 322,
+    "h": 216,
+    "n": 1080,
+    "text": "are usually available for specific projects, for example a new product or proces"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 2548,
+    "w": 46,
+    "h": 20,
+    "n": 1081,
+    "text": "grants",
+    "href": "/gb/en/business-finance/types-finance/grants.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 2802,
+    "w": 322,
+    "h": 36,
+    "n": 1082,
+    "level": 4,
+    "text": "hire purchase (hp)/leasing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2858,
+    "w": 322,
+    "h": 216,
+    "n": 1083,
+    "text": "The use of is particularly common in industries where expensive machinery is req"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 97,
+    "y": 2860,
+    "w": 75,
+    "h": 20,
+    "n": 1084,
+    "text": "hp/leasing",
+    "href": "/gb/en/business-finance/types-finance/hire-purchase.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 3114,
+    "w": 322,
+    "h": 36,
+    "n": 1085,
+    "level": 4,
+    "text": "bank loans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3170,
+    "w": 322,
+    "h": 144,
+    "n": 1086,
+    "text": "are frequently used to finance start-up capital and also for larger, long-term p"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 3172,
+    "w": 77,
+    "h": 20,
+    "n": 1087,
+    "text": "bank loans",
+    "href": "/gb/en/business-finance/types-finance/loans.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 3354,
+    "w": 322,
+    "h": 36,
+    "n": 1088,
+    "level": 4,
+    "text": "overdrafts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3410,
+    "w": 322,
+    "h": 144,
+    "n": 1089,
+    "text": "are often used by small and medium-sized enterprises (SMEs) to ease pressures on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 3412,
+    "w": 74,
+    "h": 20,
+    "n": 1090,
+    "text": "overdrafts",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 3594,
+    "w": 322,
+    "h": 36,
+    "n": 1091,
+    "level": 4,
+    "text": "trade credit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3650,
+    "w": 322,
+    "h": 192,
+    "n": 1092,
+    "text": "is probably the easiest and most important sources of short-term finance option "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 3652,
+    "w": 84,
+    "h": 20,
+    "n": 1093,
+    "text": "trade credit",
+    "href": "/gb/en/business-finance/types-finance/trade-credit.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 3942,
+    "w": 292,
+    "h": 24,
+    "n": 1098,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 3986,
+    "w": 225,
+    "h": 225,
+    "n": 1103,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 3986,
+    "w": 225,
+    "h": 225,
+    "n": 1104,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4383,
+    "w": 324,
+    "h": 48,
+    "n": 1113,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4383,
+    "w": 324,
+    "h": 48,
+    "n": 1113,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4432,
+    "w": 324,
+    "h": 48,
+    "n": 1129,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4432,
+    "w": 324,
+    "h": 48,
+    "n": 1129,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4481,
+    "w": 324,
+    "h": 48,
+    "n": 1148,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 4481,
+    "w": 324,
+    "h": 48,
+    "n": 1148,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 4580,
+    "w": 90,
+    "h": 20,
+    "n": 1171,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "n": 1175,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 4667,
+    "w": 25,
+    "h": 24,
+    "n": 1179,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 4667,
+    "w": 25,
+    "h": 24,
+    "n": 1183,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 4667,
+    "w": 25,
+    "h": 24,
+    "n": 1187,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/small-businesses.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "n": 1191,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 4725,
+    "w": 86,
+    "h": 20,
+    "n": 1199,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 4725,
+    "w": 96,
+    "h": 20,
+    "n": 1201,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 4761,
+    "w": 181,
+    "h": 20,
+    "n": 1203,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 4761,
+    "w": 79,
+    "h": 20,
+    "n": 1205,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 4797,
+    "w": 61,
+    "h": 20,
+    "n": 1207,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 4797,
+    "w": 75,
+    "h": 20,
+    "n": 1209,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1220,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1222,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1222,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1435,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 52,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/right-finance/small-businesses",
+  "at": "2026-12-16T10:42:51.653Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 4851,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5710207"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_1f5934036304dbbbb19b8fc57199087c80"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#small-businesses",
+    "x": 49,
+    "y": 184,
+    "w": 261,
+    "h": 40,
+    "level": 1,
+    "text": "small businesses ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 31,
+    "y": 304,
+    "w": 242,
+    "h": 20,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 324,
+    "w": 137,
+    "h": 20,
+    "text": "Small businesses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 450,
+    "w": 322,
+    "h": 216,
+    "text": "A small business is defined within the Companies Act 2006 as a business with up "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 726,
+    "w": 322,
+    "h": 144,
+    "text": "A small business may require additional finance for a variety of reasons, includ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 897,
+    "w": 322,
+    "h": 216,
+    "text": "Small businesses should periodically reassess the suitability of their current f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1139,
+    "w": 322,
+    "h": 192,
+    "text": "A will make it easier to raise finance. It should outline how the business will "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 33,
+    "y": 1141,
+    "w": 96,
+    "h": 20,
+    "text": "business plan",
+    "href": "/gb/en/business-finance/business-plans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1358,
+    "w": 322,
+    "h": 48,
+    "text": "Small businesses should consider the following finance options:"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#business-angels",
+    "x": 19,
+    "y": 1446,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "business angels"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1502,
+    "w": 322,
+    "h": 288,
+    "text": "often provide between £25,000 and £750,000. This type of investment is common wh"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 1504,
+    "w": 113,
+    "h": 20,
+    "text": "business angels",
+    "href": "/gb/en/business-finance/types-finance/business-angels.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#cashflow-financeinvoice-factoring",
+    "x": 19,
+    "y": 1830,
+    "w": 322,
+    "h": 72,
+    "level": 4,
+    "text": "cashflow finance/invoice factoring"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1922,
+    "w": 322,
+    "h": 240,
+    "text": "Businesses ideally suited for are those that provide tangible goods or services."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 1924,
+    "w": 264,
+    "h": 44,
+    "text": "cashflow finance/invoice factoring",
+    "href": "/gb/en/business-finance/types-finance/cashflow-invoice.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#friends-and-family",
+    "x": 19,
+    "y": 2202,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "friends and family"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2258,
+    "w": 322,
+    "h": 192,
+    "text": "Finance from is often used to finance start-ups or relatively new businesses. Th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 114,
+    "y": 2260,
+    "w": 124,
+    "h": 20,
+    "text": "friends and family",
+    "href": "/gb/en/business-finance/types-finance/friends-family.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#grants",
+    "x": 19,
+    "y": 2490,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "grants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2546,
+    "w": 322,
+    "h": 216,
+    "text": "are usually available for specific projects, for example a new product or proces"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 2548,
+    "w": 46,
+    "h": 20,
+    "text": "grants",
+    "href": "/gb/en/business-finance/types-finance/grants.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#hire-purchase-hpleasing",
+    "x": 19,
+    "y": 2802,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "hire purchase (hp)/leasing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2858,
+    "w": 322,
+    "h": 216,
+    "text": "The use of is particularly common in industries where expensive machinery is req"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 97,
+    "y": 2860,
+    "w": 75,
+    "h": 20,
+    "text": "hp/leasing",
+    "href": "/gb/en/business-finance/types-finance/hire-purchase.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#bank-loans",
+    "x": 19,
+    "y": 3114,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "bank loans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3170,
+    "w": 322,
+    "h": 144,
+    "text": "are frequently used to finance start-up capital and also for larger, long-term p"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 3172,
+    "w": 77,
+    "h": 20,
+    "text": "bank loans",
+    "href": "/gb/en/business-finance/types-finance/loans"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#overdrafts",
+    "x": 19,
+    "y": 3354,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "overdrafts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3410,
+    "w": 322,
+    "h": 144,
+    "text": "are often used by small and medium-sized enterprises (SMEs) to ease pressures on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 3412,
+    "w": 74,
+    "h": 20,
+    "text": "overdrafts",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#trade-credit",
+    "x": 19,
+    "y": 3594,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "trade credit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3650,
+    "w": 322,
+    "h": 192,
+    "text": "is probably the easiest and most important sources of short-term finance option "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 3652,
+    "w": 84,
+    "h": 20,
+    "text": "trade credit",
+    "href": "/gb/en/business-finance/types-finance/trade-credit.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 3942,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 3986,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 3986,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4383,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4383,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4432,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4432,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4481,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 4481,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 4580,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/small-businesses"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 4667,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 4725,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 4725,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 4761,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 4761,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 4797,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 4797,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 50,
+    "controls": 32,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "small businesses .",
+   "variable": true,
+   "origin": {
+    "link": 25,
+    "button": 3,
+    "text": 15,
+    "image": 1
+   },
+   "eds": {
+    "link": 25,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 15,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"small businesses .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 45,
+    "y": 184,
+    "w": 261,
+    "h": 39
+   },
+   {
+    "x": 306,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 324,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 454,
+    "w": 269,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 490,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 526,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 562,
+    "w": 311,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 598,
+    "w": 318,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 634,
+    "w": 213,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 728,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 752,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 776,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 800,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 824,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 848,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 899,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 923,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 947,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 971,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 995,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1019,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1043,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1067,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1091,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1141,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 1141,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 1141,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1165,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1189,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1213,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1237,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1261,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1285,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1309,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1360,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1384,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1450,
+    "w": 161,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1504,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 1504,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1528,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1552,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1576,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1600,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1624,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1648,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1672,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1696,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1720,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1744,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1768,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1834,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1870,
+    "w": 89,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1924,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 221,
+    "y": 1924,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1948,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 190,
+    "y": 1948,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1972,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1996,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2020,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2044,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2068,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2092,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2116,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2140,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2206,
+    "w": 183,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2260,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 2260,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 238,
+    "y": 2260,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2284,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2308,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2332,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2356,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2380,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2404,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2428,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2494,
+    "w": 66,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2548,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 2548,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2572,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2596,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2620,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2644,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2668,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2692,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2716,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2740,
+    "w": 49,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2806,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2860,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 97,
+    "y": 2860,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 172,
+    "y": 2860,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2884,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2908,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2932,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2956,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2980,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3004,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3028,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3052,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3118,
+    "w": 110,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3172,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 96,
+    "y": 3172,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3196,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3220,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3244,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3268,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3292,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3358,
+    "w": 106,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3412,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 93,
+    "y": 3412,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3436,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3460,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3484,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3508,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3532,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3598,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3652,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 102,
+    "y": 3652,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3676,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3700,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3724,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3748,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3772,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3796,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3820,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 3944,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4397,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4446,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4495,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4725,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4725,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4761,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4761,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4797,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4797,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 49,
+    "y": 184,
+    "w": 253,
+    "h": 39
+   },
+   {
+    "x": 302,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 324,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 454,
+    "w": 269,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 490,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 526,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 562,
+    "w": 311,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 598,
+    "w": 318,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 634,
+    "w": 213,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 728,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 752,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 776,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 800,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 824,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 848,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 899,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 923,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 947,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 971,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 995,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1019,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1043,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1067,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1091,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1141,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 1141,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 1141,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1165,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1189,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1213,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1237,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1261,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1285,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1309,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1360,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1384,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1450,
+    "w": 161,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1504,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 1504,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1528,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1552,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1576,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1600,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1624,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1648,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1672,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1696,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1720,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1744,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1768,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1834,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1870,
+    "w": 89,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1924,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 221,
+    "y": 1924,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1948,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 190,
+    "y": 1948,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1972,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1996,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2020,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2044,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2068,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2092,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2116,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2140,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2206,
+    "w": 183,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2260,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 2260,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 238,
+    "y": 2260,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2284,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2308,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2332,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2356,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2380,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2404,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2428,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2494,
+    "w": 66,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2548,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 2548,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2572,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2596,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2620,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2644,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2668,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2692,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2716,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2740,
+    "w": 49,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2806,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 2860,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 97,
+    "y": 2860,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 172,
+    "y": 2860,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2884,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2908,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2932,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2956,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2980,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3004,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3028,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3052,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3118,
+    "w": 110,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3172,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 96,
+    "y": 3172,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3196,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3220,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3244,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3268,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3292,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3358,
+    "w": 106,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3412,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 93,
+    "y": 3412,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3436,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3460,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3484,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3508,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3532,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3598,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 3652,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 102,
+    "y": 3652,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3676,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3700,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3724,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3748,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3772,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3796,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3820,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 3944,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4397,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4446,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 4495,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4725,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4725,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4761,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4761,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4797,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4797,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

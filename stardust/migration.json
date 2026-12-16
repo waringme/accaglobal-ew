@@ -1,0 +1,2379 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-15T17:13:28.902Z",
+    "notes": "module candidates detected from AEM component classes (cmp-*) in the rendered-DOM sidecars, corroborated by heading/CTA repeats"
+  },
+  "modules": [
+    {
+      "id": "candidate-hero-banner",
+      "name": "hero-banner",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "background",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".cmp-hero-banner"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".cmp-hero-banner"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-breadcrumb",
+      "name": "breadcrumb",
+      "slots": [
+        {
+          "name": "trail",
+          "type": "links",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".cmp-breadcrumb-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".cmp-breadcrumb-container"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-section-menu",
+      "name": "section-menu",
+      "slots": [
+        {
+          "name": "back",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "current",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "siblings",
+          "type": "links",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".section-menu"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".section-menu"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-page-share",
+      "name": "page-share",
+      "slots": [
+        {
+          "name": "channels",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".rf-page-share"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".rf-page-share"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-page-intro",
+      "name": "page-intro",
+      "slots": [
+        {
+          "name": "intro",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".page-intro"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".page-intro"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-body-copy",
+      "name": "body-copy",
+      "slots": [
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".body-copy"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".body-copy"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-advert",
+      "name": "advert",
+      "slots": [
+        {
+          "name": "legend",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-loans-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-bartering-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-angels-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-business-credit-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-eis-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-friends-family-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-grants-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-options-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-overdraft-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-stock-market-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-start-ups-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-need-use-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-security-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-timing-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lending-code-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-starting-business-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-business-plan-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-plan-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-barter-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-eis-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-grants-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+          "selector": ".advert-container"
+        },
+        {
+          "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+          "selector": ".advert-container"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-page-hero-banner",
+      "name": "page-hero-banner",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "background",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-html",
+          "selector": ".cmp-page-hero-banner"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-generic-cta",
+      "name": "generic-cta",
+      "slots": [
+        {
+          "name": "icon",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-html",
+          "selector": ".cmp-generic-cta"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-story",
+      "name": "story",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-html",
+          "selector": ".cmp-story"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-teaser",
+      "name": "teaser",
+      "slots": [
+        {
+          "name": "pretitle",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "actions",
+          "type": "links",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-in-practice-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-tariffs-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-tariffs-insights-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-renew-your-subscription-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+          "selector": ".cmp-teaser"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+          "selector": ".cmp-teaser"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-tabs",
+      "name": "tabs",
+      "slots": [
+        {
+          "name": "tab-labels",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "panels",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-renew-your-subscription-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+          "selector": ".cmp-tabs"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+          "selector": ".cmp-tabs"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-accordion",
+      "name": "accordion",
+      "slots": [
+        {
+          "name": "item-titles",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "item-bodies",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+          "selector": ".cmp-accordion"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-accordion"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+          "selector": ".cmp-accordion"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-list-default",
+      "name": "list-default",
+      "slots": [
+        {
+          "name": "items",
+          "type": "links",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-in-practice-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+          "selector": ".cmp-list-default"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+          "selector": ".cmp-list-default"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-list-cards",
+      "name": "list-cards",
+      "slots": [
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-list-cards"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-list-cards"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-form",
+      "name": "form",
+      "slots": [
+        {
+          "name": "fields",
+          "type": "form",
+          "required": true
+        },
+        {
+          "name": "submit",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+          "selector": ".cmp-form"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+          "selector": ".cmp-form"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+          "selector": ".cmp-form"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+          "selector": ".cmp-form"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+          "selector": ".cmp-form"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-separator",
+      "name": "separator",
+      "slots": [],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-separator"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+          "selector": ".cmp-separator"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-table-row",
+      "name": "table-row",
+      "slots": [
+        {
+          "name": "cells",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+          "selector": ".cmp-table-row"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-advertisement",
+      "name": "advertisement",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "gb-en-campaigns-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-in-practice-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-tariffs-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-tariffs-insights-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-renew-your-subscription-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+          "selector": ".cmp-advertisement"
+        },
+        {
+          "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+          "selector": ".cmp-advertisement"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [],
+  "hoverSamples": [
+    {
+      "sel": "li.sibling>a",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(211, 51, 51)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "li.up>a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(200, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.fa-icon-container",
+            "transform": "none",
+            "color": "rgb(200, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "margin 0.2s"
+          },
+          {
+            "el": "span.icon-left",
+            "transform": "none",
+            "color": "rgb(200, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(200, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "span.fa-icon-container",
+            "transform": "none",
+            "color": "rgb(200, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "margin 0.2s"
+          },
+          {
+            "el": "span.icon-left",
+            "transform": "none",
+            "color": "rgb(200, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".body-copy__content>p>a",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(200, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(211, 51, 51)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".rf-page-share-item",
+      "changed": [
+        "self.color",
+        "i.rf-page-share-item__icon.icon-social-twitter.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(185, 185, 185)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "i.rf-page-share-item__icon.icon-social-twitter",
+            "transform": "none",
+            "color": "rgb(185, 185, 185)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "i.rf-page-share-item__icon.icon-social-twitter",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".cmp-breadcrumb-nav-item-link",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(229, 229, 229)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(229, 229, 229)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 800,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 2158,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 2400,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 1200,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "margin-right",
+        "el": "div.section-menu > ul > li.up.back > a > span.fa-icon-container",
+        "y": 243,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "margin-left",
+        "el": "div.section-menu > ul > li.up.back > a > span.fa-icon-container",
+        "y": 243,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "margin-right",
+        "el": "div.section-menu > ul > li.up.back > a > span.fa-icon-container",
+        "y": 2887,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "margin-left",
+        "el": "div.section-menu > ul > li.up.back > a > span.fa-icon-container",
+        "y": 2887,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 2887,
+        "dur": "0.2s, 0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 1051,
+        "dur": "0.2s, 0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "cmp-header--fixed",
+          "cmp-header--hidden"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--relative.cmp-header--fixed",
+        "y": 400
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 800
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 800
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 800
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up",
+          "cmp-header--inverted"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 2158
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up",
+          "cmp-header--inverted"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 2158
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 2400
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 2400
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 2400
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 1200
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--inverted",
+        "y": 1200
+      },
+      {
+        "added": [
+          "cmp-header--relative"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--relative",
+        "y": 90
+      },
+      {
+        "added": [
+          "cmp-header--relative"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--relative",
+        "y": 90
+      },
+      {
+        "added": [
+          "cmp-header--fixed",
+          "cmp-header--hidden"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--relative.cmp-header--fixed",
+        "y": 353
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 2887
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 2887
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--down"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header--hidden",
+        "y": 2887
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up",
+          "cmp-header--inverted"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 1051
+      },
+      {
+        "added": [
+          "cmp-header__scrolled--up",
+          "cmp-header--inverted"
+        ],
+        "el": "html.s10-CRO-193_recorder.s10-CRO-193_control > body.no-touch.js.hasJS > div.iparys_inherited > div.cmp-header.cmp-header--fixed.cmp-header__scrolled--up",
+        "y": 1051
+      }
+    ]
+  }
+}

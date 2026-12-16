@@ -1,0 +1,930 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T11:47:44.556Z",
+  "tol": 4,
+  "n": 5,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+  "at": "2026-12-16T11:46:36.539Z",
+  "docH": 3588
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/peer-to-peer-finance",
+  "at": "2026-12-16T11:47:44.478Z",
+  "docH": 3568
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "text:our sites",
+       "role": "text",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 24,
+        "sel": "p.cmp-footer-top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:myacca",
+       "role": "link",
+       "text": "myacca",
+       "edsText": "myacca",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 38,
+        "w": 62,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 62,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca learning",
+       "role": "link",
+       "text": "acca learning",
+       "edsText": "acca learning",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 74,
+        "w": 107,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 74,
+        "w": 107,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca careers",
+       "role": "link",
+       "text": "acca careers",
+       "edsText": "acca careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 110,
+        "w": 101,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 110,
+        "w": 101,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca career navigator",
+       "role": "link",
+       "text": "acca career navigator",
+       "edsText": "acca career navigator",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 166,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 166,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 650,
+       "y": 3154,
+       "w": 166,
+       "h": 240
+      },
+      "eds": {
+       "x": 650,
+       "y": 3135,
+       "w": 166,
+       "h": 240
+      },
+      "dx": 0,
+      "dy": -19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "text:useful links",
+       "role": "text",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 24,
+        "sel": "p.cmp-footer-top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:acca-x online courses",
+       "role": "link",
+       "text": "acca-x online courses",
+       "edsText": "acca-x online courses",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 38,
+        "w": 163,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 163,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:find an accountant",
+       "role": "link",
+       "text": "find an accountant",
+       "edsText": "find an accountant",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 74,
+        "w": 134,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 74,
+        "w": 134,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca rulebook",
+       "role": "link",
+       "text": "acca rulebook",
+       "edsText": "acca rulebook",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 110,
+        "w": 113,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 110,
+        "w": 113,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:news",
+       "role": "link",
+       "text": "news",
+       "edsText": "news",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 40,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 40,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:work for us",
+       "role": "link",
+       "text": "work for us",
+       "edsText": "work for us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 182,
+        "w": 80,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 182,
+        "w": 80,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1194,
+       "y": 3154,
+       "w": 163,
+       "h": 240
+      },
+      "eds": {
+       "x": 1194,
+       "y": 3135,
+       "w": 163,
+       "h": 240
+      },
+      "dx": 0,
+      "dy": -19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "text:most popular",
+       "role": "text",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 24,
+        "sel": "p.cmp-footer-top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:policy and insights",
+       "role": "link",
+       "text": "policy and insights",
+       "edsText": "policy and insights",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 38,
+        "w": 130,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 130,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca qualification",
+       "role": "link",
+       "text": "acca qualification",
+       "edsText": "acca qualification",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 74,
+        "w": 134,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 74,
+        "w": 134,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:member events and cpd",
+       "role": "link",
+       "text": "member events and cpd",
+       "edsText": "member events and cpd",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 110,
+        "w": 175,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 110,
+        "w": 175,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:supporting ukraine",
+       "role": "link",
+       "text": "supporting ukraine",
+       "edsText": "supporting ukraine",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 136,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 136,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:past exam papers",
+       "role": "link",
+       "text": "past exam papers",
+       "edsText": "past exam papers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 182,
+        "w": 124,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 182,
+        "w": 124,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca mail",
+       "role": "link",
+       "text": "acca mail",
+       "edsText": "acca mail",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 218,
+        "w": 75,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 218,
+        "w": 75,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1735,
+       "y": 3154,
+       "w": 175,
+       "h": 240
+      },
+      "eds": {
+       "x": 1735,
+       "y": 3135,
+       "w": 175,
+       "h": 240
+      },
+      "dx": 0,
+      "dy": -19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".body-copy__content ul li=.body-copy__content ul li, .candidate-body-copy.article .body-copy-content ul li",
+   "family": null,
+   "required": true,
+   "originMatches": 12,
+   "edsMatches": 12,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 865,
+       "y": 1787,
+       "w": 687,
+       "h": 22
+      },
+      "eds": {
+       "x": 865,
+       "y": 1784,
+       "w": 687,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 865,
+       "y": 1821,
+       "w": 687,
+       "h": 22
+      },
+      "eds": {
+       "x": 865,
+       "y": 1818,
+       "w": 687,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 865,
+       "y": 1856,
+       "w": 687,
+       "h": 22
+      },
+      "eds": {
+       "x": 865,
+       "y": 1853,
+       "w": 687,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 865,
+       "y": 2409,
+       "w": 687,
+       "h": 45
+      },
+      "eds": {
+       "x": 865,
+       "y": 2406,
+       "w": 687,
+       "h": 45
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 865,
+       "y": 2466,
+       "w": 687,
+       "h": 67
+      },
+      "eds": {
+       "x": 865,
+       "y": 2463,
+       "w": 687,
+       "h": 67
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 18,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

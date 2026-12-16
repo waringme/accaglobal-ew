@@ -1,0 +1,1238 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T21:28:06.945Z",
+  "tol": 4,
+  "n": 6,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "at": "2026-12-15T20:46:15.307Z",
+  "docH": 6383
+ },
+ "eds": {
+  "url": "http://localhost:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html",
+  "at": "2026-12-15T21:28:06.866Z",
+  "docH": 6382
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "button:our sites",
+       "role": "button",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48,
+        "sel": "button.cmp-footer__top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5880,
+       "w": 312,
+       "h": 49
+      },
+      "eds": {
+       "x": 24,
+       "y": 5880,
+       "w": 312,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "button:useful links",
+       "role": "button",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48,
+        "sel": "button.cmp-footer__top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5929,
+       "w": 312,
+       "h": 49
+      },
+      "eds": {
+       "x": 24,
+       "y": 5929,
+       "w": 312,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "button:most popular",
+       "role": "button",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 48,
+        "sel": "button.cmp-footer__top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5978,
+       "w": 312,
+       "h": 49
+      },
+      "eds": {
+       "x": 24,
+       "y": 5978,
+       "w": 312,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.audience-card__box",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-0acddf5bc8"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca students",
+       "role": "heading",
+       "text": "acca students",
+       "edsText": "acca students",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:find out more about the changes and how ",
+       "role": "text",
+       "text": "find out more about the changes and how they’ll help your fu",
+       "edsText": "find out more about the changes and how they’ll help your fu",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1696,
+       "w": 312,
+       "h": 247
+      },
+      "eds": {
+       "x": 24,
+       "y": 1696,
+       "w": 312,
+       "h": 247
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-46cfcd9d95"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca affiliates",
+       "role": "heading",
+       "text": "acca affiliates",
+       "edsText": "acca affiliates",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:find out why now is the best time to tra",
+       "role": "text",
+       "text": "find out why now is the best time to transition to membershi",
+       "edsText": "find out why now is the best time to transition to membershi",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1975,
+       "w": 312,
+       "h": 223
+      },
+      "eds": {
+       "x": 24,
+       "y": 1975,
+       "w": 312,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-ff62a30156"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca members",
+       "role": "heading",
+       "text": "acca members",
+       "edsText": "acca members",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:keeping your qualification cutting-edge ",
+       "role": "text",
+       "text": "keeping your qualification cutting-edge boosts your continue",
+       "edsText": "keeping your qualification cutting-edge boosts your continue",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2230,
+       "w": 312,
+       "h": 223
+      },
+      "eds": {
+       "x": 24,
+       "y": 2230,
+       "w": 312,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-2614476359"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:employers",
+       "role": "heading",
+       "text": "employers",
+       "edsText": "employers",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:we’re developing the talent with the ski",
+       "role": "text",
+       "text": "we’re developing the talent with the skills you need for suc",
+       "edsText": "we’re developing the talent with the skills you need for suc",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2485,
+       "w": 312,
+       "h": 247
+      },
+      "eds": {
+       "x": 24,
+       "y": 2485,
+       "w": 312,
+       "h": 247
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-9eac31f1b8"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:learning providers",
+       "role": "heading",
+       "text": "learning providers",
+       "edsText": "learning providers",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:the future acca qualification will enhan",
+       "role": "text",
+       "text": "the future acca qualification will enhance your business and",
+       "edsText": "the future acca qualification will enhance your business and",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 145,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2764,
+       "w": 312,
+       "h": 247
+      },
+      "eds": {
+       "x": 24,
+       "y": 2764,
+       "w": 312,
+       "h": 247
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-43796e29ec"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:considering joining us?",
+       "role": "heading",
+       "text": "considering joining us?",
+       "edsText": "considering joining us?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 32,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:get a flying start with the qualificatio",
+       "role": "text",
+       "text": "get a flying start with the qualification for a changed worl",
+       "edsText": "get a flying start with the qualification for a changed worl",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48
+       },
+       "eds": {
+        "x": 25,
+        "y": 73,
+        "w": 262,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 121,
+        "w": 24,
+        "h": 72,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3043,
+       "w": 312,
+       "h": 223
+      },
+      "eds": {
+       "x": 24,
+       "y": 3043,
+       "w": 312,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-b2bb06e6fb-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-b2bb06e6fb-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3400,
+       "w": 312,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 3400,
+       "w": 312,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-b6e8494f65-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-b6e8494f65-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3496,
+       "w": 312,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 3496,
+       "w": 312,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-4f4421bd1c-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-4f4421bd1c-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3592,
+       "w": 312,
+       "h": 68
+      },
+      "eds": {
+       "x": 24,
+       "y": 3592,
+       "w": 312,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-8f9f0ab993-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-8f9f0ab993-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 3660,
+       "w": 312,
+       "h": 68
+      },
+      "eds": {
+       "x": 24,
+       "y": 3660,
+       "w": 312,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 13,
+  "within": 21,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

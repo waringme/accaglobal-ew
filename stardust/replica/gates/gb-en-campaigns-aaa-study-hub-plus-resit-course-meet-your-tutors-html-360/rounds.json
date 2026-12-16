@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-15T23-44-48-786Z",
+          "at": "2026-12-15T23:53:35.680Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T01-02-48-171Z",
+          "at": "2026-12-16T01:05:47.223Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T01-07-07-322Z",
+          "at": "2026-12-16T01:08:15.087Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T01-09-00-222Z",
+          "at": "2026-12-16T01:09:46.830Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T07-13-22-963Z",
+          "at": "2026-12-16T07:17:45.321Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T07-37-52-385Z",
+          "at": "2026-12-16T07:38:46.421Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T08-48-28-456Z",
+          "at": "2026-12-16T09:16:07.662Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T10-28-31-282Z",
+          "at": "2026-12-16T10:53:34.611Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "round 3 lost to an instrument input defect, evidence variable-scope-r3.json: content-presence splits --variable pairs on '=', the sidecar selector [id^=placement_]=.candidate-advert reached it as '[id^' and scoped nothing (same unscoped AdButler link-text measurement as round 2); one more round with #placement_389775_0=.candidate-advert",
+          "at": "2026-12-16T01:08:51.095Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "column",
+      "selector": ".cmp-footer-top-item",
+      "repeats": true,
+      "description": "/footer section \"links\": title paragraph + link list; accordion below 1024px"
+    },
+    {
+      "part": "logo",
+      "selector": ".cmp-footer-middle-logo",
+      "description": "/footer section \"social\": logo link"
+    },
+    {
+      "part": "social-link",
+      "selector": ".cmp-footer-social-item",
+      "repeats": true,
+      "description": "/footer section \"social\": list of network links (icon by host)"
+    },
+    {
+      "part": "legal",
+      "selector": ".cmp-footer-bottom",
+      "description": "/footer section \"legal\": utility link list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "footer",
+      "type": "text",
+      "description": "page metadata \"footer\": path of the footer document (default /footer); no \"links\" section = simplified footer"
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "part": "column",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "logo",
+      "type": "link",
+      "part": "logo"
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "part": "social-link",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "legal",
+      "type": "list",
+      "part": "legal",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

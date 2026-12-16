@@ -1,0 +1,319 @@
+/* ---- Body copy + link list (two-column promo) ---- */
+.candidate-body-copy .t-heading-5 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 3rem;
+  color: #000;
+}
+.candidate-body-copy .body-copy { padding-top: 20px; }
+
+.candidate-body-copy .body-copy-title {
+  font-weight: 700;
+  font-size: 2.6rem;
+  line-height: 4.2rem;
+  color: #000;
+  margin-top: 40px;
+}
+.candidate-body-copy .body-copy-content { margin-top: 26.6667px; }
+.candidate-body-copy .body-copy-content p + p { margin-top: 26.6667px; }
+.candidate-body-copy .body-copy .rf-btn-container { margin-top: 50px; }
+.candidate-body-copy .rf-btn-container-stacked { max-width: 320px; gap: 40px; }
+
+@media (width >= 767px) {
+  .candidate-body-copy .rf-btn-container-stacked { gap: 71px; }
+}
+
+@media (width >= 1000px) {
+  .candidate-body-copy .body-copy .rf-btn-container { margin-bottom: -9px; }
+}
+
+.candidate-body-copy .link-list {
+  max-width: 550px;
+  margin-top: 31px;
+  margin-bottom: 40px;
+  border-top: 1px solid var(--c-rule-light);
+}
+
+.candidate-body-copy .link-list li {
+  padding-top: 20px;
+  border-bottom: 1px solid var(--c-rule-light);
+}
+
+.candidate-body-copy .link-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 10px 20px;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  color: #000;
+}
+.candidate-body-copy .link-list a:hover { color: #d33333; }
+
+.candidate-body-copy .link-list-icon {
+  color: var(--c-red);
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  transition: transform 300ms ease-in-out, color 400ms cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+.candidate-body-copy .link-list a:hover .link-list-icon { transform: translateX(15px); }
+
+
+.candidate-body-copy :is(.t-heading-5, .body-copy-title) :is(p, h2, h3, h4) {
+  font: inherit;
+  color: inherit;
+}
+
+@media (width >= 1000px) {
+  .candidate-body-copy .grid-col .link-list {
+    margin-top: 40px;
+  }
+}
+
+/* ---- Variant article: long-form body (source .article-container .body-copy) ---- */
+.candidate-body-copy.article .body-copy {
+  padding-top: 0;
+}
+
+.candidate-body-copy.article .body-copy-content {
+  margin-top: 0;
+  padding-top: 20px;
+}
+
+.candidate-body-copy.article :is(strong, b) {
+  font-weight: 700;
+}
+
+.candidate-body-copy.article .body-copy-content :is(p, ul, ol, h2, h3, h4, table)
+  + :is(p, ul, ol, h2, h3, h4, table) {
+  margin-top: 26.6667px;
+}
+
+.candidate-body-copy.article .body-copy-content :is(h2, h3, h4) {
+  font-size: 2.2rem;
+  line-height: 3.2rem;
+  color: #000;
+}
+
+.candidate-body-copy.article .body-copy-content ul li {
+  position: relative;
+  padding-left: 30px;
+  line-height: 1.4;
+}
+
+.candidate-body-copy.article .body-copy-content ul li::before {
+  content: "•";
+  position: absolute;
+  left: 15px;
+  top: 0;
+  display: block;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.candidate-body-copy.article .body-copy-content ul li + li {
+  margin-top: 12px;
+}
+
+.candidate-body-copy.article .body-copy-content ol {
+  padding-left: 30px;
+  list-style: decimal;
+}
+
+.candidate-body-copy.article .body-copy-content a:any-link {
+  color: var(--c-red);
+}
+
+.candidate-body-copy.article .body-copy-content a:any-link:hover {
+  color: var(--c-red-hover);
+}
+
+.candidate-body-copy.article .body-copy-content a:any-link:active {
+  color: #a00000;
+}
+
+/* article headings by level (source .body-copy h2 / h3 / h4) — refines the shared size above */
+.candidate-body-copy.article .body-copy-content h2 {
+  font-size: 3.4rem;
+  line-height: 5.4rem;
+  font-weight: 400;
+}
+
+.candidate-body-copy.article .body-copy-content h3 {
+  font-size: 2.6rem;
+  line-height: 4.2rem;
+  font-weight: 700;
+}
+
+.candidate-body-copy.article .body-copy-content h4 {
+  line-height: 3.6rem;
+  font-weight: 700;
+}
+
+.candidate-body-copy.article .body-copy-content :is(h2, h3, h4) :is(strong, b) {
+  font-weight: inherit;
+}
+
+.candidate-body-copy.article .body-copy-content :is(h2, h3, h4)
+  + :is(p, ul, ol, h2, h3, h4, table) {
+  margin-top: 20px;
+}
+
+.candidate-body-copy.article .body-copy-content :is(p, ul, ol, table) + :is(h2, h3, h4) {
+  margin-top: 40px;
+}
+
+/* Variant hub: section landing intro (source .hub-intro): the large "Introduction" heading */
+.candidate-body-copy.article.hub .body-copy-content h2:first-child {
+  font-size: 3.8rem;
+  line-height: 6rem;
+}
+
+.candidate-body-copy.article.hub .body-copy-content h2:first-child + * {
+  margin-top: 30px;
+}
+
+/* an article body copy straight after another (source .body-copy + .body-copy) */
+.candidate-body-copy.article.body-copy-follows {
+  margin-top: 40px;
+}
+
+/* Variant article links: the article's link list (source .link-list-container .link-list) */
+.candidate-body-copy.article.links .link-list {
+  /* padding, not margin: the block's own top margin would swallow it */
+  margin: 0 0 40px;
+  padding-top: 20px;
+  border-top: 0;
+}
+
+.candidate-body-copy.article.links .link-list li {
+  padding-top: 0;
+  border-top: 1px solid var(--c-rule-light);
+  border-bottom: 1px solid var(--c-rule-light);
+}
+
+.candidate-body-copy.article.links .link-list li + li {
+  margin-top: -1px;
+}
+
+.candidate-body-copy.article.links .link-list li > a:any-link {
+  position: relative;
+  display: block;
+  padding: 10px 59px 10px 10px;
+}
+
+.candidate-body-copy.article.links .link-list a .link-list-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  height: 14px;
+  margin-top: -7px;
+  font-size: 1.4rem;
+  line-height: 14px;
+}
+
+/* stylelint-disable no-descending-specificity -- the variants below are each scoped by their
+   own variant class; they refine the shared article rules above and must follow them */
+
+/* Variant article jumplinks: the in-page link panel (source .panel-jumplinks) */
+.candidate-body-copy.article.jumplinks {
+  margin-bottom: 40px;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content {
+  padding: 40px 30px;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content ul li {
+  margin: 10px 0;
+  padding-left: 16px;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  background: radial-gradient(circle, #c80000 2px, transparent 2.5px) no-repeat left center / 6px 6px;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content ul li::before {
+  content: none;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content ul li + li {
+  margin-top: 10px;
+}
+
+.candidate-body-copy.article.jumplinks .body-copy-content a:any-link {
+  color: #000;
+}
+
+/* Variant article figure: a Text Section with its small figure floated left (source
+   .figure--small + .body-copy with .body-copy__title) */
+.candidate-body-copy.article.figure .body-copy-content {
+  display: flow-root;
+  padding-top: 0;
+}
+
+.candidate-body-copy.article.figure .body-copy-content > p:first-child:has(img) {
+  float: left;
+  margin: 3px 20px 10px 0;
+  padding-bottom: 7px;
+  line-height: 0;
+}
+
+.candidate-body-copy.article.figure .body-copy-content > p:first-child:has(img) img {
+  display: block;
+  width: auto;
+  max-width: 200px;
+  height: auto;
+}
+
+.candidate-body-copy.article.figure .body-copy-content > p:first-child + h3 {
+  margin-top: 0;
+  font-size: 2.6rem;
+  line-height: 4.2rem;
+  font-weight: 700;
+}
+
+.candidate-body-copy.article.figure .body-copy-content > h3 + p {
+  margin-top: 20px;
+}
+
+/* Variant article lead: a hub column's text section (source .textSection: blank h2 rows above
+   and below the bold grey title) */
+.candidate-body-copy.article.lead .body-copy-content {
+  padding-top: 24px;
+}
+
+.candidate-body-copy.article.lead .body-copy-content h2 {
+  margin: 0 0 44px;
+  color: #595959;
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+}
+
+.candidate-body-copy.article.lead .body-copy-content h2 + p {
+  margin-top: 0;
+}
+
+.candidate-body-copy.article.lead .body-copy-content p + p {
+  margin-top: 20px;
+}
+
+.candidate-body-copy.article.lead .body-copy-content > :last-child {
+  margin-bottom: 20px;
+}
+
+/* Variant article lead-tail: a hub column heading over the gateway (its empty paragraph kept as
+   space) */
+.candidate-body-copy.article.lead-tail .body-copy-content {
+  padding-top: 0;
+  padding-bottom: 44px;
+}

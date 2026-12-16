@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:54:06.927Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 2457,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2457,
+    "pct": 0.72,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2457,
+    2457
+  ],
+  "noiseFloor": 0.72,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1632,
+      "h": 256,
+      "pct": 8.5
+    }
+  ],
+  "variableShare": 10.42,
+  "maskArg": "1632:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:54:38.981Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:53:51.408Z",
+    "contentHash": "sha256:53ab18d9c38845efde5a56ca2abbc7590322d77cd9cc7acc8d1f892148aa8f3e"
+  }
+}

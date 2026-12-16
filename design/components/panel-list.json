@@ -1,0 +1,40 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "panel-list",
+  "title": "Panel list",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "tile",
+      "selector": ".panel-tile",
+      "repeats": true,
+      "description": "black tile: title, text, arrow link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "tile",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

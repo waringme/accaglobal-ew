@@ -1,0 +1,62 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-tabs",
+  "title": "Vertical tabs",
+  "looks": [
+    {
+      "name": "default",
+      "description": "red gradient band, white tabs list (active tab white on black text), panel beside at 1320+"
+    },
+    {
+      "name": "grey",
+      "class": "grey",
+      "description": "light grey band, black tabs, gradient active tab, section title with the gradient accent bar"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "headline",
+      "selector": ".tabs-headline",
+      "description": "optional one-cell row before the first tab, bold with a dark accent bar"
+    },
+    {
+      "part": "tablist",
+      "selector": ".tabs-tablist",
+      "description": "one tab per two-cell row (cell 1 = label); click / arrow keys, no transition"
+    },
+    {
+      "part": "panel",
+      "selector": ".tabs-panel",
+      "description": "cell 2 of the row: heading, copy, outline CTA with arrow"
+    },
+    {
+      "part": "cards",
+      "selector": ".tabs-cards",
+      "description": "card panel: each image starts a card (image, title from the heading / lone link, description, stretched arrow link); two to a row from 1025"
+    }
+  ],
+  "properties": [
+    {
+      "name": "headline",
+      "type": "text",
+      "part": "headline"
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "part": "tablist",
+      "required": true
+    },
+    {
+      "name": "panel",
+      "type": "richtext",
+      "part": "panel",
+      "required": true
+    },
+    {
+      "name": "cards",
+      "type": "richtext",
+      "part": "cards"
+    }
+  ]
+}

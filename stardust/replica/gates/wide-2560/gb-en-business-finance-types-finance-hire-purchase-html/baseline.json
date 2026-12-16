@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:42:37.793Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/hire-purchase.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 3771,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 12,
+    "chains": 2,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3771,
+    "pct": 0.33,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3771,
+    3771
+  ],
+  "noiseFloor": 0.47,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 772,
+      "h": 256,
+      "pct": 8.6
+    }
+  ],
+  "variableShare": 6.79,
+  "maskArg": "772:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:43:15.801Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:42:32.427Z",
+    "contentHash": "sha256:9ab6b92a710132f203ea8b9958f76d4e6f408efc261d62d1a3bd5a1a0215b500"
+  }
+}

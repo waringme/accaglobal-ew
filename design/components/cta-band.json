@@ -1,0 +1,42 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cta-band",
+  "title": "Cta band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".cta-band-heading",
+      "description": "band heading"
+    },
+    {
+      "part": "button",
+      "selector": ".cta-band-buttons a",
+      "repeats": true,
+      "description": "outlined arrow button"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "heading",
+      "required": true
+    },
+    {
+      "name": "buttons",
+      "type": "list",
+      "part": "button",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

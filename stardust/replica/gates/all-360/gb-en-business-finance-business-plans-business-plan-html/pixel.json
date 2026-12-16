@@ -1,0 +1,223 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-business-finance-business-plans-business-plan-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-business-finance-business-plans-business-plan-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2454,
+    "mode": "overlap"
+  },
+  "heightDelta": 33,
+  "differingPixels": 24132,
+  "pct": 3.3,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/gb-en-business-finance-business-plans-business-plan-html/diff.png",
+  "masks": [
+    {
+      "yA": 140,
+      "h": 168,
+      "yB": 140
+    },
+    {
+      "yA": 1612,
+      "h": 256,
+      "yB": 1612
+    }
+  ],
+  "maskedRows": 424,
+  "textPct": 5.69,
+  "textBoxes": 43,
+  "textPixels": 143227,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2454,
+      "pct": 6.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 3.3,
+    "differingPixels": 24132,
+    "compared": {
+      "width": 360,
+      "height": 2454,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2454,
+        "pct": 6.4,
+        "unaligned": 6.4
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 3.47,
+      "steps": 1,
+      "totalShift": 33
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, seen on bank-loans, business-credit-cards, business-plans 2026-12-16); EDS serves the captured banner — the hero band (y 140, 168 rows at 360, title 2 line(s)) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 5.06%)",
+  "capturesDropped": {
+    "masks": [
+      "140:168"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/business-plans/business-plan",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/business-plans/business-plan",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/business-plans/business-plan.html",
+      "masks": "5e9de4b2f5732838",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "bf5047b0a5c65691",
+      "reference": "a313f557f4c4dd93",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e9b253d2787e48e7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "218cab7f90fd704d",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-related-panel": "36d4fe8e1bd7210b",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 27,
+          "controls": 24,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 29,
+          "controls": 27,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 5,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:34:28.583Z"
+  }
+}

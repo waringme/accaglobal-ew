@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en.html (live side from the live snapshot stardust/replica/gates/gb-en-html-1440/live-snapshot.json, frozen 2026-12-15T18:45:36.995Z — no live navigation)
+  build: http://localhost:8791/gb-en-html-proposed.html
+
+■ header: ✓ parity — 17 paired of 17/17 texts, 2/2 icons
+  region live:  div.cmp-header — given by --region, box 0,-52 1440×162
+  region build: header.cmp-header — given by --region, box 0,-52 1440×162
+  advisory     REST STATE: 94 live / 105 build text(s) inside panels not shown at rest left out (live: aria-hidden 8, opacity:0 86; build: aria-hidden 19, opacity:0 86) — --strict-names counts them
+
+■ footer: ✓ parity — 24 paired of 24/24 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 0,3851 1440×481
+  region build: div.cmp-footer — given by --region, box 0,3850 1440×481
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

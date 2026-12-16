@@ -1,0 +1,221 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/gb-en-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/gb-en-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4331,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 16407,
+  "pct": 0.29,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/gb-en-html/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 108,
+      "yB": 0
+    },
+    {
+      "yA": 3012,
+      "h": 256,
+      "yB": 3012
+    }
+  ],
+  "maskedRows": 364,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4331,
+      "pct": 1.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.16,
+    "differingPixels": 9141,
+    "compared": {
+      "width": 1440,
+      "height": 3968,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3542,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4332,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/gb-en-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.16%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/gb-en-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/gb-en-html-proposed.html",
+      "source": "https://www.accaglobal.com/gb/en.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "c1de5885622932f9",
+      "options": "faf5acd1dd9e54c8",
+      "reference": "71a4281af9cae37e",
+      "archetype": "c10e54c06f02a12a",
+      "captures": "a8c882bf2f2d67e3",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "317c3eb7706f1ff3",
+      "page content": "01179ea7b2f10d79"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 91,
+          "controls": 62,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 13,
+          "within": 51,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-15T21:26:38.101Z"
+  }
+}

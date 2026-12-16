@@ -1,0 +1,2803 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:57:13.269Z",
+  "width": 360,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-campaigns-renew-your-subscription-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:39:29.253Z",
+   "contentHash": "sha256:e0aa1aa7b7267f703bb0ce0912fd28778e3284e48202d2b382474418733e9381"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/renew-your-subscription.html",
+  "at": "2026-12-16T06:39:29.253Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5385,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-653783606f > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-653783606f > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button > a#button-5d2830bc6d",
+    "x": 202,
+    "y": 14,
+    "w": 134,
+    "h": 50,
+    "n": 30,
+    "text": "renew now",
+    "href": "/gb/en/footertoolbar/payment.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 290,
+    "w": 312,
+    "h": 40,
+    "n": 44,
+    "level": 1,
+    "text": "your future is here"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-d2ee7ae486-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "n": 47,
+    "text": "",
+    "file": "retention-hero"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 354,
+    "w": 312,
+    "h": 64,
+    "n": 50,
+    "text": "A world of opportunities is waiting when you qualify."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > b",
+    "x": 24,
+    "y": 438,
+    "w": 264,
+    "h": 56,
+    "n": 52,
+    "text": "Renew your subscription by 1 January 2027."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-d2ee7ae486-cta-e78b4d9f4b",
+    "x": 24,
+    "y": 522,
+    "w": 134,
+    "h": 50,
+    "n": 54,
+    "text": "renew now",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-aea0faf8be > p > span.lead",
+    "x": 24,
+    "y": 640,
+    "w": 306,
+    "h": 312,
+    "n": 63,
+    "text": "The ACCA Qualification is your global passport. It crosses sectors, roles and bo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.lead > b",
+    "x": 24,
+    "y": 976,
+    "w": 276,
+    "h": 56,
+    "n": 66,
+    "text": "With ACCA, your world is wide open."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-df045ed32f > h2.cmp-title__text",
+    "x": 24,
+    "y": 1084,
+    "w": 312,
+    "h": 94,
+    "n": 72,
+    "level": 2,
+    "text": "discover how our global network transforms members’ lives and careers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs.panelcontainer > div#benefits > div.cmp-tabs__headline",
+    "x": 24,
+    "y": 1753,
+    "w": 312,
+    "h": 38,
+    "n": 89,
+    "text": "Member benefits"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#benefits-item-df15e915c6-tab",
+    "x": 24,
+    "y": 1823,
+    "w": 312,
+    "h": 68,
+    "n": 92,
+    "label": "tab selected",
+    "value": "symbol of excellence",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-df15e915c6 > p > b",
+    "x": 24,
+    "y": 2333,
+    "w": 295,
+    "h": 44,
+    "n": 103,
+    "text": "Global employers seek ACCA members because of the high standards you meet."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-df15e915c6 > p",
+    "x": 24,
+    "y": 2395,
+    "w": 312,
+    "h": 120,
+    "n": 104,
+    "text": "Leading organisations recognise that the ACCA and FCCA letters after your name g"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-df15e915c6 > p",
+    "x": 24,
+    "y": 2531,
+    "w": 312,
+    "h": 192,
+    "n": 105,
+    "text": "The ACCA Qualification is designed to create future generations of finance leade"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-df15e915c6 > p",
+    "x": 24,
+    "y": 2739,
+    "w": 312,
+    "h": 96,
+    "n": 106,
+    "text": "As an ACCA member, you'll stay at the cutting edge of the profession through acc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-5b7bf4f50c > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 24,
+    "y": 2947,
+    "w": 312,
+    "h": 160,
+    "n": 158,
+    "level": 2,
+    "text": "your annual subscription fee is due no later than 1 january 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 3123,
+    "w": 312,
+    "h": 96,
+    "n": 160,
+    "text": "To continue your journey and achieve your full potential, please renew your subs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 224,
+    "y": 3197,
+    "w": 70,
+    "h": 20,
+    "n": 161,
+    "text": "myacca.",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 3235,
+    "w": 312,
+    "h": 72,
+    "n": 163,
+    "text": "Your future matters to us and we’re here to help you through every stage of your"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-cee27c6bdb > h2.cmp-title__text",
+    "x": 24,
+    "y": 3387,
+    "w": 312,
+    "h": 38,
+    "n": 173,
+    "level": 2,
+    "text": "next steps"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 3498,
+    "w": 262,
+    "h": 96,
+    "n": 178,
+    "level": 3,
+    "text": "check your subscription fee for 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3610,
+    "w": 262,
+    "h": 72,
+    "n": 180,
+    "text": "Check the student and affiliates subscription fees in your country for 2027."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 3682,
+    "w": 24,
+    "h": 72,
+    "n": 182,
+    "text": "check your subscription fee for 2027",
+    "href": "/gb/en/qualifications/accountancy-career/fees/fees-charges.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 3857,
+    "w": 262,
+    "h": 64,
+    "n": 187,
+    "level": 3,
+    "text": "explore payment options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3937,
+    "w": 262,
+    "h": 72,
+    "n": 189,
+    "text": "See the different ways to pay, including the easiest method in MyACCA."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 4009,
+    "w": 24,
+    "h": 72,
+    "n": 191,
+    "text": "explore payment options",
+    "href": "/gb/en/member/membership/managing/pay-your-subscription.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 4184,
+    "w": 262,
+    "h": 32,
+    "n": 196,
+    "level": 3,
+    "text": "ready to renew?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 4232,
+    "w": 262,
+    "h": 96,
+    "n": 198,
+    "text": "Log in to MyACCA, pay your subscription, and keep moving toward a career full of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 4328,
+    "w": 24,
+    "h": 72,
+    "n": 200,
+    "text": "ready to renew?",
+    "href": "/gb/en/member/membership/managing/pay-your-subscription.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-eef924173d > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 24,
+    "y": 4526,
+    "w": 312,
+    "h": 80,
+    "n": 204,
+    "level": 2,
+    "text": "continue your acca journey"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-mega-cta-eef924173d-cta-339a79f2d8",
+    "x": 101,
+    "y": 4630,
+    "w": 158,
+    "h": 50,
+    "n": 206,
+    "text": "renew now",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 4760,
+    "w": 264,
+    "h": 24,
+    "n": 212,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 4800,
+    "w": 225,
+    "h": 230,
+    "n": 218,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 4800,
+    "w": 225,
+    "h": 225,
+    "n": 219,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 132,
+    "y": 5126,
+    "w": 96,
+    "h": 10,
+    "n": 231,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 88,
+    "y": 5201,
+    "w": 24,
+    "h": 24,
+    "n": 235,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 128,
+    "y": 5201,
+    "w": 25,
+    "h": 24,
+    "n": 239,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 168,
+    "y": 5201,
+    "w": 25,
+    "h": 24,
+    "n": 243,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 208,
+    "y": 5201,
+    "w": 25,
+    "h": 24,
+    "n": 247,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 248,
+    "y": 5201,
+    "w": 24,
+    "h": 24,
+    "n": 250,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 5259,
+    "w": 86,
+    "h": 20,
+    "n": 259,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 5259,
+    "w": 96,
+    "h": 20,
+    "n": 262,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 5295,
+    "w": 181,
+    "h": 20,
+    "n": 265,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 5295,
+    "w": 79,
+    "h": 20,
+    "n": 268,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 5331,
+    "w": 61,
+    "h": 20,
+    "n": 271,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 5331,
+    "w": 75,
+    "h": 20,
+    "n": 274,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 291,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 293,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 293,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 492,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/renew-your-subscription",
+  "at": "2026-12-16T10:57:13.194Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5322,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls-right > div.cmp-header-actions > a.cmp-header-apply",
+    "x": 178,
+    "y": 14,
+    "w": 134,
+    "h": 50,
+    "text": "renew now",
+    "href": "/gb/en/footertoolbar/payment.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#your-future-is-here",
+    "x": 24,
+    "y": 290,
+    "w": 312,
+    "h": 40,
+    "level": 1,
+    "text": "your future is here"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 354,
+    "w": 312,
+    "h": 64,
+    "text": "A world of opportunities is waiting when you qualify."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > strong",
+    "x": 24,
+    "y": 438,
+    "w": 264,
+    "h": 56,
+    "text": "Renew your subscription by 1 January 2027."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 522,
+    "w": 158,
+    "h": 50,
+    "text": "renew now",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "text": "",
+    "file": "media_1bcbe90d9d6728597289ded1944123222b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.intro > div.text-inner > p",
+    "x": 24,
+    "y": 636,
+    "w": 312,
+    "h": 320,
+    "text": "The ACCA Qualification is your global passport. It crosses sectors, roles and bo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-inner > p > strong",
+    "x": 24,
+    "y": 976,
+    "w": 276,
+    "h": 56,
+    "text": "With ACCA, your world is wide open."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.title > div.text-inner > h2#discover-how-our-global-network-transforms-members-lives-and-careers",
+    "x": 24,
+    "y": 1084,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "discover how our global network transforms members’ lives and careers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-inner > div.tabs-headline > h2#member-benefits",
+    "x": 24,
+    "y": 1737,
+    "w": 312,
+    "h": 28,
+    "level": 2,
+    "text": "member benefits"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0",
+    "x": 24,
+    "y": 1807,
+    "w": 312,
+    "h": 68,
+    "label": "tab selected",
+    "value": "symbol of excellence",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#tabs-1-panel-0 > p > strong",
+    "x": 24,
+    "y": 2317,
+    "w": 295,
+    "h": 44,
+    "text": "Global employers seek ACCA members because of the high standards you meet."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 24,
+    "y": 2379,
+    "w": 312,
+    "h": 120,
+    "text": "Leading organisations recognise that the ACCA and FCCA letters after your name g"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 24,
+    "y": 2515,
+    "w": 312,
+    "h": 192,
+    "text": "The ACCA Qualification is designed to create future generations of finance leade"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 24,
+    "y": 2723,
+    "w": 312,
+    "h": 96,
+    "text": "As an ACCA member, you'll stay at the cutting edge of the profession through acc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#your-annual-subscription-fee-is-due-no-later-than-1-january-2027",
+    "x": 24,
+    "y": 2899,
+    "w": 312,
+    "h": 160,
+    "level": 2,
+    "text": "your annual subscription fee is due no later than 1 january 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 3075,
+    "w": 312,
+    "h": 96,
+    "text": "To continue your journey and achieve your full potential, please renew your subs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 224,
+    "y": 3149,
+    "w": 69,
+    "h": 20,
+    "text": "myacca.",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 3187,
+    "w": 312,
+    "h": 72,
+    "text": "Your future matters to us and we’re here to help you through every stage of your"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#next-steps",
+    "x": 24,
+    "y": 3323,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "next steps"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#check-your-subscription-fee-for-2027",
+    "x": 49,
+    "y": 3434,
+    "w": 262,
+    "h": 96,
+    "level": 3,
+    "text": "check your subscription fee for 2027"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3546,
+    "w": 262,
+    "h": 72,
+    "text": "Check the student and affiliates subscription fees in your country for 2027."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3618,
+    "w": 24,
+    "h": 72,
+    "text": "check your subscription fee for 2027",
+    "href": "/gb/en/qualifications/accountancy-career/fees/fees-charges.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#explore-payment-options",
+    "x": 49,
+    "y": 3777,
+    "w": 262,
+    "h": 64,
+    "level": 3,
+    "text": "explore payment options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3857,
+    "w": 262,
+    "h": 72,
+    "text": "See the different ways to pay, including the easiest method in MyACCA."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3929,
+    "w": 24,
+    "h": 72,
+    "text": "explore payment options",
+    "href": "/gb/en/member/membership/managing/pay-your-subscription.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#ready-to-renew",
+    "x": 49,
+    "y": 4088,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "ready to renew?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 4136,
+    "w": 262,
+    "h": 96,
+    "text": "Log in to MyACCA, pay your subscription, and keep moving toward a career full of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 4232,
+    "w": 24,
+    "h": 72,
+    "text": "ready to renew?",
+    "href": "/gb/en/member/membership/managing/pay-your-subscription.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#continue-your-acca-journey",
+    "x": 24,
+    "y": 4414,
+    "w": 312,
+    "h": 80,
+    "level": 2,
+    "text": "continue your acca journey"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 101,
+    "y": 4518,
+    "w": 158,
+    "h": 50,
+    "text": "renew now",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 4696,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 4736,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 4736,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 5063,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 5138,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 5138,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 5138,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 5138,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 5138,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 5196,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 5196,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 5232,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 5232,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 5268,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 5268,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "your future is here",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "discover how our global network transforms members’ lives and careers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "your annual subscription fee is due no later than 1 january 2027",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "next steps",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "check your subscription fee for 2027",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "explore payment options",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "ready to renew?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "continue your acca journey",
+   "variable": true,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"member benefits\" (y 1737) has no origin heading",
+   "text": "member benefits"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"continue your acca journey\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 227,
+    "y": 29,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 272,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 358,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 157,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 438,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 470,
+    "w": 133,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 537,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 640,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 672,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 704,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 736,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 768,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 800,
+    "w": 209,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 832,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 864,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 896,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 928,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 976,
+    "w": 276,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1008,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1086,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1114,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1142,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1755,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1845,
+    "w": 191,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1913,
+    "w": 112,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1981,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2049,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2117,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2185,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2253,
+    "w": 174,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2333,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2357,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2397,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2421,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2445,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2469,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2493,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2533,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2557,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2581,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2605,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2629,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2653,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2677,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2701,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2741,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2765,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2789,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2813,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 92,
+    "y": 2947,
+    "w": 176,
+    "h": 39
+   },
+   {
+    "x": 46,
+    "y": 2987,
+    "w": 268,
+    "h": 39
+   },
+   {
+    "x": 43,
+    "y": 3027,
+    "w": 274,
+    "h": 39
+   },
+   {
+    "x": 76,
+    "y": 3067,
+    "w": 200,
+    "h": 39
+   },
+   {
+    "x": 31,
+    "y": 3125,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 68,
+    "y": 3149,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 3173,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 3197,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 224,
+    "y": 3197,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 3237,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 3261,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 3285,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3389,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 3499,
+    "w": 123,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3531,
+    "w": 210,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3563,
+    "w": 57,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3612,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3636,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3660,
+    "w": 39,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3858,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3890,
+    "w": 81,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3939,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3963,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3987,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4185,
+    "w": 180,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4234,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4258,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4282,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4306,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 27,
+    "y": 4526,
+    "w": 305,
+    "h": 39
+   },
+   {
+    "x": 124,
+    "y": 4566,
+    "w": 111,
+    "h": 39
+   },
+   {
+    "x": 126,
+    "y": 4645,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4762,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5259,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5259,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5295,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5295,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5331,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5331,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 203,
+    "y": 29,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 272,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 358,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 152,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 438,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 470,
+    "w": 128,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 537,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 640,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 672,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 704,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 736,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 768,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 800,
+    "w": 209,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 832,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 864,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 896,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 928,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 976,
+    "w": 276,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1008,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1086,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1114,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1142,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1739,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1829,
+    "w": 191,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1897,
+    "w": 112,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1965,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2033,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2101,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2169,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 2237,
+    "w": 174,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2317,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2341,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2381,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2405,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2429,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2453,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2477,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2517,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2541,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2565,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2589,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2613,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2637,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2661,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2685,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2725,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2749,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2773,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2797,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 92,
+    "y": 2899,
+    "w": 176,
+    "h": 39
+   },
+   {
+    "x": 46,
+    "y": 2939,
+    "w": 268,
+    "h": 39
+   },
+   {
+    "x": 43,
+    "y": 2979,
+    "w": 274,
+    "h": 39
+   },
+   {
+    "x": 76,
+    "y": 3019,
+    "w": 200,
+    "h": 39
+   },
+   {
+    "x": 31,
+    "y": 3077,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 68,
+    "y": 3101,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 3125,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 67,
+    "y": 3149,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 224,
+    "y": 3149,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 3189,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 3213,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 123,
+    "y": 3237,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3325,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 3435,
+    "w": 123,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3467,
+    "w": 210,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3499,
+    "w": 57,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3548,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3572,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3596,
+    "w": 39,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3778,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3810,
+    "w": 81,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3859,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3883,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3907,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4089,
+    "w": 180,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 4138,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4162,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4186,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4210,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 27,
+    "y": 4414,
+    "w": 305,
+    "h": 39
+   },
+   {
+    "x": 124,
+    "y": 4454,
+    "w": 111,
+    "h": 39
+   },
+   {
+    "x": 126,
+    "y": 4533,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4698,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5196,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5196,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5232,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5232,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5268,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5268,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

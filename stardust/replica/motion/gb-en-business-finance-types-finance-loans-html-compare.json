@@ -1,0 +1,124 @@
+{
+  "live": "stardust/replica/motion/gb-en-business-finance-types-finance-loans-html-live.json",
+  "build": "stardust/replica/motion/gb-en-business-finance-types-finance-loans-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 1,
+  "counts": {
+    "behaviors": 15,
+    "parity": 12,
+    "missing": 0,
+    "extra": 1,
+    "tolerance": 0,
+    "dead": 2,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "extra",
+      "note": "no header element observed on live, build changes 0px",
+      "line": "motion header scroll-morph: EXTRA on build (no header element observed on live, build changes 0px)"
+    },
+    {
+      "cls": "hover",
+      "name": "li.sibling>a",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover li.sibling>a: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": "li.up>a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover li.up>a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".body-copy__content>p>a",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover .body-copy__content>p>a: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".rf-page-share-item",
+      "state": "parity",
+      "note": "i.color, self.color; n/a",
+      "line": "motion hover .rf-page-share-item: parity (i.color, self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-breadcrumb-nav-item-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-breadcrumb-nav-item-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-left",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition margin-left: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-right",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition margin-right: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "6 event(s) on live, 4 on build, 200ms",
+      "line": "motion transition transform: parity (6 event(s) on live, 4 on build, 200ms)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header--fixed",
+      "state": "parity",
+      "note": "added 2× on live, 6× on build",
+      "line": "motion class cmp-header--fixed: parity (added 2× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header--hidden",
+      "state": "parity",
+      "note": "added 2× on live, 6× on build",
+      "line": "motion class cmp-header--hidden: parity (added 2× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header--inverted",
+      "state": "parity",
+      "note": "added 4× on live, 2× on build",
+      "line": "motion class cmp-header--inverted: parity (added 4× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header--relative",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class cmp-header--relative: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header__scrolled--down",
+      "state": "parity",
+      "note": "added 9× on live, 6× on build",
+      "line": "motion class cmp-header__scrolled--down: parity (added 9× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-header__scrolled--up",
+      "state": "parity",
+      "note": "added 6× on live, 4× on build",
+      "line": "motion class cmp-header__scrolled--up: parity (added 6× on live, 4× on build)"
+    }
+  ]
+}

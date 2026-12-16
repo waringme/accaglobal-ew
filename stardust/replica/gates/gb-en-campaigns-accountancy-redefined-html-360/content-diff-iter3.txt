@@ -1,0 +1,25 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/live-snapshot.json (frozen 2026-12-15T20:46:15.307Z) — no live navigation
+root "main"
+  source: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  build: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 35
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 7 / build 7
+root "header"
+  source: 393 text nodes — 0 headings, 0 eyebrows, 320 CTAs, 73 body; 2 img
+  build: 393 text nodes — 0 headings, 0 eyebrows, 320 CTAs, 73 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 17 / build 17
+  attributes (placeholder/aria-label/title): source 10 / build 10; icons: source 17 / build 17
+  accepted (invisible, nothing lost): 2 SAME IMAGE — "logo-square-red.svg ↔ logo-square-RED.svg", "logo-square-white.svg ↔ logo-square-WHITE.svg"; 2 SAME ICON — "glyph ↔ mask:Search.svg", "glyph ↔ mask:Hamburger.svg"
+root "footer"
+  source: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  build: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 7 / build 8
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 5 / build 5
+  accepted (invisible, nothing lost): 5 SAME IMAGE — "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/LinkedIn.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconLinkedIn.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Twitter.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTwitter.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/YouTube.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconYouTube.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Tiktok.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTiktok.svg")" …
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 9 (owner 0, auto 9) · advisory 2
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "search bar close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "menu close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

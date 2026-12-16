@@ -1,0 +1,44 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-section-menu",
+  "title": "Section menu",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "back",
+      "selector": ".section-menu-back",
+      "description": "red 'Back to <parent>' link; the strong part is the large parent name"
+    },
+    {
+      "part": "items",
+      "selector": ".section-menu-items li",
+      "repeats": true,
+      "description": "sibling pages; the item without a link is the current page (bold)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "back",
+      "type": "link",
+      "part": "back",
+      "description": "Back to <strong>Parent title</strong>, linking the parent page"
+    },
+    {
+      "name": "siblings",
+      "type": "list",
+      "part": "items",
+      "required": true,
+      "of": [
+        {
+          "name": "page",
+          "type": "link"
+        }
+      ],
+      "description": "the section's pages in order; the current page unlinked"
+    }
+  ]
+}

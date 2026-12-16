@@ -1,0 +1,123 @@
+/* candidate-bio — portrait + name + role lines (AEM teaser-bio). Measured on the live source at
+ * 360 / 1440 (gb/en/campaigns/aaa-study-hub-plus-resit-course, gb/en/campaigns/tariffs). */
+
+.candidate-bio {
+  --bio-pad: 24px;
+
+  display: flow-root;
+  padding: 0 var(--bio-pad);
+  color: #000;
+}
+
+.candidate-bio .bio-head :is(h1, h2, h3, h4) {
+  margin: 0 0 32px;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-bio .bio-head :is(h1, h2, h3, h4)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+}
+
+.candidate-bio .bio-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-bio .bio-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.candidate-bio .bio-image {
+  flex: 0 0 64px;
+}
+
+.candidate-bio .bio-image :is(p, picture) {
+  display: contents;
+}
+
+.candidate-bio .bio-image img {
+  display: block;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+}
+
+.candidate-bio .bio-text p {
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.candidate-bio .bio-text .bio-name {
+  margin: 0 0 8px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .candidate-bio {
+    --bio-pad: 32px;
+  }
+
+  .candidate-bio .bio-item {
+    width: 304px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-bio {
+    --bio-pad: 64px;
+  }
+
+  .candidate-bio .bio-head :is(h1, h2, h3, h4) {
+    margin-bottom: 48px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-bio .bio-item {
+    gap: 24px;
+  }
+
+  .candidate-bio.spaced .bio-list {
+    margin-bottom: 64px;
+  }
+
+  .candidate-bio .bio-image {
+    flex-basis: 96px;
+  }
+
+  .candidate-bio .bio-image img {
+    width: 96px;
+    height: 96px;
+  }
+
+  .candidate-bio .bio-text .bio-name {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-bio {
+    --bio-pad: 144px;
+  }
+}

@@ -1,20 +1,200 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* stylelint-disable no-descending-specificity -- cascade order lifted verbatim from the gated canon */
+
+/* ==========================================================================
+   Global footer (cmp-footer)
+   ========================================================================== */
+.footer .cmp-footer { padding: 32px 0; }
+.footer .cmp-footer a { font-size: 16px; line-height: 24px; color: var(--c-ink-2d); }
+.footer .cmp-footer-top { display: flex; flex-direction: column; padding-bottom: 16px; }
+.footer .cmp-footer-top-item { border-bottom: 1px solid var(--c-rule); display: flex; flex-direction: column; }
+
+.footer .cmp-footer-top-item-text {
+  display: none;
+  font-size: 16px; line-height: 24px; margin: 0 0 12px; font-weight: 700; color: var(--c-ink-2d);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.footer .cmp-footer-top-item-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 0;
+  border: 0;
+  background: none;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--c-ink-2d);
+  text-align: left;
+  cursor: pointer;
 }
 
-footer .footer p {
-  margin: 0;
+.footer .cmp-footer-top-item-toggle::after {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: url('/icons/chevronDownBig.svg') center / cover;
+  transition: transform .3s;
+}
+.footer .cmp-footer-top-item-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+
+.footer .cmp-footer-top-links {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+.footer .cmp-footer-top-item-toggle[aria-expanded="true"] ~ .cmp-footer-top-links { display: flex; }
+.footer .cmp-footer-top-links li { font-size: 16px; line-height: 24px; }
+.footer .cmp-footer-top-links a:hover { color: var(--c-red); }
+.footer .cmp-footer-middle { margin: 32px 0 0; }
+
+.footer .cmp-footer-middle-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+.footer .cmp-footer-middle-logo { line-height: 24px; flex-shrink: 0; }
+.footer .cmp-footer-middle-logo img { display: inline-block; vertical-align: middle; width: 90px; height: 10px; }
+
+.footer .cmp-footer-social {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding-top: 32px;
+  border-top: 1px solid #000;
+}
+.footer .cmp-footer-social-item { width: 24px; height: 24px; margin-right: 16px; display: flex; }
+.footer .cmp-footer-social-item:last-child { margin-right: 0; }
+.footer .cmp-footer-social-item a { display: block; position: relative; width: 24px; height: 24px; color: var(--c-red); line-height: 0; }
+.footer .cmp-footer-social-icon { display: inline; font-size: 16px; line-height: 24px; }
+.footer .cmp-footer-social-icon-linkedin::before { content: url('/icons/iconLinkedIn.svg'); }
+.footer .cmp-footer-social-icon-twitter::before { content: url('/icons/iconTwitter.svg'); }
+.footer .cmp-footer-social-icon-youtube::before { content: url('/icons/iconYouTube.svg'); }
+.footer .cmp-footer-social-icon-tiktok::before { content: url('/icons/iconTiktok.svg'); }
+.footer .cmp-footer-social-icon-facebook::before { content: url('/icons/iconFacebook.svg'); }
+
+.footer .cmp-footer-social-text {
+  line-height: 24px; /* live sr-only label inherits 24px (source-spec wrap parity; invisible) */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.footer .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.footer .cmp-footer-bottom { text-align: center; margin: 32px 0 0; }
+
+.footer .cmp-footer-utility-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.footer .cmp-footer-utility-links li { font-size: 16px; line-height: 24px; }
+.footer .cmp-footer-utility-links a:hover { color: var(--c-red); }
+
+@media (width >= 768px) {
+  .footer .cmp-footer-middle-content {
+    flex-direction: row-reverse;
+    border-bottom: 1px solid #000;
+    padding-bottom: 32px;
   }
+  .footer .cmp-footer-social { padding: 0; border-top: 0; justify-content: flex-start; }
+}
+
+@media (width >= 1024px) {
+  .footer .cmp-footer-top { flex-flow: row nowrap; justify-content: space-between; gap: 32px; }
+  .footer .cmp-footer-top-item { border-bottom: 0; }
+  .footer .cmp-footer-top-item-text { display: block; }
+  .footer .cmp-footer-top-item-toggle { display: none; }
+  .footer .cmp-footer-top-links { display: flex; margin: 0; }
+  .footer .cmp-footer-utility-links { gap: 24px; }
+  .footer .cmp-footer-middle-logo img { width: 82px; }
+}
+
+@media (width >= 1320px) {
+  .footer .cmp-footer { padding: 48px 0 32px; }
+}
+
+.footer .cmp-footer-link-icon {
+  display: none;
+  color: var(--c-red);
+}
+
+.footer .cmp-footer-middle-logo .icon {
+  display: inline;
+  width: auto;
+  height: auto;
+}
+
+/* ---------- program + campaign templates (C-final: foundation requests applied) ---------- */
+
+/* campaign footer: four-column top (the 4th is empty on the source), campaign spacing */
+body:is(.program, .campaign) .footer .cmp-footer {
+  padding-bottom: 80px;
+}
+
+body:is(.program, .campaign) .footer .cmp-footer-top-links li {
+  min-height: 25px;
+}
+
+body:is(.program, .campaign) .footer .cmp-footer-middle-logo img {
+  width: 96px;
+}
+
+body:is(.program, .campaign) .footer :is(.cmp-footer-social-item a, .cmp-footer-utility-links a) {
+  color: #000;
+}
+
+@media (width < 768px) {
+  body:is(.program, .campaign) .footer .cmp-footer-middle-logo {
+    line-height: 0;
+  }
+
+  body:is(.program, .campaign) .footer .cmp-footer-middle-logo img {
+    display: block;
+  }
+}
+
+@media (width >= 1024px) {
+  body:is(.program, .campaign) .footer .cmp-footer-top::after {
+    content: "";
+    width: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  body:is(.program, .campaign) .footer .cmp-footer {
+    padding-bottom: 48px;
+  }
+
+  body:is(.program, .campaign) .footer .cmp-footer-middle {
+    margin-top: 40px;
+  }
+}
+
+/* campaign template: the simplified footer has no top row and a tighter bottom */
+body.campaign .footer .cmp-footer.cmp-footer-simplified {
+  margin-bottom: 32px;
+  padding-bottom: 0;
+}
+
+body.campaign .footer .cmp-footer-simplified .cmp-footer-middle {
+  margin: 0;
 }

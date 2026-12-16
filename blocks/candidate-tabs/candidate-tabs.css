@@ -1,0 +1,555 @@
+/* candidate-tabs — vertical tabs on the red gradient band (program template; the campaign
+ * template reuses it). Values lifted from the approved program prototype (.v-tabs). */
+
+.candidate-tabs {
+  --tabs-pad: 24px;
+  --tabs-grad: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+
+  display: flow-root;
+  padding: 0 var(--tabs-pad);
+  background-image: var(--tabs-grad);
+  color: #fff;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.candidate-tabs .tabs-inner {
+  padding: 32px 0;
+}
+
+.candidate-tabs .tabs-headline {
+  margin: 0 0 32px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-tabs .tabs-headline :is(h1, h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.candidate-tabs .tabs-headline::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background-color: #6d071a;
+}
+
+.candidate-tabs .tabs-tablist {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-tabs .tabs-tab {
+  padding: 20px 24px;
+  background-color: rgb(255 255 255 / 15%);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.candidate-tabs .tabs-tab.tabs-tab-active {
+  background-color: #fff;
+  color: #000;
+}
+
+.candidate-tabs .tabs-panel[hidden] {
+  display: none;
+}
+
+.candidate-tabs .tabs-panel :is(h2, h3, h4) {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+}
+
+.candidate-tabs .tabs-panel p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-tabs .tabs-panel .tabs-actions p {
+  margin: 0;
+}
+
+.candidate-tabs a.tabs-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background-color: transparent;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.candidate-tabs a.tabs-cta:hover {
+  border-color: #f2f2f2;
+  background-color: rgb(255 255 255 / 16%);
+}
+
+.candidate-tabs .tabs-cta-icon {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+}
+
+.candidate-tabs .tabs-cta-icon::after {
+  content: "";
+  display: block;
+  position: relative;
+  top: 1px;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+@media (width >= 768px) {
+  .candidate-tabs {
+    --tabs-pad: 32px;
+  }
+
+  .candidate-tabs .tabs-headline::after {
+    margin-top: 12px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-tabs {
+    --tabs-pad: 64px;
+
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .candidate-tabs .tabs-inner {
+    padding: 64px 0;
+  }
+
+  .candidate-tabs .tabs-headline {
+    margin-bottom: 48px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs .tabs-headline::after {
+    height: 4px;
+  }
+
+  .candidate-tabs .tabs-body {
+    display: flex;
+    gap: 32px;
+  }
+
+  .candidate-tabs .tabs-tablist {
+    flex: 0 0 384px;
+    margin: 0;
+  }
+
+  .candidate-tabs .tabs-tab {
+    padding: 20px 32px;
+  }
+
+  .candidate-tabs .tabs-panel {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .candidate-tabs .tabs-panel :is(h2, h3, h4, p) {
+    max-width: 832px;
+  }
+
+  .candidate-tabs .tabs-panel :is(h2, h3, h4) {
+    margin-bottom: 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs .tabs-panel p {
+    margin-bottom: 24px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs a.tabs-cta {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs .tabs-cta-icon::after {
+    width: 24px;
+    height: 24px;
+    mask-image: url("/icons/rl-ArrowRight-24.svg");
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-tabs {
+    --tabs-pad: 144px;
+  }
+
+  .candidate-tabs .tabs-inner {
+    padding: 96px 0;
+  }
+
+  .candidate-tabs a.tabs-cta {
+    padding: 16px 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+/* screen-reader hint on new-tab CTAs (source a11y text) */
+.candidate-tabs .tabs-cta-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- grey: light band, gradient active tab, section-title headline (campaign) ---------- */
+.candidate-tabs.grey {
+  margin-bottom: 32px;
+  background: #fafafa;
+  color: #000;
+}
+
+.candidate-tabs.grey .tabs-headline {
+  margin-bottom: 24px;
+}
+
+.candidate-tabs.grey .tabs-headline::after {
+  background: var(--tabs-grad);
+}
+
+.candidate-tabs.grey .tabs-tab {
+  background-color: #fafafa;
+  color: #000;
+}
+
+.candidate-tabs.grey .tabs-tab.tabs-tab-active {
+  background: var(--tabs-grad);
+  color: #fff;
+}
+
+.candidate-tabs.grey .tabs-panel {
+  padding-bottom: 32px;
+}
+
+/* ---------- card panels: image cards, two to a row from 1025 (stretched title link) ---------- */
+.candidate-tabs .tabs-cards {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-tabs .tabs-card {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.candidate-tabs .tabs-card:last-child {
+  margin-bottom: 0;
+}
+
+.candidate-tabs .tabs-card-image {
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.candidate-tabs .tabs-card-image :is(p, picture) {
+  display: contents;
+}
+
+.candidate-tabs .tabs-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition-duration: 0.5s;
+}
+
+.candidate-tabs .tabs-card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.candidate-tabs .tabs-panel .tabs-card-title :is(h2, h3, h4, p) {
+  max-width: none;
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 28px;
+  transition: color 0.2s;
+}
+
+.candidate-tabs .tabs-card-description {
+  margin-top: 12px;
+}
+
+.candidate-tabs .tabs-panel .tabs-card-description :is(p, ul, ol) {
+  max-width: none;
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-tabs a.tabs-card-anchor {
+  align-self: flex-start;
+  color: #000;
+}
+
+/* stretched link: the whole card is the arrow link's hit area */
+.candidate-tabs a.tabs-card-anchor::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.candidate-tabs .tabs-card-arrow {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  margin-top: 24px;
+  color: #000;
+}
+
+.candidate-tabs .tabs-card-arrow::after {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-24.svg") no-repeat center / contain;
+}
+
+
+/* ---------- bios (cluster-campaign): people panels — title over image | copy (image side as
+ * authored); `white` keeps the grey variant's tabs on a white band. Measured on the live source
+ * (gb/en/campaigns/study-hub-plus/meet-your-tutors) at 360 / 1440. */
+.candidate-tabs.white {
+  background: #fff;
+}
+
+.candidate-tabs.bios .tabs-bios {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.candidate-tabs.bios .tabs-bio-title :is(h2, h3, h4) {
+  margin: 0 0 24px;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-tabs.bios .tabs-bio-title :is(h2, h3, h4)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--tabs-grad);
+}
+
+.candidate-tabs.bios .tabs-bio-row {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.candidate-tabs.bios .tabs-bio-image :is(p, picture) {
+  display: contents;
+}
+
+.candidate-tabs.bios .tabs-bio-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.candidate-tabs.bios .tabs-bio-text p {
+  margin: 0 0 16px;
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-tabs.bios .tabs-bio-text > :last-child {
+  margin-bottom: 0;
+}
+
+.candidate-tabs.bios .tabs-bio-text ul {
+  margin: 0 0 16px;
+  padding-left: 24px;
+  color: #2d2d2d;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .candidate-tabs .tabs-card:has(.tabs-card-anchor:hover) .tabs-card-image img {
+    transform: scale(1.05);
+  }
+
+  .candidate-tabs .tabs-card:has(.tabs-card-anchor:hover)
+    .tabs-card-title :is(h2, h3, h4, p) {
+    color: #c80000;
+    text-decoration: underline;
+  }
+}
+
+@media (width >= 1025px) {
+  .candidate-tabs .tabs-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px 32px;
+  }
+
+  .candidate-tabs .tabs-card {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-tabs.grey {
+    margin-bottom: 64px;
+  }
+
+  .candidate-tabs.bios .tabs-bios {
+    gap: 64px;
+  }
+
+  .candidate-tabs.bios .tabs-bio-title :is(h2, h3, h4) {
+    margin-bottom: 48px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs.bios .tabs-bio-title :is(h2, h3, h4)::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-tabs.bios .tabs-bio-row {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .candidate-tabs.bios .tabs-bio-right .tabs-bio-row {
+    flex-direction: row-reverse;
+  }
+
+  .candidate-tabs.bios .tabs-bio-image {
+    flex: 0 0 376px;
+  }
+
+  .candidate-tabs.bios .tabs-bio-image img {
+    height: 400px;
+    object-fit: cover;
+  }
+
+  .candidate-tabs.bios .tabs-bio-text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .candidate-tabs.bios .tabs-bio-text p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs.grey .tabs-headline {
+    margin-bottom: 48px;
+  }
+
+  .candidate-tabs.grey .tabs-panel {
+    padding-bottom: 64px;
+  }
+
+  .candidate-tabs .tabs-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-self: start;
+  }
+
+  .candidate-tabs .tabs-card-image {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-tabs.grey {
+    margin-bottom: 96px;
+  }
+
+  .candidate-tabs.grey .tabs-panel {
+    padding-bottom: 96px;
+  }
+
+  .candidate-tabs.grey .tabs-tab {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-tabs.grey .tabs-tablist {
+    flex-basis: 360px;
+  }
+
+  .candidate-tabs.grey .tabs-body {
+    gap: 48px;
+  }
+
+  .candidate-tabs .tabs-cards {
+    gap: 64px;
+  }
+
+  .candidate-tabs .tabs-panel .tabs-card-title :is(h2, h3, h4, p) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+/* white: no band, so no band padding (the source tabs sit in the page flow); bios panels end
+ * at their last bio (the band keeps its own padding) */
+.candidate-tabs.bios .tabs-panel,
+.candidate-tabs.white .tabs-inner,
+.candidate-tabs.white .tabs-panel {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+@media (width >= 1320px) {
+  .candidate-tabs.bios .tabs-panel,
+  .candidate-tabs.white .tabs-inner,
+  .candidate-tabs.white .tabs-panel {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}

@@ -1,0 +1,17 @@
+/* ---- Article standfirst (source p.page-intro) ---- */
+.candidate-page-intro .page-intro {
+  margin: 20px 0 40px;
+  font-size: 2.2rem;
+  line-height: 3.6rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.candidate-page-intro .page-intro :is(p, h2, h3) {
+  font: inherit;
+  color: inherit;
+}
+
+.candidate-page-intro .page-intro p + p {
+  margin-top: 20px;
+}

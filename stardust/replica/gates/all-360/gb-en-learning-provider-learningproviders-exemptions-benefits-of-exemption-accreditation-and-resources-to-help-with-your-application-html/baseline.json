@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T04:21:24.467Z",
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3920,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3920,
+    "pct": 2.5,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3920,
+    3920
+  ],
+  "noiseFloor": 2.86,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3032,
+      "h": 256,
+      "pct": 59.2
+    }
+  ],
+  "variableShare": 6.53,
+  "maskArg": "3032:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T04:21:57.194Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T04:21:19.776Z",
+    "contentHash": "sha256:4c129111dc558bf4f9e95c7ae38ba1849d157076df58c6680ee299e5f61b1007"
+  }
+}

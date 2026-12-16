@@ -1,0 +1,82 @@
+/* ---- Generic CTA band ---- */
+.cta-band { background: var(--grad-brand); }
+
+.cta-band .cta-band-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
+}
+
+.cta-band .cta-band-heading {
+  display: block;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  color: #fff;
+}
+.cta-band .cta-band-buttons { display: flex; flex-direction: column; gap: 16px; min-width: 100%; }
+
+.cta-band .cta-band-buttons a {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-align: left;
+}
+
+.cta-band .cta-band-button-text {
+  display: flex;
+  flex: 1;
+  padding: 18px 15px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.cta-band .cta-band-button-icon {
+  width: 46px;
+  height: 52px;
+  padding: 18px 15px;
+  border-left: 1px solid #fff;
+}
+
+.cta-band .cta-band-button-icon::before {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: url('/icons/Arrow-right_16px.svg') no-repeat;
+}
+
+@media (width >= 768px) {
+  .cta-band .cta-band-inner { padding: 32px 0; }
+  .cta-band .cta-band-buttons { flex-direction: row; justify-content: center; align-items: flex-start; align-self: stretch; }
+}
+
+@media (width >= 1024px) {
+  .cta-band .cta-band-inner { flex-direction: row; gap: 32px; }
+
+  .cta-band .cta-band-heading,
+.cta-band .cta-band-heading h2 { flex: 1; text-align: left; }
+  .cta-band .cta-band-buttons { min-width: unset; }
+}
+
+@media (width >= 1320px) {
+  .cta-band .cta-band-heading,
+.cta-band .cta-band-heading h2 { font-size: 32px; line-height: 40px; }
+}
+
+
+.cta-band .cta-band-buttons p {
+  display: contents;
+}
+
+.cta-band .cta-band-heading :is(h1, h2, h3, h4, h5, h6) {
+  font: inherit;
+  color: inherit;
+}

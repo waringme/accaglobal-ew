@@ -1,0 +1,55 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font-brand: proxima-nova, 'Liberation Sans', arimo, arial, sans-serif;
+  --c-red: #c80000;
+  --c-pink: #e50068;
+  --c-red-hover: #d33333;
+  --c-red-border-hover: #a00000;
+  --c-ink: #000000;
+  --c-ink-1a: #1a1a1a;
+  --c-ink-2d: #2d2d2d;
+  --c-body: #595959;
+  --c-muted-5c: #5c5c5c;
+  --c-grey-bg: #f2f2f2;
+  --c-rule: #dcdcdc;
+  --c-rule-light: #e5e5e5;
+  --grad-brand: linear-gradient(131deg, #c80000 34%, #e50068 100%);
+  --container-max: 1400px;
+  --container-pad: 5%;
+  --header-bg-dark: transparent;
+  --header-text-dark: #ffffff;
+  --header-bg-light: #ffffff;
+  --header-text-light: #000000;
+  --header-separator-color-dark: #3f3f3f;
+  --header-separator-color-light: #e5e5e5;
+  --header-bg: #ffffff;
+  --header-text: #000000;
+  --header-separator-color: #e5e5e5;
+  --header-min-height: 80px;
+  --utility-bar-height: 37px;
+  --main-header-placeholder-knockout: 80px;
+  --leaderboard-ad-height: 60px;
+  --nav-height: 140px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --leaderboard-ad-height: 110px;
+    --nav-height: 190px;
+  }
+}
+
+@media (width >= 1000px) {
+  :root {
+    --container-pad: 70px;
+  }
+}
+
+@media (width >= 1320px) {
+  :root {
+    --header-min-height: 162px;
+    --main-header-placeholder-knockout: 162px;
+    --nav-height: 272px;
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T20:53:19.158Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+      "http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+    "http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#container-b73f9e4fbc > div.aem-Grid.aem-Grid--12 > main.container.responsivegrid",
+      "isBody": false,
+      "leaves": 44,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1248,
+        "via": "max-width",
+        "selector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > h1.cmp-teaser__title",
+        "tier": 9,
+        "share": 0.02,
+        "section": 0,
+        "w1": 1024,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 9,
+        "share": 0.02,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 292,
+        "via": "other",
+        "selector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__action-container",
+        "tier": 9,
+        "share": 0.05,
+        "section": 0,
+        "w1": 251,
+        "maxWidth": "fit-content"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#teaser-promo-7f45bfbc86 > div.cmp-teaser__content > h2.cmp-teaser__title",
+        "tier": 12,
+        "share": 0.02,
+        "section": 0,
+        "w1": 793,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#teaser-promo-7f45bfbc86 > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 12,
+        "share": 0.02,
+        "section": 0,
+        "w1": 793,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 380,
+        "via": "other",
+        "selector": "#teaser-promo-7f45bfbc86 > div.cmp-teaser__content > div.cmp-teaser__action-container",
+        "tier": 12,
+        "share": 0.05,
+        "section": 0,
+        "w1": 335,
+        "maxWidth": "420px"
+      },
+      {
+        "kind": "module",
+        "px": 399,
+        "via": "other",
+        "selector": "div.cmp-teaser__inner > div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+        "tier": 11,
+        "share": 0.02,
+        "section": 0,
+        "w1": 339,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 360,
+        "via": "other",
+        "selector": "#anchor > div.cmp-tabs__inner > ol.cmp-tabs__tablist",
+        "tier": 9,
+        "share": 0.09,
+        "section": 0,
+        "w1": 384,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#container-b2bb06e6fb > div.text > div.cmp-text",
+        "tier": 13,
+        "share": 0.05,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 329,
+        "via": "fixed",
+        "selector": "div.cmp-teaser__content > div.cmp-teaser__text > div.cmp-teaser__person > div.cmp-teaser__person-details",
+        "tier": 11,
+        "share": 0.05,
+        "section": 0,
+        "w1": 329,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "div.teaser-promo.teaser > div.cmp-teaser > div.cmp-teaser__content > h3.cmp-teaser__title",
+        "tier": 9,
+        "share": 0.02,
+        "section": 0,
+        "w1": 826,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "div.teaser-promo.teaser > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 9,
+        "share": 0.02,
+        "section": 0,
+        "w1": 826,
+        "maxWidth": "832px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1248,
+        "capSelector": "div.teaser-hero.teaser > div.cmp-teaser > div.cmp-teaser__content > h1.cmp-teaser__title"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.aem-Grid.aem-Grid--12 > div.advertisement.separator",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main-content > div.aem-Grid.aem-Grid--12 > div.back-to-top.aem-GridColumn",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1248,
+    "contentFrom": "module",
+    "maxCap": 1248,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 176
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 44,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1248,
+        "via": "max-width",
+        "selector": "section.teaser-hero > div.teaser-hero__inner > div.teaser-hero__content > h1.teaser-hero__title",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 1024,
+        "maxWidth": "1248px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "section.teaser-hero > div.teaser-hero__inner > div.teaser-hero__content > div.teaser-hero__description",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 292,
+        "via": "other",
+        "selector": "div.teaser-hero__inner > div.teaser-hero__content > div.teaser-hero__actions > a.cta-outline.cta-outline--light",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 251,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.teaser-promo.teaser-promo--red > div.teaser-promo__inner > div.teaser-promo__content > p.teaser-promo__pretitle",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 793,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.teaser-promo.teaser-promo--red > div.teaser-promo__inner > div.teaser-promo__content > h2.teaser-promo__title",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 793,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.teaser-promo.teaser-promo--red > div.teaser-promo__inner > div.teaser-promo__content > div.teaser-promo__description",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 793,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 380,
+        "via": "other",
+        "selector": "section.teaser-promo.teaser-promo--red > div.teaser-promo__inner > div.teaser-promo__content > div.teaser-promo__actions",
+        "tier": 5,
+        "share": 0.05,
+        "section": 0,
+        "w1": 335,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 339,
+        "via": "fixed",
+        "selector": "div.teaser-video__inner > div.teaser-video__content > div.teaser-video__actions > a.cta-link",
+        "tier": 6,
+        "share": 0.02,
+        "section": 0,
+        "w1": 339,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 298,
+        "via": "fixed",
+        "selector": "div.teaser-video__content > div.teaser-video__actions > a.cta-link > span.cta-link__text",
+        "tier": 7,
+        "share": 0.02,
+        "section": 0,
+        "w1": 298,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 384,
+        "via": "fixed",
+        "selector": "#anchor > div.v-tabs__inner > div.v-tabs__body > ol.v-tabs__tablist",
+        "tier": 5,
+        "share": 0.09,
+        "section": 0,
+        "w1": 384,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#anchor-item-b2bb06e6fb > h3",
+        "tier": 6,
+        "share": 0.02,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "#anchor-item-b2bb06e6fb > p",
+        "tier": 6,
+        "share": 0.02,
+        "section": 0,
+        "w1": 832,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 329,
+        "via": "fixed",
+        "selector": "figure.teaser-quote__inner > div.teaser-quote__text > figcaption.teaser-quote__person > div.teaser-quote__person-details",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 329,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.teaser-promo.teaser-promo--dark > div.teaser-promo__inner > div.teaser-promo__content > h3.teaser-promo__title",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 826,
+        "maxWidth": "832px"
+      },
+      {
+        "kind": "module",
+        "px": 832,
+        "via": "max-width",
+        "selector": "section.teaser-promo.teaser-promo--dark > div.teaser-promo__inner > div.teaser-promo__content > div.teaser-promo__description",
+        "tier": 5,
+        "share": 0.02,
+        "section": 0,
+        "w1": 826,
+        "maxWidth": "832px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.campaign-main__content",
+        "px": 1248,
+        "capSelector": "section.teaser-hero > div.teaser-hero__inner > div.teaser-hero__content > h1.teaser-hero__title"
+      },
+      {
+        "index": 1,
+        "selector": "#main > div.ad-wrap",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.back-to-top",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1248,
+    "contentFrom": "module",
+    "maxCap": 1248,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 138
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1248px = build 1248px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "1248px = 1248px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-2560/cap-iter.json"
+}

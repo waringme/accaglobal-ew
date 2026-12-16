@@ -1,0 +1,85 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T12:11:57.697Z",
+  "url": "https://www.accaglobal.com/gb/en.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 4412,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4412,
+    "pct": 0.68,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4412,
+    4412
+  ],
+  "noiseFloor": 0.76,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 108,
+      "pct": 26.6
+    },
+    {
+      "y": 3072,
+      "h": 256,
+      "pct": 8.4
+    }
+  ],
+  "variableShare": 8.25,
+  "maskArg": "0:108,3072:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T12:12:36.098Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T12:11:51.670Z",
+    "contentHash": "sha256:86bb8ff101028807de34b1aa333eb71af9361a9337e2ec2b2d5eeef2dac1eb39"
+  }
+}

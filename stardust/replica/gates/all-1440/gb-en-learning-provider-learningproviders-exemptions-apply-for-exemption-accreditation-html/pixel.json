@@ -1,0 +1,256 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3990,
+    "mode": "overlap"
+  },
+  "heightDelta": -20,
+  "differingPixels": 135866,
+  "pct": 2.73,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html/diff.png",
+  "masks": [
+    {
+      "yA": 272,
+      "h": 304,
+      "yB": 272
+    },
+    {
+      "yA": 1052,
+      "h": 236,
+      "yB": 1052
+    }
+  ],
+  "maskedRows": 540,
+  "textPct": 10.35,
+  "textBoxes": 150,
+  "textPixels": 850377,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3990,
+      "pct": 2.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.88,
+    "differingPixels": 93793,
+    "compared": {
+      "width": 1440,
+      "height": 3470,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2409,
+        "shift": 20,
+        "cumulative": 20
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 20,
+    "insertedRows": 20,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.8,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3990,
+        "pct": 0,
+        "unaligned": 2.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 20,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, cluster-article part A 2026-12-16); EDS serves the captured banner — the hero band (y 272, 304 rows at 1440, measured on the source) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 0.62%)",
+  "capturesDropped": {
+    "masks": [
+      "272:304"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+      "source": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html",
+      "masks": "b40776fef28e4ba7",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "8a9d0203c520c6bb",
+      "reference": "6f50fe8ea8e2aa5c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "abe246e6131f4fb2",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d7330864419d441a",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-related-panel": "36d4fe8e1bd7210b",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 14,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 17,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 102,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 104,
+          "controls": 67,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:22:27.541Z"
+  }
+}

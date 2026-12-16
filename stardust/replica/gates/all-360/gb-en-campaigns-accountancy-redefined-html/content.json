@@ -1,0 +1,3692 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:55:47.488Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/live-snapshot.json",
+   "capturedAt": "2026-12-15T20:46:15.307Z",
+   "contentHash": "sha256:e45e9df0cd15b8badf8ffd7ebd413363b5dd57c925447e2b4c0555c3690b751c"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "at": "2026-12-15T20:46:15.307Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6383,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-19a7462b03 > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-19a7462b03 > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 244,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 300,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-da0542c884 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 208,
+    "w": 312,
+    "h": 80,
+    "n": 953,
+    "level": 1,
+    "text": "accountancy redefined"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 304,
+    "w": 312,
+    "h": 48,
+    "n": 955,
+    "text": "Introducing the future ACCA Qualification - keeping you ahead in a changed world"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-da0542c884-cta-bb0cca37aa",
+    "x": 24,
+    "y": 384,
+    "w": 211,
+    "h": 50,
+    "n": 957,
+    "text": "use our transition tool",
+    "href": "/future-acca-qualification-transition-tool.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-da0542c884-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 402,
+    "n": 963,
+    "text": "",
+    "file": "young-person-in-forest-holding-tablet"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-7f45bfbc86 > div.cmp-teaser__content > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 506,
+    "w": 312,
+    "h": 24,
+    "n": 970,
+    "text": "Current students and affiliates"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-7f45bfbc86 > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 24,
+    "y": 534,
+    "w": 312,
+    "h": 64,
+    "n": 971,
+    "level": 2,
+    "text": "new transition guidance released"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 602,
+    "w": 312,
+    "h": 72,
+    "n": 973,
+    "text": "We've published new transitional guidance on the future ACCA Qualification. Take"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-7f45bfbc86-cta-fa3336fe5e",
+    "x": 24,
+    "y": 690,
+    "w": 208,
+    "h": 74,
+    "n": 975,
+    "text": "view transition guidance",
+    "href": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification/supporting-your-transition.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-7f45bfbc86-image > img.cmp-image__image",
+    "x": 256,
+    "y": 684,
+    "w": 80,
+    "h": 80,
+    "n": 981,
+    "text": "",
+    "file": "thumbnail-woman-in-red-coat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-video.teaser > div#teaser-video-d1e0e860da > h2.cmp-teaser__title",
+    "x": 24,
+    "y": 820,
+    "w": 312,
+    "h": 94,
+    "n": 985,
+    "level": 2,
+    "text": "we’re redesigning our qualification for a redefined profession"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 1146,
+    "w": 312,
+    "h": 144,
+    "n": 993,
+    "text": "Accountancy is changing. Accountants are driving sustainability, promoting socia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 24,
+    "y": 1306,
+    "w": 312,
+    "h": 192,
+    "n": 994,
+    "text": "So we’re redesigning our forward-looking ACCA Qualification to equip the next ge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-video-d1e0e860da-cta-5b18a5401b",
+    "x": 24,
+    "y": 1514,
+    "w": 266,
+    "h": 32,
+    "n": 996,
+    "text": "learn what’s changing and when",
+    "href": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-7ec8c0e15e > h2.cmp-title__text",
+    "x": 24,
+    "y": 1610,
+    "w": 312,
+    "h": 38,
+    "n": 1004,
+    "level": 2,
+    "text": "what does this mean for you?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 1721,
+    "w": 262,
+    "h": 32,
+    "n": 1009,
+    "level": 3,
+    "text": "acca students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 1769,
+    "w": 262,
+    "h": 72,
+    "n": 1011,
+    "text": "Find out more about the changes and how they’ll help your future career."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 1841,
+    "w": 24,
+    "h": 72,
+    "n": 1013,
+    "text": "acca students",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/students.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 2000,
+    "w": 262,
+    "h": 32,
+    "n": 1018,
+    "level": 3,
+    "text": "acca affiliates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 2048,
+    "w": 262,
+    "h": 48,
+    "n": 1020,
+    "text": "Find out why now is the best time to transition to membership."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 2096,
+    "w": 24,
+    "h": 72,
+    "n": 1022,
+    "text": "acca affiliates",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 2255,
+    "w": 262,
+    "h": 32,
+    "n": 1027,
+    "level": 3,
+    "text": "acca members"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 2303,
+    "w": 262,
+    "h": 48,
+    "n": 1029,
+    "text": "Keeping your qualification cutting-edge boosts your continued success."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 2351,
+    "w": 24,
+    "h": 72,
+    "n": 1031,
+    "text": "acca members",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/members.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 2510,
+    "w": 262,
+    "h": 32,
+    "n": 1036,
+    "level": 3,
+    "text": "employers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 2558,
+    "w": 262,
+    "h": 72,
+    "n": 1038,
+    "text": "We’re developing the talent with the skills you need for success now and in the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 2630,
+    "w": 24,
+    "h": 72,
+    "n": 1040,
+    "text": "employers",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/employers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 2789,
+    "w": 262,
+    "h": 32,
+    "n": 1045,
+    "level": 3,
+    "text": "learning providers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 2837,
+    "w": 262,
+    "h": 72,
+    "n": 1047,
+    "text": "The future ACCA Qualification will enhance your business and keep you in demand."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 2909,
+    "w": 24,
+    "h": 72,
+    "n": 1049,
+    "text": "learning providers",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 3068,
+    "w": 262,
+    "h": 32,
+    "n": 1054,
+    "level": 3,
+    "text": "considering joining us?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 3116,
+    "w": 262,
+    "h": 48,
+    "n": 1056,
+    "text": "Get a flying start with the qualification for a changed world."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 49,
+    "y": 3164,
+    "w": 24,
+    "h": 72,
+    "n": 1058,
+    "text": "considering joining us?",
+    "href": "/content/accaglobal/gb/en/study-with-acca/our-qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs.panelcontainer > div#anchor > div.cmp-tabs__headline",
+    "x": 24,
+    "y": 3330,
+    "w": 312,
+    "h": 38,
+    "n": 1061,
+    "text": "What is accountancy redefined?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-b2bb06e6fb-tab",
+    "x": 24,
+    "y": 3400,
+    "w": 312,
+    "h": 96,
+    "n": 1064,
+    "label": "tab selected",
+    "value": "sustainability and social impact",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-3ac1456764 > h3",
+    "x": 24,
+    "y": 3760,
+    "w": 312,
+    "h": 24,
+    "n": 1073,
+    "level": 3,
+    "text": "sustainability and social impact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-3ac1456764 > p",
+    "x": 24,
+    "y": 3800,
+    "w": 312,
+    "h": 240,
+    "n": 1074,
+    "text": "Financial success remains critically important, but a new way of business is eme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#container-b2bb06e6fb > div.button.button--dark > a#button-08504c4a68",
+    "x": 24,
+    "y": 4056,
+    "w": 187,
+    "h": 50,
+    "n": 1076,
+    "text": "read the report",
+    "href": "/accountancy-redefined"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 24,
+    "y": 4282,
+    "w": 312,
+    "h": 672,
+    "n": 1125,
+    "text": "Sustainability is a global agenda, and we as finance professionals are at the fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 4978,
+    "w": 312,
+    "h": 56,
+    "n": 1128,
+    "text": "Danish Sange, United Arab Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__person > div.cmp-teaser__person-details > p.cmp-teaser__subtitle",
+    "x": 24,
+    "y": 5038,
+    "w": 312,
+    "h": 28,
+    "n": 1129,
+    "text": "Manager, Deloitte & Touche"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-85f6ca4584 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 49,
+    "y": 5139,
+    "w": 262,
+    "h": 64,
+    "n": 1133,
+    "level": 3,
+    "text": "use our helpful transition tool"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 49,
+    "y": 5207,
+    "w": 262,
+    "h": 144,
+    "n": 1135,
+    "text": "Already on your ACCA study journey or starting soon? Find out what the changes w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-85f6ca4584-cta-82f7410177",
+    "x": 49,
+    "y": 5367,
+    "w": 158,
+    "h": 74,
+    "n": 1137,
+    "text": "use the tool",
+    "href": "/future-acca-qualification-transition-tool.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-85f6ca4584-image > img.cmp-image__image",
+    "x": 231,
+    "y": 5361,
+    "w": 80,
+    "h": 80,
+    "n": 1143,
+    "text": "happy person using a tablet and drinking coffee in urban off",
+    "file": "happy-person-using-a-tablet-and-drinking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 5514,
+    "w": 264,
+    "h": 24,
+    "n": 1146,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 5554,
+    "w": 225,
+    "h": 230,
+    "n": 1152,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 5554,
+    "w": 225,
+    "h": 225,
+    "n": 1153,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-1a8386304a > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5880,
+    "w": 312,
+    "h": 48,
+    "n": 1168,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-1a8386304a > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5880,
+    "w": 312,
+    "h": 48,
+    "n": 1168,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-c15da28f2c > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5929,
+    "w": 312,
+    "h": 48,
+    "n": 1189,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-c15da28f2c > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5929,
+    "w": 312,
+    "h": 48,
+    "n": 1189,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-541b94b7f6 > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5978,
+    "w": 312,
+    "h": 48,
+    "n": 1210,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-541b94b7f6 > button.cmp-list__headline-toggle",
+    "x": 24,
+    "y": 5978,
+    "w": 312,
+    "h": 48,
+    "n": 1210,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-19cfe87809 > a.cmp-image__link",
+    "x": 132,
+    "y": 6076,
+    "w": 96,
+    "h": 10,
+    "n": 1234,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-0f1b5d1359",
+    "x": 88,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "n": 1238,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-edeb33f59f",
+    "x": 128,
+    "y": 6151,
+    "w": 25,
+    "h": 24,
+    "n": 1242,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-32b3a8c249",
+    "x": 168,
+    "y": 6151,
+    "w": 25,
+    "h": 24,
+    "n": 1246,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-146154796c",
+    "x": 208,
+    "y": 6151,
+    "w": 25,
+    "h": 24,
+    "n": 1250,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-29eccd6ebf",
+    "x": 248,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "n": 1254,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 6209,
+    "w": 86,
+    "h": 20,
+    "n": 1263,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 6209,
+    "w": 96,
+    "h": 20,
+    "n": 1266,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 6245,
+    "w": 181,
+    "h": 20,
+    "n": 1269,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 6245,
+    "w": 79,
+    "h": 20,
+    "n": 1272,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 6281,
+    "w": 61,
+    "h": 20,
+    "n": 1275,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 6281,
+    "w": 75,
+    "h": 20,
+    "n": 1278,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1423,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 48,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined",
+  "at": "2026-12-16T10:55:47.411Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6383,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 232,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 288,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 288,
+    "y": 16,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#accountancy-redefined",
+    "x": 24,
+    "y": 208,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "accountancy redefined"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 304,
+    "w": 312,
+    "h": 48,
+    "text": "Introducing the future ACCA Qualification - keeping you ahead in a changed world"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 384,
+    "w": 211,
+    "h": 50,
+    "text": "use our transition tool",
+    "href": "/future-acca-qualification-transition-tool.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 402,
+    "text": "",
+    "file": "media_10d35d03d132d08bfdc61e6eef7bf4b562"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 24,
+    "y": 506,
+    "w": 312,
+    "h": 24,
+    "text": "Current students and affiliates"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h2#new-transition-guidance-released",
+    "x": 24,
+    "y": 534,
+    "w": 312,
+    "h": 64,
+    "level": 2,
+    "text": "new transition guidance released"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 602,
+    "w": 312,
+    "h": 72,
+    "text": "We've published new transitional guidance on the future ACCA Qualification. Take"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 24,
+    "y": 690,
+    "w": 208,
+    "h": 74,
+    "text": "view transition guidance",
+    "href": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification/supporting-your-transition.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 256,
+    "y": 684,
+    "w": 80,
+    "h": 80,
+    "text": "",
+    "file": "media_11dc9a916131d684302f1503f194357d09"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-teaser.video > div.teaser-title > h2#were-redesigning-our-qualification-for-a-redefined-profession",
+    "x": 24,
+    "y": 820,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "we’re redesigning our qualification for a redefined profession"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 1146,
+    "w": 312,
+    "h": 144,
+    "text": "Accountancy is changing. Accountants are driving sustainability, promoting socia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 1306,
+    "w": 312,
+    "h": 192,
+    "text": "So we’re redesigning our forward-looking ACCA Qualification to equip the next ge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-link",
+    "x": 24,
+    "y": 1514,
+    "w": 262,
+    "h": 32,
+    "text": "learn what’s changing and when",
+    "href": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#what-does-this-mean-for-you",
+    "x": 24,
+    "y": 1610,
+    "w": 312,
+    "h": 38,
+    "level": 2,
+    "text": "what does this mean for you?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#acca-students",
+    "x": 49,
+    "y": 1721,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "acca students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 1769,
+    "w": 262,
+    "h": 72,
+    "text": "Find out more about the changes and how they’ll help your future career."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 1841,
+    "w": 24,
+    "h": 72,
+    "text": "acca students",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/students.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#acca-affiliates",
+    "x": 49,
+    "y": 2000,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "acca affiliates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 2048,
+    "w": 262,
+    "h": 48,
+    "text": "Find out why now is the best time to transition to membership."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 2096,
+    "w": 24,
+    "h": 72,
+    "text": "acca affiliates",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#acca-members",
+    "x": 49,
+    "y": 2255,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "acca members"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 2303,
+    "w": 262,
+    "h": 48,
+    "text": "Keeping your qualification cutting-edge boosts your continued success."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 2351,
+    "w": 24,
+    "h": 72,
+    "text": "acca members",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/members.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#employers",
+    "x": 49,
+    "y": 2510,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "employers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 2558,
+    "w": 262,
+    "h": 72,
+    "text": "We’re developing the talent with the skills you need for success now and in the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 2630,
+    "w": 24,
+    "h": 72,
+    "text": "employers",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/employers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#learning-providers",
+    "x": 49,
+    "y": 2789,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "learning providers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 2837,
+    "w": 262,
+    "h": 72,
+    "text": "The future ACCA Qualification will enhance your business and keep you in demand."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 2909,
+    "w": 24,
+    "h": 72,
+    "text": "learning providers",
+    "href": "/gb/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#considering-joining-us",
+    "x": 49,
+    "y": 3068,
+    "w": 262,
+    "h": 32,
+    "level": 3,
+    "text": "considering joining us?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3116,
+    "w": 262,
+    "h": 48,
+    "text": "Get a flying start with the qualification for a changed world."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3164,
+    "w": 24,
+    "h": 72,
+    "text": "considering joining us?",
+    "href": "/content/accaglobal/gb/en/study-with-acca/our-qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-inner > div.tabs-headline > p",
+    "x": 24,
+    "y": 3330,
+    "w": 312,
+    "h": 28,
+    "text": "What is accountancy redefined?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0",
+    "x": 24,
+    "y": 3400,
+    "w": 312,
+    "h": 96,
+    "label": "tab selected",
+    "value": "sustainability and social impact",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > h3#sustainability-and-social-impact",
+    "x": 24,
+    "y": 3760,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "sustainability and social impact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 24,
+    "y": 3800,
+    "w": 312,
+    "h": 240,
+    "text": "Financial success remains critically important, but a new way of business is eme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-actions > p > a.tabs-cta",
+    "x": 24,
+    "y": 4056,
+    "w": 187,
+    "h": 50,
+    "text": "read the report",
+    "href": "/accountancy-redefined"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 24,
+    "y": 4282,
+    "w": 312,
+    "h": 672,
+    "text": "Sustainability is a global agenda, and we as finance professionals are at the fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-name > p",
+    "x": 24,
+    "y": 4978,
+    "w": 312,
+    "h": 56,
+    "text": "Danish Sange, United Arab Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.teaser-person > div.teaser-person-role > p",
+    "x": 24,
+    "y": 5038,
+    "w": 312,
+    "h": 28,
+    "text": "Manager, Deloitte & Touche"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#use-our-helpful-transition-tool",
+    "x": 49,
+    "y": 5139,
+    "w": 262,
+    "h": 64,
+    "level": 3,
+    "text": "use our helpful transition tool"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 49,
+    "y": 5207,
+    "w": 262,
+    "h": 144,
+    "text": "Already on your ACCA study journey or starting soon? Find out what the changes w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 49,
+    "y": 5367,
+    "w": 158,
+    "h": 74,
+    "text": "use the tool",
+    "href": "/future-acca-qualification-transition-tool.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 231,
+    "y": 5361,
+    "w": 80,
+    "h": 80,
+    "text": "happy person using a tablet and drinking coffee in urban off",
+    "file": "media_1d1ce1666aa4af743815d5c64213cdf2f8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 5514,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 5554,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 5554,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5599508"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5881,
+    "w": 312,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5881,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5930,
+    "w": 312,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5930,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5979,
+    "w": 312,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 24,
+    "y": 5979,
+    "w": 312,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 6076,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 6151,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 6209,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 6209,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 6245,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 6245,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 6281,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 6281,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 49,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "accountancy redefined",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "new transition guidance released",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "we’re redesigning our qualification for a redefined profession",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "what does this mean for you?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "acca students",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "acca affiliates",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "acca members",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "employers",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "learning providers",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "considering joining us?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "sustainability and social impact",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "use our helpful transition tool",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"use our helpful transition tool\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 208,
+    "w": 192,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 248,
+    "w": 141,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 306,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 330,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 399,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 508,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 535,
+    "w": 265,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 567,
+    "w": 93,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 604,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 628,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 652,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 705,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 729,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 822,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 850,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 878,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1148,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1172,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1196,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1220,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1244,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1268,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1308,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1332,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1356,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1380,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1404,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1428,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1452,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1476,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1520,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1612,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 1722,
+    "w": 165,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1771,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1795,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1819,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2001,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2050,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2074,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2256,
+    "w": 173,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2305,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2329,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2511,
+    "w": 114,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2560,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2584,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2608,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2790,
+    "w": 203,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2839,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2863,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2887,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3069,
+    "w": 253,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3118,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3142,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3332,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3422,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3450,
+    "w": 61,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3518,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3546,
+    "w": 134,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3614,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3682,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3760,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3802,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3826,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3850,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3874,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3898,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3922,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3946,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3970,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3994,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4018,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4071,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4286,
+    "w": 240,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4334,
+    "w": 269,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4382,
+    "w": 188,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4430,
+    "w": 274,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4478,
+    "w": 279,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4526,
+    "w": 271,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4574,
+    "w": 220,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4622,
+    "w": 214,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4670,
+    "w": 305,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4718,
+    "w": 160,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4766,
+    "w": 180,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4814,
+    "w": 308,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4862,
+    "w": 198,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4910,
+    "w": 112,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4980,
+    "w": 245,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5008,
+    "w": 79,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5040,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 5140,
+    "w": 166,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5172,
+    "w": 151,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5209,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5233,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5257,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5281,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5305,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5329,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 5382,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 102,
+    "y": 5406,
+    "w": 28,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 5516,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5894,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5943,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5992,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 6209,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 6209,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 6245,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 6245,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6281,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6281,
+    "w": 75,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 208,
+    "w": 192,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 248,
+    "w": 141,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 306,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 330,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 399,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 508,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 535,
+    "w": 265,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 567,
+    "w": 93,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 604,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 628,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 652,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 705,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 729,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 822,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 850,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 878,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1148,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1172,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1196,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1220,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1244,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1268,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1308,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1332,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1356,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1380,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1404,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1428,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1452,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1476,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1520,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1612,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 1722,
+    "w": 165,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 1771,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1795,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1819,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2001,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2050,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2074,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2256,
+    "w": 173,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2305,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2329,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2511,
+    "w": 114,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2560,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2584,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2608,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2790,
+    "w": 203,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 2839,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2863,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2887,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3069,
+    "w": 253,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3118,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3142,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3332,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3422,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3450,
+    "w": 61,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3518,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3546,
+    "w": 134,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3614,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 3682,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3760,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3802,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3826,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3850,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3874,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3898,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3922,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3946,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3970,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3994,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4018,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4071,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4286,
+    "w": 240,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4334,
+    "w": 269,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4382,
+    "w": 192,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4430,
+    "w": 274,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4478,
+    "w": 279,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4526,
+    "w": 271,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4574,
+    "w": 220,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4622,
+    "w": 214,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4670,
+    "w": 305,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4718,
+    "w": 160,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4766,
+    "w": 180,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4814,
+    "w": 308,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4862,
+    "w": 198,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4910,
+    "w": 112,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 4980,
+    "w": 245,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5008,
+    "w": 79,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5040,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 49,
+    "y": 5140,
+    "w": 166,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5172,
+    "w": 151,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 5209,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5233,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5257,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5281,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5305,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 5329,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 5382,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 102,
+    "y": 5406,
+    "w": 28,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 5516,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5895,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5944,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5993,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 6209,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 6209,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 6245,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 6245,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6281,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6281,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

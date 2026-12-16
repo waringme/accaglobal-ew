@@ -1,0 +1,104 @@
+/* candidate-text-image — hub copy | figure rows (source .grid-container (5 % / 70px side padding)
+   > .row (30px above and below) > .col-sm-6 (15px gutters)). */
+.candidate-text-image {
+  padding: 0 5%;
+}
+
+.candidate-text-image .text-image-row {
+  display: flow-root;
+  padding: 30px 0;
+}
+
+.candidate-text-image .text-image-col {
+  padding: 0 15px;
+}
+
+.candidate-text-image .text-image-body :is(h2, h3) {
+  margin: 0;
+  color: #000;
+  font-size: 3.4rem;
+  font-weight: 400;
+  line-height: 5.4rem;
+}
+
+.candidate-text-image .text-image-body p {
+  margin: 20px 0 0;
+  color: #595959;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-text-image .text-image-links {
+  margin-top: 40px;
+}
+
+.candidate-text-image .text-image-links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-text-image .text-image-links li {
+  margin: 0 0 -1px;
+  padding-top: 20px;
+  border: 1px solid #e5e5e5;
+  border-width: 1px 0;
+}
+
+.candidate-text-image .text-image-links li:last-child {
+  margin-bottom: 0;
+}
+
+.candidate-text-image .text-image-links a:any-link {
+  position: relative;
+  display: block;
+  padding: 10px 59px 10px 10px;
+  color: #000;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+  text-decoration: none;
+}
+
+.candidate-text-image .text-image-links a:hover {
+  color: #c80000;
+}
+
+.candidate-text-image .text-image-link-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  margin-top: -7px;
+  color: #c80000;
+  font-size: 1.4rem;
+  line-height: 14px;
+}
+
+.candidate-text-image .text-image-picture {
+  display: table;
+  margin: 3px 20px 10px 0;
+}
+
+.candidate-text-image .text-image-picture :is(picture, img) {
+  display: inline;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  .candidate-text-image .text-image-col {
+    float: left;
+    width: 50%;
+  }
+}
+
+@media (width >= 960px) {
+  .candidate-text-image {
+    padding: 0 70px;
+  }
+}
+
+/* the source's two empty grid rows after the last copy | figure row */
+.candidate-text-image .text-image-row:last-child {
+  margin-bottom: 122px;
+}

@@ -1,0 +1,57 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/pixel-iter1.json",
+    "pct": 3.72,
+    "alignedPct": 3.72,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 256,
+    "noiseFloor": 0.68,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T20:41:35.005Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3652:256"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/units-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/live-snapshot.json",
+    "capturedAt": "2026-12-15T20:41:12.843Z",
+    "contentHash": "sha256:4384b6c8bc2c805f358417f92e7e37c4b0ab1b32f29714fa3b876f70544e2477"
+  },
+  "structural": 10,
+  "nothingLost": 1,
+  "at": "2026-12-15T20:42:54.776Z"
+}

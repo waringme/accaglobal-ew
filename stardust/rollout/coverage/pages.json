@@ -1,0 +1,3681 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T21:32:39.888Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T12:45:01.700Z",
+  "pages": [
+    {
+      "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "path": "/gb/en/business-finance/applying-finance/bank-loans",
+      "title": "Bank loans | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5bfe4096f7975f1a9728feb36571b9cd650428480b0166b8f657dd77b15d4242",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-bank-loans-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/bank-loans.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/bank-loans",
+        "deployedAt": "2026-12-15T23:30:05.105Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.85,
+          "heightDelta": 91,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-barter-html",
+      "path": "/gb/en/business-finance/applying-finance/barter",
+      "title": "Barter | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:64911110b199272242cfb59c766fcae04003c3749897cbb1bc50bdecb6bf8a95",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-barter-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/barter",
+        "deployedAt": "2026-12-15T23:30:05.193Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.64,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+      "path": "/gb/en/business-finance/applying-finance/business-angels",
+      "title": "Business Angels | Applying for finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c41279277dade66d757f90cc1e9285cb62295db179afb9f42e071f4e752a01ae",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-business-angels-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/business-angels.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/business-angels",
+        "deployedAt": "2026-12-15T23:30:05.285Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.83,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+      "path": "/gb/en/business-finance/applying-finance/business-credit-cards",
+      "title": "Business credit cards | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:429a0d61cbf5313ebe496b24162185939792491bf4c20b667acb2cb737e802c9",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-business-credit-cards-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Business-Credit-Cards.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/business-credit-cards",
+        "deployedAt": "2026-12-15T23:30:05.382Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.44,
+          "heightDelta": 60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+      "path": "/gb/en/business-finance/applying-finance/cashflow",
+      "title": "Cashflow finance / invoice factoring | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fd49c4c5037ceba29f6ceb74f0cc7e86ab17bc13a0a375f861253bce71c02b2f",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-cashflow-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/cashflow.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/cashflow",
+        "deployedAt": "2026-12-15T23:30:05.479Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.96,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-eis-html",
+      "path": "/gb/en/business-finance/applying-finance/eis",
+      "title": "EIS | Applying for finance | Business finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d9514185960ebdeb4a0c1b9bdb2bbb55f0153cb9dd8c799989755da6f92ae3f0",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-eis-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/EIS.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/eis",
+        "deployedAt": "2026-12-15T23:30:05.577Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.76,
+          "heightDelta": 74,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+      "path": "/gb/en/business-finance/applying-finance/friends-family",
+      "title": "Friends and family | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7b2f140018361bcae0bf01cccfea0ef0d759e6b0aa5023e360ddd139d54c5427",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-friends-family-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/friends-family.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/friends-family",
+        "deployedAt": "2026-12-15T23:30:05.696Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.09,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-grants-html",
+      "path": "/gb/en/business-finance/applying-finance/grants",
+      "title": "Grants | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:05ad007dd5e919a9ecfd938bc0c3963cd314e0229a07074eec53cac3119a208a",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-grants-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/grants.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/grants",
+        "deployedAt": "2026-12-15T23:30:05.804Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.15,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+      "path": "/gb/en/business-finance/applying-finance/hp-leasing",
+      "title": "Hire Purchase / Leasing | Applying for finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:add9c9fe2be192f62ea9e00161a4a70c30301d62f4661caeaba377e461e34a9f",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-hp-leasing-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/hp-leasing.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance/hp-leasing",
+        "deployedAt": "2026-12-15T23:30:05.908Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.36,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-html",
+      "path": "/gb/en/business-finance/applying-finance",
+      "title": "Applying for finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:38c156d41b94477c1ab14a05e1c598986f1f29f3b6d5fbb8ae9e1b5225f126cf",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/applying-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/applying-finance",
+        "deployedAt": "2026-12-15T23:30:06.013Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.89,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-business-plan-html",
+      "path": "/gb/en/business-finance/business-plans/business-plan",
+      "title": "Writing your business plan | Business plans | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4694d1e350213ad0d5d45e207f4f2cf65dce39b34672264ec6a2303f60520be1",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-business-plan-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/business-plans/business-plan.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/business-plans/business-plan",
+        "deployedAt": "2026-12-15T23:30:06.111Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.3,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+      "path": "/gb/en/business-finance/business-plans/example-cashflow",
+      "title": "Example of a cashflow | Business plans | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1353dbfc6d5210c6e5332e76793dc55b10f7c7e18218567fbc69469653dbefa8",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-example-cashflow-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-cashflow.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/business-plans/example-cashflow",
+        "deployedAt": "2026-12-15T23:30:06.209Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.12,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-plan-html",
+      "path": "/gb/en/business-finance/business-plans/example-plan",
+      "title": "Example of a business plan | Business plans | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8f08620dd32f392b4b7e49e203dfe8cb764c8cc6a7a644ee428fc1ea3d10ae67",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-example-plan-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-plan.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/business-plans/example-plan",
+        "deployedAt": "2026-12-15T23:30:06.311Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.94,
+          "heightDelta": 99,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-html",
+      "path": "/gb/en/business-finance/business-plans",
+      "title": "Business plans and cashflow | Business Finance | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:baee97cc21586929b903a48d401d1b4ade917736ae123b09c4d4d457bb9c52e8",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/business-plans.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/business-plans",
+        "deployedAt": "2026-12-15T23:30:06.399Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.58,
+          "heightDelta": 77,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-html",
+      "path": "/gb/en/business-finance",
+      "title": "Business finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:85502b647c799c5d9a09a7afa4511f343efc13400fb8967fb147e3feb41edc5a",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance",
+        "deployedAt": "2026-12-15T23:30:06.503Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.84,
+          "heightDelta": -66,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+      "path": "/gb/en/business-finance/right-finance/costs-finance",
+      "title": "Costs of finance | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:18bd6ac9d30ccfec509891c1e98fe94b67d8468d9ed16a8a26f362b63e216736",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-costs-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/costs-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/costs-finance",
+        "deployedAt": "2026-12-15T23:30:06.595Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.64,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+      "path": "/gb/en/business-finance/right-finance/equity-finance",
+      "title": "Equity finance | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6929a600d2b5d903f841eca4ae2e956f58e673150e8f4368247119e9d65af669",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-equity-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/equity-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/equity-finance",
+        "deployedAt": "2026-12-15T23:30:06.692Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.43,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+      "path": "/gb/en/business-finance/right-finance/gate-inn",
+      "title": "Gate Inn | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:edf5ccc8c4b8a9f39557a8220da8cd792f00ab969ee425b26faa32ec42aa8a47",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-gate-inn-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/gate-inn.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/gate-inn",
+        "deployedAt": "2026-12-15T23:30:06.786Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.95,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-html",
+      "path": "/gb/en/business-finance/right-finance",
+      "title": "The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bd45495d5a7748e452304f899df167cd104c16202d28e68f9f1d5de664efdce4",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance",
+        "deployedAt": "2026-12-15T23:30:06.880Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.29,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/large-businesses",
+      "title": "Large businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:beae92130ea24fdc7eb87443f4fa70063654381087ea9c36f2b90d6696b1fecd",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-large-businesses-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/large-businesses.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/large-businesses",
+        "deployedAt": "2026-12-15T23:30:06.976Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.57,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lending-code-html",
+      "path": "/gb/en/business-finance/right-finance/lending-code",
+      "title": "The Lending Code | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa71b0cf6738e5e6286465881de7c3552444c63e3c025b4387b307defde8d7d2",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-lending-code-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lending-code.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/lending-code",
+        "deployedAt": "2026-12-15T23:30:07.072Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.79,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+      "path": "/gb/en/business-finance/right-finance/lsi-gifts",
+      "title": "LSi Gifts | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ecdbc3c9281b6958856fd7da0014e7a4ec4142fc469ebd376b91ab31d727d3a9",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-lsi-gifts-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lsi-gifts.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/lsi-gifts",
+        "deployedAt": "2026-12-15T23:30:07.158Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.38,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+      "path": "/gb/en/business-finance/right-finance/medium-sized",
+      "title": "Medium-sized businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c6853311e0e365a5b84ad85ec6994f296611c2c751ade07cf3b687e312cf07a5",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-medium-sized-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/medium-sized.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/medium-sized",
+        "deployedAt": "2026-12-15T23:30:07.241Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.48,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+      "path": "/gb/en/business-finance/right-finance/mg-engineering",
+      "title": "MG Engineering | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:980ee80d4fb1d802ca808d94b0d8152ee47aa8f466138dcddb6997d37e804b33",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-mg-engineering-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-engineering.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/mg-engineering",
+        "deployedAt": "2026-12-15T23:30:07.326Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.87,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+      "path": "/gb/en/business-finance/right-finance/mg-stores",
+      "title": "M&G Stores | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1cd4acf357f81bd9574925a37f8f305b3a16467b887bb5a7d01e7ba5b3fea8ab",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-mg-stores-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-stores.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/mg-stores",
+        "deployedAt": "2026-12-15T23:30:07.407Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.7,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/micro-businesses",
+      "title": "Micro businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b7f2815af8b0d069da1906ff6d5036b8837cb26bb08ebf6bce1d51e8b4b1e2fd",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-micro-businesses-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/micro-businesses.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/micro-businesses",
+        "deployedAt": "2026-12-15T23:30:07.483Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.69,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-need-use-html",
+      "path": "/gb/en/business-finance/right-finance/need-use",
+      "title": "Need/use | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e3986a5f44d033baf1f84cd47f6b4c6d0bdacdec7645c0e7556cb8211617622f",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-need-use-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/need-use.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/need-use",
+        "deployedAt": "2026-12-15T23:30:07.565Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.43,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-security-html",
+      "path": "/gb/en/business-finance/right-finance/security",
+      "title": "Security | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:08fd3a8a7df8ea457bf130327be9fb8d73a3df97cbb61bdecfc2bb7e31ed8c54",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-security-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/security.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/security",
+        "deployedAt": "2026-12-15T23:30:07.641Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.56,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+      "path": "/gb/en/business-finance/right-finance/sky-chinese",
+      "title": "Sky Chinese | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6b0cc80399ee18e52a38d6e6386e739041dc547da22773a4b53a9da725986860",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-sky-chinese-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/sky-chinese.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/sky-chinese",
+        "deployedAt": "2026-12-15T23:30:07.726Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.89,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/small-businesses",
+      "title": "Small businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c878479290cedcd838f7a78c07cbe502139964bbaae080289e4b9f372c6e7b1f",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-small-businesses-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/small-businesses.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/small-businesses",
+        "deployedAt": "2026-12-15T23:30:07.806Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.52,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-start-ups-html",
+      "path": "/gb/en/business-finance/right-finance/start-ups",
+      "title": "Start-ups | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c5d7bbb43870dea965c2b5511c8681dfb38e748e9b1ac277bdd38bb31dce6ca8",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-start-ups-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/start-ups.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/start-ups",
+        "deployedAt": "2026-12-15T23:30:07.901Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.89,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-starting-business-html",
+      "path": "/gb/en/business-finance/right-finance/starting-business",
+      "title": "Starting a business | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2894de8a482d920ba039a5bc8618f93c822f7a142c9a8ffff6f9e4386a01020b",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-starting-business-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/starting-business.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/starting-business",
+        "deployedAt": "2026-12-15T23:30:07.980Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.25,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+      "path": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives",
+      "title": "Tax reliefs and incentives | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0b23bb9ef5d4db56fc71b392b2fa9b70f7178fa737479c523f294792c91af2e1",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/tax-reliefs-and-incentives",
+        "deployedAt": "2026-12-16T03:44:39.451Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.51,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-timing-html",
+      "path": "/gb/en/business-finance/right-finance/timing",
+      "title": "Timing | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0eb6e0869be7bc5927d68cf900e5ed9921f5dfbadcad3f2c25f631a2bfa6e2ab",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-timing-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/right-finance/timing.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/right-finance/timing",
+        "deployedAt": "2026-12-16T03:44:39.534Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.56,
+          "heightDelta": 60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-bartering-html",
+      "path": "/gb/en/business-finance/types-finance/bartering",
+      "title": "Barter | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:206054403d0078a1532b5a05e22facb7c2d6f249b47e9bd5351b8e429ed84b6c",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-bartering-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/bartering",
+        "deployedAt": "2026-12-16T03:44:39.638Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.4,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-angels-html",
+      "path": "/gb/en/business-finance/types-finance/business-angels",
+      "title": "Business Angels | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c093ce6ad67f57210e1e27788e580b40ce3d0ba3b4eb4b13a09170224ad1ba70",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-business-angels-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/business-angels.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/business-angels",
+        "deployedAt": "2026-12-16T03:44:39.852Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.19,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-credit-html",
+      "path": "/gb/en/business-finance/types-finance/business-credit",
+      "title": "Business credit cards | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0adde127a3f84da57fee81b02e98c3505cab277e663e9585960d18f1f1f83afa",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-business-credit-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/business-credit.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/business-credit",
+        "deployedAt": "2026-12-16T03:44:40.079Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.45,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+      "path": "/gb/en/business-finance/types-finance/cashflow-invoice",
+      "title": "Cashflow finance and invoice factoring | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d34201f3cd6cf5e8fd427eab76f376b91e8639d01946ab9cf364f2f78017109a",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-cashflow-invoice-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/cashflow-invoice.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/cashflow-invoice",
+        "deployedAt": "2026-12-16T03:44:40.177Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.33,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-eis-html",
+      "path": "/gb/en/business-finance/types-finance/eis",
+      "title": "EIS | Types of Finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:65adf737a6ff247fdbfd2100afbfedf354c46a4930abf6c969861c8843cab09c",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-eis-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/EIS.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/eis",
+        "deployedAt": "2026-12-16T03:44:40.293Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.55,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-friends-family-html",
+      "path": "/gb/en/business-finance/types-finance/friends-family",
+      "title": "Friends and family | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6a21812c3ed2b1caa48fd36564423e56e1afb0e1999b66a616e17131981ea68f",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-friends-family-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/friends-family.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/friends-family",
+        "deployedAt": "2026-12-16T03:44:40.382Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.43,
+          "heightDelta": 36,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-grants-html",
+      "path": "/gb/en/business-finance/types-finance/grants",
+      "title": "Grants | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b67e063d8f3a7d9595f91220b5beb7f309fb3bf5dc323b5db1c140387a321c2c",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-grants-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/grants.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/grants",
+        "deployedAt": "2026-12-16T03:44:40.542Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.84,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+      "path": "/gb/en/business-finance/types-finance/hire-purchase",
+      "title": "Hire purchase and leasing | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d00de8a7e27836c7b75c958d871d5e445865d93f5f64903f86d0754e426666f2",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-hire-purchase-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/hire-purchase.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/hire-purchase",
+        "deployedAt": "2026-12-16T03:44:40.663Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.39,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-html",
+      "path": "/gb/en/business-finance/types-finance",
+      "title": "Types of finance | Business finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c619971924f40fde4e9c7687d8b6caf890eec998bb2fc6aaba2eae0c0c511f53",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance",
+        "deployedAt": "2026-12-16T03:44:40.788Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.68,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-loans-html",
+      "path": "/gb/en/business-finance/types-finance/loans",
+      "title": "Bank loans | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "gb-en-business-finance-types-finance-loans-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/gb/en/business-finance/types-finance/loans.html",
+        "metaJson": "stardust/migrated/gb/en/business-finance/types-finance/loans._meta.json",
+        "sourceHash": "sha256:f9c99b30c9e217ad689a2965e11b42dbd10ba8003e10f3222883f232dc88660b",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html"
+      },
+      "blocks": [
+        "candidate-hero-banner",
+        "candidate-breadcrumb",
+        "candidate-section-menu",
+        "candidate-page-share",
+        "candidate-page-intro",
+        "candidate-body-copy",
+        "candidate-advert"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/loans",
+        "deployedAt": "2026-12-15T22:49:30.195Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.72,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-options-html",
+      "path": "/gb/en/business-finance/types-finance/options",
+      "title": "Options | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:458d7d84f2aba9664c93a7b700e05705f212c5547dfdf4742426877346b22b38",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-options-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/options.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/options",
+        "deployedAt": "2026-12-16T03:44:40.878Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.39,
+          "heightDelta": -30,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-overdraft-html",
+      "path": "/gb/en/business-finance/types-finance/overdraft",
+      "title": "Overdraft | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c5fd40a768ed207021ed986b4364fdce7ecaa37288454f3acf5d3f6943368322",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-overdraft-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/overdraft.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/overdraft",
+        "deployedAt": "2026-12-16T03:44:40.998Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.36,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+      "path": "/gb/en/business-finance/types-finance/peer-to-peer-finance",
+      "title": "Peer-to-peer finance | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8c3998efe85e2c47e3d614e864cae703614ca612c21f320f2c0f36327ce75b15",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-peer-to-peer-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/peer-to-peer-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/peer-to-peer-finance",
+        "deployedAt": "2026-12-16T03:44:41.062Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.23,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-stock-market-html",
+      "path": "/gb/en/business-finance/types-finance/stock-market",
+      "title": "Stock market listing | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fab223517d6e44d3d9a4f791ee262f12e2fd97f336c674ae840b0fb347c8d4e1",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-stock-market-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/stock-market.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/stock-market",
+        "deployedAt": "2026-12-16T03:44:41.124Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.33,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+      "path": "/gb/en/business-finance/types-finance/trade-credit",
+      "title": "Trade credit | Types of finance | Business finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aeaae8674b5529a700423dc2b0664f14cfc9827b43d81cec38e0dc3e45e49f77",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-trade-credit-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/trade-credit.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/trade-credit",
+        "deployedAt": "2026-12-16T03:44:41.247Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.26,
+          "heightDelta": 50,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+      "path": "/gb/en/business-finance/types-finance/trade-loans",
+      "title": "Trade loans | Types of finance | Business Finance | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:49c2d0ac5409d08893a85d735bcb8f975e875f15aaeb06b57ed9db6cb1c4687e",
+        "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-trade-loans-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/business-finance/types-finance/trade-loans.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/business-finance/types-finance/trade-loans",
+        "deployedAt": "2026-12-16T03:44:41.332Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.53,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+      "title": "ACCA Study Hub+ | Resit Courses",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2235e17944580527ca0ab419fb7c3e4a37df676e9e16e60d114d1803e7700c98",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+        "deployedAt": "2026-12-16T07:18:35.690Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.59,
+          "heightDelta": -18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+      "title": "Meet your tutors | ACCA Study Hub+",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c1ed01098cadba1d91d8d64dca5a21c3f0d13acda188c495289d2ec1f0162430",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+        "deployedAt": "2026-12-16T01:10:56.003Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.89,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              "#placement_389775_0=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "title": "Terms and conditions | ACCA Study Hub+",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d0050d99390455881fd85f6e3705a436e8f375fbaa3669db61b60c088ee449f8",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+        "deployedAt": "2026-12-16T01:10:56.084Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.97,
+          "heightDelta": -9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/audiences",
+      "title": "Audiences",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:583b81e0cac59c21c76297b14fd939641ce526ba458281863f598bdf10d3b309",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-audiences-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/audiences",
+        "deployedAt": "2026-12-16T12:35:07.778Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.76,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "title": "Guidance packs | ACCA",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2f85f8a533350752ba08b8d4e2faa37e91d279270de800780cc8fd8ca4af24f0",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-exam-artefacts-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/exam-artefacts.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+        "deployedAt": "2026-12-16T01:10:56.245Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.59,
+          "heightDelta": 5,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": [
+              "#placement_389775_0=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "title": "The future ACCA Qualification explained",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e91b3f7054d4733b8ec52f1aa7376a53e2e9e3054d5d476f69eca0430f03e865",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+        "deployedAt": "2026-12-16T01:10:56.322Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.84,
+          "heightDelta": -36,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#placement_389775_0=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "path": "/gb/en/campaigns/accountancy-redefined",
+      "title": "Accountancy redefined | ACCA",
+      "templateId": "gb-en-campaigns-accountancy-redefined-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/gb/en/campaigns/accountancy-redefined.html",
+        "metaJson": "stardust/migrated/gb/en/campaigns/accountancy-redefined._meta.json",
+        "sourceHash": "sha256:6cef16cb7f282580cdaf8883f52f7d032bebd5fe6c8ed74f64a32be7d62c3cee",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html"
+      },
+      "blocks": [
+        "candidate-teaser",
+        "candidate-tabs"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/accountancy-redefined",
+        "deployedAt": "2026-12-15T22:56:49.301Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.52,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "path": "/gb/en/campaigns",
+      "title": "Campaigns",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b68cf9594e34943890dd48854a90dee7e5b8e9d1acb85c49aec60f5c9c594971",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns",
+        "deployedAt": "2026-12-16T01:10:56.389Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.74,
+          "heightDelta": 65,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "path": "/gb/en/campaigns/in-practice",
+      "title": "In practice",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:02513e8d986db36fa9be4813ad60974825b880684dffc38a23f870a6e4e1ada0",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-in-practice-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/in-practice.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/in-practice",
+        "deployedAt": "2026-12-16T01:10:56.464Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.27,
+          "heightDelta": 142,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 24,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-renew-your-subscription-html",
+      "path": "/gb/en/campaigns/renew-your-subscription",
+      "title": "Renew your subscription | ACCA",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5bed00ffd1aeef6a7fddbbedbbebf4e73b240eb2e62304c2c9d7aaa137d56cb5",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-renew-your-subscription-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/renew-your-subscription.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/renew-your-subscription",
+        "deployedAt": "2026-12-16T07:18:35.764Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10,
+          "heightDelta": 63,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "title": "Strong public services start with strong public finance.",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7d38716913dc218bf081d601f5b44e77aad74cc5c131c190b5771b9ef9db5caf",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+        "deployedAt": "2026-12-16T07:18:35.835Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.73,
+          "heightDelta": -178,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series",
+      "title": "Talking series",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:02cb3f59dfcf3bc89f1e4f2a0fbc41d13bd30c61083868e3a73ee7929c3eae60",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series",
+        "deployedAt": "2026-12-16T07:18:35.902Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.69,
+          "heightDelta": -33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate",
+      "title": "The Resilient Advocate: Lessons from UK Public Sector Leaders",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:96b9bd4d6089079c4ffd3837e437a19a241d5f3fa5ed2770dc6327a74e10d3bb",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate",
+        "deployedAt": "2026-12-16T07:18:35.978Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.68,
+          "heightDelta": -33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+      "title": "Applied Skills courses | ACCA StudyHub+",
+      "templateId": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+        "metaJson": "stardust/migrated/gb/en/campaigns/study-hub-plus/applied-skills-courses._meta.json",
+        "sourceHash": "sha256:f3c8f73c718d61a60d3b66ef9ad44c8c228910fb3b7b730fc4cfdb62b6525ee1",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html"
+      },
+      "blocks": [
+        "candidate-teaser",
+        "candidate-tabs"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.23,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+      "title": "Frequently asked questions | ACCA Study Hub+",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:91bf54424ef56e32117e97da16425433446f656dc4119eee8117a10cd01e8069",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+        "deployedAt": "2026-12-16T07:18:36.053Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.74,
+          "heightDelta": 63,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "path": "/gb/en/campaigns/study-hub-plus",
+      "title": "ACCA Study Hub+",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:29a95bd0c4029c695c5ef4db5f396f908cc0ebcb37a57a86d130019a96ec60c9",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus",
+        "deployedAt": "2026-12-16T07:18:36.135Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.41,
+          "heightDelta": -97,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+      "title": "Meet your tutors | ACCA StudyHub+",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a630b83b992c1e2f4314daf90fdd69d868f250f85c07195d4a0f2bbd891080a9",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-meet-your-tutors-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/meet-your-tutors.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+        "deployedAt": "2026-12-16T07:18:36.212Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.6,
+          "heightDelta": -2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses",
+      "title": "Strategic Professional courses | ACCA Study Hub+",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6ac256c7f199e153c7f25a2312dbbafe4991e35f6bddc79f7374b2196b8a31d7",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus/strategic-professional-courses",
+        "deployedAt": "2026-12-16T07:18:36.283Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.2,
+          "heightDelta": 15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+      "title": "Terms and conditions | ACCA Study Hub+",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:39c2ea688a86c08e7a51e76c62507b6a6464262d2b681fadd76c67eeeeffa09d",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-terms-and-conditions-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/terms-and-conditions.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+        "deployedAt": "2026-12-16T07:18:36.353Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.55,
+          "heightDelta": -45,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-html",
+      "path": "/gb/en/campaigns/tariffs",
+      "title": "Staying true to our values amid tariffs turmoil",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2847bc66fbd4505d4e49c717fe066a72affc05e6edcfa5547a2abc7d1d3e0e77",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-tariffs-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/tariffs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/tariffs",
+        "deployedAt": "2026-12-16T07:18:36.422Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.11,
+          "heightDelta": -73,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-insights-html",
+      "path": "/gb/en/campaigns/tariffs-insights",
+      "title": "Tariffs turmoil: Explore our perspectives, insights and resources",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:194315ee2043726c5ca1fb38639454e8049f5a594c6060dcd988e578e7a7d876",
+        "currentStatePath": "stardust/current/pages/gb-en-campaigns-tariffs-insights-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/campaigns/tariffs-insights.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/tariffs-insights",
+        "deployedAt": "2026-12-16T07:18:36.495Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.02,
+          "heightDelta": -73,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              ".advertisement=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-html",
+      "path": "/gb/en",
+      "title": "Home | ACCA Global",
+      "templateId": "gb-en-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/gb/en.html",
+        "metaJson": "stardust/migrated/gb/en._meta.json",
+        "sourceHash": "sha256:d8e802eab9457124e05bc187a384a274ebc13f89db6b95338d7cd1cce034128e",
+        "sourceUrl": "https://www.accaglobal.com/gb/en.html"
+      },
+      "blocks": [
+        "candidate-body-copy",
+        "candidate-advert",
+        "candidate-story"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en",
+        "deployedAt": "2026-12-15T21:56:32.221Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.94,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+      "title": "Apply for exemption accreditation | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bdb2e133d2d38c0a97d68fb704424e26f25a202d36f6e49414f84cc65f95f108",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+        "deployedAt": "2026-12-16T03:44:41.394Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.3,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application",
+      "title": "Benefits of exemption accreditation and resources to help | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:096921b2844e53fde74a51304d16c5158535472a5d5e5c4792e3302d60ab71c5",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application",
+        "deployedAt": "2026-12-16T03:44:41.467Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.45,
+          "heightDelta": 13,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions",
+      "title": "Exemption accreditation | Learning providers | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71d1b389f268dd5cb45bf12a64bd221345da301ad13c2d9eddca6b5abb4f1df5",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/learningproviders-exemptions",
+        "deployedAt": "2026-12-16T03:44:41.539Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.7,
+          "heightDelta": -6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+      "title": "Information about the exemption accreditation programme | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:684f839b5714772a0bc01372180f4e5bded97fc1af58a25d7401cdff9e076c57",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+        "deployedAt": "2026-12-16T03:44:41.621Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.78,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications",
+      "title": "Recognition of ACCA qualifications | Exemption accreditation | Learning providers | ACCA | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:34fbdd5dc4c49307b71a28ba707063f7c8bf20f12a54187b36a1abd8798f79cc",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications",
+        "deployedAt": "2026-12-16T03:44:41.705Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.04,
+          "heightDelta": 106,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works",
+      "title": "How an embedded ACCA Master's works | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:951670d746ab3d0953f46431a5e7ea0527108bfb123e1000d2aac43fa0971029",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works",
+        "deployedAt": "2026-12-16T03:44:41.800Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.72,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate",
+      "title": "University partnerships | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:35541b1efe3960f00d3ffb46630e7e755f0d9a72297ad4e74437709d4f07fac8",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/university-partnership-programme-accelerate",
+        "deployedAt": "2026-12-16T03:44:41.879Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.1,
+          "heightDelta": -18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+      "title": "Resources and support, every step of the way | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:177c3aac1df4e36d99a61dea49e5ac69317c750d36857014f5a2a43fce6d388d",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+        "deployedAt": "2026-12-16T03:44:41.952Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.77,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1",
+      "title": "Ways to partner with us | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:07c9f9f037a27fd97add98c6f64b871b7ad5685fe8941f0e5c3b3159ad387b37",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1",
+        "deployedAt": "2026-12-16T03:44:42.028Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.86,
+          "heightDelta": 93,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca/benefits",
+      "title": "Benefits of an ACCA partnership | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:825754a5336e183dc2d72c87e899d3d8d0a564da1f6a94d6e6507fdb7ba3b980",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-why-partner-with-acca-benefits-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/benefits.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/why-partner-with-acca/benefits",
+        "deployedAt": "2026-12-16T03:44:42.091Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.45,
+          "heightDelta": -52,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              ".advert-container--side-bar=.candidate-advert"
+            ]
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca",
+      "title": "University partnerships | ACCA Global",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:79481c6208b09003515f6fb949d89b493465f677c04a0bf66a434d6e156234e2",
+        "currentStatePath": "stardust/current/pages/gb-en-learning-provider-why-partner-with-acca-html.json",
+        "sourceUrl": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/learning-provider/why-partner-with-acca",
+        "deployedAt": "2026-12-16T03:44:42.155Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.71,
+          "heightDelta": 233,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": [
+              ".main > .advert-container=.candidate-advert"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T12:37:21.268Z"
+        }
+      }
+    },
+    {
+      "slug": "search",
+      "path": "/gb/en/search",
+      "title": "Search",
+      "templateId": "search",
+      "source": {
+        "migratedHtml": "dynamics:search",
+        "metaJson": null,
+        "sourceHash": "sha256:49595eeb79c615342fffb5598fb2414410fa728d0024028e30efc1531b251e9b"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/search",
+        "deployedAt": "2026-12-16T12:35:07.840Z",
+        "verifiedAt": "2026-12-16T12:45:01.700Z",
+        "error": null
+      }
+    }
+  ]
+}

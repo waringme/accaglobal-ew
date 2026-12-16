@@ -1,0 +1,207 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4862,
+    "mode": "overlap"
+  },
+  "heightDelta": 412,
+  "differingPixels": 3347772,
+  "pct": 28.39,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-html/diff.png",
+  "masks": [
+    {
+      "yA": 4452,
+      "h": 256,
+      "yB": 4452
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 32.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 27.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 48.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 50.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 47.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 40.7
+    },
+    {
+      "y0": 4500,
+      "y1": 4862,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 17.39,
+    "differingPixels": 2119767,
+    "compared": {
+      "width": 2560,
+      "height": 4762,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 156,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 527,
+        "shift": -8,
+        "cumulative": -14
+      },
+      {
+        "y": 2353,
+        "shift": -207,
+        "cumulative": -221
+      },
+      {
+        "y": 3338,
+        "shift": -81,
+        "cumulative": -302
+      },
+      {
+        "y": 3768,
+        "shift": -77,
+        "cumulative": -379
+      },
+      {
+        "y": 4087,
+        "shift": -21,
+        "cumulative": -400
+      },
+      {
+        "y": 5262,
+        "shift": -12,
+        "cumulative": -412
+      }
+    ],
+    "maxOffset": 412,
+    "totalShift": 412,
+    "insertedRows": 0,
+    "deletedRows": 412,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.5,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.6,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 28.6,
+        "unaligned": 32.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 27.1,
+        "unaligned": 27.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 31.5,
+        "unaligned": 3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 18,
+        "unaligned": 48.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 22.3,
+        "unaligned": 50.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 18,
+        "unaligned": 47.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 12,
+        "unaligned": 40.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": null
+      },
+      {
+        "y0": 5000,
+        "y1": 5274,
+        "pct": 9.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-accountancy-redefined-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 53,
+    "totalShift": 412,
+    "pass": false
+  },
+  "reason": "pixel aligned 17.39% (unaligned 28.39%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.31%)"
+}

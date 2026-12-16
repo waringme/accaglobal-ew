@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:53:47.229Z",
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 2058,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2058,
+    "pct": 12.08,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2058,
+    2058
+  ],
+  "noiseFloor": 1.49,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 792,
+      "h": 256,
+      "pct": 15.2
+    }
+  ],
+  "variableShare": 12.44,
+  "maskArg": "792:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:54:17.651Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:53:42.433Z",
+    "contentHash": "sha256:28e69558ac34729a05239cab93f4bc3987f52cfd0fc66e18832d7c88e129e2c0"
+  }
+}

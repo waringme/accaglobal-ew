@@ -1,0 +1,42 @@
+{
+ "pages": 4,
+ "vendors": [
+  {
+   "host": "www.accaglobal.com",
+   "pages": 4,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "assets.adobedtm.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "tag manager: Adobe Launch",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "www.youtube.com",
+   "pages": 2,
+   "firstParty": false,
+   "role": "video: YouTube",
+   "class": "V",
+   "inCsp": false
+  },
+  {
+   "host": "play.webvideocore.net",
+   "pages": 2,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "_satellite": 2,
+  "adobeDataLayer": 2
+ },
+ "cspHosts": []
+}

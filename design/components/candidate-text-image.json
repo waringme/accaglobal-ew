@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-text-image",
+  "title": "Copy and figure rows",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".text-image-row",
+      "description": "two 50% columns from 768px (30px above/below), stacked below"
+    },
+    {
+      "part": "copy",
+      "selector": ".text-image-copy",
+      "description": "h2 34/54, copy 16/24"
+    },
+    {
+      "part": "links",
+      "selector": ".text-image-links",
+      "description": "bordered bold link list with red arrows"
+    },
+    {
+      "part": "figure",
+      "selector": ".text-image-figure",
+      "description": "figure at its natural size (capped to the column)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "heading, paragraphs and a list of links"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "figure"
+    }
+  ]
+}

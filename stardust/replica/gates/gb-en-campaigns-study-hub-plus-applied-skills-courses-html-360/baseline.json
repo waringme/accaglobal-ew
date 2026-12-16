@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T21:17:57.826Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+  "width": 360,
+  "vh": 900,
+  "height": 5870,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 13,
+    "chains": 2,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5870,
+    "pct": 2.24,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5870,
+    5870
+  ],
+  "noiseFloor": 1.9,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5272,
+      "h": 256,
+      "pct": 59.4
+    }
+  ],
+  "variableShare": 4.36,
+  "maskArg": "5272:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-15T21:18:31.286Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T21:17:53.307Z",
+    "contentHash": "sha256:cd220ed1bb1b47ea40bdf3d7789da6c91739f9aaacc1ca9ec74973ba9c03254a"
+  }
+}

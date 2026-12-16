@@ -1,0 +1,911 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-15T21:33:09.200Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-15T21:33:09.200Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "gb-en-business-finance-applying-finance-bank-loans-html",
+    "gb-en-business-finance-applying-finance-barter-html",
+    "gb-en-business-finance-applying-finance-business-angels-html",
+    "gb-en-business-finance-applying-finance-business-credit-cards-html",
+    "gb-en-business-finance-applying-finance-cashflow-html",
+    "gb-en-business-finance-applying-finance-eis-html",
+    "gb-en-business-finance-applying-finance-friends-family-html",
+    "gb-en-business-finance-applying-finance-grants-html",
+    "gb-en-business-finance-applying-finance-hp-leasing-html",
+    "gb-en-business-finance-applying-finance-html",
+    "gb-en-business-finance-business-plans-business-plan-html",
+    "gb-en-business-finance-business-plans-example-cashflow-html",
+    "gb-en-business-finance-business-plans-example-plan-html",
+    "gb-en-business-finance-business-plans-html",
+    "gb-en-business-finance-html",
+    "gb-en-business-finance-right-finance-costs-finance-html",
+    "gb-en-business-finance-right-finance-equity-finance-html",
+    "gb-en-business-finance-right-finance-gate-inn-html",
+    "gb-en-business-finance-right-finance-html",
+    "gb-en-business-finance-right-finance-large-businesses-html",
+    "gb-en-business-finance-right-finance-lending-code-html",
+    "gb-en-business-finance-right-finance-lsi-gifts-html",
+    "gb-en-business-finance-right-finance-medium-sized-html",
+    "gb-en-business-finance-right-finance-mg-engineering-html",
+    "gb-en-business-finance-right-finance-mg-stores-html",
+    "gb-en-business-finance-right-finance-micro-businesses-html",
+    "gb-en-business-finance-right-finance-need-use-html",
+    "gb-en-business-finance-right-finance-security-html",
+    "gb-en-business-finance-right-finance-sky-chinese-html",
+    "gb-en-business-finance-right-finance-small-businesses-html",
+    "gb-en-business-finance-right-finance-start-ups-html",
+    "gb-en-business-finance-right-finance-starting-business-html",
+    "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+    "gb-en-business-finance-right-finance-timing-html",
+    "gb-en-business-finance-types-finance-bartering-html",
+    "gb-en-business-finance-types-finance-business-angels-html",
+    "gb-en-business-finance-types-finance-business-credit-html",
+    "gb-en-business-finance-types-finance-cashflow-invoice-html",
+    "gb-en-business-finance-types-finance-eis-html",
+    "gb-en-business-finance-types-finance-friends-family-html",
+    "gb-en-business-finance-types-finance-grants-html",
+    "gb-en-business-finance-types-finance-hire-purchase-html",
+    "gb-en-business-finance-types-finance-html",
+    "gb-en-business-finance-types-finance-options-html",
+    "gb-en-business-finance-types-finance-overdraft-html",
+    "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+    "gb-en-business-finance-types-finance-stock-market-html",
+    "gb-en-business-finance-types-finance-trade-credit-html",
+    "gb-en-business-finance-types-finance-trade-loans-html",
+    "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+    "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+    "gb-en-learning-provider-learningproviders-exemptions-html",
+    "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+    "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+    "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+    "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+    "gb-en-learning-provider-why-partner-with-acca-html",
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+    "gb-en-campaigns-renew-your-subscription-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+    "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+    "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+    "gb-en-campaigns-study-hub-plus-html",
+    "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+    "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+    "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+    "gb-en-campaigns-tariffs-html",
+    "gb-en-campaigns-tariffs-insights-html",
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+    "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+    "gb-en-campaigns-accountancy-redefined-audiences-html",
+    "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+    "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+    "gb-en-campaigns-html",
+    "gb-en-campaigns-in-practice-html",
+    "gb-en-business-finance-types-finance-loans-html",
+    "gb-en-campaigns-accountancy-redefined-html",
+    "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+    "gb-en-html"
+  ],
+  "steps": [
+    {
+      "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "path": "/gb/en/business-finance/applying-finance/bank-loans",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-barter-html",
+      "path": "/gb/en/business-finance/applying-finance/Barter",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+      "path": "/gb/en/business-finance/applying-finance/business-angels",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+      "path": "/gb/en/business-finance/applying-finance/Business-Credit-Cards",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+      "path": "/gb/en/business-finance/applying-finance/cashflow",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-eis-html",
+      "path": "/gb/en/business-finance/applying-finance/EIS",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+      "path": "/gb/en/business-finance/applying-finance/friends-family",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-grants-html",
+      "path": "/gb/en/business-finance/applying-finance/grants",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+      "path": "/gb/en/business-finance/applying-finance/hp-leasing",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-html",
+      "path": "/gb/en/business-finance/applying-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-business-plan-html",
+      "path": "/gb/en/business-finance/business-plans/business-plan",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+      "path": "/gb/en/business-finance/business-plans/example-cashflow",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-plan-html",
+      "path": "/gb/en/business-finance/business-plans/example-plan",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-html",
+      "path": "/gb/en/business-finance/business-plans",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-html",
+      "path": "/gb/en/business-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+      "path": "/gb/en/business-finance/right-finance/costs-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+      "path": "/gb/en/business-finance/right-finance/equity-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+      "path": "/gb/en/business-finance/right-finance/gate-inn",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-html",
+      "path": "/gb/en/business-finance/right-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/large-businesses",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lending-code-html",
+      "path": "/gb/en/business-finance/right-finance/lending-code",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+      "path": "/gb/en/business-finance/right-finance/lsi-gifts",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+      "path": "/gb/en/business-finance/right-finance/medium-sized",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+      "path": "/gb/en/business-finance/right-finance/mg-engineering",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+      "path": "/gb/en/business-finance/right-finance/mg-stores",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/micro-businesses",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-need-use-html",
+      "path": "/gb/en/business-finance/right-finance/need-use",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-security-html",
+      "path": "/gb/en/business-finance/right-finance/security",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+      "path": "/gb/en/business-finance/right-finance/sky-chinese",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/small-businesses",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-start-ups-html",
+      "path": "/gb/en/business-finance/right-finance/start-ups",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-starting-business-html",
+      "path": "/gb/en/business-finance/right-finance/starting-business",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+      "path": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-timing-html",
+      "path": "/gb/en/business-finance/right-finance/timing",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-bartering-html",
+      "path": "/gb/en/business-finance/types-finance/bartering",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-angels-html",
+      "path": "/gb/en/business-finance/types-finance/business-angels",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-credit-html",
+      "path": "/gb/en/business-finance/types-finance/business-credit",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+      "path": "/gb/en/business-finance/types-finance/cashflow-invoice",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-eis-html",
+      "path": "/gb/en/business-finance/types-finance/EIS",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-friends-family-html",
+      "path": "/gb/en/business-finance/types-finance/friends-family",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-grants-html",
+      "path": "/gb/en/business-finance/types-finance/grants",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+      "path": "/gb/en/business-finance/types-finance/hire-purchase",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-html",
+      "path": "/gb/en/business-finance/types-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-options-html",
+      "path": "/gb/en/business-finance/types-finance/options",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-overdraft-html",
+      "path": "/gb/en/business-finance/types-finance/overdraft",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+      "path": "/gb/en/business-finance/types-finance/peer-to-peer-finance",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-stock-market-html",
+      "path": "/gb/en/business-finance/types-finance/stock-market",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+      "path": "/gb/en/business-finance/types-finance/trade-credit",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+      "path": "/gb/en/business-finance/types-finance/trade-loans",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca/benefits",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-renew-your-subscription-html",
+      "path": "/gb/en/campaigns/renew-your-subscription",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "path": "/gb/en/campaigns/study-hub-plus",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-html",
+      "path": "/gb/en/campaigns/tariffs",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-insights-html",
+      "path": "/gb/en/campaigns/tariffs-insights",
+      "templateId": "campaign",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/audiences",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "path": "/gb/en/campaigns",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "path": "/gb/en/campaigns/in-practice",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-loans-html",
+      "path": "/gb/en/business-finance/types-finance/loans",
+      "templateId": "gb-en-business-finance-types-finance-loans-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-hero-banner",
+          "edsBlockName": "candidate-hero-banner"
+        },
+        {
+          "id": "candidate-breadcrumb",
+          "edsBlockName": "candidate-breadcrumb"
+        },
+        {
+          "id": "candidate-section-menu",
+          "edsBlockName": "candidate-section-menu"
+        },
+        {
+          "id": "candidate-page-share",
+          "edsBlockName": "candidate-page-share"
+        },
+        {
+          "id": "candidate-page-intro",
+          "edsBlockName": "candidate-page-intro"
+        },
+        {
+          "id": "candidate-body-copy",
+          "edsBlockName": "candidate-body-copy"
+        },
+        {
+          "id": "candidate-advert",
+          "edsBlockName": "candidate-advert"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "path": "/gb/en/campaigns/accountancy-redefined",
+      "templateId": "gb-en-campaigns-accountancy-redefined-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-teaser",
+          "edsBlockName": "candidate-teaser"
+        },
+        {
+          "id": "candidate-tabs",
+          "edsBlockName": "candidate-tabs"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+      "templateId": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-teaser",
+          "edsBlockName": "candidate-teaser",
+          "convertedBy": "gb-en-campaigns-accountancy-redefined-html"
+        },
+        {
+          "id": "candidate-tabs",
+          "edsBlockName": "candidate-tabs",
+          "convertedBy": "gb-en-campaigns-accountancy-redefined-html"
+        }
+      ]
+    },
+    {
+      "slug": "gb-en-html",
+      "path": "/gb/en",
+      "templateId": "gb-en-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-story",
+          "edsBlockName": "candidate-story"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "candidate-body-copy",
+          "edsBlockName": "candidate-body-copy",
+          "convertedBy": "gb-en-business-finance-types-finance-loans-html"
+        },
+        {
+          "id": "candidate-advert",
+          "edsBlockName": "candidate-advert",
+          "convertedBy": "gb-en-business-finance-types-finance-loans-html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-15T21:33:09.122Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T12:46:45.992Z",
+  "blocks": [
+    {
+      "id": "candidate-advert",
+      "label": "candidate-advert",
+      "kind": "module",
+      "signature": "module:candidate-advert",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html",
+        "gb-en-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html",
+        "gb-en-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-advert",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.764Z"
+      }
+    },
+    {
+      "id": "candidate-body-copy",
+      "label": "candidate-body-copy",
+      "kind": "module",
+      "signature": "module:candidate-body-copy",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html",
+        "gb-en-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html",
+        "gb-en-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-body-copy",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.691Z"
+      }
+    },
+    {
+      "id": "candidate-breadcrumb",
+      "label": "candidate-breadcrumb",
+      "kind": "module",
+      "signature": "module:candidate-breadcrumb",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-breadcrumb",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.380Z"
+      }
+    },
+    {
+      "id": "candidate-hero-banner",
+      "label": "candidate-hero-banner",
+      "kind": "module",
+      "signature": "module:candidate-hero-banner",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-hero-banner",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.299Z"
+      }
+    },
+    {
+      "id": "candidate-page-intro",
+      "label": "candidate-page-intro",
+      "kind": "module",
+      "signature": "module:candidate-page-intro",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-page-intro",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.620Z"
+      }
+    },
+    {
+      "id": "candidate-page-share",
+      "label": "candidate-page-share",
+      "kind": "module",
+      "signature": "module:candidate-page-share",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-page-share",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.538Z"
+      }
+    },
+    {
+      "id": "candidate-section-menu",
+      "label": "candidate-section-menu",
+      "kind": "module",
+      "signature": "module:candidate-section-menu",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "usedByPages": [
+        "gb-en-business-finance-types-finance-loans-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-section-menu",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:49:30.453Z"
+      }
+    },
+    {
+      "id": "candidate-story",
+      "label": "candidate-story",
+      "kind": "module",
+      "signature": "module:candidate-story",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-html"
+      ],
+      "usedByPages": [
+        "gb-en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-story",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-tabs",
+      "label": "candidate-tabs",
+      "kind": "module",
+      "signature": "module:candidate-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-campaigns-accountancy-redefined-html",
+        "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+      ],
+      "usedByPages": [
+        "gb-en-campaigns-accountancy-redefined-html",
+        "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-tabs",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:56:49.436Z"
+      }
+    },
+    {
+      "id": "candidate-teaser",
+      "label": "candidate-teaser",
+      "kind": "module",
+      "signature": "module:candidate-teaser",
+      "source": null,
+      "usedByTemplates": [
+        "gb-en-campaigns-accountancy-redefined-html",
+        "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+      ],
+      "usedByPages": [
+        "gb-en-campaigns-accountancy-redefined-html",
+        "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "candidate-teaser",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T22:56:49.369Z"
+      }
+    }
+  ]
+}

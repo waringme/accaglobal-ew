@@ -1,0 +1,36 @@
+{
+  "round": "canon2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/gb-en-html-1440/diff-canon2.png",
+    "json": "stardust/replica/gates/gb-en-html-1440/pixel-canon2.json",
+    "pct": 0.29,
+    "alignedPct": 0.16,
+    "alignedUsed": true,
+    "totalShift": 1,
+    "steps": [
+      {
+        "y": 3542,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 364,
+    "noiseFloor": 1.16,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T18:45:45.643Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "0:108,3012:256"
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T20:03:28.651Z"
+}

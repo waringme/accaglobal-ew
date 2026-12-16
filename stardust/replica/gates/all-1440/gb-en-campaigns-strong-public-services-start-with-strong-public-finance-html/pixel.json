@@ -1,0 +1,289 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6335,
+    "mode": "overlap"
+  },
+  "heightDelta": -194,
+  "differingPixels": 669466,
+  "pct": 7.65,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/diff.png",
+  "masks": [
+    {
+      "yA": 5792,
+      "h": 256,
+      "yB": 5792
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 9.21,
+  "textBoxes": 131,
+  "textPixels": 1363827,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 14
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 7.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6335,
+      "pct": 7.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 7.65,
+    "differingPixels": 669466,
+    "compared": {
+      "width": 1440,
+      "height": 6335,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 15.8,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 12,
+        "unaligned": 12
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 12.9,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 10.1,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 14,
+        "unaligned": 14
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 7.8,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 9.6,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6335,
+        "pct": 7.3,
+        "unaligned": 7.3
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 9.07,
+      "steps": 4,
+      "totalShift": 204
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.23%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "33ce4e057f4b42e9",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "70d632d6cae0b49c",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7adee252adb78d21",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-list-cards": "ecacb6b16308d42f",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-sequence": "2e048131ef3888f7",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 7,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 85,
+          "controls": 32,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 87,
+          "controls": 35,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:19:57.895Z"
+  }
+}

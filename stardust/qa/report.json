@@ -1,0 +1,49 @@
+{
+  "provenance": {
+    "writtenBy": "stardust:qa/qa",
+    "stardustVersion": "0.0.0",
+    "writtenAt": "2026-12-15T22:05:39.055Z",
+    "againstInput": "https://main--eebdfa6c--aemcoder.aem.live"
+  },
+  "base": "https://main--eebdfa6c--aemcoder.aem.live",
+  "checksRun": [
+    "metadata"
+  ],
+  "inventory": {
+    "pages": 1,
+    "sitemapEntries": 1
+  },
+  "durationSeconds": 1,
+  "summary": {
+    "error": 1,
+    "warn": 1,
+    "info": 1,
+    "allowlisted": 0,
+    "byCheck": {
+      "metadata": 3
+    }
+  },
+  "findings": [
+    {
+      "check": "metadata",
+      "id": "noindex-on-live",
+      "severity": "error",
+      "path": "/gb/en",
+      "message": "page is noindex on the live host (x-robots-tag header)"
+    },
+    {
+      "check": "metadata",
+      "id": "missing-og-type",
+      "severity": "warn",
+      "path": "/gb/en",
+      "message": "page has no og:type"
+    },
+    {
+      "check": "metadata",
+      "id": "missing-og-image-alt",
+      "severity": "info",
+      "path": "/gb/en",
+      "message": "og:image has no og:image:alt"
+    }
+  ]
+}

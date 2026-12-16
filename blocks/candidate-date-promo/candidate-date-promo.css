@@ -1,0 +1,95 @@
+/* candidate-date-promo — grey promo band (source .rf-date-promo--with-icon in a hub column).
+   Padding 10 % left / 30 % right of the column at every width. */
+.candidate-date-promo .date-promo {
+  position: relative;
+  margin-top: 30px;
+  padding: 60px 30% 60px 10%;
+  background-color: #f2f2f2;
+  color: #595959;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-date-promo .date-promo-content {
+  position: relative;
+}
+
+.candidate-date-promo .date-promo-title {
+  margin: 0 0 20px;
+  color: #595959;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+}
+
+.candidate-date-promo .date-promo-content p {
+  margin: 20px 0;
+}
+
+.candidate-date-promo .date-promo-links {
+  margin: 40px 0 -20px;
+}
+
+.candidate-date-promo a.date-promo-button:any-link {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+  border: 1px solid #c80000;
+  color: #c80000;
+  font-size: 0;
+  line-height: 0;
+  text-decoration: none;
+  vertical-align: top;
+}
+
+.candidate-date-promo .date-promo-button-text {
+  display: inline-block;
+  margin-right: 50px;
+  padding: 15px;
+  font-size: 1.4rem;
+  line-height: 1.96rem;
+}
+
+.candidate-date-promo .date-promo-button-icon {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 50px;
+  height: 50px;
+  margin-top: -25px;
+  padding: 15px;
+  border-left: 1px solid #c80000;
+  font-size: 2rem;
+  line-height: 2rem;
+}
+
+.candidate-date-promo a.date-promo-button:hover {
+  background-color: #c80000;
+  color: #fff;
+}
+
+.candidate-date-promo a.date-promo-button:hover .date-promo-button-icon {
+  border-left-color: #fff;
+}
+
+.candidate-date-promo .date-promo-icon {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .candidate-date-promo .date-promo-icon {
+    position: absolute;
+    top: 40px;
+    right: 73px;
+    display: block;
+    width: 100px;
+    height: 100px;
+    color: #c80000;
+    font-size: 10rem;
+    line-height: 10rem;
+  }
+
+  .candidate-date-promo .date-promo-icon::after {
+    content: "\e92d";
+  }
+}

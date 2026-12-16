@@ -1,0 +1,62 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-text",
+  "title": "Campaign rich text",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "intro",
+      "class": "intro",
+      "description": "large standfirst paragraph (32/48 from 1320)"
+    },
+    {
+      "name": "title",
+      "class": "title",
+      "description": "a section title alone; the block below supplies its own top spacing"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".text-inner",
+      "description": "the authored nodes, moved in order (no slotting)"
+    },
+    {
+      "part": "heading",
+      "selector": "h2, h3",
+      "description": "h2 section title with the accent bar; h3 sub-heading"
+    },
+    {
+      "part": "copy",
+      "selector": ".text-inner > p, .text-inner > ul, .text-inner > ol",
+      "description": "paragraphs and lists as written"
+    },
+    {
+      "part": "cta",
+      "selector": ".text-actions .text-cta",
+      "description": "a paragraph holding one link only, rendered as the primary (red) button with an arrow icon"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "heading",
+      "description": "optional h2 section title or h3 sub-heading"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "copy",
+      "required": true
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta",
+      "description": "a lone-link paragraph becomes the button"
+    }
+  ]
+}

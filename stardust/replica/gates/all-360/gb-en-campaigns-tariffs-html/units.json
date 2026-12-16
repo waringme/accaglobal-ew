@@ -1,0 +1,254 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T07:29:20.094Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/tariffs.html",
+  "at": "2026-12-16T06:48:17.093Z",
+  "docH": 4860
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/tariffs",
+  "at": "2026-12-16T07:29:20.039Z",
+  "docH": 4933
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-1600f7fbc2"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:tariffs turmoil",
+       "role": "heading",
+       "text": "tariffs turmoil",
+       "edsText": "tariffs turmoil",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 151,
+        "h": 32
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 119,
+        "h": 64,
+        "sel": "h3#tariffs-turmoil",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -32,
+       "dh": 32,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:explore our perspectives, insights and r",
+       "role": "text",
+       "text": "explore our perspectives, insights and resources",
+       "edsText": "explore our perspectives, insights and resources",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 73,
+        "w": 151,
+        "h": 96
+       },
+       "eds": {
+        "x": 25,
+        "y": 105,
+        "w": 119,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 32,
+       "dw": -32,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:aerial view of cargo ship",
+       "role": "image",
+       "text": "aerial view of cargo ship",
+       "edsText": "aerial view of cargo ship",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 217,
+        "w": 132,
+        "h": 132
+       },
+       "eds": {
+        "x": 25,
+        "y": 249,
+        "w": 119,
+        "h": 132,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 32,
+       "dw": -13,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 349,
+        "w": 24,
+        "h": 72
+       },
+       "eds": {
+        "x": 25,
+        "y": 381,
+        "w": 24,
+        "h": 72,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 32,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 25,
+       "y": 249,
+       "w": 119,
+       "h": 132,
+       "absY": 3675,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 8,
+       "y": 3402,
+       "w": 201,
+       "h": 451
+      },
+      "eds": {
+       "x": 24,
+       "y": 3426,
+       "w": 169,
+       "h": 483
+      },
+      "dx": 16,
+      "dy": 24,
+      "dw": -32,
+      "dh": 32
+     },
+     "summary": {
+      "elements": 4,
+      "within": 0,
+      "off": 3,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 1,
+  "within": 0,
+  "off": 3,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 3
+ }
+}

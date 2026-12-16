@@ -1,0 +1,15 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en.html (live side from the live snapshot stardust/replica/gates/gb-en-html-360/live-snapshot.json, frozen 2026-12-15T18:51:20.942Z — no live navigation)
+  build: http://localhost:8791/gb-en-html-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+  region live:  div.cmp-header — given by --region, box 0,-20 360×80
+  region build: header.cmp-header — given by --region, box 0,-20 360×80
+  advisory     REST STATE: 85 live / 8 build text(s) inside panels not shown at rest left out (live: opacity:0 85; build: opacity:0 8) — --strict-names counts them
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 0,5667 360×500
+  region build: div.cmp-footer — given by --region, box 0,5665 360×500
+  advisory     REGION OFFSET: page Δy -2px (5667→5665) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 2 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

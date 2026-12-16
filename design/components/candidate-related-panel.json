@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-related-panel",
+  "title": "Related panel",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "links",
+      "class": "links",
+      "description": "related-links icon in the heading; a bullet list of links"
+    },
+    {
+      "name": "documents",
+      "class": "documents",
+      "description": "related-documents icon; one downloadable document per row with its stamp line"
+    },
+    {
+      "name": "info",
+      "class": "info",
+      "description": "additional-information icon; a description paragraph and a lone-link paragraph rendered as the full-width red button"
+    },
+    {
+      "name": "sidebar",
+      "class": "sidebar",
+      "description": "moves the panel into the article layout's sidebar column, above the advert"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "panel",
+      "selector": ".related-panel",
+      "description": "bordered white panel"
+    },
+    {
+      "part": "title",
+      "selector": ".related-panel-title",
+      "description": "heading beside the icon"
+    },
+    {
+      "part": "links",
+      "selector": ".related-panel-content",
+      "description": "red bullet link list"
+    },
+    {
+      "part": "documents",
+      "selector": ".related-panel-items",
+      "description": "download items: stamp line, document name, download icon"
+    },
+    {
+      "part": "image",
+      "selector": ".related-panel-image",
+      "description": "image-only promo (no panel chrome)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "links",
+      "type": "richtext",
+      "part": "links",
+      "description": "a list of links in one cell"
+    },
+    {
+      "name": "documents",
+      "type": "link",
+      "part": "documents",
+      "description": "one row per document: its link, then the stamp line (e.g. Download PDF 122KB)"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7317,
+    "mode": "overlap"
+  },
+  "heightDelta": -36,
+  "differingPixels": 301041,
+  "pct": 11.84,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff.png",
+  "masks": [
+    {
+      "yA": 6472,
+      "h": 256,
+      "yB": 6472
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 13.29,
+  "textBoxes": 163,
+  "textPixels": 683354,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 17
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 17.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 27.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 24.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 19.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7317,
+      "pct": 5.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.81,
+    "differingPixels": 97108,
+    "compared": {
+      "width": 360,
+      "height": 7082,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1584,
+        "shift": 4,
+        "cumulative": 4
+      },
+      {
+        "y": 1831,
+        "shift": 4,
+        "cumulative": 8
+      },
+      {
+        "y": 3112,
+        "shift": -8,
+        "cumulative": 0
+      },
+      {
+        "y": 3694,
+        "shift": 8,
+        "cumulative": 8
+      },
+      {
+        "y": 3846,
+        "shift": 32,
+        "cumulative": 40
+      },
+      {
+        "y": 4792,
+        "shift": -12,
+        "cumulative": 28
+      },
+      {
+        "y": 5315,
+        "shift": 8,
+        "cumulative": 36
+      },
+      {
+        "y": 6728,
+        "shift": 1,
+        "cumulative": 37
+      },
+      {
+        "y": 6960,
+        "shift": -1,
+        "cumulative": 36
+      }
+    ],
+    "maxOffset": 40,
+    "totalShift": 78,
+    "insertedRows": 57,
+    "deletedRows": 21,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.6,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.7,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 11.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 17
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.5,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 10.6,
+        "unaligned": 15.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 7.1,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.5,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 6.5,
+        "unaligned": 24.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 19.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7317,
+        "pct": 0,
+        "unaligned": 5.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 78,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 78px total — +4px at y=1584, +4px at y=1831, −8px at y=3112, +8px at y=3694, +32px at y=3846, −12px at y=4792, … 3 more (bound 73px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.38%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+      "masks": "74234e98afe7498f",
+      "presence": "9ec545178501ccec",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "bf5047b0a5c65691",
+      "reference": "ef5d9222c3f8c502",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "91339d0d74214495",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d7082fedb9954ff8",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-accordion": "f0c56eedabd7890f",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-list-cards": "ecacb6b16308d42f",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-tabs": "d5bd29e7822fd997",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 6,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 5,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler 225x225 creative (setID 389775, dynamic F-10) rotates per load — the source link text is the rotating creative alt (\"ai admin headache\", \"sustainability's high flyer\", or empty), the delivered block carries a static creative with link text \"Advertisement\"; same href (servedbyadbutler redirect.spark) and box (225x225 at the same x/y) — compared by count only (cluster-program, 360; extend round after round 3 lost the selector to the = pair split)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 7,
+          "offPage": 18,
+          "textNodes": 81,
+          "controls": 45,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-item > div.cards-title > h3#read-detailed-transition-guidance",
+            "text": "read detailed transition guidance",
+            "cutMin": 199,
+            "cutMax": 199
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-item > div.cards-description > p",
+            "text": "understand how decisions you make today could affect your jo",
+            "cutMin": 260,
+            "cutMax": 260
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-item > div.cards-actions > p > a.cards-link",
+            "text": "read transition guidance",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-item > div.cards-actions > p > a.cards-link",
+            "text": "read transition guidance",
+            "cutMin": 164,
+            "cutMax": 164
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "div.list-item-content > div.list-item-title > h3#learning-providers > a.list-item-anchor",
+            "text": "learning providers",
+            "cutMin": 150,
+            "cutMax": 150
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "div.list-item-content > div.list-item-title > h3#learning-providers > a.list-item-anchor",
+            "text": "learning providers",
+            "cutMin": 150,
+            "cutMax": 150
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+            "text": "by placing more focus on career success with the introductio",
+            "cutMin": 205,
+            "cutMax": 205
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 6,
+          "offPage": 18,
+          "textNodes": 83,
+          "controls": 47,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:55:36.566Z"
+  }
+}

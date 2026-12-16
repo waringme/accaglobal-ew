@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:28:06.983Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/sky-chinese.html",
+  "width": 360,
+  "vh": 900,
+  "height": 2963,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2963,
+    "pct": 7.22,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2963,
+    2963
+  ],
+  "noiseFloor": 7.22,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 156,
+      "pct": 96.5
+    },
+    {
+      "y": 2072,
+      "h": 276,
+      "pct": 56.2
+    }
+  ],
+  "variableShare": 14.58,
+  "maskArg": "132:156,2072:276",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:28:37.197Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:28:02.502Z",
+    "contentHash": "sha256:4f00fe8824c478fed52b992f64dcf3db65c3f69d42ff6788f56c8a4bf5a7512b"
+  }
+}

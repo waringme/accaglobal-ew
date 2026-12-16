@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:36:33.610Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/EIS.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 5349,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5349,
+    "pct": 0.59,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5349,
+    5349
+  ],
+  "noiseFloor": 0.31,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 11.3
+    }
+  ],
+  "variableShare": 4.79,
+  "maskArg": "712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:37:11.448Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:36:28.892Z",
+    "contentHash": "sha256:c3f6eb1c30905112e70fee0272ba42fd68ba411b16b07ffc959d51fcb8ee257c"
+  }
+}

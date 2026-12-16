@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:56:13.428Z",
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/benefits.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 3740,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3740,
+    "pct": 0.57,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3740,
+    3740
+  ],
+  "noiseFloor": 5.47,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 336,
+      "pct": 78.1
+    },
+    {
+      "y": 2992,
+      "h": 256,
+      "pct": 11
+    }
+  ],
+  "variableShare": 15.83,
+  "maskArg": "252:336,2992:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:56:48.494Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:56:08.509Z",
+    "contentHash": "sha256:d311b50d8c9782fe2475506e86a9e3ec3369b5397bda94dad35dccdc92a8c839"
+  }
+}

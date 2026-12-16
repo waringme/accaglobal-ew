@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:26:06.531Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/micro-businesses.html",
+  "width": 360,
+  "vh": 900,
+  "height": 4627,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4627,
+    "pct": 4.5,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4627,
+    4627
+  ],
+  "noiseFloor": 4.25,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 156,
+      "pct": 94.8
+    },
+    {
+      "y": 3752,
+      "h": 256,
+      "pct": 52.7
+    }
+  ],
+  "variableShare": 8.9,
+  "maskArg": "132:156,3752:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:26:39.725Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:26:01.794Z",
+    "contentHash": "sha256:9dbb1a8ef4c800ee5ae4fd0ab0ba094f02e52721920ae7315bdd6c835d81ebc5"
+  }
+}

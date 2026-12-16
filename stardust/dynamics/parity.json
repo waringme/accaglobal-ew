@@ -1,0 +1,44 @@
+{
+  "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-12-16T12:32:01Z" },
+  "method": "Chrome interactions rebuilt in the header block; search over /query-index.json (helix-query.yaml in the code branch) with a widget on /gb/en/search; adverts and webvideocore embeds rebuilt in blocks; martech carried over in scripts/martech.js with every part disabled.",
+  "features": [
+    { "id": "F-01", "feature": "header mega-menu, mobile drawer, section menu", "class": "M", "pages": 83,
+      "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "header contract + chrome parity at 1440/360 in C-deliver; replay: navigation and region selector present",
+      "checks": [
+        { "type": "dom-count", "path": "/gb/en", "selector": "header .cmp-navigation a", "min": 5 },
+        { "type": "dom-count", "path": "/gb/en", "selector": "header .rf-country-selector-regions-nav-item-link", "min": 3 }
+      ] },
+    { "id": "F-02", "feature": "Global region/locale selector", "class": "I18N", "pages": 83,
+      "disposition": "rebuild-native", "reproducibility": "needs-business-decision", "status": "interim",
+      "owner": "A-3: which locales the switcher lists; interim = the source list verbatim, linking to the source's locale sites",
+      "checks": [ { "type": "dom-count", "path": "/gb/en/business-finance", "selector": "header .rf-country-selector-trigger", "min": 1 } ] },
+    { "id": "F-05", "feature": "header search → results page", "class": "S", "pages": 83,
+      "disposition": "index-backed", "reproducibility": "self", "status": "done",
+      "owner": "A-4: results cover the migrated pages only; the source's third hit for the probe term is outside this run's plan",
+      "verifiedBy": "query-index total 83; 'business angels' → 2 title hits, both source hits in scope",
+      "checks": [
+        { "type": "fetch-json", "url": "/query-index.json", "minRows": 83, "expectKeys": ["data", "total"] },
+        { "type": "search-query", "path": "/gb/en/search", "param": "q", "term": "business angels",
+          "resultSelector": ".search-result", "titleSelector": ".search-result h3",
+          "expectCount": 2, "expectTitles": ["Business Angels"],
+          "expectIncludes": "/gb/en/business-finance/types-finance/business-angels" }
+      ] },
+    { "id": "F-07", "feature": "YouTube", "class": "V", "pages": 1,
+      "disposition": "embed-passthrough", "reproducibility": "self", "status": "done",
+      "verifiedBy": "on the delivered pages YouTube appears only as links (in-practice teaser, footer social link) — no player to replay",
+      "checks": [] },
+    { "id": "F-10", "feature": "AdButler advert placements", "class": "A", "pages": 83,
+      "disposition": "embed-passthrough", "reproducibility": "self", "status": "done",
+      "verifiedBy": "advert block renders the authored creative as fallback; gated in the published-origin table",
+      "checks": [ { "type": "dom-count", "path": "/gb/en/business-finance/types-finance/loans", "selector": ".advert a img, .advert img", "min": 1 } ] },
+    { "id": "F-11", "feature": "webvideocore video player", "class": "V", "pages": 1,
+      "disposition": "embed-passthrough", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "video-plays", "path": "/gb/en/campaigns/accountancy-redefined", "iframeSelector": "iframe[src*='webvideocore']", "playbackHost": "webvideocore.net" } ] },
+    { "id": "F-08", "feature": "member/student area links", "class": "X", "pages": 3, "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "verifiedBy": "links migrated as authored (content gate)", "checks": [] },
+    { "id": "F-09", "feature": "AEM runtime artefacts (CSRF, Granite/CQ globals)", "class": "D", "pages": 82, "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "verifiedBy": "no consumer on the migrated pages; not carried", "checks": [] },
+    { "id": "F-12", "feature": "authored card list", "class": "L", "pages": 2, "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "verifiedBy": "delivered as captured content (content gate)", "checks": [] },
+    { "id": "page-errors", "feature": "no uncaught exceptions on the archetypes", "class": "A", "pages": 4, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "no-page-errors", "paths": ["/gb/en", "/gb/en/business-finance/types-finance/loans", "/gb/en/campaigns/accountancy-redefined", "/gb/en/campaigns/study-hub-plus/applied-skills-courses", "/gb/en/search?q=business%20angels"] } ] }
+  ]
+}

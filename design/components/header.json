@@ -1,0 +1,144 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "leaderboard",
+      "selector": ".advert-container-top-page",
+      "description": "/nav section \"leaderboard\": the AdButler placement link (rotates a creative per load)"
+    },
+    {
+      "part": "utility-bar",
+      "selector": ".cmp-header-utilitybar",
+      "description": "/nav section \"utility\": headline paragraph + utility link list (desktop; drawer toolbar below 1320px)"
+    },
+    {
+      "part": "logo",
+      "selector": ".cmp-header-logo",
+      "description": "/nav section \"brand\": home link holding the red and white logo icons"
+    },
+    {
+      "part": "search",
+      "selector": ".cmp-header-search",
+      "description": "/nav section \"tools\": the search link (its text is the input placeholder)"
+    },
+    {
+      "part": "actions",
+      "selector": ".cmp-header-actions",
+      "description": "/nav section \"tools\": bold link = Apply now button, other links = MyACCA"
+    },
+    {
+      "part": "country-selector",
+      "selector": ".cmp-header-country-selector",
+      "description": "/nav section \"country\": trigger label, one heading + lists per region, global message"
+    },
+    {
+      "part": "nav-item",
+      "selector": ".cmp-navigation-item-level-0",
+      "repeats": true,
+      "description": "/nav section \"navigation\": nested list, three levels; first item opens the mega menu"
+    },
+    {
+      "part": "drawer",
+      "selector": ".cmp-header-toolbar-mobile",
+      "description": "mobile drawer toolbar (actions + utility links moved in below 1320px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "nav",
+      "type": "text",
+      "description": "page metadata \"nav\": path of the nav document (default /nav); a campaign/simplified variant points at its own document (no navigation section = simplified header)"
+    },
+    {
+      "name": "leaderboard",
+      "type": "link",
+      "part": "leaderboard"
+    },
+    {
+      "name": "headline",
+      "type": "text",
+      "part": "utility-bar"
+    },
+    {
+      "name": "utility-links",
+      "type": "list",
+      "part": "utility-bar",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "logo",
+      "type": "link",
+      "part": "logo",
+      "required": true
+    },
+    {
+      "name": "search",
+      "type": "link",
+      "part": "search"
+    },
+    {
+      "name": "apply",
+      "type": "link",
+      "part": "actions"
+    },
+    {
+      "name": "account",
+      "type": "link",
+      "part": "actions"
+    },
+    {
+      "name": "regions",
+      "type": "list",
+      "part": "country-selector",
+      "of": [
+        {
+          "name": "region",
+          "type": "text"
+        },
+        {
+          "name": "countries",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "navigation",
+      "type": "list",
+      "part": "nav-item",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        },
+        {
+          "name": "children",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

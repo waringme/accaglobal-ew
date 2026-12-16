@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T21:32:39.888Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.accaglobal.com/gb/en.html",
+    "da": {
+      "org": "aemcoder",
+      "site": "eebdfa6c",
+      "ref": "main"
+    },
+    "liveHost": "main--eebdfa6c--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 83,
+    "discovered": 100,
+    "capped": true,
+    "pageCap": 100
+  },
+  "lastRun": {
+    "at": "2026-12-16T12:46:45.992Z",
+    "pages": {
+      "total": 84,
+      "verified": 84,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 10,
+      "converted": 10,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

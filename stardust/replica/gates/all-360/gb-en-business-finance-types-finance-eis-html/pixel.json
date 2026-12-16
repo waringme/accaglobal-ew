@@ -1,0 +1,365 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-eis-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-eis-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8174,
+    "mode": "overlap"
+  },
+  "heightDelta": 22,
+  "differingPixels": 98666,
+  "pct": 3.55,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-eis-html/diff.png",
+  "masks": [
+    {
+      "yA": 140,
+      "h": 208,
+      "yB": 140
+    },
+    {
+      "yA": 7312,
+      "h": 256,
+      "yB": 7312
+    }
+  ],
+  "maskedRows": 464,
+  "textPct": 6.5,
+  "textBoxes": 268,
+  "textPixels": 1195091,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 8.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 7.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 9.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8174,
+      "pct": 7.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.19,
+    "differingPixels": 33164,
+    "compared": {
+      "width": 360,
+      "height": 7711,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4786,
+        "shift": -22,
+        "cumulative": -22
+      },
+      {
+        "y": 6243,
+        "shift": -1,
+        "cumulative": -23
+      },
+      {
+        "y": 6345,
+        "shift": 1,
+        "cumulative": -22
+      }
+    ],
+    "maxOffset": 23,
+    "totalShift": 24,
+    "insertedRows": 1,
+    "deletedRows": 23,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.2,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 9.3,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.9,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.2,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.2,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.3,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.1,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8196,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-eis-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 82,
+    "totalShift": 24,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, cluster-article part A 2026-12-16); EDS serves the captured banner — the hero band (y 140, 208 rows at 360, measured on the source: 128 + 40 per extra title line) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 1.42%)",
+  "capturesDropped": {
+    "masks": [
+      "140:208"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/eis",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/eis",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/types-finance/EIS.html",
+      "masks": "67d896cfdd146279",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "bf5047b0a5c65691",
+      "reference": "dc15552da5cf105c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "99722b17f7e88108",
+      "instruments": "5014c7b0f991df80",
+      "page content": "32bda0b537ca53d7",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 92,
+          "controls": 29,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 94,
+          "controls": 32,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:47:27.266Z"
+  }
+}

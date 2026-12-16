@@ -1,0 +1,68 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "wtd",
+  "title": "Wtd",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".wtd-heading",
+      "description": "section heading"
+    },
+    {
+      "part": "audience",
+      "selector": ".wtd-filter-item",
+      "repeats": true,
+      "description": "audience option (dropdown below 1024px)"
+    },
+    {
+      "part": "item",
+      "selector": ".wtd-item",
+      "repeats": true,
+      "description": "iconed task link: title + description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "heading",
+      "required": true
+    },
+    {
+      "name": "audiences",
+      "type": "list",
+      "part": "audience",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "of": [
+            {
+              "name": "icon",
+              "type": "text",
+              "description": ":icon-name: token"
+            },
+            {
+              "name": "link",
+              "type": "link"
+            },
+            {
+              "name": "description",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

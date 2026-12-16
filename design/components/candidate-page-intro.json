@@ -1,0 +1,25 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-page-intro",
+  "title": "Page intro",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "intro",
+      "selector": ".page-intro",
+      "description": "large bold standfirst"
+    }
+  ],
+  "properties": [
+    {
+      "name": "intro",
+      "type": "richtext",
+      "part": "intro",
+      "required": true
+    }
+  ]
+}
