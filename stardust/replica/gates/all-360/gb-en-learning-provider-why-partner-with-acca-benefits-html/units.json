@@ -1,0 +1,256 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T11:04:00.128Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/benefits.html",
+  "at": "2026-12-16T04:29:48.991Z",
+  "docH": 4933
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/why-partner-with-acca/benefits",
+  "at": "2026-12-16T11:04:00.076Z",
+  "docH": 4985
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:our sites",
+       "role": "button",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 306,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 18,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 27,
+       "y": 4425,
+       "w": 306,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 4517,
+       "w": 324,
+       "h": 49
+      },
+      "dx": -9,
+      "dy": 92,
+      "dw": 18,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:useful links",
+       "role": "button",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 306,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 18,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 27,
+       "y": 4474,
+       "w": 306,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 4566,
+       "w": 324,
+       "h": 49
+      },
+      "dx": -9,
+      "dy": 92,
+      "dw": 18,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:most popular",
+       "role": "button",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 306,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 18,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 27,
+       "y": 4523,
+       "w": 306,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 4615,
+       "w": 324,
+       "h": 49
+      },
+      "dx": -9,
+      "dy": 92,
+      "dw": 18,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 0,
+  "off": 3,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 3
+ }
+}

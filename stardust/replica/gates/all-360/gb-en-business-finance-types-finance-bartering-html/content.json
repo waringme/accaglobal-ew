@@ -1,0 +1,4163 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:45:29.825Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-types-finance-bartering-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T04:04:45.404Z",
+   "contentHash": "sha256:a0f1ea28fd40b3e0ad183c7be04e1fdf22f8686140758e4c9b9df2fb5d572c96"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html",
+  "at": "2026-12-16T04:04:45.404Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5504,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5727082"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 131,
+    "y": 184,
+    "w": 98,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "barter ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "n": 1007,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 304,
+    "w": 45,
+    "h": 20,
+    "n": 1009,
+    "text": "Barter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 216,
+    "n": 1065,
+    "text": "A barter economy is one that lacks a commonly accepted currency, so all exchange"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 706,
+    "w": 322,
+    "h": 72,
+    "n": 1069,
+    "text": "Bartering also exists in established economies and operates parallel to monetary"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 805,
+    "w": 322,
+    "h": 96,
+    "n": 1070,
+    "text": "Barter transactions are usually bilateral but can be multilateral. The advent of"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 941,
+    "w": 322,
+    "h": 42,
+    "n": 1071,
+    "level": 3,
+    "text": "common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1003,
+    "w": 322,
+    "h": 72,
+    "n": 1072,
+    "text": "A barter transaction is the exchange of goods or services, in exchange for other"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1101,
+    "w": 322,
+    "h": 120,
+    "n": 1073,
+    "text": "Bartering benefits companies and countries that see a mutual benefit in exchangi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1248,
+    "w": 322,
+    "h": 144,
+    "n": 1074,
+    "text": "An example of a simple bilateral barter transaction would be a computer supplier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1419,
+    "w": 322,
+    "h": 96,
+    "n": 1075,
+    "text": "Barter has developed into a sophisticated tool that can sometimes help businesse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1541,
+    "w": 322,
+    "h": 120,
+    "n": 1076,
+    "text": "Modern barter and trade has evolved considerably to become an effective method o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1688,
+    "w": 322,
+    "h": 192,
+    "n": 1077,
+    "text": "The advent of online bartering sites has made multilateral bartering more common"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1907,
+    "w": 322,
+    "h": 168,
+    "n": 1078,
+    "text": "Businesses earn trade credits (instead of cash) that are deposited into their ac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 2115,
+    "w": 322,
+    "h": 42,
+    "n": 1079,
+    "level": 3,
+    "text": "cost"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2177,
+    "w": 322,
+    "h": 72,
+    "n": 1080,
+    "text": "Simple bartering involves no cost as this involves exchanging goods and/or servi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2275,
+    "w": 322,
+    "h": 168,
+    "n": 1081,
+    "text": "A barter exchange operates as a broker and bank in which each participating memb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2470,
+    "w": 322,
+    "h": 168,
+    "n": 1082,
+    "text": "The exchange plays an important role because it provides the record-keeping, bro"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2665,
+    "w": 322,
+    "h": 144,
+    "n": 1083,
+    "text": "There are costs associated with online bartering exchanges. Typically, there wil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2835,
+    "w": 322,
+    "h": 72,
+    "n": 1084,
+    "text": "The worldwide organised barter exchange and trade industry has grown to an $8bn-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 2947,
+    "w": 322,
+    "h": 42,
+    "n": 1085,
+    "level": 3,
+    "text": "timeframe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3009,
+    "w": 322,
+    "h": 48,
+    "n": 1086,
+    "text": "As long as the right match exists, bartering transactions can be organised insta"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 3084,
+    "w": 322,
+    "h": 72,
+    "n": 1087,
+    "text": "An online bartering account can be set up in as little as one week. The business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > strong",
+    "x": 19,
+    "y": 3185,
+    "w": 86,
+    "h": 20,
+    "n": 1089,
+    "text": "Advantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3233,
+    "w": 322,
+    "h": 90,
+    "n": 1091,
+    "text": "bartering benefits companies and countries that see a mutual benefit in exchangi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3335,
+    "w": 322,
+    "h": 45,
+    "n": 1092,
+    "text": "it enables those who are lacking hard currency to obtain goods and services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3392,
+    "w": 322,
+    "h": 45,
+    "n": 1093,
+    "text": "in the case of a simple barter transaction, there will be no cost"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3448,
+    "w": 322,
+    "h": 22,
+    "n": 1094,
+    "text": "suitable for short-term borrowing needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3483,
+    "w": 322,
+    "h": 67,
+    "n": 1095,
+    "text": "generally easy and quick to arrange, with immediate access to funds once facilit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3562,
+    "w": 322,
+    "h": 45,
+    "n": 1096,
+    "text": "a credit facility can be arranged as part of membership of an online barter exch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3619,
+    "w": 322,
+    "h": 90,
+    "n": 1097,
+    "text": "the facility amount can be tailored to suit business needs including both cashfl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3720,
+    "w": 322,
+    "h": 45,
+    "n": 1098,
+    "text": "funding is received without the need to give up a share of the business in retur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3777,
+    "w": 322,
+    "h": 45,
+    "n": 1099,
+    "text": "transaction and membership fees are normally tax deductible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3834,
+    "w": 322,
+    "h": 90,
+    "n": 1100,
+    "text": "due to its short-term nature the balance of any credit facility overdraft is not"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3935,
+    "w": 322,
+    "h": 22,
+    "n": 1101,
+    "text": "transaction charges are predictable."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 3998,
+    "w": 322,
+    "h": 42,
+    "n": 1102,
+    "level": 3,
+    "text": "disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4060,
+    "w": 322,
+    "h": 45,
+    "n": 1104,
+    "text": "inflexibility; it may not always be possible to find the right ‘match'"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4117,
+    "w": 322,
+    "h": 45,
+    "n": 1106,
+    "text": "no receipt of cash for the goods or service provided"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4173,
+    "w": 322,
+    "h": 67,
+    "n": 1107,
+    "text": "barter exchanges may charge a commission on each transaction, typically between "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4252,
+    "w": 322,
+    "h": 45,
+    "n": 1108,
+    "text": "membership fees and/or monthly charges will apply."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 4337,
+    "w": 322,
+    "h": 42,
+    "n": 1109,
+    "level": 3,
+    "text": "other options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 4399,
+    "w": 322,
+    "h": 96,
+    "n": 1110,
+    "text": "The section of the site gives examples of financial structures that are suitable"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 50,
+    "y": 4401,
+    "w": 211,
+    "h": 20,
+    "n": 1111,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 4595,
+    "w": 292,
+    "h": 24,
+    "n": 1116,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 4639,
+    "w": 225,
+    "h": 225,
+    "n": 1121,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 4639,
+    "w": 225,
+    "h": 225,
+    "n": 1122,
+    "text": "",
+    "file": ";libID=5710208"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5036,
+    "w": 324,
+    "h": 48,
+    "n": 1131,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5036,
+    "w": 324,
+    "h": 48,
+    "n": 1131,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5085,
+    "w": 324,
+    "h": 48,
+    "n": 1147,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5085,
+    "w": 324,
+    "h": 48,
+    "n": 1147,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5134,
+    "w": 324,
+    "h": 48,
+    "n": 1166,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5134,
+    "w": 324,
+    "h": 48,
+    "n": 1166,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 5233,
+    "w": 90,
+    "h": 20,
+    "n": 1189,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "n": 1193,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 5320,
+    "w": 25,
+    "h": 24,
+    "n": 1197,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 5320,
+    "w": 25,
+    "h": 24,
+    "n": 1201,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 5320,
+    "w": 25,
+    "h": 24,
+    "n": 1205,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/bartering.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "n": 1209,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 5378,
+    "w": 86,
+    "h": 20,
+    "n": 1217,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 5378,
+    "w": 96,
+    "h": 20,
+    "n": 1219,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 5414,
+    "w": 181,
+    "h": 20,
+    "n": 1221,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 5414,
+    "w": 79,
+    "h": 20,
+    "n": 1223,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 5450,
+    "w": 61,
+    "h": 20,
+    "n": 1225,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 5450,
+    "w": 75,
+    "h": 20,
+    "n": 1227,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1255,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1257,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1257,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1457,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 59,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/bartering",
+  "at": "2026-12-16T10:45:29.750Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 5504,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5582734"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_14c966929d83fddcfa0f754f84de0cf8b2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#barter",
+    "x": 131,
+    "y": 184,
+    "w": 98,
+    "h": 40,
+    "level": 1,
+    "text": "barter ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 304,
+    "w": 58,
+    "h": 20,
+    "text": "Barter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 216,
+    "text": "A barter economy is one that lacks a commonly accepted currency, so all exchange"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 706,
+    "w": 322,
+    "h": 72,
+    "text": "Bartering also exists in established economies and operates parallel to monetary"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 805,
+    "w": 322,
+    "h": 96,
+    "text": "Barter transactions are usually bilateral but can be multilateral. The advent of"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#common-use",
+    "x": 19,
+    "y": 941,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1003,
+    "w": 322,
+    "h": 72,
+    "text": "A barter transaction is the exchange of goods or services, in exchange for other"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1101,
+    "w": 322,
+    "h": 120,
+    "text": "Bartering benefits companies and countries that see a mutual benefit in exchangi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1248,
+    "w": 322,
+    "h": 144,
+    "text": "An example of a simple bilateral barter transaction would be a computer supplier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1419,
+    "w": 322,
+    "h": 96,
+    "text": "Barter has developed into a sophisticated tool that can sometimes help businesse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1541,
+    "w": 322,
+    "h": 120,
+    "text": "Modern barter and trade has evolved considerably to become an effective method o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1688,
+    "w": 322,
+    "h": 192,
+    "text": "The advent of online bartering sites has made multilateral bartering more common"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1907,
+    "w": 322,
+    "h": 168,
+    "text": "Businesses earn trade credits (instead of cash) that are deposited into their ac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#cost",
+    "x": 19,
+    "y": 2115,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "cost"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2177,
+    "w": 322,
+    "h": 72,
+    "text": "Simple bartering involves no cost as this involves exchanging goods and/or servi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2275,
+    "w": 322,
+    "h": 168,
+    "text": "A barter exchange operates as a broker and bank in which each participating memb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2470,
+    "w": 322,
+    "h": 168,
+    "text": "The exchange plays an important role because it provides the record-keeping, bro"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2665,
+    "w": 322,
+    "h": 144,
+    "text": "There are costs associated with online bartering exchanges. Typically, there wil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2835,
+    "w": 322,
+    "h": 72,
+    "text": "The worldwide organised barter exchange and trade industry has grown to an $8bn-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#timeframe",
+    "x": 19,
+    "y": 2947,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "timeframe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3009,
+    "w": 322,
+    "h": 48,
+    "text": "As long as the right match exists, bartering transactions can be organised insta"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 3084,
+    "w": 322,
+    "h": 72,
+    "text": "An online bartering account can be set up in as little as one week. The business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > strong",
+    "x": 19,
+    "y": 3185,
+    "w": 86,
+    "h": 20,
+    "text": "Advantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3233,
+    "w": 322,
+    "h": 90,
+    "text": "bartering benefits companies and countries that see a mutual benefit in exchangi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3335,
+    "w": 322,
+    "h": 45,
+    "text": "it enables those who are lacking hard currency to obtain goods and services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3392,
+    "w": 322,
+    "h": 45,
+    "text": "in the case of a simple barter transaction, there will be no cost"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3448,
+    "w": 322,
+    "h": 22,
+    "text": "suitable for short-term borrowing needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3483,
+    "w": 322,
+    "h": 67,
+    "text": "generally easy and quick to arrange, with immediate access to funds once facilit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3562,
+    "w": 322,
+    "h": 45,
+    "text": "a credit facility can be arranged as part of membership of an online barter exch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3619,
+    "w": 322,
+    "h": 90,
+    "text": "the facility amount can be tailored to suit business needs including both cashfl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3720,
+    "w": 322,
+    "h": 45,
+    "text": "funding is received without the need to give up a share of the business in retur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3777,
+    "w": 322,
+    "h": 45,
+    "text": "transaction and membership fees are normally tax deductible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3834,
+    "w": 322,
+    "h": 90,
+    "text": "due to its short-term nature the balance of any credit facility overdraft is not"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3935,
+    "w": 322,
+    "h": 22,
+    "text": "transaction charges are predictable."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#disadvantages",
+    "x": 19,
+    "y": 3998,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4060,
+    "w": 322,
+    "h": 45,
+    "text": "inflexibility; it may not always be possible to find the right ‘match'"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4117,
+    "w": 322,
+    "h": 45,
+    "text": "no receipt of cash for the goods or service provided"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4173,
+    "w": 322,
+    "h": 67,
+    "text": "barter exchanges may charge a commission on each transaction, typically between "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4252,
+    "w": 322,
+    "h": 45,
+    "text": "membership fees and/or monthly charges will apply."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#other-options",
+    "x": 19,
+    "y": 4337,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "other options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 4399,
+    "w": 322,
+    "h": 96,
+    "text": "The section of the site gives examples of financial structures that are suitable"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 50,
+    "y": 4401,
+    "w": 211,
+    "h": 20,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 4595,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 4639,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 4639,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5036,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5036,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5085,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5085,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5134,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5134,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 5233,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/bartering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 5320,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 5378,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 5378,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 5414,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 5414,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 5450,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 5450,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 57,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "barter .",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "common use",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "cost",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "timeframe",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 14,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 14,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "disadvantages",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "other options",
+   "variable": true,
+   "origin": {
+    "link": 14,
+    "button": 3,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 14,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"other options\", no origin link or button",
+   "band": 6,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 131,
+    "y": 184,
+    "w": 90,
+    "h": 39
+   },
+   {
+    "x": 220,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 288,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 274,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 578,
+    "w": 297,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 614,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 732,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 807,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 831,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 855,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 879,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 946,
+    "w": 156,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1005,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1029,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1053,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1103,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1127,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1151,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1175,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1199,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1250,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1274,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1298,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1322,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1346,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1370,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1421,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1445,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1469,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1493,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1543,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1567,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1591,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1615,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1639,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1690,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1714,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1738,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1762,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1786,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1810,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1834,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1858,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1909,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1933,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1957,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1981,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2005,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2029,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2053,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2120,
+    "w": 54,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 2179,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2203,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2227,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2277,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2301,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2325,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2349,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2373,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2397,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2421,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2472,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2496,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2520,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2544,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2568,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2592,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2616,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2667,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2691,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2715,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2739,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2763,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2787,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2837,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2861,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2885,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2952,
+    "w": 127,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 3011,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3035,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3086,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3110,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3134,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3185,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3234,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3257,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3279,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3301,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3336,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3358,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3393,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3415,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3449,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3484,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3506,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3528,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3563,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3585,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3620,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3642,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3664,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3687,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3721,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3744,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3778,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3800,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3835,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3857,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3880,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3902,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3936,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4003,
+    "w": 174,
+    "h": 32
+   },
+   {
+    "x": 49,
+    "y": 4061,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4083,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4118,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4140,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4174,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4197,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4219,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4253,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4276,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4342,
+    "w": 162,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 4401,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4401,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 4401,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4425,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4449,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4473,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 4597,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5050,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5099,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5148,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5378,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5378,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5414,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5414,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5450,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5450,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 131,
+    "y": 184,
+    "w": 90,
+    "h": 39
+   },
+   {
+    "x": 220,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 288,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 274,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 578,
+    "w": 297,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 614,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 732,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 807,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 831,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 855,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 879,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 946,
+    "w": 156,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1005,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1029,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1053,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1103,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1127,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1151,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1175,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1199,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1250,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1274,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1298,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1322,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1346,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1370,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1421,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1445,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1469,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1493,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1543,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1567,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1591,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1615,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1639,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1690,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1714,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1738,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1762,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1786,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1810,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1834,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1858,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1909,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1933,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1957,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1981,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2005,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2029,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2053,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2120,
+    "w": 54,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 2179,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2203,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2227,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2277,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2301,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2325,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2349,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2373,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2397,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2421,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2472,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2496,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2520,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2544,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2568,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2592,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2616,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2667,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2691,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2715,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2739,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2763,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2787,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2837,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2861,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2885,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2952,
+    "w": 127,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 3011,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3035,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3086,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3110,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3134,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3185,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3234,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3257,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3279,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3301,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3336,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3358,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3393,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3415,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3449,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3484,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3506,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3528,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3563,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3585,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3620,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3642,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3664,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3687,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3721,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3744,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3778,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3800,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3835,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3857,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3880,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3902,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3936,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4003,
+    "w": 174,
+    "h": 32
+   },
+   {
+    "x": 49,
+    "y": 4061,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4083,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4118,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4140,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4174,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4197,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4219,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4253,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4276,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4342,
+    "w": 162,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 4401,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4401,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 4401,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4425,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4449,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4473,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4597,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5050,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5099,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5148,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5378,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5378,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5414,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5414,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 5450,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 5450,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

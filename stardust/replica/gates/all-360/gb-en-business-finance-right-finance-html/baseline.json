@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:18:22.275Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3136,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3136,
+    "pct": 2.97,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3136,
+    3136
+  ],
+  "noiseFloor": 3.83,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2252,
+      "h": 256,
+      "pct": 58
+    }
+  ],
+  "variableShare": 8.16,
+  "maskArg": "2252:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:18:52.768Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:18:17.254Z",
+    "contentHash": "sha256:998964aeb26c8be84fb6b4863f76599183e9e3a211956f9d12e0b615954c19da"
+  }
+}

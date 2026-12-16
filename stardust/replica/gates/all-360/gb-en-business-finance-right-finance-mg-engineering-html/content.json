@@ -1,0 +1,2406 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:39:04.571Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-right-finance-mg-engineering-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T02:21:51.731Z",
+   "contentHash": "sha256:04ac10f420e55feed8df023605668a46b406dfa3d18c9414ac4f6f26918e393f"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-engineering.html",
+  "at": "2026-12-16T02:21:51.731Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3247,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5722187"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 57,
+    "y": 184,
+    "w": 246,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "mg engineering ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 35,
+    "y": 304,
+    "w": 242,
+    "h": 20,
+    "n": 1007,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 324,
+    "w": 117,
+    "h": 20,
+    "n": 1009,
+    "text": "MG Engineering"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 450,
+    "w": 322,
+    "h": 216,
+    "n": 1061,
+    "text": "A Flintshire pipe and steelwork maker has moved to larger premises and expanded "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 726,
+    "w": 322,
+    "h": 96,
+    "n": 1065,
+    "text": "MG Engineering has taken a 10,000sq ft unit on Manor Industrial Estate, Flint, a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 849,
+    "w": 322,
+    "h": 216,
+    "n": 1066,
+    "text": "The £260,000 commercial mortgage from Barclays included a £10,600 cash back paym"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1091,
+    "w": 322,
+    "h": 96,
+    "n": 1067,
+    "text": "Many of its customers are manufacturing companies, some of which have used MG En"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1214,
+    "w": 322,
+    "h": 96,
+    "n": 1068,
+    "text": "Managing Director Adam Greaves took over the business from his father two years "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1337,
+    "w": 322,
+    "h": 168,
+    "n": 1069,
+    "text": "He said: \"Our previous premises in Mostyn restricted our capacity for growth. \"O"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1531,
+    "w": 322,
+    "h": 96,
+    "n": 1070,
+    "text": "\"The funding package from Barclays combined with the cash back payment meant we "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1654,
+    "w": 322,
+    "h": 72,
+    "n": 1071,
+    "text": "\"This year has been terrific to MG Engineering so far and I'm optimistic that th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1753,
+    "w": 322,
+    "h": 240,
+    "n": 1072,
+    "text": "Adrian Roberts, Business Banking Manager for Barclays, said: \"SMEs such as MG En"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2019,
+    "w": 322,
+    "h": 96,
+    "n": 1073,
+    "text": "By working closely with our customer, Barclays Business has been able to support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2142,
+    "w": 322,
+    "h": 96,
+    "n": 1074,
+    "text": "\"Investment in the new premises demonstrates both Barclays Business and MG Engin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 2338,
+    "w": 292,
+    "h": 24,
+    "n": 1079,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 2382,
+    "w": 225,
+    "h": 225,
+    "n": 1084,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 2382,
+    "w": 225,
+    "h": 225,
+    "n": 1085,
+    "text": "",
+    "file": ";libID=5727081"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2779,
+    "w": 324,
+    "h": 48,
+    "n": 1094,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2779,
+    "w": 324,
+    "h": 48,
+    "n": 1094,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2828,
+    "w": 324,
+    "h": 48,
+    "n": 1110,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2828,
+    "w": 324,
+    "h": 48,
+    "n": 1110,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2877,
+    "w": 324,
+    "h": 48,
+    "n": 1129,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2877,
+    "w": 324,
+    "h": 48,
+    "n": 1129,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 2976,
+    "w": 90,
+    "h": 20,
+    "n": 1152,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "n": 1156,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 3063,
+    "w": 25,
+    "h": 24,
+    "n": 1160,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 3063,
+    "w": 25,
+    "h": 24,
+    "n": 1164,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 3063,
+    "w": 25,
+    "h": 24,
+    "n": 1168,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/mg-engineering.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "n": 1172,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 3121,
+    "w": 86,
+    "h": 20,
+    "n": 1180,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 3121,
+    "w": 96,
+    "h": 20,
+    "n": 1182,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 3157,
+    "w": 181,
+    "h": 20,
+    "n": 1184,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 3157,
+    "w": 79,
+    "h": 20,
+    "n": 1186,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 3193,
+    "w": 61,
+    "h": 20,
+    "n": 1188,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 3193,
+    "w": 75,
+    "h": 20,
+    "n": 1190,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1201,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1203,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1203,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1416,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 29,
+    "controls": 26,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/right-finance/mg-engineering",
+  "at": "2026-12-16T10:39:04.504Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 3247,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_13b706a4ac2316409f8625f7e840104313"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#mg-engineering",
+    "x": 57,
+    "y": 184,
+    "w": 246,
+    "h": 40,
+    "level": 1,
+    "text": "mg engineering ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 31,
+    "y": 304,
+    "w": 242,
+    "h": 20,
+    "text": "the right finance for your business",
+    "href": "/gb/en/business-finance/right-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 324,
+    "w": 129,
+    "h": 20,
+    "text": "MG Engineering"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 450,
+    "w": 322,
+    "h": 216,
+    "text": "A Flintshire pipe and steelwork maker has moved to larger premises and expanded "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 726,
+    "w": 322,
+    "h": 96,
+    "text": "MG Engineering has taken a 10,000sq ft unit on Manor Industrial Estate, Flint, a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 849,
+    "w": 322,
+    "h": 216,
+    "text": "The £260,000 commercial mortgage from Barclays included a £10,600 cash back paym"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1091,
+    "w": 322,
+    "h": 96,
+    "text": "Many of its customers are manufacturing companies, some of which have used MG En"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1214,
+    "w": 322,
+    "h": 96,
+    "text": "Managing Director Adam Greaves took over the business from his father two years "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1337,
+    "w": 322,
+    "h": 168,
+    "text": "He said: \"Our previous premises in Mostyn restricted our capacity for growth. \"O"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1531,
+    "w": 322,
+    "h": 96,
+    "text": "\"The funding package from Barclays combined with the cash back payment meant we "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1654,
+    "w": 322,
+    "h": 72,
+    "text": "\"This year has been terrific to MG Engineering so far and I'm optimistic that th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1753,
+    "w": 322,
+    "h": 240,
+    "text": "Adrian Roberts, Business Banking Manager for Barclays, said: \"SMEs such as MG En"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2019,
+    "w": 322,
+    "h": 96,
+    "text": "By working closely with our customer, Barclays Business has been able to support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2142,
+    "w": 322,
+    "h": 96,
+    "text": "\"Investment in the new premises demonstrates both Barclays Business and MG Engin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 2338,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 2382,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 2382,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2779,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2779,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2828,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2828,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2877,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2877,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 2976,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/right-finance/mg-engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 3063,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 3121,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 3121,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 3157,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 3157,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 3193,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 3193,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 27,
+    "controls": 23,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "mg engineering .",
+   "variable": true,
+   "origin": {
+    "link": 16,
+    "button": 3,
+    "text": 13,
+    "image": 1
+   },
+   "eds": {
+    "link": 16,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 13,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"mg engineering .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 57,
+    "y": 184,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 294,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 324,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 454,
+    "w": 308,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 490,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 526,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 562,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 598,
+    "w": 280,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 634,
+    "w": 321,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 728,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 752,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 776,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 800,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 851,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 875,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 899,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 923,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 947,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 971,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 995,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1019,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1043,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1093,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1117,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1141,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1165,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1216,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1240,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1264,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1288,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1339,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1363,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1387,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1411,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1435,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1459,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1483,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1533,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1557,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1581,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1605,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1656,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1680,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1704,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1755,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1779,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1803,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1827,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1851,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1875,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1899,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1923,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1947,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1971,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2021,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2045,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2069,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2093,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2144,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2168,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2192,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2216,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 2340,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2793,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2842,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2891,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3121,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3121,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3157,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3157,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3193,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3193,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 57,
+    "y": 184,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 294,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 324,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 454,
+    "w": 308,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 490,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 526,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 562,
+    "w": 245,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 598,
+    "w": 280,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 634,
+    "w": 321,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 728,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 752,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 776,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 800,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 851,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 875,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 899,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 923,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 947,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 971,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 995,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1019,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1043,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1093,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1117,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1141,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1165,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1216,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1240,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1264,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1288,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1339,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1363,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1387,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1411,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1435,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1459,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1483,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1533,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1557,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1581,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1605,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1656,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1680,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1704,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1755,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1779,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1803,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1827,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1851,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1875,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1899,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1923,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1947,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1971,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2021,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2045,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2069,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2093,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2144,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2168,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2192,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2216,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2340,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2793,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2842,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2891,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3121,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3121,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3157,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3157,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3193,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3193,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

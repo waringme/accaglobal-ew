@@ -1,0 +1,32 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-page-share",
+  "title": "Page share",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "channel",
+      "selector": ".page-share li",
+      "repeats": true,
+      "description": "40 px icon link, label visually hidden"
+    }
+  ],
+  "properties": [
+    {
+      "name": "channels",
+      "type": "list",
+      "part": "channel",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ],
+      "description": "Share on Twitter / Facebook / LinkedIn, Share by email, Copy link to clipboard - the keyword picks the icon and target; an authored link is kept as is"
+    }
+  ]
+}

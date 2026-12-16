@@ -1,0 +1,39 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html (live side from the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/live-snapshot.json, frozen 2026-12-15T20:41:12.843Z — no live navigation)
+  build: http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html
+
+■ header: 3 delta(s) — 15 paired of 15/15 texts, 1/1 icons
+  region live:  div.cmp-header — given by --region, box 0,0 1440×162
+  region build: header.cmp-header — given by --region, box 0,0 1440×162
+  PAIR         "Request info"  <a> borderRadius 0px → 2px
+  PAIR         "myACCA"  Δy -2px (66→64); Δh +4px (20→24)
+  EXTRA        "ACCA - Think Ahead"  build title "ACCA - Think Ahead" on <a> has no live source in any channel
+  advisory     REST STATE: 86 live / 94 build text(s) inside panels not shown at rest left out (live: opacity:0 86; build: aria-hidden 8, opacity:0 86) — --strict-names counts them
+
+■ footer: 22 delta(s) — 21 paired of 21/21 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 64,4047 1312×342
+  region build: div.cmp-footer — given by --region, box 0,4047 1440×341
+  REGION BOX   Δx -64px (64→0), Δw +128px (1312→1440)
+  PAIR         "Our sites"  Δx +64px (0→64)
+  PAIR         "MyACCA"  tag <span> → <a>; Δx +64px (0→64)
+  PAIR         "ACCA Learning"  tag <span> → <a>; Δx +64px (0→64)
+  PAIR         "ACCA Careers"  tag <span> → <a>; Δx +64px (0→64)
+  PAIR         "ACCA Career Navigator"  tag <span> → <a>; Δx +64px (0→64)
+  PAIR         "Useful links"  Δx +64px (435→499)
+  PAIR         "Make a payment"  tag <span> → <a>; Δx +64px (435→499)
+  PAIR         "ACCA-X online courses"  tag <span> → <a>; Δx +64px (435→499)
+  PAIR         "Find an accountant"  tag <span> → <a>; Δx +64px (435→499)
+  PAIR         "ACCA Rulebook"  tag <span> → <a>; Δx +64px (435→499)
+  PAIR         "Most popular"  Δx +64px (867→931)
+  PAIR         "Policy and insights"  tag <span> → <a>; Δx +64px (867→931)
+  PAIR         "ACCA Qualification"  tag <span> → <a>; Δx +64px (867→931)
+  PAIR         "Member events and CPD"  tag <span> → <a>; Δx +64px (867→931)
+  PAIR         "Supporting Ukraine"  tag <span> → <a>; Δx +64px (867→931)
+  PAIR         "Accessibility"  tag <span> → <a>; Δx +64px (307→371)
+  PAIR         "Legal policies"  tag <span> → <a>; Δx +64px (417→481)
+  PAIR         "Data protection & cookies"  tag <span> → <a>; Δx +64px (537→601)
+  PAIR         "Advertising"  tag <span> → <a>; Δx +64px (742→806)
+  PAIR         "Site map"  tag <span> → <a>; Δx +64px (845→909)
+  PAIR         "Contact us"  tag <span> → <a>; Δx +64px (930→994)
+
+✗ 25 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

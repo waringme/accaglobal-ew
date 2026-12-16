@@ -1,0 +1,2061 @@
+/* candidate-teaser — campaign teaser family (program + campaign templates).
+ * Values lifted from the approved program prototype (campaign clientlib).
+ * Page side padding --teaser-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600). */
+
+/* variants share descendant class names (teaser-inner, p): order follows the variant */
+/* stylelint-disable no-descending-specificity */
+
+.candidate-teaser {
+  --teaser-pad: 24px;
+  --teaser-red-grad: linear-gradient(143.57deg, #c81413 40.5%, #e41067);
+  --teaser-accent: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+
+  display: flow-root;
+  padding: 0 var(--teaser-pad);
+  color: #000;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+@media (width >= 768px) {
+  .candidate-teaser {
+    --teaser-pad: 32px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser {
+    --teaser-pad: 64px;
+
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser {
+    --teaser-pad: 144px;
+  }
+}
+
+/* ---------- shared CTA pieces ---------- */
+.candidate-teaser .teaser-cta-icon {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+}
+
+.candidate-teaser .teaser-cta-icon::after {
+  content: "";
+  display: block;
+  position: relative;
+  top: 1px;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+.candidate-teaser a.teaser-cta-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background-color: transparent;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.candidate-teaser a.teaser-cta-outline:hover {
+  border-color: #f2f2f2;
+  background-color: rgb(255 255 255 / 16%);
+}
+
+.candidate-teaser a.teaser-cta-link {
+  display: block;
+  width: fit-content;
+  color: #000;
+}
+
+.candidate-teaser .teaser-cta-link .teaser-cta-text {
+  display: inline-block;
+  padding: 4px 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+.candidate-teaser a.teaser-cta-link:hover {
+  color: #c80000;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser .teaser-cta-icon {
+    margin-left: 12px;
+  }
+
+  .candidate-teaser .teaser-cta-icon::after {
+    width: 24px;
+    height: 24px;
+    mask-image: url("/icons/rl-ArrowRight-24.svg");
+  }
+
+  .candidate-teaser a.teaser-cta-outline {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser .teaser-cta-link .teaser-cta-text {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser a.teaser-cta-outline {
+    padding: 16px 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+/* section titles (video, outline): bold title with the gradient accent bar */
+.candidate-teaser:is(.video, .outline) :is(.teaser-title, .teaser-head) :is(h1, h2, h3, h4) {
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-teaser:is(.video, .outline) :is(.teaser-title, .teaser-head) :is(h1, h2, h3, h4)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--teaser-accent);
+}
+
+@media (width >= 768px) {
+  .candidate-teaser:is(.video, .outline)
+    :is(.teaser-title, .teaser-head) :is(h1, h2, h3, h4)::after {
+    margin-top: 12px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser:is(.video, .outline) :is(.teaser-title, .teaser-head) :is(h1, h2, h3, h4) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser:is(.video, .outline)
+    :is(.teaser-title, .teaser-head) :is(h1, h2, h3, h4)::after {
+    height: 4px;
+  }
+}
+
+/* ---------- hero: image under a 66 % black overlay, pink full stop ---------- */
+.candidate-teaser.hero {
+  position: relative;
+  background-color: #fff;
+  color: #fff;
+}
+
+.candidate-teaser.hero .teaser-inner {
+  position: relative;
+}
+
+.candidate-teaser.hero .teaser-content {
+  display: grid;
+  position: relative;
+  z-index: 1;
+  grid-template-columns: 100%;
+  padding: 128px 0 48px;
+}
+
+.candidate-teaser.hero .teaser-title :is(h1, h2) {
+  max-width: 1024px;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-teaser.hero .teaser-title :is(h1, h2)::after {
+  content: ".";
+  color: #e50068;
+}
+
+.candidate-teaser.hero .teaser-description {
+  max-width: 832px;
+}
+
+.candidate-teaser.hero .teaser-description p {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.hero .teaser-actions {
+  margin-top: 32px;
+}
+
+.candidate-teaser.hero .teaser-media {
+  display: flex;
+  position: absolute;
+  inset: 0 calc(-1 * var(--teaser-pad));
+}
+
+.candidate-teaser.hero .teaser-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0.66;
+}
+
+.candidate-teaser .teaser-media :is(p, picture) {
+  display: contents;
+}
+
+.candidate-teaser.hero .teaser-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.hero .teaser-content {
+    padding: 228px 0 64px;
+  }
+
+  .candidate-teaser.hero .teaser-title :is(h1, h2) {
+    font-size: 64px;
+    line-height: 72px;
+  }
+
+  .candidate-teaser.hero .teaser-description p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .candidate-teaser.hero .teaser-actions {
+    margin-top: 48px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.hero .teaser-content {
+    padding: 256px 0 96px;
+  }
+
+  .candidate-teaser.hero .teaser-title :is(h1, h2) {
+    max-width: 1248px;
+    font-size: 80px;
+    line-height: 88px;
+  }
+
+  .candidate-teaser.hero .teaser-description {
+    max-width: 960px;
+  }
+
+  .candidate-teaser.hero .teaser-description p {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+/* ---------- promo: red full-bleed band / dark boxed card ---------- */
+.candidate-teaser.promo {
+  margin-bottom: 32px;
+  color: #fff;
+}
+
+.candidate-teaser.promo.red {
+  background-image: var(--teaser-red-grad);
+}
+
+.candidate-teaser.promo.dark {
+  margin-bottom: 16px;
+}
+
+.candidate-teaser.promo .teaser-inner {
+  display: grid;
+  grid-template-columns: 1fr 80px;
+  column-gap: 24px;
+  align-items: end;
+  padding: 24px 0;
+}
+
+.candidate-teaser.promo.dark .teaser-inner {
+  padding: 24px;
+  border: 1px solid #fff;
+  background-color: #000;
+}
+
+.candidate-teaser.promo .teaser-content {
+  display: contents;
+}
+
+.candidate-teaser.promo :is(.teaser-pretitle, .teaser-title, .teaser-description) {
+  grid-column: 1 / -1;
+}
+
+.candidate-teaser.promo .teaser-pretitle p {
+  margin: 0 0 4px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.promo .teaser-title :is(h1, h2, h3, h4) {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.candidate-teaser.promo .teaser-description {
+  color: #fafafa;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.promo .teaser-actions {
+  grid-column: 1;
+  margin-top: 16px;
+}
+
+.candidate-teaser.promo .teaser-actions a.teaser-cta-outline {
+  display: flex;
+}
+
+.candidate-teaser.promo .teaser-media {
+  display: flex;
+  grid-column: 2;
+}
+
+.candidate-teaser.promo .teaser-media img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.promo {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.promo.dark {
+    margin-bottom: 32px;
+  }
+
+  .candidate-teaser.promo .teaser-inner {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+  }
+
+  .candidate-teaser.promo.dark .teaser-inner {
+    padding: 40px;
+  }
+
+  .candidate-teaser.promo .teaser-content {
+    display: grid;
+    flex: 1 1 auto;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-rows: repeat(3, auto);
+  }
+
+  .candidate-teaser.promo :is(.teaser-pretitle, .teaser-title, .teaser-description) {
+    grid-column: 1;
+    max-width: 832px;
+  }
+
+  .candidate-teaser.promo .teaser-pretitle p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .candidate-teaser.promo .teaser-title :is(h1, h2, h3, h4) {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .candidate-teaser.promo .teaser-actions {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    align-self: center;
+    width: 100%;
+    margin: 0 0 0 24px;
+  }
+
+  .candidate-teaser.promo .teaser-media {
+    flex: 0 0 auto;
+  }
+
+  .candidate-teaser.promo .teaser-media img {
+    width: 144px;
+    height: 144px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.promo.red .teaser-inner {
+    padding: 48px 0;
+  }
+
+  .candidate-teaser.promo.dark {
+    margin-bottom: 48px;
+  }
+}
+
+/* ---------- video: section title, embedded player, copy, text CTA ---------- */
+.candidate-teaser.video {
+  margin-bottom: 32px;
+}
+
+.candidate-teaser.video .teaser-title {
+  margin-bottom: 24px;
+}
+
+.candidate-teaser.video .teaser-media {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 32px;
+}
+
+.candidate-teaser.video .teaser-video-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* the authored player link drives the embed; kept in the DOM for editing, visually hidden */
+.candidate-teaser.video .teaser-video-source {
+  display: block;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.candidate-teaser.video .teaser-description p {
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.video .teaser-description p + p {
+  margin-top: 16px;
+}
+
+.candidate-teaser.video .teaser-actions {
+  margin-top: 16px;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.video {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.video .teaser-title {
+    margin-bottom: 48px;
+  }
+
+  .candidate-teaser.video .teaser-inner {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .candidate-teaser.video :is(.teaser-media, .teaser-content) {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .candidate-teaser.video .teaser-media {
+    margin-bottom: 0;
+  }
+
+  .candidate-teaser.video .teaser-description p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.video .teaser-actions {
+    margin-top: 24px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.video {
+    margin-bottom: 96px;
+  }
+}
+
+/* ---------- outline: grey band of outline cards (red body on hover) ---------- */
+.candidate-teaser.outline {
+  padding: 0;
+  background-color: #fafafa;
+}
+
+.candidate-teaser.outline .teaser-inner {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 16px 8px;
+}
+
+.candidate-teaser.outline .teaser-head {
+  flex: 0 0 100%;
+  margin-bottom: 16px;
+  padding: 16px;
+}
+
+.candidate-teaser.outline .teaser-card {
+  display: flex;
+  flex: 0 0 100%;
+  padding: 16px;
+}
+
+.candidate-teaser.outline .teaser-card-box {
+  display: flex;
+  position: relative;
+  width: 100%;
+  border: 1px solid #000;
+  background: transparent;
+}
+
+.candidate-teaser.outline .teaser-card-body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 24px;
+}
+
+.candidate-teaser.outline .teaser-card-title :is(h2, h3, h4) {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.candidate-teaser.outline .teaser-card-description {
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.outline .teaser-card-link {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #000;
+}
+
+.candidate-teaser.outline .teaser-card-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.candidate-teaser.outline .teaser-card-link::after {
+  content: "";
+  display: block;
+  position: relative;
+  top: 1px;
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  margin-top: 48px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+.candidate-teaser.outline .teaser-card-body:hover {
+  background-color: #c80000;
+}
+
+.candidate-teaser.outline .teaser-card-body:hover :is(.teaser-card-title, .teaser-card-description,
+  .teaser-card-link) {
+  color: #fff;
+}
+
+@media (width >= 1024px) {
+  .candidate-teaser.outline .teaser-card {
+    flex: 0 0 33.3333%;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.outline .teaser-inner {
+    padding: 48px;
+  }
+
+  .candidate-teaser.outline .teaser-head {
+    margin-bottom: 0;
+  }
+
+  .candidate-teaser.outline .teaser-card-body {
+    padding: 40px;
+  }
+
+  .candidate-teaser.outline .teaser-card-title :is(h2, h3, h4) {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .candidate-teaser.outline .teaser-card-link::after {
+    margin-top: 64px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.outline .teaser-inner {
+    padding: 64px 112px;
+  }
+}
+
+/* ---------- quote: red quote mark, quotation, person ---------- */
+.candidate-teaser.quote {
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.candidate-teaser.quote .teaser-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 32px 0;
+  color: #000;
+}
+
+.candidate-teaser.quote .teaser-inner::before {
+  content: "";
+  display: block;
+  flex: 0 0 auto;
+  width: 96px;
+  height: 96px;
+  background: url("/icons/rl-quote-mark-red.svg") no-repeat 0 0 / contain;
+}
+
+.candidate-teaser.quote .teaser-quote-text {
+  margin: 0 0 24px;
+}
+
+.candidate-teaser.quote .teaser-quote-text p {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 48px;
+}
+
+.candidate-teaser.quote .teaser-person {
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-teaser.quote .teaser-person-name p {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-teaser.quote .teaser-person-role p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+@media (width >= 1024px) {
+  .candidate-teaser.quote .teaser-inner {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.quote {
+    margin-bottom: 32px;
+  }
+
+  .candidate-teaser.quote .teaser-inner {
+    padding: 64px 0;
+  }
+
+  .candidate-teaser.quote .teaser-quote-text p {
+    font-size: 40px;
+    line-height: 56px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.quote .teaser-inner {
+    padding: 96px 0;
+  }
+}
+
+/* ---------- hero red: no image, gradient band, dark full stop, white solid CTA ---------- */
+.candidate-teaser.hero.red {
+  margin-bottom: 32px;
+  background: var(--teaser-accent);
+}
+
+.candidate-teaser.hero.red .teaser-content {
+  padding: 32px 0;
+}
+
+.candidate-teaser.hero.red .teaser-title :is(h1, h2)::after {
+  color: #6d071a;
+}
+
+.candidate-teaser a.teaser-cta-solid {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #fff;
+  border-radius: 2px;
+  background-color: #fff;
+  box-shadow: 0 1px 6px 0 rgb(0 0 0 / 16%);
+  color: #000;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.candidate-teaser a.teaser-cta-solid:is(:hover, :focus) {
+  border-color: #e5e5e5;
+  background-color: #f2f2f2;
+  color: #000;
+}
+
+.candidate-teaser a.teaser-cta-solid:active {
+  border-color: #e5e5e5;
+  background-color: #e5e5e5;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.hero.red {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.hero.red .teaser-content {
+    padding: 64px 0;
+  }
+
+  .candidate-teaser a.teaser-cta-solid {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.hero.red {
+    margin-bottom: 96px;
+  }
+
+  .candidate-teaser.hero.red .teaser-content {
+    padding: 96px 0;
+  }
+
+  .candidate-teaser a.teaser-cta-solid {
+    padding: 16px 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+/* ---------- outline white: the outline cards on white, in the page padding (gap container) */
+.candidate-teaser.outline.white {
+  padding: 0 calc(var(--teaser-pad) - 16px);
+  background: none;
+}
+
+.candidate-teaser.outline.white .teaser-inner {
+  padding: 0;
+}
+
+.candidate-teaser.outline.white .teaser-head {
+  margin-bottom: 0;
+  padding: 16px 16px 32px;
+}
+
+.candidate-teaser.outline.white .teaser-card {
+  flex: 0 0 100%;
+  margin-bottom: 32px;
+}
+
+@media (width >= 768px) {
+  .candidate-teaser.outline.white .teaser-head {
+    padding-bottom: 16px;
+  }
+
+  .candidate-teaser.outline.white .teaser-card-body {
+    padding: 32px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.outline.white .teaser-card {
+    flex-basis: 33.3333%;
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.outline.white .teaser-card-body {
+    padding: 40px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.outline.white {
+    padding: 0 calc(var(--teaser-pad) - 32px);
+  }
+
+  .candidate-teaser.outline.white .teaser-inner {
+    padding: 0;
+  }
+
+  .candidate-teaser.outline.white .teaser-card {
+    margin-bottom: 96px;
+    padding: 32px;
+  }
+
+  .candidate-teaser.outline.white .teaser-card-body {
+    padding: 48px;
+  }
+}
+
+/* ---------- quote black: white quotation and quote mark on a black band ---------- */
+.candidate-teaser.quote.black {
+  background: #000;
+}
+
+.candidate-teaser.quote.black .teaser-inner {
+  color: #fff;
+}
+
+.candidate-teaser.quote.black .teaser-inner::before {
+  background-image: url("/icons/rl-quote-mark-white.svg");
+}
+
+.candidate-teaser.quote.black :is(.teaser-person-name, .teaser-person-role) p {
+  color: #fafafa;
+}
+
+/* ---------- mega: mega CTA (image beside a large headline), centred row from 768 ---------- */
+.candidate-teaser.mega {
+  margin-bottom: 16px;
+}
+
+.candidate-teaser.mega .teaser-inner {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 48px 0;
+}
+
+.candidate-teaser.mega .teaser-title :is(h2, h3) {
+  margin: 0 0 8px;
+  color: #000;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-teaser.mega .teaser-description {
+  flex-grow: 1;
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.mega .teaser-description p {
+  margin: 0;
+}
+
+.candidate-teaser.mega .teaser-media {
+  flex-shrink: 0;
+  align-self: center;
+  width: 160px;
+  height: 160px;
+  margin-bottom: 48px;
+}
+
+.candidate-teaser.mega .teaser-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  .candidate-teaser.mega .teaser-inner {
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .candidate-teaser.mega .teaser-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .candidate-teaser.mega .teaser-title :is(h2, h3) {
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .candidate-teaser.mega .teaser-media {
+    align-self: auto;
+    width: 152px;
+    height: 152px;
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .candidate-teaser.mega .teaser-inner {
+    gap: 48px;
+  }
+
+  .candidate-teaser.mega :is(.teaser-title, .teaser-description) {
+    max-width: 832px;
+  }
+
+  .candidate-teaser.mega .teaser-media {
+    width: 192px;
+    height: 192px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.mega {
+    margin-bottom: 32px;
+  }
+
+  .candidate-teaser.mega .teaser-inner {
+    gap: 64px;
+    padding: 64px 0;
+  }
+
+  .candidate-teaser.mega .teaser-title :is(h2, h3) {
+    font-size: 56px;
+    line-height: 64px;
+  }
+
+  .candidate-teaser.mega .teaser-description {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-teaser.mega {
+    margin-bottom: 48px;
+  }
+
+  .candidate-teaser.mega .teaser-inner {
+    gap: 96px;
+    padding: 96px 0;
+  }
+
+  .candidate-teaser.mega .teaser-title {
+    max-width: 960px;
+  }
+
+  .candidate-teaser.mega .teaser-title :is(h2, h3) {
+    margin-bottom: 16px;
+    font-size: 64px;
+    line-height: 72px;
+  }
+
+  .candidate-teaser.mega .teaser-content {
+    min-height: 240px;
+  }
+
+  .candidate-teaser.mega .teaser-media {
+    width: 240px;
+    height: 240px;
+  }
+}
+
+/* ---------- cluster-program variants (program siblings). Additive: new modifier classes only.
+ * text-box  hero modifier: image on top fading to black, pretitle + title on its lower edge,
+ *           copy below on black (`full-stop` restores the pink full stop)
+ * media     image beside copy (AEM teaser-default): pretitle / title over the row; `right`
+ *           (image right), `small` (title as section title), `grey` (grey band), `rule`
+ * quote red gradient band, white quote mark, CTA under the person
+ * hero no-stop  no full stop after the title; mega primary  red solid CTA; promo dark full  black band, no card border
+ * outline white cols-1 / cols-2 / cols-4  cards per row from 1024, 32 px under each card
+ * spaced    any of these keeps a 32 / 64 px bottom margin (source mb--medium) */
+
+/* text-box */
+.candidate-teaser.hero.text-box {
+  margin-bottom: 32px;
+  background-color: #000;
+}
+
+.candidate-teaser.hero.text-box .teaser-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto auto auto;
+  padding-bottom: 32px;
+}
+
+.candidate-teaser.hero.text-box .teaser-content {
+  display: contents;
+}
+
+.candidate-teaser.hero.text-box .teaser-media {
+  position: relative;
+  inset: auto;
+  grid-row: 1 / 4;
+  grid-column: 1;
+  height: 250px;
+  margin: 0 calc(-1 * var(--teaser-pad));
+}
+
+.candidate-teaser.hero.text-box .teaser-media::after {
+  /* source: .teaser-text-box--dark .cmp-image:after, linear-gradient(0deg, #000, transparent) */
+  background: linear-gradient(0deg, #000, transparent);
+  opacity: 1;
+}
+
+.candidate-teaser.hero.text-box :is(.teaser-pretitle, .teaser-title) {
+  position: relative;
+  z-index: 1;
+  grid-column: 1;
+}
+
+.candidate-teaser.hero.text-box .teaser-pretitle {
+  grid-row: 2;
+  margin-bottom: 24px;
+}
+
+.candidate-teaser.hero.text-box .teaser-pretitle p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-teaser.hero.text-box .teaser-pretitle p::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--teaser-accent);
+}
+
+.candidate-teaser.hero.text-box .teaser-title {
+  grid-row: 3;
+}
+
+.candidate-teaser.hero.text-box .teaser-title :is(h1, h2) {
+  max-width: 896px;
+}
+
+.candidate-teaser.hero.text-box:not(.full-stop) .teaser-title :is(h1, h2)::after {
+  content: none;
+}
+
+.candidate-teaser.hero.text-box .teaser-description {
+  grid-row: 4;
+  max-width: 1024px;
+  margin-top: 24px;
+}
+
+.candidate-teaser.hero.text-box .teaser-description p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.candidate-teaser.hero.text-box .teaser-description p + p {
+  margin-top: 16px;
+}
+
+.candidate-teaser.hero.text-box .teaser-actions {
+  grid-row: 5;
+  margin-top: 24px;
+}
+
+/* hero no-stop: the title without the full stop */
+.candidate-teaser.hero.no-stop .teaser-title :is(h1, h2)::after {
+  content: none;
+}
+
+/* media */
+.candidate-teaser.media {
+  margin-bottom: 32px;
+}
+
+.candidate-teaser.media .teaser-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-teaser.media .teaser-content {
+  display: contents;
+}
+
+.candidate-teaser.media .teaser-pretitle { order: 1; }
+.candidate-teaser.media .teaser-media { order: 3; }
+.candidate-teaser.media .teaser-inner::after { order: 6; }
+
+.candidate-teaser.media.grey {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  background-color: #fafafa;
+}
+
+.candidate-teaser.media .teaser-pretitle,
+.candidate-teaser.media.small .teaser-title {
+  margin-bottom: 24px;
+}
+
+.candidate-teaser.media .teaser-pretitle p,
+.candidate-teaser.media.small .teaser-title :is(h1, h2, h3, h4) {
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-teaser.media .teaser-pretitle p::after,
+.candidate-teaser.media.small .teaser-title :is(h1, h2, h3, h4)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--teaser-accent);
+}
+
+.candidate-teaser.media .teaser-title {
+  order: 2;
+  margin-bottom: 32px;
+}
+
+.candidate-teaser.media .teaser-title :is(h1, h2, h3, h4) {
+  margin: 0;
+  color: #000;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-teaser.media .teaser-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.candidate-teaser.media .teaser-description {
+  order: 4;
+  margin-top: 32px;
+  color: #2d2d2d;
+}
+
+.candidate-teaser.media .teaser-description p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.media .teaser-description p:last-child {
+  margin-bottom: 0;
+}
+
+.candidate-teaser.media .teaser-actions {
+  order: 5;
+  margin-top: 32px;
+}
+
+.candidate-teaser.media a.teaser-cta-outline {
+  border-color: #000;
+  background-color: #fff;
+  color: #000;
+}
+
+.candidate-teaser.media a.teaser-cta-outline:hover {
+  background-color: #f2f2f2;
+}
+
+.candidate-teaser.media.rule .teaser-inner::after {
+  content: "";
+  display: block;
+  grid-column: 1 / -1;
+  height: 1px;
+  margin-top: 32px;
+  background-color: #000;
+}
+
+/* quote red */
+.candidate-teaser.quote.red {
+  margin-bottom: 0;
+  background: var(--teaser-accent);
+}
+
+/* video copy: lists with red square bullets */
+.candidate-teaser.video .teaser-description ul {
+  margin: 16px 0;
+  padding-left: 24px;
+  list-style: none;
+  color: #2d2d2d;
+}
+
+.candidate-teaser.video .teaser-description li {
+  position: relative;
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-teaser.video .teaser-description li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 6px;
+  height: 6px;
+  background: #c80000;
+}
+
+.candidate-teaser.quote.red .teaser-inner {
+  color: #fff;
+}
+
+.candidate-teaser.quote.red .teaser-inner::before {
+  background-image: url("/icons/rl-quote-mark-white.svg");
+}
+
+.candidate-teaser.quote.red :is(.teaser-person-name, .teaser-person-role) p {
+  color: #fafafa;
+}
+
+.candidate-teaser.quote .teaser-actions {
+  margin-top: 16px;
+}
+
+/* mega primary: red solid CTA; an h1 headline takes the h2 / h3 sizes */
+.candidate-teaser.mega .teaser-title h1 {
+  margin: 0 0 8px;
+  color: #000;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-teaser.mega .teaser-actions {
+  margin-top: 24px;
+}
+
+.candidate-teaser.mega.primary a.teaser-cta-outline {
+  border-color: #c80000;
+  border-radius: 2px;
+  background-color: #c80000;
+  box-shadow: 0 1px 6px 0 rgb(0 0 0 / 16%);
+  color: #fff;
+}
+
+.candidate-teaser.mega.primary a.teaser-cta-outline:hover {
+  border-color: #a00;
+  background-color: #a00;
+}
+
+/* promo dark full: a black band, no card border */
+.candidate-teaser.promo.dark.full {
+  margin-bottom: 0;
+  background-color: #000;
+}
+
+.candidate-teaser.promo.dark.full .teaser-inner {
+  padding: 24px 0;
+  border: 0;
+}
+
+/* outline white: cards per row */
+.candidate-teaser.outline.white:is(.cols-1, .cols-2, .cols-4) .teaser-card {
+  margin-bottom: 16px;
+}
+
+@media (width >= 1024px) {
+  .candidate-teaser.media .teaser-inner {
+    display: grid;
+    grid-template-columns: 551fr 729fr;
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 32px;
+  }
+
+  .candidate-teaser.media.right .teaser-inner {
+    grid-template-columns: 729fr 551fr;
+  }
+
+  .candidate-teaser.media .teaser-content {
+    display: contents;
+  }
+
+  .candidate-teaser.media :is(.teaser-pretitle, .teaser-title) {
+    grid-column: 1 / -1;
+  }
+
+  .candidate-teaser.media .teaser-media {
+    display: flex;
+    grid-row: 3 / span 2;
+    grid-column: 1;
+    align-self: stretch;
+  }
+
+  .candidate-teaser.media .teaser-media img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .candidate-teaser.media :is(.teaser-description, .teaser-actions) {
+    grid-column: 2;
+  }
+
+  .candidate-teaser.media.right .teaser-media {
+    grid-column: 2;
+  }
+
+  .candidate-teaser.media.right :is(.teaser-description, .teaser-actions) {
+    grid-column: 1;
+  }
+
+  .candidate-teaser.media .teaser-description {
+    grid-row: 3;
+    margin-top: 0;
+  }
+
+  .candidate-teaser.media .teaser-actions {
+    grid-row: 4;
+    align-self: start;
+  }
+
+  .candidate-teaser.media.rule .teaser-inner::after {
+    grid-row: 5;
+  }
+
+  .candidate-teaser.outline.white.cols-1 .teaser-card {
+    flex-basis: 100%;
+  }
+
+  .candidate-teaser.outline.white.cols-2 .teaser-card {
+    flex-basis: 50%;
+  }
+
+  .candidate-teaser.outline.white.cols-4 .teaser-card {
+    flex-basis: 25%;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.hero.text-box {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-inner {
+    padding-bottom: 64px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-media {
+    height: 400px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-pretitle {
+    margin-bottom: 48px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-pretitle p {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-pretitle p::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-title :is(h1, h2) {
+    font-size: 56px;
+    line-height: 64px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-description {
+    margin-top: 48px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-description p {
+    font-size: 24px;
+    line-height: 40px;
+  }
+
+  .candidate-teaser.hero.text-box .teaser-actions {
+    margin-top: 48px;
+  }
+
+  .candidate-teaser.media {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.media.grey {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .candidate-teaser.media .teaser-pretitle,
+  .candidate-teaser.media.small .teaser-title,
+  .candidate-teaser.media .teaser-title {
+    margin-bottom: 48px;
+  }
+
+  .candidate-teaser.media .teaser-pretitle p,
+  .candidate-teaser.media.small .teaser-title :is(h1, h2, h3, h4) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.media .teaser-pretitle p::after,
+  .candidate-teaser.media.small .teaser-title :is(h1, h2, h3, h4)::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-teaser.media:not(.small) .teaser-title :is(h1, h2, h3, h4) {
+    font-size: 56px;
+    line-height: 64px;
+  }
+
+  .candidate-teaser.media .teaser-description p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.media .teaser-actions {
+    margin-top: 48px;
+  }
+
+  .candidate-teaser.media.rule .teaser-inner::after {
+    margin-top: 96px;
+  }
+
+  .candidate-teaser.quote .teaser-actions {
+    margin-top: 24px;
+  }
+
+  .candidate-teaser.quote.red {
+    margin-bottom: 0;
+  }
+
+  .candidate-teaser.video .teaser-description li {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.mega .teaser-actions {
+    margin-top: 40px;
+  }
+
+  .candidate-teaser.mega .teaser-title h1 {
+    font-size: 56px;
+    line-height: 64px;
+  }
+
+  .candidate-teaser.promo.dark.full .teaser-inner {
+    padding: 40px 0;
+  }
+
+  .candidate-teaser.outline.white:is(.cols-1, .cols-2, .cols-4) .teaser-card {
+    margin-bottom: 32px;
+  }
+}
+
+/* spaced: the teaser keeps a medium bottom margin (source mb--medium) whatever its variant */
+.candidate-teaser.spaced:is(.hero, .promo, .media, .mega, .quote, .video) {
+  margin-bottom: 32px;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.spaced:is(.hero, .promo, .media, .mega, .quote, .video) {
+    margin-bottom: 64px;
+  }
+
+  .candidate-teaser.media:not(.rule, :has(.teaser-actions)) .teaser-inner {
+    padding-bottom: 32px;
+  }
+}
+
+/* screen-reader hint on new-tab CTAs (source a11y text) */
+.candidate-teaser .teaser-cta-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- program + campaign templates: reused-block overrides
+ * The page padding (--program-pad) and the campaign header/footer chrome live in styles.css and
+ * the header/footer blocks; the shared candidate-advert is restyled here on those pages only. */
+
+/* campaign ad slot: grey box inside the page padding, legend 16 px above the creative */
+body:is(.program, .campaign) .candidate-advert {
+  margin: 0 0 32px;
+  padding: 0 var(--program-pad);
+}
+
+body:is(.program, .campaign) .candidate-advert .grid-container {
+  max-width: none;
+  padding: 0;
+}
+
+body:is(.program, .campaign) .candidate-advert .grid-row {
+  margin: 0;
+}
+
+body:is(.program, .campaign) .candidate-advert .advert-container-x {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  float: none;
+  background-color: #f2f2f2;
+}
+
+body:is(.program, .campaign) .candidate-advert .advert-container-frame-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 24px;
+}
+
+/* the campaign creative sits inline: 225 px image + 6 px baseline gap */
+body:is(.program, .campaign) .candidate-advert .candidate-advert-side-bar .advert {
+  height: 231px;
+}
+
+body:is(.program, .campaign) .candidate-advert .advert-legend {
+  align-self: stretch;
+  margin: 0;
+  color: #3f3f3f;
+}
+
+@media (width >= 1320px) {
+  body:is(.program, .campaign) .candidate-advert {
+    margin-bottom: 64px;
+  }
+
+  body:is(.program, .campaign) .candidate-advert .advert-container-frame-inner {
+    padding: 40px;
+  }
+}
+
+@media (width >= 1600px) {
+  body:is(.program, .campaign) .candidate-advert {
+    margin-bottom: 96px;
+  }
+
+  body:is(.program, .campaign) .candidate-advert .advert-container-frame-inner {
+    padding: 48px;
+  }
+}
+
+/* the campaign form container (hidden marketing form, mb--medium) sits above the ad slot;
+ * padding, not margin: it adds to the teaser's bottom margin instead of collapsing into it */
+body.campaign .candidate-advert {
+  padding-top: 32px;
+}
+
+@media (width >= 1320px) {
+  body.campaign .candidate-advert {
+    padding-top: 64px;
+  }
+}
+
+@media (width >= 1600px) {
+  body.campaign .candidate-advert {
+    padding-top: 96px;
+  }
+}
+
+/* ---------- cluster-campaign variants (campaign siblings). Additive: new modifier classes only.
+ * hero buttons     CTAs as a row of outline buttons with an arrow (source cta-style--outline);
+ *                  `primary` makes the first one red (source cta1-style--primary)
+ * hero text-box light  the non-dark text box: no black box (source teaser-text-box without --dark)
+ * hero compact     the image hero without the tall top padding
+ * hero center      centred title + copy on white, no image shown (source teaser-hero--center)
+ * mega center      no image: centred title and CTA
+ * outline pretitle the card's first description line sits above the title (source pretitle)
+ * outline media    a card image sits under the card copy (148 / 132 px square)
+ * promo (plain)    outlined white box: image | title + copy
+ * outline labelled  a labelled dotted card link above the card image
+ * promo inset     the red promo inside the page padding; promo plain  black-outlined white box
+ * media rich      copy with sub-headings, red-square lists and dotted inline links
+ * section aside    two columns from 1024: main column | outline card (source 8 | 4 grid);
+ *                  `flush` is the source's gap container without inner padding */
+
+.candidate-teaser.hero.buttons .teaser-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.candidate-teaser.hero.buttons .teaser-actions p {
+  margin: 0;
+}
+
+.candidate-teaser.hero.buttons .teaser-actions a {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background-color: transparent;
+  box-shadow: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.candidate-teaser.hero.buttons .teaser-actions a:not(:has(.teaser-cta-icon))::after {
+  content: "";
+  display: block;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+.candidate-teaser.hero.buttons .teaser-actions a:hover {
+  background-color: rgb(255 255 255 / 16%);
+}
+
+.candidate-teaser.hero.buttons.primary .teaser-actions p:first-child a {
+  border-color: #c80000;
+  background-color: #c80000;
+}
+
+.candidate-teaser.hero.text-box.light {
+  background-color: transparent;
+}
+
+.candidate-teaser.hero.text-box.light .teaser-inner {
+  min-height: 306px;
+}
+
+.candidate-teaser.hero.center {
+  background: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.candidate-teaser.hero.center .teaser-media {
+  display: none;
+}
+
+.candidate-teaser.hero.center .teaser-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 0;
+}
+
+.candidate-teaser.hero.center .teaser-title :is(h1, h2) {
+  color: #000;
+}
+
+.candidate-teaser.hero.center .teaser-description {
+  max-width: 832px;
+  color: #000;
+}
+
+.candidate-teaser.hero.center .teaser-description a:any-link {
+  color: #000;
+  font-weight: 700;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+.candidate-teaser.mega.center .teaser-inner {
+  align-items: center;
+  text-align: center;
+}
+
+.candidate-teaser.mega.center .teaser-content {
+  align-items: center;
+}
+
+.candidate-teaser.outline.pretitle .teaser-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-teaser.outline.pretitle .teaser-card-description {
+  display: contents;
+}
+
+.candidate-teaser.outline.pretitle .teaser-card-description > p:first-child {
+  order: -1;
+  margin: 0 0 8px;
+  color: #000;
+}
+
+.candidate-teaser.outline .teaser-card-description img {
+  display: block;
+  width: 132px;
+  height: 132px;
+  margin-top: 48px;
+  object-fit: cover;
+}
+
+.candidate-teaser.outline .teaser-card-description ul {
+  margin: 0;
+  padding-left: 24px;
+  list-style: none;
+}
+
+.candidate-teaser.outline .teaser-card-description li {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.candidate-teaser.outline .teaser-card-description li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 6px;
+  height: 6px;
+  background: #c80000;
+}
+
+main .section.aside .candidate-teaser.outline.white .teaser-card {
+  flex-basis: 100%;
+}
+
+.candidate-teaser.promo.inset {
+  background-clip: content-box;
+  background-origin: content-box;
+}
+
+.candidate-teaser.promo.inset .teaser-inner,
+.candidate-teaser.promo.plain .teaser-inner {
+  padding: 24px;
+}
+
+.candidate-teaser.promo.plain {
+  color: #000;
+}
+
+.candidate-teaser.promo.plain .teaser-inner {
+  border: 1px solid #000;
+}
+
+.candidate-teaser.promo.plain .teaser-description {
+  color: #2d2d2d;
+}
+
+.candidate-teaser.media.rich .teaser-description :is(h3, h4) {
+  margin: 32px 0 16px;
+  color: #2d2d2d;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 28px;
+}
+
+.candidate-teaser.media.rich .teaser-description ul {
+  margin: 0 0 16px;
+  padding-left: 24px;
+  list-style: none;
+}
+
+.candidate-teaser.media.rich .teaser-description li {
+  position: relative;
+  margin-bottom: 12px;
+  color: #2d2d2d;
+  line-height: 24px;
+}
+
+.candidate-teaser.media.rich .teaser-description li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 6px;
+  height: 6px;
+  background: #c80000;
+}
+
+.candidate-teaser.media.rich .teaser-description a:any-link {
+  color: #000;
+  font-weight: 700;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+/* outline labelled: the card CTA is a labelled dotted link under the copy (source action text),
+ * the card image under it */
+.candidate-teaser.outline.labelled .teaser-card-body,
+.candidate-teaser.outline.labelled .teaser-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-content,
+.candidate-teaser.outline.labelled .teaser-card-description {
+  display: contents;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-description > p:has(img) {
+  order: 3;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link-wrap {
+  order: 2;
+  margin-top: 32px;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link {
+  display: block;
+  height: 0;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link::after {
+  content: none;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link-wrap p {
+  margin: 0;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link-wrap p a {
+  display: inline-flex;
+  padding: 4px 0;
+  align-items: center;
+  color: #000;
+  font-weight: 700;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-link-wrap p a::after {
+  content: "";
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+.candidate-teaser.outline.labelled .teaser-card-description img {
+  margin-top: 64px;
+}
+
+.candidate-teaser.outline.white.labelled .teaser-card {
+  margin-bottom: 0;
+}
+
+/* hero compact: the image hero at the red hero's height (source teaser-hero-image-bg) */
+.candidate-teaser.hero.compact .teaser-content {
+  padding: 32px 0;
+}
+
+@media (width >= 1024px) {
+  .candidate-teaser.hero.buttons .teaser-actions {
+    flex-flow: row wrap;
+    gap: 24px;
+  }
+
+  main .section.aside {
+    display: grid;
+    grid-template-columns: minmax(0, 864fr) minmax(0, 416fr);
+    align-items: start;
+    column-gap: 32px;
+    padding: 0 var(--aside-pad, 32px);
+  }
+
+  main .section.aside.flush {
+    grid-template-columns: minmax(0, 784fr) minmax(0, 448fr);
+    column-gap: 112px;
+  }
+
+  main .section.aside > div > :is(.candidate-text, .candidate-table-row, .candidate-teaser) {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  main .section.aside .candidate-teaser.outline.white .teaser-inner {
+    padding: 0;
+  }
+
+  main .section.aside .candidate-teaser.outline.white .teaser-card {
+    padding: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  main .section.aside {
+    --aside-pad: 64px;
+  }
+
+  main .section.aside.flush {
+    --aside-pad: 48px;
+
+    padding-bottom: 48px;
+  }
+
+  .candidate-teaser.promo.inset .teaser-inner {
+    padding: 40px 16px 40px 40px;
+  }
+
+  .candidate-teaser.promo.plain .teaser-inner {
+    padding: 40px;
+  }
+
+  .candidate-teaser.media.rich .teaser-description :is(h3, h4) {
+    margin: 48px 0 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.media.rich .teaser-description li::before {
+    top: 13px;
+  }
+
+  .candidate-teaser.hero.buttons .teaser-actions a {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-teaser.hero.buttons .teaser-actions a:not(:has(.teaser-cta-icon))::after {
+    width: 24px;
+    height: 24px;
+    margin-left: 12px;
+    mask-image: url("/icons/rl-ArrowRight-24.svg");
+  }
+
+  .candidate-teaser.hero.center .teaser-content {
+    padding: 64px 0;
+  }
+
+  .candidate-teaser.hero.compact .teaser-content {
+    padding: 64px 0;
+  }
+
+  .candidate-teaser.hero.text-box.light .teaser-inner {
+    min-height: 528px;
+  }
+
+  .candidate-teaser.hero.center .teaser-title {
+    max-width: 1024px;
+  }
+
+  .candidate-teaser.outline .teaser-card-description img {
+    width: 148px;
+    height: 148px;
+  }
+}
+
+@media (width >= 1600px) {
+  main .section.aside {
+    --aside-pad: 144px;
+  }
+}
+
+/* media rich spacing (source teaser-default in a gap / grey container): no trailing inner
+ * padding, a 32 px gap to the next block; `joined` hands its band straight to the next block */
+.candidate-teaser.media.rich:not(.rule) .teaser-inner {
+  padding-bottom: 0;
+}
+
+.candidate-teaser.media.joined {
+  margin-bottom: 0;
+}
+
+@media (width >= 1320px) {
+  .candidate-teaser.media.rich {
+    margin-bottom: 32px;
+  }
+
+  .candidate-teaser.media.rich.joined {
+    margin-bottom: 0;
+  }
+
+  .candidate-teaser.media.rich .teaser-description li {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+/* spacing modifiers from the source container margins: hero `tight` (mb--small: 32 px under
+ * the hero), hero center `lead-in` (32 px above, after a band), outline `band` (the grey
+ * band's own 48 px vertical padding) */
+@media (width >= 1320px) {
+  .candidate-teaser.hero.text-box.tight {
+    margin-bottom: 32px;
+  }
+
+  .candidate-teaser.hero.center.lead-in {
+    margin-top: 32px;
+  }
+
+  .candidate-teaser.outline.band .teaser-inner {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}
+
+/* section flush (source gap container without inner padding): its blocks sit 16 px wider */
+main .section.flush:not(.aside) > div > :is(.candidate-text, .candidate-bio, .candidate-teaser) {
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+@media (width >= 768px) {
+  main .section.flush:not(.aside) > div > :is(.candidate-text, .candidate-bio, .candidate-teaser) {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (width >= 1320px) {
+  main .section.flush:not(.aside) > div > :is(.candidate-text, .candidate-bio, .candidate-teaser) {
+    padding-right: 48px;
+    padding-left: 48px;
+  }
+}
+
+/* aside flush below 1024: the source keeps the 7-of-12 column width on mobile (both the copy and
+ * the card sit in a 58 % column, stacked) */
+@media (width < 1024px) {
+  main .section.aside.flush > div {
+    max-width: calc((100% - 16px) * 0.5833 + 8px);
+  }
+
+  main .section.aside.flush > div > :is(.candidate-text, .candidate-teaser) {
+    padding-right: 0;
+    padding-left: 8px;
+  }
+}

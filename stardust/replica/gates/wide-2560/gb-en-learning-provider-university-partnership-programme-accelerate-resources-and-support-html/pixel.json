@@ -1,0 +1,115 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2150,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 879444,
+  "pct": 17.23,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/diff.png",
+  "masks": [
+    {
+      "yA": 872,
+      "h": 156,
+      "yB": 872
+    }
+  ],
+  "maskedRows": 156,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 30.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 35.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2150,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 17.23,
+    "differingPixels": 879444,
+    "compared": {
+      "width": 2560,
+      "height": 2150,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 30.7,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 35.3,
+        "unaligned": 35.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2150,
+        "pct": 0.3,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 17.23,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 17.23% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.3%)"
+}

@@ -1,0 +1,838 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:57:28.665Z",
+  "width": 360,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:42:10.999Z",
+   "contentHash": "sha256:fbc252ca2eecd01b1f08007e694329cbe6dddc06305d1e8f401bfdfe2b2c6edc"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html",
+  "at": "2026-12-16T06:42:10.999Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 1075,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-e7273c5a62 > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-e7273c5a62 > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 266,
+    "w": 312,
+    "h": 40,
+    "n": 38,
+    "level": 1,
+    "text": "talking series"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 450,
+    "w": 264,
+    "h": 24,
+    "n": 45,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 490,
+    "w": 225,
+    "h": 230,
+    "n": 51,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 490,
+    "w": 225,
+    "h": 225,
+    "n": 52,
+    "text": "",
+    "file": ";libID=5104270"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 132,
+    "y": 816,
+    "w": 96,
+    "h": 10,
+    "n": 64,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 88,
+    "y": 891,
+    "w": 24,
+    "h": 24,
+    "n": 68,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 128,
+    "y": 891,
+    "w": 25,
+    "h": 24,
+    "n": 72,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 168,
+    "y": 891,
+    "w": 25,
+    "h": 24,
+    "n": 76,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 208,
+    "y": 891,
+    "w": 25,
+    "h": 24,
+    "n": 80,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 248,
+    "y": 891,
+    "w": 24,
+    "h": 24,
+    "n": 83,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 949,
+    "w": 86,
+    "h": 20,
+    "n": 92,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 949,
+    "w": 96,
+    "h": 20,
+    "n": 95,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 985,
+    "w": 181,
+    "h": 20,
+    "n": 98,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 985,
+    "w": 79,
+    "h": 20,
+    "n": 101,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 1021,
+    "w": 61,
+    "h": 20,
+    "n": 104,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 1021,
+    "w": 75,
+    "h": 20,
+    "n": 107,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 122,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 124,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 124,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 325,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 10,
+    "controls": 17,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series",
+  "at": "2026-12-16T10:57:28.560Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1108,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#talking-series",
+    "x": 24,
+    "y": 314,
+    "w": 312,
+    "h": 40,
+    "level": 1,
+    "text": "talking series"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 482,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 522,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 522,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 849,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 924,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 924,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 924,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 924,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 924,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 982,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 982,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 1018,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 1018,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 1054,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 1054,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 8,
+    "controls": 14,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "talking series",
+   "variable": true,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"talking series\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 266,
+    "w": 202,
+    "h": 39
+   },
+   {
+    "x": 129,
+    "y": 452,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 949,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 949,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 985,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 985,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 1021,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 1021,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 314,
+    "w": 202,
+    "h": 39
+   },
+   {
+    "x": 129,
+    "y": 484,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 982,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 982,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 1018,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 1018,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 1054,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 1054,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

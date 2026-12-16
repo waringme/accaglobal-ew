@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html
+  modules  2 sections: capped 1248 ×1 · full-bleed ×1
+  contentMaxWidth 1248px (module) · shellMaxWidth fluid · root div.root.container > div.cmp-container > div.aem-Grid.aem-Grid--12 > main.container.responsivegrid
+build  http://127.0.0.1:8791/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html
+  modules  2 sections: capped 1248 ×1 · full-bleed ×1
+  contentMaxWidth 1248px (module) · shellMaxWidth fluid · root #main
+rows
+  ✓ content cap: live 1248px = build 1248px (±20, shared module cap)
+  ✓ module 1/2: 1248px = 1248px
+  ✓ module 2/2: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-2560/cap-iter.json)

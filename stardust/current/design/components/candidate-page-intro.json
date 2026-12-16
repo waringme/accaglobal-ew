@@ -1,0 +1,12 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-page-intro",
+  "title": "page-intro",
+  "properties": [
+    {
+      "name": "intro",
+      "type": "richtext",
+      "required": true
+    }
+  ]
+}

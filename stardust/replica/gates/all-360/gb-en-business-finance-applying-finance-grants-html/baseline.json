@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:07:31.124Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/grants.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3351,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 13,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3351,
+    "pct": 3.49,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3351,
+    3351
+  ],
+  "noiseFloor": 3.45,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2472,
+      "h": 256,
+      "pct": 60.5
+    }
+  ],
+  "variableShare": 7.64,
+  "maskArg": "2472:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:08:00.772Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:07:26.647Z",
+    "contentHash": "sha256:4262d6be23a54a15c833303d1a126a073466289e9115ff8debc86b748d62a858"
+  }
+}

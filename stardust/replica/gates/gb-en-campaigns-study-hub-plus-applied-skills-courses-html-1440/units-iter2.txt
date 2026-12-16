@@ -1,0 +1,48 @@
+origin: the live snapshot stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/live-snapshot.json (frozen 2026-12-15T21:17:49.558Z) — no live navigation
+unit-geometry @ 1440px, tol 4px — https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html vs http://127.0.0.1:8791/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html
+unit 1 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 64,1231 384×68 vs served 64,1231 384×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 64,1299 384×68 vs served 64,1299 384×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 64,1367 384×68 vs served 64,1367 384×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of program-vertical-tabs (required) .cmp-tabs__tab=.v-tabs__tab: origin 64,1435 384×68 vs served 64,1435 384×68 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of campaign-course-cards (required) .cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card: origin 480,1231 432×318 vs served 480,1231 432×318 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image#1" | 0,0 204×136 | 0,0 204×136 | 0 | 0 | 0 | 0 | ✓ |
+| text "audit and assurance (aa) learning an" | 228,0 204×84 | 228,0 204×84 | 0 | 0 | 0 | 0 | ✓ |
+| text "prepare for the march 2027 audit and" | 228,96 204×168 | 228,96 204×168 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-list-default__anchor#1" | 228,264 24×54 | 228,264 24×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of campaign-course-cards (required) .cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card: origin 944,1231 432×318 vs served 944,1231 432×290 → Δx 0 Δy 0 Δw 0 Δh -28  ✗ unit size; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "happy student walking down hallway w" | 0,0 204×136 | 0,0 204×136 | 0 | 0 | 0 | 0 | ✓ |
+| text "audit and assurance (aa) resit cours" | 228,0 204×56 | 228,0 204×56 | 0 | 0 | 0 | 0 | ✓ |
+| text "prepare for the december 2026 audit " | 228,68 204×168 | 228,68 204×168 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-list-default__anchor#1" | 228,236 24×54 | 228,236 24×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of campaign-outline-teasers (required) .teaser-outline .cmp-teaser=.outline-grid .audience-card__box: origin 64,1837 416×368 vs served 64,1837 416×368 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "have your questions answered" | 41,41 334×80 | 41,41 334×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "visit our faq page for answers to co" | 41,137 334×48 | 41,137 334×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 41,185 24×88 | 41,185 24×88 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of campaign-outline-teasers (required) .teaser-outline .cmp-teaser=.outline-grid .audience-card__box: origin 512,1837 416×368 vs served 512,1837 416×368 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "meet study hub+ tutors" | 41,41 334×80 | 41,41 334×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "meet the expert tutors that will ins" | 41,137 334×48 | 41,137 334×48 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 41,185 24×88 | 41,185 24×88 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of campaign-outline-teasers (required) .teaser-outline .cmp-teaser=.outline-grid .audience-card__box: origin 960,1837 416×368 vs served 960,1837 416×368 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "view terms and conditions" | 41,41 334×80 | 41,41 334×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "our terms & conditions page outline " | 41,137 334×96 | 41,137 334×96 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.cmp-teaser__link#1" | 41,233 24×88 | 41,233 24×88 | 0 | 0 | 0 | 0 | ✓ |
+Units: 9 compared; elements within 17, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/units-iter2.json

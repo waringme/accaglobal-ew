@@ -1,0 +1,246 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2008,
+    "mode": "overlap"
+  },
+  "heightDelta": 5,
+  "differingPixels": 22643,
+  "pct": 3.59,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html/diff.png",
+  "masks": [
+    {
+      "yA": 1172,
+      "h": 256,
+      "yB": 1172
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 6.46,
+  "textBoxes": 31,
+  "textPixels": 98315,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2008,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.06,
+    "differingPixels": 19350,
+    "compared": {
+      "width": 360,
+      "height": 1757,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1652,
+        "shift": -5,
+        "cumulative": -5
+      }
+    ],
+    "maxOffset": 5,
+    "totalShift": 5,
+    "insertedRows": 0,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.1,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.4,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2013,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 20,
+    "totalShift": 5,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 4.84%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/exam-artefacts.html",
+      "masks": "74234e98afe7498f",
+      "presence": "9ec545178501ccec",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "bf5047b0a5c65691",
+      "reference": "05525cacb7022e4e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1c107b64fdbc21b6",
+      "instruments": "5014c7b0f991df80",
+      "page content": "5c151ba4708ee1dc",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler 225x225 creative (setID 389775, dynamic F-10) rotates per load — the source link text is the rotating creative alt (\"ai admin headache\", \"sustainability's high flyer\", or empty), the delivered block carries a static creative with link text \"Advertisement\"; same href (servedbyadbutler redirect.spark) and box (225x225 at the same x/y) — compared by count only (cluster-program, 360; extend round after round 3 lost the selector to the = pair split)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 6,
+          "textNodes": 22,
+          "controls": 25,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "div.list-item-content > div.list-item-title > h3#knowledge-level-exam-resources > a.list-item-anchor",
+            "text": "knowledge level exam resources",
+            "cutMin": 184,
+            "cutMax": 184
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "div.list-item-content > div.list-item-title > h3#knowledge-level-exam-resources > a.list-item-anchor",
+            "text": "knowledge level exam resources",
+            "cutMin": 184,
+            "cutMax": 184
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.list-items",
+            "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+            "text": "explore knowledge level exam resources for the future acca q",
+            "cutMin": 193,
+            "cutMax": 193
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 6,
+          "textNodes": 24,
+          "controls": 28,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:54:58.046Z"
+  }
+}

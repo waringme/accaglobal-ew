@@ -1,0 +1,2915 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:59:07.275Z",
+  "width": 360,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-campaigns-tariffs-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:48:17.093Z",
+   "contentHash": "sha256:50e380798d9df35164f959a4c0d8ea76d1711cf30aaf52b5ff27c16a10875919"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/tariffs.html",
+  "at": "2026-12-16T06:48:17.093Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4860,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-5062546974 > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-5062546974 > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 24,
+    "y": 148,
+    "w": 312,
+    "h": 38,
+    "n": 38,
+    "text": "Global economy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 210,
+    "w": 312,
+    "h": 120,
+    "n": 39,
+    "level": 1,
+    "text": "staying true to our values amid tariffs turmoil"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-25b232620a-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "n": 42,
+    "text": "shipping container in a dock",
+    "file": "tariffs-hero-2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-99eb609a5e > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 88,
+    "y": 426,
+    "w": 118,
+    "h": 24,
+    "n": 50,
+    "level": 3,
+    "text": "helen brand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-bio-99eb609a5e > div.cmp-teaser__content > p.cmp-teaser__role",
+    "x": 88,
+    "y": 458,
+    "w": 118,
+    "h": 16,
+    "n": 51,
+    "text": "Chief Executive, ACCA"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-bio-99eb609a5e-image > img.cmp-image__image",
+    "x": 8,
+    "y": 418,
+    "w": 64,
+    "h": 64,
+    "n": 54,
+    "text": "helen brand, acca ceo",
+    "file": "hjb-headshot-hi-res-280"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-492c6763a8 > p > span.lead",
+    "x": 8,
+    "y": 518,
+    "w": 336,
+    "h": 152,
+    "n": 58,
+    "text": "Businesses, organisations and economies all over the world are facing uncertaint"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 690,
+    "w": 344,
+    "h": 144,
+    "n": 59,
+    "text": "Many of our members working in and for businesses across multiple markets are ev"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 850,
+    "w": 344,
+    "h": 144,
+    "n": 60,
+    "text": "The rise in tariffs levied on US imports has sent shockwaves through the global "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 1010,
+    "w": 344,
+    "h": 120,
+    "n": 61,
+    "text": "As a global body with a vibrant community of more than a quarter of a million me"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 1146,
+    "w": 344,
+    "h": 96,
+    "n": 62,
+    "text": "A stable approach to global trade is vital for growth and for developing sustain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 1258,
+    "w": 344,
+    "h": 120,
+    "n": 63,
+    "text": "An unstable economic environment creates challenges for business and society. Th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-492c6763a8 > p",
+    "x": 8,
+    "y": 1394,
+    "w": 344,
+    "h": 120,
+    "n": 64,
+    "text": "Volatility in the global economy can also create unintended and unwanted consequ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__text > blockquote.cmp-teaser__description > p",
+    "x": 8,
+    "y": 1674,
+    "w": 344,
+    "h": 432,
+    "n": 70,
+    "text": "We're keeping a close watch on the changes taking place and will work with polic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-1a5e2f42ac > p",
+    "x": 8,
+    "y": 2162,
+    "w": 201,
+    "h": 216,
+    "n": 79,
+    "text": "At ACCA, we always think ahead We're keeping a close watch on the changes taking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-1a5e2f42ac > p",
+    "x": 8,
+    "y": 2394,
+    "w": 201,
+    "h": 288,
+    "n": 81,
+    "text": "Our values of inclusion, integrity and innovation – and our focus on ethics – ar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-1a5e2f42ac > p",
+    "x": 8,
+    "y": 2698,
+    "w": 201,
+    "h": 312,
+    "n": 82,
+    "text": "I know that ACCA members are responding to these events as they always do – with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-1a5e2f42ac > p",
+    "x": 8,
+    "y": 3026,
+    "w": 201,
+    "h": 144,
+    "n": 83,
+    "text": "For our part, we’ll work to provide resources and information most useful to our"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--medium > div#text-1a5e2f42ac > p",
+    "x": 8,
+    "y": 3186,
+    "w": 201,
+    "h": 168,
+    "n": 84,
+    "text": "We will also continue to advocate for global trading conditions that are as fric"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 33,
+    "y": 3427,
+    "w": 151,
+    "h": 32,
+    "n": 89,
+    "level": 3,
+    "text": "tariffs turmoil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 33,
+    "y": 3475,
+    "w": 151,
+    "h": 96,
+    "n": 91,
+    "text": "Explore our perspectives, insights and resources"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-outline-1600f7fbc2-image > img.cmp-image__image",
+    "x": 33,
+    "y": 3619,
+    "w": 132,
+    "h": 132,
+    "n": 94,
+    "text": "aerial view of cargo ship",
+    "file": "tariffs-4"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 33,
+    "y": 3751,
+    "w": 24,
+    "h": 72,
+    "n": 97,
+    "text": "tariffs turmoil",
+    "href": "/gb/en/campaigns/tariffs-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-f420ee11e4 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 33,
+    "y": 3878,
+    "w": 294,
+    "h": 64,
+    "n": 101,
+    "level": 3,
+    "text": "staying true to our values amid tariffs turmoil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-f420ee11e4 > div.cmp-teaser__content > div.cmp-teaser__description",
+    "x": 33,
+    "y": 3946,
+    "w": 294,
+    "h": 72,
+    "n": 102,
+    "text": "Helen Brand, chief executive of ACCA, responds to the recent changes in US trade"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-f420ee11e4-image > img.cmp-image__image",
+    "x": 33,
+    "y": 4034,
+    "w": 80,
+    "h": 80,
+    "n": 105,
+    "text": "helen brand, acca ceo",
+    "file": "hjb-headshot-hi-res-280"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 4235,
+    "w": 264,
+    "h": 24,
+    "n": 108,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 4275,
+    "w": 225,
+    "h": 230,
+    "n": 114,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 4275,
+    "w": 225,
+    "h": 225,
+    "n": 115,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 132,
+    "y": 4601,
+    "w": 96,
+    "h": 10,
+    "n": 127,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 88,
+    "y": 4676,
+    "w": 24,
+    "h": 24,
+    "n": 131,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 128,
+    "y": 4676,
+    "w": 25,
+    "h": 24,
+    "n": 135,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 168,
+    "y": 4676,
+    "w": 25,
+    "h": 24,
+    "n": 139,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 208,
+    "y": 4676,
+    "w": 25,
+    "h": 24,
+    "n": 143,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 248,
+    "y": 4676,
+    "w": 24,
+    "h": 24,
+    "n": 146,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 4734,
+    "w": 86,
+    "h": 20,
+    "n": 155,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 4734,
+    "w": 96,
+    "h": 20,
+    "n": 158,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 4770,
+    "w": 181,
+    "h": 20,
+    "n": 161,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 4770,
+    "w": 79,
+    "h": 20,
+    "n": 164,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 4806,
+    "w": 61,
+    "h": 20,
+    "n": 167,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 4806,
+    "w": 75,
+    "h": 20,
+    "n": 170,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 187,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 189,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 189,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 388,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 32,
+    "controls": 18,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/tariffs",
+  "at": "2026-12-16T10:59:07.205Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4933,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 24,
+    "y": 148,
+    "w": 312,
+    "h": 38,
+    "text": "Global economy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#staying-true-to-our-values-amid-tariffs-turmoil",
+    "x": 24,
+    "y": 210,
+    "w": 312,
+    "h": 120,
+    "level": 1,
+    "text": "staying true to our values amid tariffs turmoil"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 250,
+    "text": "shipping container in a dock",
+    "file": "media_198e0ade4e24187246520fbb0a55cac5aa"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bio-image > picture > img",
+    "x": 8,
+    "y": 394,
+    "w": 64,
+    "h": 64,
+    "text": "helen brand, acca ceo",
+    "file": "media_13459e56200593301018b242c703fea564"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > h3#helen-brand",
+    "x": 88,
+    "y": 402,
+    "w": 118,
+    "h": 24,
+    "level": 3,
+    "text": "helen brand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.bio-item > div.bio-text > p",
+    "x": 88,
+    "y": 434,
+    "w": 118,
+    "h": 16,
+    "text": "Chief Executive, ACCA"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.intro > div.text-inner > p",
+    "x": 8,
+    "y": 490,
+    "w": 344,
+    "h": 160,
+    "text": "Businesses, organisations and economies all over the world are facing uncertaint"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 666,
+    "w": 344,
+    "h": 144,
+    "text": "Many of our members working in and for businesses across multiple markets are ev"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 826,
+    "w": 344,
+    "h": 144,
+    "text": "The rise in tariffs levied on US imports has sent shockwaves through the global "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 986,
+    "w": 344,
+    "h": 120,
+    "text": "As a global body with a vibrant community of more than a quarter of a million me"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 1122,
+    "w": 344,
+    "h": 96,
+    "text": "A stable approach to global trade is vital for growth and for developing sustain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 1234,
+    "w": 344,
+    "h": 120,
+    "text": "An unstable economic environment creates challenges for business and society. Th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 1370,
+    "w": 344,
+    "h": 120,
+    "text": "Volatility in the global economy can also create unintended and unwanted consequ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > blockquote.teaser-quote-text > p",
+    "x": 24,
+    "y": 1650,
+    "w": 312,
+    "h": 480,
+    "text": "We're keeping a close watch on the changes taking place and will work with polic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 2202,
+    "w": 201,
+    "h": 216,
+    "text": "At ACCA, we always think ahead We're keeping a close watch on the changes taking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 2434,
+    "w": 201,
+    "h": 288,
+    "text": "Our values of inclusion, integrity and innovation – and our focus on ethics – ar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 2738,
+    "w": 201,
+    "h": 312,
+    "text": "I know that ACCA members are responding to these events as they always do – with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 3066,
+    "w": 201,
+    "h": 144,
+    "text": "For our part, we’ll work to provide resources and information most useful to our"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 8,
+    "y": 3226,
+    "w": 201,
+    "h": 168,
+    "text": "We will also continue to advocate for global trading conditions that are as fric"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#tariffs-turmoil",
+    "x": 49,
+    "y": 3451,
+    "w": 119,
+    "h": 64,
+    "level": 3,
+    "text": "tariffs turmoil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 49,
+    "y": 3531,
+    "w": 119,
+    "h": 96,
+    "text": "Explore our perspectives, insights and resources"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 49,
+    "y": 3675,
+    "w": 119,
+    "h": 132,
+    "text": "aerial view of cargo ship",
+    "file": "media_1b640a903f8499aa10edddc54f48f24a20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 49,
+    "y": 3807,
+    "w": 24,
+    "h": 72,
+    "text": "tariffs turmoil",
+    "href": "/gb/en/campaigns/tariffs-insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#staying-true-to-our-values-amid-tariffs-turmoil-1",
+    "x": 33,
+    "y": 3966,
+    "w": 294,
+    "h": 64,
+    "level": 3,
+    "text": "staying true to our values amid tariffs turmoil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 33,
+    "y": 4034,
+    "w": 294,
+    "h": 72,
+    "text": "Helen Brand, chief executive of ACCA, responds to the recent changes in US trade"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 247,
+    "y": 4106,
+    "w": 80,
+    "h": 80,
+    "text": "helen brand, acca ceo",
+    "file": "media_13459e56200593301018b242c703fea564"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 4307,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 4347,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 4347,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 4674,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 4749,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 4749,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 4749,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 4749,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 4749,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 4807,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 4807,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 4843,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 4843,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 4879,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 4879,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 30,
+    "controls": 15,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "staying true to our values amid tariffs turmoil",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "helen brand",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 14,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 14,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "tariffs turmoil",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "staying true to our values amid tariffs turmoil",
+   "variable": true,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"staying true to our values amid tariffs turmoil\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 150,
+    "w": 147,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 210,
+    "w": 275,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 250,
+    "w": 272,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 106,
+    "h": 39
+   },
+   {
+    "x": 88,
+    "y": 428,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 458,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 8,
+    "y": 518,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 550,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 582,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 614,
+    "w": 336,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 646,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 692,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 716,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 740,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 764,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 788,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 812,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 852,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 876,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 900,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 924,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 948,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 972,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1012,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1036,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1060,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1084,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1108,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1148,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1172,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1196,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1220,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1260,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1284,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1308,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1332,
+    "w": 339,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1356,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1396,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1420,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1444,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1468,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1492,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1678,
+    "w": 309,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1726,
+    "w": 308,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1774,
+    "w": 285,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1822,
+    "w": 336,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1870,
+    "w": 309,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1918,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 1966,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 2014,
+    "w": 230,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 2062,
+    "w": 262,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 2164,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2188,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 2188,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2188,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2212,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2236,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2260,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2284,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2308,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2332,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2356,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2396,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2420,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2444,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2468,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2492,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2516,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2540,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2564,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2588,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2612,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2636,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2660,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2700,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2724,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2748,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2772,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2796,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2820,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2844,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2868,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2892,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2916,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2940,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2964,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2988,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3028,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3052,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3076,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3100,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3124,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3148,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3188,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3212,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3236,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3260,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3284,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3308,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3332,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3428,
+    "w": 150,
+    "h": 29
+   },
+   {
+    "x": 33,
+    "y": 3477,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3501,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3525,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3549,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3879,
+    "w": 278,
+    "h": 29
+   },
+   {
+    "x": 33,
+    "y": 3911,
+    "w": 206,
+    "h": 29
+   },
+   {
+    "x": 33,
+    "y": 3948,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3972,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3996,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4237,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4734,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4734,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4770,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4770,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4806,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4806,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 150,
+    "w": 147,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 210,
+    "w": 275,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 250,
+    "w": 272,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 290,
+    "w": 106,
+    "h": 39
+   },
+   {
+    "x": 88,
+    "y": 404,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 434,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 8,
+    "y": 494,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 526,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 558,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 590,
+    "w": 336,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 622,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 8,
+    "y": 668,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 692,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 716,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 740,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 764,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 788,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 828,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 852,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 876,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 900,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 924,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 948,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 988,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1012,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1036,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1060,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1084,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1124,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1148,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1172,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1196,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1236,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1260,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1284,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1308,
+    "w": 339,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1332,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1372,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1396,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1420,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1444,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 1468,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1654,
+    "w": 309,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1702,
+    "w": 308,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1750,
+    "w": 285,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1798,
+    "w": 226,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1846,
+    "w": 279,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1894,
+    "w": 193,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1942,
+    "w": 302,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 1990,
+    "w": 301,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2038,
+    "w": 260,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 2086,
+    "w": 96,
+    "h": 39
+   },
+   {
+    "x": 8,
+    "y": 2204,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2228,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2228,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 2228,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2252,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2276,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2300,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2324,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2348,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2372,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2396,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2436,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2460,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2484,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2508,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2532,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2556,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2580,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2604,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2628,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2652,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2676,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2700,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2740,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2764,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2788,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2812,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2836,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2860,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2884,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2908,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2932,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2956,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 2980,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3004,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3028,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3068,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3092,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3116,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3140,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3164,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3188,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3228,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3252,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3276,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3300,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3324,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3348,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 8,
+    "y": 3372,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3452,
+    "w": 67,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3484,
+    "w": 77,
+    "h": 29
+   },
+   {
+    "x": 49,
+    "y": 3533,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3557,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3581,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3605,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 3967,
+    "w": 278,
+    "h": 29
+   },
+   {
+    "x": 33,
+    "y": 3999,
+    "w": 206,
+    "h": 29
+   },
+   {
+    "x": 33,
+    "y": 4036,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 4060,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 4084,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 4309,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 4807,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 4807,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 4843,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 4843,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 4879,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 4879,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

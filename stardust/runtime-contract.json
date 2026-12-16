@@ -1,0 +1,21 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "invariants": [
+    { "selector": ".wtd .wtd-inner", "minWidth": 1024, "display": "grid" },
+    { "selector": ".cta-band .cta-band-inner", "display": "flex" },
+    { "selector": ".candidate-story .candidate-story-stories", "display": "flex" },
+    { "selector": ".panel-list .panel-list-inner", "display": "flex" },
+    { "selector": ".header .cmp-header-controls", "display": "flex" },
+    { "selector": ".footer .cmp-footer-top", "display": "flex" },
+    { "selector": ".page-hero-wrapper", "fullBleed": true },
+    { "selector": ".cta-band-wrapper", "fullBleed": true },
+    { "selector": ".wtd-wrapper", "fullBleed": true },
+    { "selector": ".candidate-body-copy .rf-btn-container a", "color": "rgb(200, 0, 0)" }
+  ],
+  "notes": "Read from this project's scripts/scripts.js decorateButtons (p.button-wrapper, strong/em required) and aem.js decorateBlock (.block + data-block-name, <name>-wrapper, section <name>-container). Invariants are asserted on the published origin by the foundation-first gate."
+}

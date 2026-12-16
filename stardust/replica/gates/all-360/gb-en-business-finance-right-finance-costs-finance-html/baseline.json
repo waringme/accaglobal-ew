@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:14:37.688Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/costs-finance.html",
+  "width": 360,
+  "vh": 900,
+  "height": 6290,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6290,
+    "pct": 1.86,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6290,
+    6290
+  ],
+  "noiseFloor": 1.81,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5412,
+      "h": 256,
+      "pct": 54.1
+    }
+  ],
+  "variableShare": 4.07,
+  "maskArg": "5412:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:15:13.361Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:14:33.155Z",
+    "contentHash": "sha256:598eebe580f772955e82645268a5f950ece237b28f9ae1bc8072a08918959723"
+  }
+}

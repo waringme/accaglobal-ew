@@ -1,0 +1,1526 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+ "at": "2026-12-16T12:53:22.100Z",
+ "shots": "stardust/.work/chrome/header-build-live",
+ "widths": {
+  "390": {
+   "root": "body>header>div>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "ACCA - Think Ahead",
+     "key": "acca think ahead",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(2)>a",
+     "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+     "expanded": null,
+     "rect": [
+      20,
+      -20,
+      64,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search Bar Open",
+     "key": "search bar open",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>button:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      267,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         122
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-search"
+        }
+       ],
+       "shot": "390-001-Search-Bar-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         142
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-search"
+        }
+       ],
+       "shot": "390-002-Search-Bar-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search here....",
+       "key": "search here",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header-search>form>input",
+       "expanded": null,
+       "rect": [
+        20,
+        156,
+        351,
+        46
+       ],
+       "actions": {},
+       "search": {
+        "probe": "advertisement",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/search?q={q}"
+       }
+      },
+      {
+       "name": "Search Bar Close",
+       "key": "search bar close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        267,
+        76,
+        48,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           267,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header-search"
+          }
+         ],
+         "shot": "390-003-Search-Bar-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           267,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header-search"
+          }
+         ],
+         "shot": "390-004-Search-Bar-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Menu Open",
+     "key": "menu open",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>button:nth-of-type(3)",
+     "expanded": "false",
+     "rect": [
+      323,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "https://www.accaglobal.com/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "https://www.accaglobal.com/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "https://www.accaglobal.com/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "https://www.accaglobal.com/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "https://www.accaglobal.com/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "https://www.accaglobal.com/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en#"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.accaglobal.com/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "https://www.accaglobal.com/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close",
+         "Global"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-navigation"
+        }
+       ],
+       "shot": "390-005-Menu-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "https://www.accaglobal.com/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "https://www.accaglobal.com/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "https://www.accaglobal.com/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "https://www.accaglobal.com/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "https://www.accaglobal.com/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "https://www.accaglobal.com/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en#"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.accaglobal.com/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "https://www.accaglobal.com/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close",
+         "Global"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-navigation"
+        }
+       ],
+       "shot": "390-006-Menu-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": "request-budget",
+   "loads": 12,
+   "requests": 678,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header>div>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "ACCA - Think Ahead",
+     "key": "acca think ahead",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(2)>a",
+     "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+     "expanded": null,
+     "rect": [
+      90,
+      -15,
+      64,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         64,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        }
+       ],
+       "shot": "1440-001-ACCA---Think-Ahead-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Search here....",
+     "key": "search here",
+     "role": "input",
+     "kind": "search",
+     "sel": "#header-search>form>input",
+     "expanded": null,
+     "rect": [
+      660,
+      2,
+      310,
+      46
+     ],
+     "actions": {},
+     "search": {
+      "probe": "advertisement",
+      "typeahead": {
+       "links": 0,
+       "options": 0
+      },
+      "submit": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/search?q={q}"
+     }
+    },
+    {
+     "name": "Apply now",
+     "key": "apply now",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>a",
+     "href": "https://www.accaglobal.com/acca-registration-intro.html",
+     "expanded": null,
+     "rect": [
+      999,
+      1,
+      127,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         570,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header-apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header-apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header-apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header-apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header-apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevron-bounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.page-hero-chevron"
+        }
+       ],
+       "shot": "1440-002-Apply-now-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "MyACCA",
+     "key": "myacca",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>a",
+     "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html",
+     "expanded": null,
+     "rect": [
+      1150,
+      1,
+      94,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         570,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        }
+       ],
+       "shot": "1440-003-MyACCA-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Global",
+     "key": "global",
+     "role": "toggle",
+     "kind": "locale",
+     "sel": "body>header>div>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>a",
+     "expanded": "false",
+     "rect": [
+      1257,
+      1,
+      93,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         570,
+         49
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevron-bounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.page-hero-chevron"
+        }
+       ],
+       "shot": "1440-004-Global-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Canada",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "USA",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Bahamas",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Barbados",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Bermuda",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Cayman Islands",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Guyana",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Jamaica",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "OECS",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Trinidad & Tobago",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Virgin Islands (British)",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "global website",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         1400,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevron-bounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.page-hero-chevron"
+        }
+       ],
+       "shot": "1440-005-Global-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Canada",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "USA",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         },
+         {
+          "text": "Bahamas",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Barbados",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Bermuda",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Cayman Islands",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Guyana",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Jamaica",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "OECS",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Trinidad & Tobago",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "Virgin Islands (British)",
+          "href": "https://www.accaglobal.com/caribbean/en.html"
+         },
+         {
+          "text": "global website",
+          "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         147,
+         1400,
+         400
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation-link-level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header-logo-item"
+        }
+       ],
+       "shot": "1440-006-Global-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Americas",
+       "key": "americas",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        842,
+        237,
+        68,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Europe",
+       "key": "europe",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        934,
+        237,
+        51,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Kingdom",
+            "href": "https://www.accaglobal.com/uk/en.html"
+           },
+           {
+            "text": "Ireland",
+            "href": "https://www.accaglobal.com/ie/en.html"
+           },
+           {
+            "text": "Armenia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Azerbaijan",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Belarus",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Czech Republic",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Estonia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Georgia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Hungary",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Latvia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Lithuania",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Poland",
+            "href": "https://www.accaglobal.comhttp//www.accapolska.pl"
+           },
+           {
+            "text": "Russia",
+            "href": "https://www.accaglobal.com/cis/ru.html"
+           },
+           {
+            "text": "Slovakia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Ukraine",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Europe-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Kingdom",
+            "href": "https://www.accaglobal.com/uk/en.html"
+           },
+           {
+            "text": "Ireland",
+            "href": "https://www.accaglobal.com/ie/en.html"
+           },
+           {
+            "text": "Armenia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Azerbaijan",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Belarus",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Czech Republic",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Estonia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Georgia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Hungary",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Latvia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Lithuania",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Poland",
+            "href": "https://www.accaglobal.comhttp//www.accapolska.pl"
+           },
+           {
+            "text": "Russia",
+            "href": "https://www.accaglobal.com/cis/ru.html"
+           },
+           {
+            "text": "Slovakia",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           },
+           {
+            "text": "Ukraine",
+            "href": "https://main--eebdfa6c--aemcoder.aem.live/gb/en"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-Europe-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 110,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 162,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 162,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 110,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 8,
+   "truncated": "request-budget",
+   "loads": 12,
+   "requests": 663,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "advertisement"
+}

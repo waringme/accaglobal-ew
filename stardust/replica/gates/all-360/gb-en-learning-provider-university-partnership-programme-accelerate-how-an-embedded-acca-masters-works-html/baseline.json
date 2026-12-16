@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T04:25:18.555Z",
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3040,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3040,
+    "pct": 8.8,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3040,
+    3040
+  ],
+  "noiseFloor": 3.97,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2152,
+      "h": 256,
+      "pct": 57.3
+    }
+  ],
+  "variableShare": 8.42,
+  "maskArg": "2152:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T04:25:48.114Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T04:25:14.177Z",
+    "contentHash": "sha256:6b722248b64d654c5c7cea5c545e24d1d672cd63929978b434c501c0a4bbe262"
+  }
+}

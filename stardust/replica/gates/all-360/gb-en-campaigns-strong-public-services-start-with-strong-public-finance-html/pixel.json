@@ -1,0 +1,465 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8775,
+    "mode": "overlap"
+  },
+  "heightDelta": -178,
+  "differingPixels": 390369,
+  "pct": 12.73,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/diff.png",
+  "masks": [
+    {
+      "yA": 8172,
+      "h": 256,
+      "yB": 8172
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 16.09,
+  "textBoxes": 190,
+  "textPixels": 861244,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 23.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 18.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 32
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 8.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 5.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 25.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 13.4
+    },
+    {
+      "y0": 8500,
+      "y1": 8775,
+      "pct": 23.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.06,
+    "differingPixels": 125583,
+    "compared": {
+      "width": 360,
+      "height": 8600,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 978,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 2172,
+        "shift": -16,
+        "cumulative": -32
+      },
+      {
+        "y": 3012,
+        "shift": 4,
+        "cumulative": -28
+      },
+      {
+        "y": 3295,
+        "shift": 2,
+        "cumulative": -26
+      },
+      {
+        "y": 3592,
+        "shift": 10,
+        "cumulative": -16
+      },
+      {
+        "y": 3704,
+        "shift": 2,
+        "cumulative": -14
+      },
+      {
+        "y": 3792,
+        "shift": 10,
+        "cumulative": -4
+      },
+      {
+        "y": 4214,
+        "shift": 1,
+        "cumulative": -3
+      },
+      {
+        "y": 4518,
+        "shift": 2,
+        "cumulative": -1
+      },
+      {
+        "y": 4561,
+        "shift": 2,
+        "cumulative": 1
+      },
+      {
+        "y": 4846,
+        "shift": 2,
+        "cumulative": 3
+      },
+      {
+        "y": 4889,
+        "shift": 2,
+        "cumulative": 5
+      },
+      {
+        "y": 5163,
+        "shift": 16,
+        "cumulative": 21
+      },
+      {
+        "y": 6114,
+        "shift": 2,
+        "cumulative": 23
+      },
+      {
+        "y": 6138,
+        "shift": 4,
+        "cumulative": 27
+      },
+      {
+        "y": 6181,
+        "shift": 2,
+        "cumulative": 29
+      },
+      {
+        "y": 6436,
+        "shift": 2,
+        "cumulative": 31
+      },
+      {
+        "y": 6477,
+        "shift": 2,
+        "cumulative": 33
+      },
+      {
+        "y": 6636,
+        "shift": 24,
+        "cumulative": 57
+      },
+      {
+        "y": 6791,
+        "shift": 8,
+        "cumulative": 65
+      },
+      {
+        "y": 6950,
+        "shift": 16,
+        "cumulative": 81
+      },
+      {
+        "y": 7084,
+        "shift": 16,
+        "cumulative": 97
+      },
+      {
+        "y": 7281,
+        "shift": 16,
+        "cumulative": 113
+      },
+      {
+        "y": 7604,
+        "shift": 16,
+        "cumulative": 129
+      },
+      {
+        "y": 8428,
+        "shift": 49,
+        "cumulative": 178
+      }
+    ],
+    "maxOffset": 178,
+    "totalShift": 242,
+    "insertedRows": 210,
+    "deletedRows": 32,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.2,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.6,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.2,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.2,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.7,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.3,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4,
+        "unaligned": 18.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 32
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.5,
+        "unaligned": 9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 9.4,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 6.1,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 3.1,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 29.9,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 8500,
+        "y1": 8775,
+        "pct": 0,
+        "unaligned": 23.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 88,
+    "totalShift": 242,
+    "pass": false
+  },
+  "reason": "offsets: 25 step(s), 242px total — −16px at y=978, −16px at y=2172, +4px at y=3012, +2px at y=3295, +10px at y=3592, +2px at y=3704, … 19 more (bound 88px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.14%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "f0543ac8e2babeee",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d1a0bb05c027ca7a",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7adee252adb78d21",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-list-cards": "ecacb6b16308d42f",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-sequence": "2e048131ef3888f7",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 7,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 85,
+          "controls": 32,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 87,
+          "controls": 35,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:57:31.445Z"
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6365,
+    "mode": "overlap"
+  },
+  "heightDelta": 89,
+  "differingPixels": 1057214,
+  "pct": 12.02,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff.png",
+  "masks": [
+    {
+      "yA": 5672,
+      "h": 256,
+      "yB": 5672
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 13.17,
+  "textBoxes": 172,
+  "textPixels": 1237050,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 8.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 35.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 29.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 34.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 8.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6365,
+      "pct": 2.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.35,
+    "differingPixels": 390554,
+    "compared": {
+      "width": 1440,
+      "height": 6238,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1573,
+        "shift": 4,
+        "cumulative": 4
+      },
+      {
+        "y": 1825,
+        "shift": 4,
+        "cumulative": 8
+      },
+      {
+        "y": 2739,
+        "shift": -24,
+        "cumulative": -16
+      },
+      {
+        "y": 3866,
+        "shift": -12,
+        "cumulative": -28
+      },
+      {
+        "y": 4068,
+        "shift": -60,
+        "cumulative": -88
+      },
+      {
+        "y": 5672,
+        "shift": 60,
+        "cumulative": -28
+      },
+      {
+        "y": 5957,
+        "shift": -61,
+        "cumulative": -89
+      }
+    ],
+    "maxOffset": 89,
+    "totalShift": 225,
+    "insertedRows": 68,
+    "deletedRows": 157,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.9,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.6,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.6,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 12.1,
+        "unaligned": 35.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 29.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 34.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 37.3,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6454,
+        "pct": 4.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 225,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 225px total — +4px at y=1573, +4px at y=1825, −24px at y=2739, −12px at y=3866, −60px at y=4068, +60px at y=5672, … 1 more (bound 65px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.49%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "8a9d0203c520c6bb",
+      "reference": "4e498c6757e81111",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "55bc61c751dd436b",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d7082fedb9954ff8",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-accordion": "f0c56eedabd7890f",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-list-cards": "ecacb6b16308d42f",
+      "block candidate-list-default": "de2d9494e3181402",
+      "block candidate-tabs": "d5bd29e7822fd997",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 11,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 19,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 109,
+          "controls": 66,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 110,
+          "controls": 68,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:18:24.971Z"
+  }
+}

@@ -1,0 +1,2867 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout",
+    "writtenAt": "2026-12-16T03:22:50Z",
+    "stardustVersion": "1.0.0"
+  },
+  "site": {
+    "originUrl": "https://www.accaglobal.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-15T17:11:31.315Z",
+    "pageCap": 100,
+    "totalDiscovered": 100,
+    "crawled": 83,
+    "roster": "site-plan (100 listed pages)",
+    "captureGaps": [],
+    "redirects": [
+      {
+        "from": "https://www.accaglobal.com/gb/en/learning-provider/teach-accounting.html",
+        "to": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources/teach-accounting.html",
+        "status": 302
+      },
+      {
+        "from": "https://www.accaglobal.com/gb/en/learning-provider/find-tuition-for-acca-exams.html",
+        "to": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html",
+        "status": 302
+      },
+      {
+        "from": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/blogs-articles-interviews.html",
+        "to": "https://www.accaglobal.com/uk/en/member/sectors/public-sector-hub/blogs-and-interviews.html",
+        "status": 302
+      },
+      {
+        "from": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/leading-with-purpose-webcasts.html",
+        "to": "https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&eventid=4905431&sessionid=1&key=DAD035E31B6ECC3C13E556D19E863167&groupId=6346255&partnerref=CPDRF&sourcepage=register",
+        "status": 302
+      },
+      {
+        "from": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/university-accreditation.html",
+        "to": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+        "status": 302
+      }
+    ],
+    "notCaptured": [
+      {
+        "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/campaigns/international-assembly-nominations.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/dipifr.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/explore-further.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/acca-x-online-courses-from-acca.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/bpp-enhanced-classroom.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/exp-partner-portal.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/fi-online.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/kaplan-digital-extra.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/learnsignal.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      },
+      {
+        "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/sunwaytes-personalised-i-classrooms.html",
+        "errorClass": "HTTPError",
+        "status": 404
+      }
+    ]
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-15T17:11:31.315Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "gb-en-html",
+      "url": "https://www.accaglobal.com/gb/en.html",
+      "title": "Home | ACCA Global",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:16.260Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T19:48:50Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-15T21:32:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-html.json",
+      "prototypePath": "stardust/prototypes/gb-en-html-proposed.html",
+      "migratedPath": "stardust/migrated/gb/en.html"
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns.html",
+      "title": "Campaigns",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:16.262Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance.html",
+      "title": "Business finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:21.657Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/in-practice.html",
+      "title": "In practice",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:29.229Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-in-practice-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/tariffs.html",
+      "title": "Staying true to our values amid tariffs turmoil",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:27.494Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-tariffs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-insights-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/tariffs-insights.html",
+      "title": "Tariffs turmoil: Explore our perspectives, insights and resources",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:29.225Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-tariffs-insights-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+      "title": "Accountancy redefined | ACCA",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:36.130Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T21:01:19Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-15T21:32:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-html.json",
+      "prototypePath": "stardust/prototypes/gb-en-campaigns-accountancy-redefined-html-proposed.html",
+      "migratedPath": "stardust/migrated/gb/en/campaigns/accountancy-redefined.html"
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course.html",
+      "title": "ACCA Study Hub+ | Resit Courses",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:37.184Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-renew-your-subscription-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/renew-your-subscription.html",
+      "title": "Renew your subscription | ACCA",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:38.215Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-renew-your-subscription-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+      "title": "Strong public services start with strong public finance.",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:44.758Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus.html",
+      "title": "ACCA Study Hub+",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:45.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance.html",
+      "title": "Types of finance | Business finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:34:18.397Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance.html",
+      "title": "The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:53.316Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans.html",
+      "title": "Business plans and cashflow | Business Finance | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:33:53.331Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance.html",
+      "title": "Applying for finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:34:30.736Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+      "title": "Exemption accreditation | Learning providers | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:34:27.444Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate.html",
+      "title": "University partnerships | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:07.815Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html",
+      "title": "University partnerships | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:40.942Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-why-partner-with-acca-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+      "title": "The future ACCA Qualification explained",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:28.857Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences.html",
+      "title": "Audiences",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:35.623Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-audiences-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/exam-artefacts.html",
+      "title": "Guidance packs | ACCA",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:43.687Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-accountancy-redefined-exam-artefacts-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html",
+      "title": "Meet your tutors | ACCA Study Hub+",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:48.028Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+      "title": "Terms and conditions | ACCA Study Hub+",
+      "type": "program",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:50.686Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html",
+      "title": "Talking series",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:54.739Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html",
+      "title": "The Resilient Advocate: Lessons from UK Public Sector Leaders",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:35:56.982Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+      "title": "Frequently asked questions | ACCA Study Hub+",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:07.256Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/terms-and-conditions.html",
+      "title": "Terms and conditions | ACCA Study Hub+",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:08.898Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-terms-and-conditions-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/meet-your-tutors.html",
+      "title": "Meet your tutors | ACCA StudyHub+",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:14.893Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-meet-your-tutors-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+      "title": "Applied Skills courses | ACCA StudyHub+",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:16.399Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T21:25:30Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-15T21:32:20Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-applied-skills-courses-html.json",
+      "prototypePath": "stardust/prototypes/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html",
+      "migratedPath": "stardust/migrated/gb/en/campaigns/study-hub-plus/applied-skills-courses.html"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+      "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html",
+      "title": "Strategic Professional courses | ACCA Study Hub+",
+      "type": "campaign",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:22.877Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-campaigns-study-hub-plus-strategic-professional-courses-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-loans-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+      "title": "Bank loans | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:36:23.818Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T20:04:48Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-15T21:32:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-loans-html.json",
+      "prototypePath": "stardust/prototypes/gb-en-business-finance-types-finance-loans-html-proposed.html",
+      "migratedPath": "stardust/migrated/gb/en/business-finance/types-finance/loans.html"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-bartering-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html",
+      "title": "Barter | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T17:10:20.653Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-bartering-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-angels-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/business-angels.html",
+      "title": "Business Angels | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:37:01.408Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-business-angels-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-credit-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/business-credit.html",
+      "title": "Business credit cards | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:37:41.568Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-business-credit-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/cashflow-invoice.html",
+      "title": "Cashflow finance and invoice factoring | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:37:31.600Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-cashflow-invoice-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-eis-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/EIS.html",
+      "title": "EIS | Types of Finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:38:09.164Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-eis-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-friends-family-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/friends-family.html",
+      "title": "Friends and family | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:38:19.630Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-friends-family-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-grants-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/grants.html",
+      "title": "Grants | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:38:46.698Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-grants-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/hire-purchase.html",
+      "title": "Hire purchase and leasing | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:38:26.845Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-hire-purchase-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-options-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/options.html",
+      "title": "Options | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:39:05.530Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-options-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-overdraft-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/overdraft.html",
+      "title": "Overdraft | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:39:25.044Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-overdraft-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+      "title": "Peer-to-peer finance | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:39:44.822Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-peer-to-peer-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-stock-market-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/stock-market.html",
+      "title": "Stock market listing | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:39:33.920Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-stock-market-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/trade-credit.html",
+      "title": "Trade credit | Types of finance | Business finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:40:11.477Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-trade-credit-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/trade-loans.html",
+      "title": "Trade loans | Types of finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:40:22.279Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-types-finance-trade-loans-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-start-ups-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/start-ups.html",
+      "title": "Start-ups | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:40:49.510Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-start-ups-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/micro-businesses.html",
+      "title": "Micro businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:40:29.348Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-micro-businesses-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/small-businesses.html",
+      "title": "Small businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:41:06.958Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-small-businesses-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/medium-sized.html",
+      "title": "Medium-sized businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:41:27.071Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-medium-sized-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/large-businesses.html",
+      "title": "Large businesses | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:41:44.745Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-large-businesses-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/costs-finance.html",
+      "title": "Costs of finance | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:42:04.769Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-costs-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-need-use-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/need-use.html",
+      "title": "Need/use | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:42:22.457Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-need-use-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-security-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/security.html",
+      "title": "Security | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:42:42.362Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-security-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html",
+      "title": "Tax reliefs and incentives | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:43:00.921Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-timing-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/timing.html",
+      "title": "Timing | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:43:19.859Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-timing-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lending-code-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lending-code.html",
+      "title": "The Lending Code | The right finance for your business | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:43:38.502Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-lending-code-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-starting-business-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/starting-business.html",
+      "title": "Starting a business | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:43:27.460Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-starting-business-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/equity-finance.html",
+      "title": "Equity finance | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:44:05.604Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-equity-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-stores.html",
+      "title": "M&G Stores | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:44:16.298Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-mg-stores-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lsi-gifts.html",
+      "title": "LSi Gifts | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:44:43.385Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-lsi-gifts-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/gate-inn.html",
+      "title": "Gate Inn | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:44:54.139Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-gate-inn-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-engineering.html",
+      "title": "MG Engineering | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:45:20.760Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-mg-engineering-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/sky-chinese.html",
+      "title": "Sky Chinese | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:45:31.530Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-right-finance-sky-chinese-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-business-plan-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans/business-plan.html",
+      "title": "Writing your business plan | Business plans | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:45:58.359Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-business-plan-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-plan-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-plan.html",
+      "title": "Example of a business plan | Business plans | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:46:09.390Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-example-plan-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/business-plans/example-cashflow.html",
+      "title": "Example of a cashflow | Business plans | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:46:05.729Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-business-plans-example-cashflow-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/bank-loans.html",
+      "title": "Bank loans | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:46:45.881Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:31Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-bank-loans-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-barter-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html",
+      "title": "Barter | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:47:26.370Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-barter-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/business-angels.html",
+      "title": "Business Angels | Applying for finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:48:04.711Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-business-angels-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Business-Credit-Cards.html",
+      "title": "Business credit cards | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:48:42.814Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-business-credit-cards-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/cashflow.html",
+      "title": "Cashflow finance / invoice factoring | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:49:20.792Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-cashflow-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-eis-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/EIS.html",
+      "title": "EIS | Applying for finance | Business finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:50:03.434Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-eis-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/friends-family.html",
+      "title": "Friends and family | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:50:41.113Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-friends-family-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-grants-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/grants.html",
+      "title": "Grants | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:51:19.210Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-grants-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+      "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/hp-leasing.html",
+      "title": "Hire Purchase / Leasing | Applying for finance | Business Finance | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:51:57.179Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:18:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-business-finance-applying-finance-hp-leasing-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html",
+      "title": "Information about the exemption accreditation programme | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:52:34.815Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html",
+      "title": "Benefits of exemption accreditation and resources to help | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:53:12.795Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html",
+      "title": "Apply for exemption accreditation | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:53:50.818Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html",
+      "title": "Recognition of ACCA qualifications | Exemption accreditation | Learning providers | ACCA | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:54:28.720Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html",
+      "title": "Ways to partner with us | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:55:06.477Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html",
+      "title": "How an embedded ACCA Master's works | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:55:44.673Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+      "title": "Resources and support, every step of the way | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:56:22.555Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+      "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/benefits.html",
+      "title": "Benefits of an ACCA partnership | ACCA Global",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:57:00.654Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:22:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gb-en-learning-provider-why-partner-with-acca-benefits-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-16T05:31:26Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/gb/en.html",
+        "outputPath": "gb/en.html",
+        "slug": "gb-en-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns.html",
+        "outputPath": "gb/en/campaigns.html",
+        "slug": "gb-en-campaigns-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance.html",
+        "outputPath": "gb/en/business-finance.html",
+        "slug": "gb-en-business-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/in-practice.html",
+        "outputPath": "gb/en/campaigns/in-practice.html",
+        "slug": "gb-en-campaigns-in-practice-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/tariffs.html",
+        "outputPath": "gb/en/campaigns/tariffs.html",
+        "slug": "gb-en-campaigns-tariffs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/tariffs-insights.html",
+        "outputPath": "gb/en/campaigns/tariffs-insights.html",
+        "slug": "gb-en-campaigns-tariffs-insights-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/accountancy-redefined.html",
+        "outputPath": "gb/en/campaigns/accountancy-redefined.html",
+        "slug": "gb-en-campaigns-accountancy-redefined-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/aaa-study-hub-plus-resit-course.html",
+        "outputPath": "gb/en/campaigns/aaa-study-hub-plus-resit-course.html",
+        "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/renew-your-subscription.html",
+        "outputPath": "gb/en/campaigns/renew-your-subscription.html",
+        "slug": "gb-en-campaigns-renew-your-subscription-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+        "outputPath": "gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+        "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus.html",
+        "slug": "gb-en-campaigns-study-hub-plus-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance.html",
+        "outputPath": "gb/en/business-finance/types-finance.html",
+        "slug": "gb-en-business-finance-types-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance.html",
+        "outputPath": "gb/en/business-finance/right-finance.html",
+        "slug": "gb-en-business-finance-right-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/business-plans.html",
+        "outputPath": "gb/en/business-finance/business-plans.html",
+        "slug": "gb-en-business-finance-business-plans-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance.html",
+        "outputPath": "gb/en/business-finance/applying-finance.html",
+        "slug": "gb-en-business-finance-applying-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/learningproviders-exemptions.html",
+        "outputPath": "gb/en/learning-provider/learningproviders-exemptions.html",
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/university-partnership-programme-accelerate.html",
+        "outputPath": "gb/en/learning-provider/university-partnership-programme-accelerate.html",
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/why-partner-with-acca.html",
+        "outputPath": "gb/en/learning-provider/why-partner-with-acca.html",
+        "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+        "outputPath": "gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+        "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/accountancy-redefined/audiences.html",
+        "outputPath": "gb/en/campaigns/accountancy-redefined/audiences.html",
+        "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/accountancy-redefined/exam-artefacts.html",
+        "outputPath": "gb/en/campaigns/accountancy-redefined/exam-artefacts.html",
+        "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html",
+        "outputPath": "gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors.html",
+        "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+        "outputPath": "gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+        "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html",
+        "outputPath": "gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series.html",
+        "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html",
+        "outputPath": "gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate.html",
+        "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+        "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus/terms-and-conditions.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus/terms-and-conditions.html",
+        "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus/meet-your-tutors.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus/meet-your-tutors.html",
+        "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+        "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses.html",
+        "outputPath": "gb/en/campaigns/study-hub-plus/strategic-professional-courses.html",
+        "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/loans.html",
+        "outputPath": "gb/en/business-finance/types-finance/loans.html",
+        "slug": "gb-en-business-finance-types-finance-loans-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/bartering.html",
+        "outputPath": "gb/en/business-finance/types-finance/bartering.html",
+        "slug": "gb-en-business-finance-types-finance-bartering-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/business-angels.html",
+        "outputPath": "gb/en/business-finance/types-finance/business-angels.html",
+        "slug": "gb-en-business-finance-types-finance-business-angels-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/business-credit.html",
+        "outputPath": "gb/en/business-finance/types-finance/business-credit.html",
+        "slug": "gb-en-business-finance-types-finance-business-credit-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/cashflow-invoice.html",
+        "outputPath": "gb/en/business-finance/types-finance/cashflow-invoice.html",
+        "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/EIS.html",
+        "outputPath": "gb/en/business-finance/types-finance/EIS.html",
+        "slug": "gb-en-business-finance-types-finance-eis-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/friends-family.html",
+        "outputPath": "gb/en/business-finance/types-finance/friends-family.html",
+        "slug": "gb-en-business-finance-types-finance-friends-family-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/grants.html",
+        "outputPath": "gb/en/business-finance/types-finance/grants.html",
+        "slug": "gb-en-business-finance-types-finance-grants-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/hire-purchase.html",
+        "outputPath": "gb/en/business-finance/types-finance/hire-purchase.html",
+        "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/options.html",
+        "outputPath": "gb/en/business-finance/types-finance/options.html",
+        "slug": "gb-en-business-finance-types-finance-options-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/overdraft.html",
+        "outputPath": "gb/en/business-finance/types-finance/overdraft.html",
+        "slug": "gb-en-business-finance-types-finance-overdraft-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+        "outputPath": "gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+        "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/stock-market.html",
+        "outputPath": "gb/en/business-finance/types-finance/stock-market.html",
+        "slug": "gb-en-business-finance-types-finance-stock-market-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/trade-credit.html",
+        "outputPath": "gb/en/business-finance/types-finance/trade-credit.html",
+        "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/types-finance/trade-loans.html",
+        "outputPath": "gb/en/business-finance/types-finance/trade-loans.html",
+        "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/start-ups.html",
+        "outputPath": "gb/en/business-finance/right-finance/start-ups.html",
+        "slug": "gb-en-business-finance-right-finance-start-ups-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/micro-businesses.html",
+        "outputPath": "gb/en/business-finance/right-finance/micro-businesses.html",
+        "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/small-businesses.html",
+        "outputPath": "gb/en/business-finance/right-finance/small-businesses.html",
+        "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/medium-sized.html",
+        "outputPath": "gb/en/business-finance/right-finance/medium-sized.html",
+        "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/large-businesses.html",
+        "outputPath": "gb/en/business-finance/right-finance/large-businesses.html",
+        "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/costs-finance.html",
+        "outputPath": "gb/en/business-finance/right-finance/costs-finance.html",
+        "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/need-use.html",
+        "outputPath": "gb/en/business-finance/right-finance/need-use.html",
+        "slug": "gb-en-business-finance-right-finance-need-use-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/security.html",
+        "outputPath": "gb/en/business-finance/right-finance/security.html",
+        "slug": "gb-en-business-finance-right-finance-security-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html",
+        "outputPath": "gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html",
+        "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/timing.html",
+        "outputPath": "gb/en/business-finance/right-finance/timing.html",
+        "slug": "gb-en-business-finance-right-finance-timing-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/lending-code.html",
+        "outputPath": "gb/en/business-finance/right-finance/lending-code.html",
+        "slug": "gb-en-business-finance-right-finance-lending-code-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/starting-business.html",
+        "outputPath": "gb/en/business-finance/right-finance/starting-business.html",
+        "slug": "gb-en-business-finance-right-finance-starting-business-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/equity-finance.html",
+        "outputPath": "gb/en/business-finance/right-finance/equity-finance.html",
+        "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/mg-stores.html",
+        "outputPath": "gb/en/business-finance/right-finance/mg-stores.html",
+        "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/lsi-gifts.html",
+        "outputPath": "gb/en/business-finance/right-finance/lsi-gifts.html",
+        "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/gate-inn.html",
+        "outputPath": "gb/en/business-finance/right-finance/gate-inn.html",
+        "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/mg-engineering.html",
+        "outputPath": "gb/en/business-finance/right-finance/mg-engineering.html",
+        "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/right-finance/sky-chinese.html",
+        "outputPath": "gb/en/business-finance/right-finance/sky-chinese.html",
+        "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/business-plans/business-plan.html",
+        "outputPath": "gb/en/business-finance/business-plans/business-plan.html",
+        "slug": "gb-en-business-finance-business-plans-business-plan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/business-plans/example-plan.html",
+        "outputPath": "gb/en/business-finance/business-plans/example-plan.html",
+        "slug": "gb-en-business-finance-business-plans-example-plan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/business-plans/example-cashflow.html",
+        "outputPath": "gb/en/business-finance/business-plans/example-cashflow.html",
+        "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/bank-loans.html",
+        "outputPath": "gb/en/business-finance/applying-finance/bank-loans.html",
+        "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/Barter.html",
+        "outputPath": "gb/en/business-finance/applying-finance/Barter.html",
+        "slug": "gb-en-business-finance-applying-finance-barter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/business-angels.html",
+        "outputPath": "gb/en/business-finance/applying-finance/business-angels.html",
+        "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/Business-Credit-Cards.html",
+        "outputPath": "gb/en/business-finance/applying-finance/Business-Credit-Cards.html",
+        "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/cashflow.html",
+        "outputPath": "gb/en/business-finance/applying-finance/cashflow.html",
+        "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/EIS.html",
+        "outputPath": "gb/en/business-finance/applying-finance/EIS.html",
+        "slug": "gb-en-business-finance-applying-finance-eis-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/friends-family.html",
+        "outputPath": "gb/en/business-finance/applying-finance/friends-family.html",
+        "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/grants.html",
+        "outputPath": "gb/en/business-finance/applying-finance/grants.html",
+        "slug": "gb-en-business-finance-applying-finance-grants-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/business-finance/applying-finance/hp-leasing.html",
+        "outputPath": "gb/en/business-finance/applying-finance/hp-leasing.html",
+        "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html",
+        "outputPath": "gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html",
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html",
+        "outputPath": "gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html",
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html",
+        "outputPath": "gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html",
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html",
+        "outputPath": "gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html",
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html",
+        "outputPath": "gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html",
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html",
+        "outputPath": "gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html",
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+        "outputPath": "gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gb/en/learning-provider/why-partner-with-acca/benefits.html",
+        "outputPath": "gb/en/learning-provider/why-partner-with-acca/benefits.html",
+        "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 70,
+    "bundledAssets": [
+      "canon.css",
+      "canon.js",
+      "fonts/ProximaNova-Bold.woff2",
+      "fonts/ProximaNova-ExtraBold.woff2",
+      "fonts/ProximaNova-Regular.woff2",
+      "fonts/acca-icon-font.woff",
+      "fonts/rf-icomoon.woff",
+      "gb-en-business-finance-types-finance-loans-html.css",
+      "gb-en-campaigns-accountancy-redefined-html.css",
+      "gb-en-campaigns-accountancy-redefined-html.js",
+      "gb-en-campaigns-study-hub-plus-applied-skills-courses-html.css",
+      "gb-en-html.css",
+      "gb-en-html.js",
+      "icons/Arrow-right_16px.svg",
+      "icons/ArrowRight-16.svg",
+      "icons/Avatar.svg",
+      "icons/Chevron-down-big.svg",
+      "icons/Close-thin.svg",
+      "icons/Hamburger.svg",
+      "icons/Location.svg",
+      "icons/Search.svg",
+      "icons/chevronDownBig.svg",
+      "icons/iconFacebook.svg",
+      "icons/iconLinkedIn.svg",
+      "icons/iconTiktok.svg",
+      "icons/iconTwitter.svg",
+      "icons/iconYouTube.svg",
+      "img/002_60230_UP5891f0e9ecc52_553516181.jpg",
+      "img/003_54970_UP55311505779f0_541067236.jpg",
+      "img/013_54888_UP55310fd38c767_01AWKSCK.jpg",
+      "img/017_54927_UP55311259e13e2_541067224.jpg",
+      "img/018_54926_UP553112257b60e_541066446.jpg",
+      "img/024_54914_UP55311184bd01a_541067302.jpg",
+      "img/Agentic_Shift_cover-large.jpg",
+      "img/Arrow-Up.svg",
+      "img/Chevron-right.svg",
+      "img/GettyImages-1212653217-homepagetakeover.jpg",
+      "img/GettyImages-2191175673-small.jpg",
+      "img/Location.svg",
+      "img/ad-leaderboard-a.gif",
+      "img/ad-mobile-leaderboard.jpg",
+      "img/ad-side-a.gif",
+      "img/ad-side-b.gif",
+      "img/ar-hero-young-person-forest-480.jpeg",
+      "img/ar-hero-young-person-forest.jpeg",
+      "img/ar-promo-happy-person-tablet.jpeg",
+      "img/ar-promo-woman-red-coat.jpeg",
+      "img/attract-engage-retain-oblong.jpg",
+      "img/barclays-logo-small-hub.gif",
+      "img/barclays-logo-small.gif",
+      "img/favicon.ico",
+      "img/logo-square-RED.svg",
+      "img/logo-square-WHITE.svg",
+      "img/logo-think-ahead.svg",
+      "img/public-sector-award.jpg",
+      "img/rl-ArrowRight-16.svg",
+      "img/rl-ArrowRight-24.svg",
+      "img/rl-Search-slim-24.svg",
+      "img/rl-quote-mark-red.svg",
+      "img/rl-quote-mark-white.svg",
+      "img/shp-happy-person-wearing-headphones-laughing-with-two-other-people.jpeg",
+      "img/shp-happy-student-walking-down-hallway-with-other-students-in-the-background.jpeg",
+      "img/shp-happy-young-person-with-earphones-around-neck-with-students-sitting-in-background.jpeg",
+      "img/shp-happy-young-person-working-on-laptop-in-cafe.jpeg",
+      "img/shp-remote-jobs-50pc.jpeg",
+      "img/shp-smiling-person-wearing-glasses-and-lanyard-in-classroom.jpeg",
+      "img/shp-thumbnail-woman-looking-up.jpeg",
+      "img/shp-two-happy-colleagues-climbing-staircase.jpeg",
+      "img/shp-young-person-studying-on-laptop-in-kitchen.jpeg",
+      "img/shutterstock_64372984.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "gb-en-html",
+        "file": "stardust/migrated/gb/en.html",
+        "assetsBundled": 35
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-loans-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/loans.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-campaigns-accountancy-redefined-html",
+        "file": "stardust/migrated/gb/en/campaigns/accountancy-redefined.html",
+        "assetsBundled": 22
+      },
+      {
+        "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+        "file": "stardust/migrated/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+        "assetsBundled": 22
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/bank-loans.html",
+        "assetsBundled": 28
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-barter-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/Barter.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/business-angels.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/Business-Credit-Cards.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/cashflow.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-eis-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/EIS.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/friends-family.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-grants-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/grants.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance/hp-leasing.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-applying-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/applying-finance.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "gb-en-business-finance-business-plans-business-plan-html",
+        "file": "stardust/migrated/gb/en/business-finance/business-plans/business-plan.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+        "file": "stardust/migrated/gb/en/business-finance/business-plans/example-cashflow.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-business-plans-example-plan-html",
+        "file": "stardust/migrated/gb/en/business-finance/business-plans/example-plan.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-business-plans-html",
+        "file": "stardust/migrated/gb/en/business-finance/business-plans.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/costs-finance.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/equity-finance.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/gate-inn.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/large-businesses.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-lending-code-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/lending-code.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/lsi-gifts.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/medium-sized.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/mg-engineering.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/mg-stores.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/micro-businesses.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-need-use-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/need-use.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-security-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/security.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/sky-chinese.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/small-businesses.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-start-ups-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/start-ups.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-starting-business-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/starting-business.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/tax-reliefs-and-incentives.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-right-finance-timing-html",
+        "file": "stardust/migrated/gb/en/business-finance/right-finance/timing.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-bartering-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/bartering.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-business-angels-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/business-angels.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-business-credit-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/business-credit.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/cashflow-invoice.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-eis-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/EIS.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-friends-family-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/friends-family.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-grants-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/grants.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/hire-purchase.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-options-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/options.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-overdraft-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/overdraft.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-stock-market-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/stock-market.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/trade-credit.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+        "file": "stardust/migrated/gb/en/business-finance/types-finance/trade-loans.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+        "file": "stardust/migrated/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+        "file": "stardust/migrated/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+        "file": "stardust/migrated/gb/en/learning-provider/learningproviders-exemptions.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+        "file": "stardust/migrated/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+        "file": "stardust/migrated/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+        "file": "stardust/migrated/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+        "file": "stardust/migrated/gb/en/learning-provider/university-partnership-programme-accelerate.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+        "file": "stardust/migrated/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+        "file": "stardust/migrated/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+        "file": "stardust/migrated/gb/en/learning-provider/why-partner-with-acca/benefits.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+        "file": "stardust/migrated/gb/en/learning-provider/why-partner-with-acca.html",
+        "assetsBundled": 11
+      }
+    ],
+    "missingAssets": [
+      {
+        "subpath": "img/018_54926_UP553112257b60e_541066446.jpg",
+        "referencedBy": [
+          "gb-en-business-finance-applying-finance-bank-loans-html"
+        ]
+      },
+      {
+        "subpath": "img/image.img.gif-1332407531087.gif",
+        "referencedBy": [
+          "gb-en-business-finance-types-finance-html"
+        ]
+      },
+      {
+        "subpath": "img/shutterstock_574677025.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-learningproviders-exemptions-html",
+          "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html"
+        ]
+      },
+      {
+        "subpath": "img/brand-recognition-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/whypartner-11.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/global-network-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/emplpoyability-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/thought-leadership-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/continuous-learning-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/teaching-support-200x150.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-benefits-html"
+        ]
+      },
+      {
+        "subpath": "img/gettyimages-872024656-copy.jpg",
+        "referencedBy": [
+          "gb-en-learning-provider-why-partner-with-acca-html"
+        ]
+      }
+    ],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-16T05:31:26Z",
+      "rendered": [],
+      "unchanged": [],
+      "refused": [
+        "gb-en-campaigns-study-hub-plus-html",
+        "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+        "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+        "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+        "gb-en-campaigns-tariffs-html",
+        "gb-en-campaigns-tariffs-insights-html"
+      ],
+      "passthrough": []
+    }
+  }
+}

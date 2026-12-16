@@ -1,0 +1,235 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T19:50:35.014Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+  "width": 360,
+  "main": "main#main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 6078,
+  "scrollWidth": 720,
+  "root": "main#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "proxima-nova, Arial, sans-serif",
+    "n": 52
+   }
+  ],
+  "loadedFaces": [
+   "proxima-nova 400 normal",
+   "proxima-nova 700 normal",
+   "proxima-nova 800 normal",
+   "icomoon normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 22,
+    "roles": {
+     "p": 5,
+     "link": 17
+    },
+    "sample": "They are generally a quick and straightforward way to secure the funding needed…"
+   },
+   {
+    "key": "16/22.4 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 22.4,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 20,
+    "roles": {
+     "li": 20
+    },
+    "sample": "arrangement fees"
+   },
+   {
+    "key": "16/24 700 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 1,
+     "button": 3
+    },
+    "sample": "Disadvantages"
+   },
+   {
+    "key": "16/20 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Home"
+   },
+   {
+    "key": "32/40 800 proxima-nova",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Bank loans."
+   },
+   {
+    "key": "22/36 700 proxima-nova",
+    "fontSize": 22,
+    "lineHeight": 36,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Bank loans are one of the most common forms of finance for small and medium-siz…"
+   },
+   {
+    "key": "16/20 700 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "li": 1
+    },
+    "sample": "Bank loans"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(89, 89, 89)",
+    "n": 26
+   },
+   {
+    "color": "rgb(200, 0, 0)",
+    "n": 11
+   },
+   {
+    "color": "rgb(45, 45, 45)",
+    "n": 9
+   },
+   {
+    "color": "rgb(229, 229, 229)",
+    "n": 3
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 18,
+   "right": 18,
+   "content": 324,
+   "leftCommon": {
+    "x": 19,
+    "n": 28
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":140,"h":128,"background":"rgb(211, 211, 211) + image(003_54970_UP55311505779f0_541067236.jpg)","paddingTop":44,"paddingBottom":44,"selectorHint":"div.cmp-hero-banner","firstText":"Bank loans."},
+  {"i":1,"region":"main","y":268,"h":72,"background":"rgb(0, 0, 0)","paddingTop":16,"paddingBottom":16,"selectorHint":"section.cmp-breadcrumb-container","firstText":"Home"},
+  {"i":2,"region":"main","y":340,"h":5238,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.page-main__content-area.grid-container","firstText":"Bank loans are one of the most common forms of finance for …"},
+  {"i":3,"region":"main","y":5578,"h":500,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.iparys_inherited","firstText":"Our sites"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Bank loans.","x":94,"y":184,"w":172,"h":40,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":40,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Home","x":18,"y":284,"w":42,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(229, 229, 229)","lines":1,"href":"/gb/en.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Business Finance","x":77,"y":284,"w":122,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(229, 229, 229)","lines":1,"href":"/gb/en/business-finance.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Types of finance","x":216,"y":284,"w":115,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(229, 229, 229)","lines":1,"href":"/gb/en/business-finance/types-finance.html"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Bank loans","x":18,"y":304,"w":97,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Bank loans are one of the most common forms of finance for small and medium-siz…","x":19,"y":430,"w":322,"h":144,"fontFamily":"proxima-nova","fontSize":22,"lineHeight":36,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"They are generally a quick and straightforward way to secure the funding needed…","x":19,"y":634,"w":322,"h":504,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":17},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Costs There are five main direct costs that need to be considered:","x":19,"y":1165,"w":322,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"arrangement fees","x":19,"y":1263,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"interest","x":19,"y":1298,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"insurance","x":19,"y":1332,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"covenant compliance costs","x":19,"y":1366,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"professional advice.","x":19,"y":1401,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Bank loans are normally provided at a cost, which is generally interest on the …","x":19,"y":1450,"w":322,"h":1728,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":62},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"suitable for medium- and long-term borrowing needs","x":19,"y":3205,"w":322,"h":45,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"the loan amount, length of term, repayment schedules and type of interest rate …","x":19,"y":3261,"w":322,"h":112,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"repayment holidays may be available","x":19,"y":3385,"w":322,"h":22,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"funding is not dependent on giving up a share of the business","x":19,"y":3420,"w":322,"h":45,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"this type of borrowing usually has a lower rate of interest than more flexible …","x":19,"y":3476,"w":322,"h":67,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"interest and arrangement fees are normally tax deductible","x":19,"y":3556,"w":322,"h":45,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"the matching of fixed assets and long-term loans will improve the business’s ne…","x":19,"y":3612,"w":322,"h":67,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"making timely loan repayments may improve the business’s credit score.","x":19,"y":3692,"w":322,"h":45,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Disadvantages","x":19,"y":3763,"w":322,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"not as flexible as short-term solutions. For example, if the loan is repaid ear…","x":19,"y":3814,"w":322,"h":67,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"the lender may not grant the entire amount requested, as the business’s financi…","x":19,"y":3893,"w":322,"h":90,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"as with other types of debt, if the loan is secured and the business fails to r…","x":19,"y":3994,"w":322,"h":90,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"not ideal for cases where it is difficult to assess the amount of funding needed","x":19,"y":4096,"w":322,"h":45,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"time will need to be spent preparing management accounts and monitoring complia…","x":19,"y":4153,"w":322,"h":67,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"a loan is not flexible and may not provide the best use of capital for business…","x":19,"y":4232,"w":322,"h":67,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"defaults on loan repayments can lead to a fall in credit score, increased inter…","x":19,"y":4311,"w":322,"h":179,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Other options The right finance for your business section of the site gives exa…","x":19,"y":4517,"w":322,"h":552,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(89, 89, 89)","lines":19},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"right finance for your business","x":50,"y":4543,"w":211,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/right-finance.html#article_text"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"trade credit","x":19,"y":4687,"w":80,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/types-finance/trade-credit.html#article_text"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"overdraft","x":134,"y":4687,"w":63,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/types-finance/overdraft.html#article_text"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"overdraft","x":109,"y":4927,"w":63,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/types-finance/overdraft.html#article_text"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"business credit card","x":195,"y":4927,"w":141,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/types-finance/business-credit.html#article_text"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"hire purchase / leasing","x":19,"y":5023,"w":159,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":1,"href":"/gb/en/business-finance/types-finance/hire-purchase.html#article_text"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Advertisement","x":34,"y":5169,"w":292,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(89, 89, 89)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":68,"y":5213,"w":225,"h":225,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[225,225],"src":"https://servedbyadbutler.com/getad.img/;libID=5582740","href":"https://servedbyadbutler.com/redirect.spark?MID=177208&plid=3774835&setID=389775&channelID=0&CID=1869132&banID=524768298&PID=0&textadID=0&tc=1&rnd=900778&scheduleID=4028728&placementScheduleId=4028728&adItemScheduleId=0&adSize=225x225&metadata=%5B%5D&mt=1797364216979120&sw=360&sh=900&spr=1&referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fbusiness-finance%2Ftypes-finance%2Floans.html&request_uuid=a27749dc-19a5-4fe2-963a-78b6838a7bd9&hc=9ceba1cd4100d366f12954ed3cf0e3801d00d709&location="},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Our sites","x":18,"y":5610,"w":324,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Useful links","x":18,"y":5659,"w":324,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Most popular","x":18,"y":5708,"w":324,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"ACCA Global - Logo","x":135,"y":5812,"w":90,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[96,10],"src":"https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/logo-think-ahead.svg","href":"/"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Join us on LinkedIn","x":88,"y":5894,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":16,"href":"https://www.linkedin.com/school/162244"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Follow us on Twitter","x":128,"y":5894,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":17,"href":"https://twitter.com/ACCANews"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Follow us on YouTube","x":168,"y":5894,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":17,"href":"https://www.youtube.com/user/ACCAOfficial"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"TikTok","x":208,"y":5894,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":6,"href":"#"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Find us on Facebook","x":248,"y":5894,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 0, 0)","lines":16,"href":"https://www.facebook.com/ACCA.Official"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Accessibility","x":83,"y":5952,"w":86,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/access.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Legal policies","x":181,"y":5952,"w":96,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/legal.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Data protection & cookies","x":44,"y":5988,"w":181,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/privacy.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Advertising","x":237,"y":5988,"w":79,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/advertising.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Site map","x":106,"y":6024,"w":61,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/site-map.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Contact us","x":179,"y":6024,"w":75,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(45, 45, 45)","lines":1,"href":"/gb/en/footertoolbar/contact-us.html"}
+ ]
+}

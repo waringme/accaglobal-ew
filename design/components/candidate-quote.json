@@ -1,0 +1,40 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-quote",
+  "title": "Pull quote",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "quote",
+      "selector": ".quote",
+      "description": "blockquote with a pale 48rem opening quote mark behind"
+    },
+    {
+      "part": "message",
+      "selector": ".quote-message",
+      "description": "26/42 bold black"
+    },
+    {
+      "part": "author",
+      "selector": ".quote-author",
+      "description": "bold name (18/30) then the organisation"
+    }
+  ],
+  "properties": [
+    {
+      "name": "message",
+      "type": "text",
+      "part": "message"
+    },
+    {
+      "name": "author",
+      "type": "richtext",
+      "part": "author",
+      "description": "bold part = name, rest = organisation"
+    }
+  ]
+}

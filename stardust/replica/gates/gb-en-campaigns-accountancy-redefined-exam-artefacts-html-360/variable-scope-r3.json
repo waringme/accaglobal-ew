@@ -1,0 +1,37 @@
+{
+ "round": "all-2026-12-16T01-07-07-322Z",
+ "source": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html/content.json",
+ "sidecarVariable": "[id^=placement_]=.candidate-advert",
+ "probeReceived": [
+  "[id^"
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 2,
+  "missingLinks": 1,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 7,
+  "structural": 1,
+  "missing": 1,
+  "hidden": 0
+ },
+ "missing": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"ai admin headache\" → /redirect.spark in band \"guidance packs\" (origin y 1184) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "ai admin headache",
+   "href": "/redirect.spark"
+  }
+ ],
+ "note": "content-presence splits --variable selO=selE pairs on \"=\"; the attribute selector was cut to \"[id^\" so no region was scoped and the round repeated round 2 measurement"
+}

@@ -1,0 +1,4223 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:49:31.129Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/live-snapshot.json",
+   "capturedAt": "2026-12-15T19:57:42.363Z",
+   "contentHash": "sha256:8f76e70ad39ee1a7606983679a319f9d95c3bf9c14d5899aadf5650b714360e1"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+  "at": "2026-12-15T19:57:42.363Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6078,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 94,
+    "y": 184,
+    "w": 172,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "bank loans ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "n": 1007,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 304,
+    "w": 80,
+    "h": 20,
+    "n": 1009,
+    "text": "Bank loans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 144,
+    "n": 1065,
+    "text": "Bank loans are one of the most common forms of finance for small and medium-size"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 634,
+    "w": 322,
+    "h": 504,
+    "n": 1069,
+    "text": "They are generally a quick and straightforward way to secure the funding needed,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1165,
+    "w": 322,
+    "h": 72,
+    "n": 1080,
+    "text": "There are five main direct costs that need to be considered:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1263,
+    "w": 322,
+    "h": 22,
+    "n": 1084,
+    "text": "arrangement fees"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1298,
+    "w": 322,
+    "h": 22,
+    "n": 1085,
+    "text": "interest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1332,
+    "w": 322,
+    "h": 22,
+    "n": 1086,
+    "text": "insurance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1366,
+    "w": 322,
+    "h": 22,
+    "n": 1087,
+    "text": "covenant compliance costs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 1401,
+    "w": 322,
+    "h": 22,
+    "n": 1088,
+    "text": "professional advice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1450,
+    "w": 322,
+    "h": 1728,
+    "n": 1089,
+    "text": "Bank loans are normally provided at a cost, which is generally interest on the o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3205,
+    "w": 322,
+    "h": 45,
+    "n": 1114,
+    "text": "suitable for medium- and long-term borrowing needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3261,
+    "w": 322,
+    "h": 112,
+    "n": 1115,
+    "text": "the loan amount, length of term, repayment schedules and type of interest rate c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3385,
+    "w": 322,
+    "h": 22,
+    "n": 1116,
+    "text": "repayment holidays may be available"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3420,
+    "w": 322,
+    "h": 45,
+    "n": 1117,
+    "text": "funding is not dependent on giving up a share of the business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3476,
+    "w": 322,
+    "h": 67,
+    "n": 1118,
+    "text": "this type of borrowing usually has a lower rate of interest than more flexible ("
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3556,
+    "w": 322,
+    "h": 45,
+    "n": 1119,
+    "text": "interest and arrangement fees are normally tax deductible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3612,
+    "w": 322,
+    "h": 67,
+    "n": 1120,
+    "text": "the matching of fixed assets and long-term loans will improve the business’s net"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3692,
+    "w": 322,
+    "h": 45,
+    "n": 1121,
+    "text": "making timely loan repayments may improve the business’s credit score."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > b",
+    "x": 19,
+    "y": 3765,
+    "w": 107,
+    "h": 20,
+    "n": 1123,
+    "text": "Disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3814,
+    "w": 322,
+    "h": 67,
+    "n": 1125,
+    "text": "not as flexible as short-term solutions. For example, if the loan is repaid earl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3893,
+    "w": 322,
+    "h": 90,
+    "n": 1126,
+    "text": "the lender may not grant the entire amount requested, as the business’s financia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 3994,
+    "w": 322,
+    "h": 90,
+    "n": 1127,
+    "text": "as with other types of debt, if the loan is secured and the business fails to re"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4096,
+    "w": 322,
+    "h": 45,
+    "n": 1128,
+    "text": "not ideal for cases where it is difficult to assess the amount of funding needed"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4153,
+    "w": 322,
+    "h": 67,
+    "n": 1129,
+    "text": "time will need to be spent preparing management accounts and monitoring complian"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4232,
+    "w": 322,
+    "h": 67,
+    "n": 1130,
+    "text": "a loan is not flexible and may not provide the best use of capital for businesse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > ul > li",
+    "x": 19,
+    "y": 4311,
+    "w": 322,
+    "h": 179,
+    "n": 1131,
+    "text": "defaults on loan repayments can lead to a fall in credit score, increased intere"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 4517,
+    "w": 322,
+    "h": 552,
+    "n": 1132,
+    "text": "The section of the site gives examples of financial structures that are suitable"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 50,
+    "y": 4543,
+    "w": 211,
+    "h": 20,
+    "n": 1135,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 4687,
+    "w": 80,
+    "h": 20,
+    "n": 1138,
+    "text": "trade credit",
+    "href": "/gb/en/business-finance/types-finance/trade-credit.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 134,
+    "y": 4687,
+    "w": 63,
+    "h": 20,
+    "n": 1139,
+    "text": "overdraft",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 109,
+    "y": 4927,
+    "w": 63,
+    "h": 20,
+    "n": 1144,
+    "text": "overdraft",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 195,
+    "y": 4927,
+    "w": 141,
+    "h": 20,
+    "n": 1145,
+    "text": "business credit card",
+    "href": "/gb/en/business-finance/types-finance/business-credit.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 19,
+    "y": 5023,
+    "w": 159,
+    "h": 20,
+    "n": 1148,
+    "text": "hire purchase / leasing",
+    "href": "/gb/en/business-finance/types-finance/hire-purchase.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 5169,
+    "w": 292,
+    "h": 24,
+    "n": 1153,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 5213,
+    "w": 225,
+    "h": 225,
+    "n": 1158,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 5213,
+    "w": 225,
+    "h": 225,
+    "n": 1159,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5610,
+    "w": 324,
+    "h": 48,
+    "n": 1168,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5610,
+    "w": 324,
+    "h": 48,
+    "n": 1168,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5659,
+    "w": 324,
+    "h": 48,
+    "n": 1184,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5659,
+    "w": 324,
+    "h": 48,
+    "n": 1184,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5708,
+    "w": 324,
+    "h": 48,
+    "n": 1203,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 5708,
+    "w": 324,
+    "h": 48,
+    "n": 1203,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 5807,
+    "w": 90,
+    "h": 20,
+    "n": 1226,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "n": 1230,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 5894,
+    "w": 25,
+    "h": 24,
+    "n": 1234,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 5894,
+    "w": 25,
+    "h": 24,
+    "n": 1238,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 5894,
+    "w": 25,
+    "h": 24,
+    "n": 1242,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/loans.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "n": 1246,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 5952,
+    "w": 86,
+    "h": 20,
+    "n": 1254,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 5952,
+    "w": 96,
+    "h": 20,
+    "n": 1256,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 5988,
+    "w": 181,
+    "h": 20,
+    "n": 1258,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 5988,
+    "w": 79,
+    "h": 20,
+    "n": 1260,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 6024,
+    "w": 61,
+    "h": 20,
+    "n": 1262,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 6024,
+    "w": 75,
+    "h": 20,
+    "n": 1264,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1422,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 76,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/loans",
+  "at": "2026-12-16T10:49:31.065Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 6078,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5722187"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_14c966929d83fddcfa0f754f84de0cf8b2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#bank-loans",
+    "x": 94,
+    "y": 184,
+    "w": 172,
+    "h": 40,
+    "level": 1,
+    "text": "bank loans ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20,
+    "text": "types of finance",
+    "href": "/gb/en/business-finance/types-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 304,
+    "w": 93,
+    "h": 20,
+    "text": "Bank loans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 144,
+    "text": "Bank loans are one of the most common forms of finance for small and medium-size"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 634,
+    "w": 322,
+    "h": 504,
+    "text": "They are generally a quick and straightforward way to secure the funding needed,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1165,
+    "w": 322,
+    "h": 72,
+    "text": "There are five main direct costs that need to be considered:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1263,
+    "w": 322,
+    "h": 22,
+    "text": "arrangement fees"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1298,
+    "w": 322,
+    "h": 22,
+    "text": "interest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1332,
+    "w": 322,
+    "h": 22,
+    "text": "insurance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1366,
+    "w": 322,
+    "h": 22,
+    "text": "covenant compliance costs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 1401,
+    "w": 322,
+    "h": 22,
+    "text": "professional advice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1450,
+    "w": 322,
+    "h": 1728,
+    "text": "Bank loans are normally provided at a cost, which is generally interest on the o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3205,
+    "w": 322,
+    "h": 45,
+    "text": "suitable for medium- and long-term borrowing needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3261,
+    "w": 322,
+    "h": 112,
+    "text": "the loan amount, length of term, repayment schedules and type of interest rate c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3385,
+    "w": 322,
+    "h": 22,
+    "text": "repayment holidays may be available"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3420,
+    "w": 322,
+    "h": 45,
+    "text": "funding is not dependent on giving up a share of the business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3476,
+    "w": 322,
+    "h": 67,
+    "text": "this type of borrowing usually has a lower rate of interest than more flexible ("
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3556,
+    "w": 322,
+    "h": 45,
+    "text": "interest and arrangement fees are normally tax deductible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3612,
+    "w": 322,
+    "h": 67,
+    "text": "the matching of fixed assets and long-term loans will improve the business’s net"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3692,
+    "w": 322,
+    "h": 45,
+    "text": "making timely loan repayments may improve the business’s credit score."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > strong",
+    "x": 19,
+    "y": 3765,
+    "w": 107,
+    "h": 20,
+    "text": "Disadvantages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3814,
+    "w": 322,
+    "h": 67,
+    "text": "not as flexible as short-term solutions. For example, if the loan is repaid earl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3893,
+    "w": 322,
+    "h": 90,
+    "text": "the lender may not grant the entire amount requested, as the business’s financia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 3994,
+    "w": 322,
+    "h": 90,
+    "text": "as with other types of debt, if the loan is secured and the business fails to re"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4096,
+    "w": 322,
+    "h": 45,
+    "text": "not ideal for cases where it is difficult to assess the amount of funding needed"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4153,
+    "w": 322,
+    "h": 67,
+    "text": "time will need to be spent preparing management accounts and monitoring complian"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4232,
+    "w": 322,
+    "h": 67,
+    "text": "a loan is not flexible and may not provide the best use of capital for businesse"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > ul > li",
+    "x": 19,
+    "y": 4311,
+    "w": 322,
+    "h": 179,
+    "text": "defaults on loan repayments can lead to a fall in credit score, increased intere"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 4517,
+    "w": 322,
+    "h": 552,
+    "text": "The section of the site gives examples of financial structures that are suitable"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 50,
+    "y": 4543,
+    "w": 211,
+    "h": 20,
+    "text": "right finance for your business",
+    "href": "/gb/en/business-finance/right-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 4687,
+    "w": 80,
+    "h": 20,
+    "text": "trade credit",
+    "href": "/gb/en/business-finance/types-finance/trade-credit.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 134,
+    "y": 4687,
+    "w": 63,
+    "h": 20,
+    "text": "overdraft",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 109,
+    "y": 4927,
+    "w": 63,
+    "h": 20,
+    "text": "overdraft",
+    "href": "/gb/en/business-finance/types-finance/overdraft.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 195,
+    "y": 4927,
+    "w": 141,
+    "h": 20,
+    "text": "business credit card",
+    "href": "/gb/en/business-finance/types-finance/business-credit.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 19,
+    "y": 5023,
+    "w": 159,
+    "h": 20,
+    "text": "hire purchase / leasing",
+    "href": "/gb/en/business-finance/types-finance/hire-purchase.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 5169,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 5213,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 5213,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5104269"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5610,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5610,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5659,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5659,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5708,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 5708,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 5807,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/types-finance/loans"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 5894,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 5952,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 5952,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 5988,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 5988,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 6024,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 6024,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 76,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "bank loans .",
+   "variable": false,
+   "origin": {
+    "link": 22,
+    "button": 3,
+    "text": 28,
+    "image": 1
+   },
+   "eds": {
+    "link": 22,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 28,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"bank loans .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 94,
+    "y": 184,
+    "w": 163,
+    "h": 39
+   },
+   {
+    "x": 257,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 216,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 309,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 240,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 192,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 636,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 660,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 684,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 780,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 804,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 852,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 876,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 900,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 924,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 972,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 996,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1044,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1068,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1092,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1116,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1167,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1191,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1215,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1264,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1299,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1333,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1367,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1402,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1452,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1476,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1500,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1524,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1548,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1596,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1620,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1644,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1668,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1692,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1740,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1764,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1788,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1812,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1836,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1884,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1908,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1932,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1956,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1980,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2028,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2052,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2076,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2100,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2124,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2148,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2196,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2220,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2244,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2268,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2292,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2316,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2340,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2364,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2388,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2412,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2436,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2460,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2508,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2532,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2556,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2580,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2604,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2628,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2676,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2700,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2724,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2748,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2772,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2796,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2820,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2868,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2892,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2916,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2940,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2964,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2988,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3012,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3060,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3084,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3108,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3156,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3206,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3228,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3262,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3285,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3307,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3330,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3352,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3386,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3421,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3443,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3477,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3500,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3522,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3557,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3579,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3613,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3636,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3658,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3693,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3715,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3765,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3815,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3837,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3859,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3894,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3916,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3939,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3961,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3995,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4018,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4040,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4063,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4097,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4119,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4154,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4176,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4199,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4233,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4255,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4278,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4312,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4335,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4357,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4379,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4402,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4424,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4446,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4469,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4519,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4543,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4543,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 4543,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4567,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4591,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4615,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4663,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4687,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 99,
+    "y": 4687,
+    "w": 35,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 4687,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 197,
+    "y": 4687,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4711,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4735,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4783,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4807,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4831,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4855,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4903,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4927,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 4927,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 172,
+    "y": 4927,
+    "w": 23,
+    "h": 20
+   },
+   {
+    "x": 195,
+    "y": 4927,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4951,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4999,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5023,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 178,
+    "y": 5023,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5047,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 5171,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5624,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5673,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5722,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5952,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5952,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5988,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5988,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6024,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6024,
+    "w": 75,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 94,
+    "y": 184,
+    "w": 163,
+    "h": 39
+   },
+   {
+    "x": 257,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 208,
+    "y": 284,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 309,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 240,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 192,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 636,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 660,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 684,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 708,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 756,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 780,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 804,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 852,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 876,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 900,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 924,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 972,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 996,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1044,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1068,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1092,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1116,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1167,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1191,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1215,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1264,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1299,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1333,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1367,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1402,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1452,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1476,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1500,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1524,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1548,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1596,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1620,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1644,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1668,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1692,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1740,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1764,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1788,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1812,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1836,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1884,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1908,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1932,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1956,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1980,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2028,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2052,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2076,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2100,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2124,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2148,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2196,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2220,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2244,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2268,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2292,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2316,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2340,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2364,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2388,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2412,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2436,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2460,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2508,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2532,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2556,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2580,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2604,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2628,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2676,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2700,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2724,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2748,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2772,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2796,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2820,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2868,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2892,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2916,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2940,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2964,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2988,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3012,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3060,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3084,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3108,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3156,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3206,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3228,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3262,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3285,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3307,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3330,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3352,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3386,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3421,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3443,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3477,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3500,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3522,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3557,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3579,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3613,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3636,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3658,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3693,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3715,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 3765,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3815,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3837,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3859,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3894,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3916,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3939,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3961,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3995,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4018,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4040,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4063,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4097,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4119,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4154,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4176,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4199,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4233,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4255,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4278,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4312,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4335,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4357,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4379,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4402,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4424,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4446,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4469,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4519,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4543,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4543,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 4543,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4567,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4591,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4615,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4663,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4687,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 99,
+    "y": 4687,
+    "w": 35,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 4687,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 197,
+    "y": 4687,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4711,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4735,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4783,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4807,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4831,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4855,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4903,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4927,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 4927,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 172,
+    "y": 4927,
+    "w": 23,
+    "h": 20
+   },
+   {
+    "x": 195,
+    "y": 4927,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4951,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 4999,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5023,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 178,
+    "y": 5023,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 5047,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 5171,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5624,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5673,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 5722,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 5952,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 5952,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 5988,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 5988,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 6024,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 6024,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

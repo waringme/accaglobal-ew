@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T23:52:17.565Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/in-practice.html",
+  "width": 360,
+  "vh": 900,
+  "height": 12328,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 12328,
+    "pct": 0.95,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    12328,
+    12328
+  ],
+  "noiseFloor": 0.63,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 11472,
+      "h": 276,
+      "pct": 50.5
+    }
+  ],
+  "variableShare": 2.24,
+  "maskArg": "11472:276",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-15T23:53:02.537Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T23:51:45.732Z",
+    "contentHash": "sha256:dd7ae31aea85f7d324f58e5d50d1476a036e391ec6dcb883a9a8f59723838abc"
+  }
+}

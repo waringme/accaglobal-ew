@@ -1,0 +1,421 @@
+/* candidate-list-default — campaign list of page teasers (program + campaign templates).
+ * Page side padding --list-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600).
+ * Below 1024 the items of grid / split / featured lists scroll sideways (source carousel row). */
+
+/* variants share descendant class names: order follows the variant */
+/* stylelint-disable no-descending-specificity */
+
+.candidate-list-default {
+  --list-pad: 24px;
+  --list-accent: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+
+  display: flow-root;
+  margin-bottom: 32px;
+  padding: 0 var(--list-pad);
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-list-default .list-inner:has(.list-head) {
+  padding: 32px 0;
+}
+
+.candidate-list-default.grey {
+  background-color: #fafafa;
+}
+
+/* split below 1024: four 258 px columns that scroll sideways, the fifth item opens a row */
+.candidate-list-default.split .list-items {
+  display: grid;
+  grid-template-columns: repeat(4, 258px);
+  gap: 48px 32px;
+}
+
+.candidate-list-default.split .list-item {
+  margin: 0;
+}
+
+.candidate-list-default.split .list-item-image img {
+  aspect-ratio: auto;
+}
+
+/* a grey featured list abuts the next block */
+.candidate-list-default.featured.grey {
+  margin-bottom: 0;
+}
+
+/* inset: the grey box sits inside the page padding (gap container), 16 px inner padding */
+.candidate-list-default.inset {
+  padding: 0 calc(var(--list-pad) - 16px);
+  background: none;
+}
+
+.candidate-list-default.inset .list-inner {
+  padding: 16px;
+  background-color: #fafafa;
+}
+
+.candidate-list-default .list-head {
+  margin-bottom: 32px;
+}
+
+.candidate-list-default .list-head :is(h2, h3) {
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-list-default .list-head :is(h2, h3)::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--list-accent);
+}
+
+.candidate-list-default .list-items {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.candidate-list-default .list-item {
+  display: flex;
+  position: relative;
+  flex: 0 0 258px;
+  flex-direction: column;
+  margin-right: 32px;
+}
+
+.candidate-list-default .list-item:last-child {
+  margin-right: 0;
+}
+
+.candidate-list-default .list-item-image {
+  margin-bottom: 24px;
+}
+
+.candidate-list-default .list-item-image :is(picture, img) {
+  display: block;
+  width: 100%;
+}
+
+.candidate-list-default .list-item-image img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.candidate-list-default .list-item-image p {
+  margin: 0;
+}
+
+.candidate-list-default .list-item-title :is(h2, h3, h4, p) {
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 28px;
+}
+
+.candidate-list-default .list-item-title a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* stretched link: the whole item is the title link's hit area */
+.candidate-list-default .list-item-title a.list-item-anchor::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.candidate-list-default .list-item:hover .list-item-title {
+  color: #c80000;
+}
+
+.candidate-list-default .list-item-description {
+  margin-top: 12px;
+  color: #2d2d2d;
+}
+
+.candidate-list-default .list-item-description p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-list-default .list-item-arrow {
+  display: block;
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  margin-top: 29px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-24.svg") no-repeat center / contain;
+}
+
+.candidate-list-default .list-more {
+  margin-top: 32px;
+  text-align: right;
+}
+
+.candidate-list-default .list-more p {
+  margin: 0;
+}
+
+.candidate-list-default .list-more a:any-link {
+  display: inline-block;
+  padding: 4px 0;
+  color: #000;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+.candidate-list-default .list-more a:any-link:hover {
+  color: #c80000;
+}
+
+/* rule: a closing 1 px rule under the list */
+.candidate-list-default.rule::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background-color: #000;
+}
+
+/* featured: the first item large, the rest a ruled list beside it (sideways below 1024) */
+.candidate-list-default.featured .list-items:not(.list-rest) .list-item {
+  flex: 1 1 auto;
+  margin: 0 0 32px;
+}
+
+.candidate-list-default.featured .list-rest .list-item {
+  flex: 0 0 266px;
+  margin-right: 24px;
+}
+
+.candidate-list-default.featured .list-item-first .list-item-title :is(h2, h3, h4, p) {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.candidate-list-default.featured .list-item-first .list-item-arrow {
+  margin-top: 30px;
+}
+
+@media (width >= 768px) {
+  .candidate-list-default {
+    --list-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .candidate-list-default .list-items {
+    overflow: visible;
+  }
+
+  .candidate-list-default.grid .list-items {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .candidate-list-default.split .list-items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 32px;
+  }
+
+  .candidate-list-default :is(.grid, .split) .list-item,
+  .candidate-list-default:is(.grid, .split) .list-item {
+    margin: 0;
+  }
+
+  .candidate-list-default.split .list-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 24px;
+    align-items: start;
+  }
+
+  .candidate-list-default.split .list-item-image {
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+
+  .candidate-list-default.split .list-item-image img {
+    aspect-ratio: auto;
+  }
+
+  .candidate-list-default.split .list-item-content,
+  .candidate-list-default.split .list-item-arrow {
+    grid-column: 2;
+  }
+
+  .candidate-list-default.split .list-item-arrow {
+    margin-top: 15px;
+  }
+
+  .candidate-list-default.featured .list-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    align-items: start;
+  }
+
+  .candidate-list-default.featured .list-items:not(.list-rest) .list-item {
+    margin: 0;
+  }
+
+  .candidate-list-default.featured .list-rest {
+    display: block;
+  }
+
+  .candidate-list-default.featured .list-rest .list-item {
+    margin: 0 0 32px;
+    padding: 0 0 32px;
+    border-bottom: 1px solid #000;
+  }
+
+  .candidate-list-default.featured .list-rest .list-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .candidate-list-default.featured .list-rest .list-item-title {
+    padding-right: 48px;
+  }
+
+  .candidate-list-default.featured .list-rest .list-item-arrow {
+    position: absolute;
+    top: 3px;
+    right: 0;
+    margin: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-list-default {
+    --list-pad: 64px;
+
+    margin-bottom: 64px;
+  }
+
+  .candidate-list-default .list-inner:has(.list-head) {
+    padding: 64px 0;
+  }
+
+  .candidate-list-default.featured.grey {
+    margin-bottom: 0;
+  }
+
+  .candidate-list-default.inset {
+    margin-bottom: 32px;
+  }
+
+  .candidate-list-default.inset .list-inner {
+    padding: 16px;
+  }
+
+  .candidate-list-default .list-head {
+    margin-bottom: 48px;
+  }
+
+  .candidate-list-default .list-head :is(h2, h3) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-list-default .list-head :is(h2, h3)::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-list-default .list-more {
+    margin-top: 48px;
+  }
+
+  .candidate-list-default .list-more a:any-link {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-list-default.featured .list-item-first .list-item-title :is(h2, h3, h4, p) {
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .candidate-list-default.featured .list-item-first .list-item-description p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-list-default {
+    --list-pad: 144px;
+  }
+}
+
+/* ---------- stack (cluster-campaign): below 1024 the items stack in one column instead of
+ * scrolling sideways (source list-default--50-50-grid on the campaign landing) */
+@media (width < 1024px) {
+  .candidate-list-default.stack .list-items {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+    overflow: visible;
+  }
+
+  .candidate-list-default.stack .list-item {
+    margin: 0;
+  }
+}
+
+/* ---------- cols-3 (cluster-campaign, source list-default--horizontal): text-only items three to
+ * a row from 1024; the headline row may carry an intro paragraph under the title */
+.candidate-list-default.cols-3 .list-head p {
+  margin: 32px 0 0;
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (width >= 1024px) {
+  .candidate-list-default.cols-3 .list-items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    overflow: visible;
+  }
+
+  .candidate-list-default.cols-3 .list-item {
+    margin: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-list-default.cols-3 .list-inner:has(.list-head) {
+    padding-top: 16px;
+  }
+
+  .candidate-list-default.cols-3 .list-head p {
+    max-width: 832px;
+    margin-top: 48px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+}

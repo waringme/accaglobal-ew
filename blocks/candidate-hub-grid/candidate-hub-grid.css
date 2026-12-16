@@ -1,0 +1,154 @@
+/* candidate-hub-grid — hub tile grid (source .rf-hub-trio-container: .block / .block-wide /
+   .block-red / .block-video). Tiles 64 % | 31 % with 1 % margins from 768px, 300px tall below. */
+.candidate-hub-grid .hub-grid {
+  display: flow-root;
+  padding-bottom: 20px;
+}
+
+.candidate-hub-grid .hub-grid-tile {
+  position: relative;
+  height: 302px;
+  margin: 0 0 15px;
+  overflow: hidden;
+  border: 1px solid #fff;
+  background-color: #f8f8f8;
+  color: #595959;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+}
+
+.candidate-hub-grid .hub-grid-image,
+.candidate-hub-grid .hub-grid-image :is(picture, img) {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.candidate-hub-grid .hub-grid-image img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.candidate-hub-grid a.hub-grid-link {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 30px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.candidate-hub-grid .hub-grid-inner {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.candidate-hub-grid .hub-grid-tag {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: rgb(0 0 0 / 50%);
+  color: #fff;
+}
+
+.candidate-hub-grid .hub-grid-title {
+  align-self: stretch;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.candidate-hub-grid .hub-grid-title-text {
+  margin: 0;
+  color: #000;
+}
+
+.candidate-hub-grid .hub-grid-title-text .icon-glyph {
+  margin-left: 10px;
+  font-size: 1.4rem;
+}
+
+/* video tile: a centred play glyph; the title box keeps to the right (source .block-video) */
+.candidate-hub-grid .hub-grid-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  margin: -23px 0 0 -14px;
+  border-top: 23px solid transparent;
+  border-bottom: 23px solid transparent;
+  border-left: 36px solid #fff;
+}
+
+.candidate-hub-grid .hub-grid-player {
+  position: absolute;
+  inset: 0;
+  background-color: #000;
+}
+
+.candidate-hub-grid .hub-grid-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* red text tile (source .block-red) */
+.candidate-hub-grid .hub-grid-red {
+  background-color: #c80000;
+  color: #fff;
+}
+
+.candidate-hub-grid .hub-grid-red :is(h1, h2, h3, h4, h5, h6) {
+  margin: 16px 0 0;
+  color: #fff;
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.candidate-hub-grid .hub-grid-cta {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  margin: 0;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.candidate-hub-grid .hub-grid-cta .icon-glyph {
+  margin-left: 5px;
+  font-size: 1.4rem;
+}
+
+@media (width >= 768px) {
+  .candidate-hub-grid .hub-grid {
+    padding-bottom: 40px;
+  }
+
+  .candidate-hub-grid .hub-grid-tile {
+    float: left;
+    width: 31%;
+    height: auto;
+    margin: 1%;
+    padding-top: 35%;
+  }
+
+  .candidate-hub-grid .hub-grid-tile.hub-grid-wide {
+    width: 64%;
+  }
+
+  .candidate-hub-grid .hub-grid-video .hub-grid-inner {
+    left: auto;
+    width: 303px;
+    max-width: calc(100% - 30px);
+  }
+}

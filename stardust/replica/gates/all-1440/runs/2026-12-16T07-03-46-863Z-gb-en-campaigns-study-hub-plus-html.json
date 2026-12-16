@@ -1,0 +1,257 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T07:03:46.863Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.accaglobal.com",
+    "eds": "https://main--eebdfa6c--aemcoder.aem.page",
+    "edsHostOverride": "https://main--eebdfa6c--aemcoder.aem.page",
+    "only": [
+      "gb-en-campaigns-study-hub-plus-html",
+      "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "path": "/gb/en/campaigns/study-hub-plus",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.42,
+      "textPct": 15.03,
+      "heightDelta": -40,
+      "originH": 4005,
+      "edsH": 4045,
+      "alignedPct": 10.13,
+      "alignedUsed": true,
+      "totalShift": 86,
+      "steps": [
+        {
+          "y": 1634,
+          "shift": -8,
+          "cumulative": -8
+        },
+        {
+          "y": 2105,
+          "shift": -15,
+          "cumulative": -23
+        },
+        {
+          "y": 3954,
+          "shift": 63,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 40,
+      "offsetTolerance": 200,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.13% (unaligned 12.42%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 396,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 3.16%)",
+      "reference": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-html",
+      "noiseFloor": 3.16,
+      "variableRows": 396,
+      "hint": null,
+      "hotBands": [
+        "0-500:47.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.36,
+      "textPct": 13.28,
+      "heightDelta": -146,
+      "originH": 6335,
+      "edsH": 6481,
+      "alignedPct": 10.71,
+      "alignedUsed": true,
+      "totalShift": 236,
+      "steps": [
+        {
+          "y": 1130,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 2412,
+          "shift": -20,
+          "cumulative": -44
+        },
+        {
+          "y": 4840,
+          "shift": 48,
+          "cumulative": 4
+        },
+        {
+          "y": 6048,
+          "shift": 143,
+          "cumulative": 147
+        },
+        {
+          "y": 6283,
+          "shift": -1,
+          "cumulative": 146
+        }
+      ],
+      "offsetBound": 63,
+      "offsetTolerance": 316,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.71% (unaligned 11.36%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.23%)",
+      "reference": "stardust/replica/gates/all-1440/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "noiseFloor": 0.23,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "0-500:17%",
+        "2000-2500:16%",
+        "3000-3500:15.2%",
+        "3500-4000:26%",
+        "4000-4500:16.1%"
+      ],
+      "error": null
+    }
+  ]
+}

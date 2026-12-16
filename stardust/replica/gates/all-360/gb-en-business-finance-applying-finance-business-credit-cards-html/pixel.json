@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-business-finance-applying-finance-business-credit-cards-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-business-finance-applying-finance-business-credit-cards-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2712,
+    "mode": "overlap"
+  },
+  "heightDelta": 60,
+  "differingPixels": 69532,
+  "pct": 8.44,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-business-finance-applying-finance-business-credit-cards-html/diff.png",
+  "masks": [
+    {
+      "yA": 140,
+      "h": 168,
+      "yB": 140
+    },
+    {
+      "yA": 1892,
+      "h": 256,
+      "yB": 1892
+    }
+  ],
+  "maskedRows": 424,
+  "textPct": 17.23,
+  "textBoxes": 57,
+  "textPixels": 219867,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 7.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.3
+    },
+    {
+      "y0": 2500,
+      "y1": 2712,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.82,
+    "differingPixels": 40383,
+    "compared": {
+      "width": 360,
+      "height": 2328,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 458,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 2221,
+        "shift": -40,
+        "cumulative": -60
+      }
+    ],
+    "maxOffset": 60,
+    "totalShift": 60,
+    "insertedRows": 0,
+    "deletedRows": 60,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 16.1,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 10
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 2500,
+        "y1": 2772,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-business-finance-applying-finance-business-credit-cards-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 60,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 60px total — −20px at y=458, −40px at y=2221 (bound 28px)",
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, seen on bank-loans, business-credit-cards, business-plans 2026-12-16); EDS serves the captured banner — the hero band (y 140, 168 rows at 360, title 2 line(s)) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 4.34%)",
+  "capturesDropped": {
+    "masks": [
+      "140:168"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/applying-finance/business-credit-cards",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/applying-finance/business-credit-cards",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Business-Credit-Cards.html",
+      "masks": "5e9de4b2f5732838",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "bf5047b0a5c65691",
+      "reference": "7df42133ee8971e5",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "41defeca36ba5102",
+      "instruments": "5014c7b0f991df80",
+      "page content": "cdb222e131bb5b4b",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 27,
+          "controls": 25,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 29,
+          "controls": 28,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:31:01.866Z"
+  }
+}

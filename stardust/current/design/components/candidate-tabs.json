@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-tabs",
+  "title": "tabs",
+  "properties": [
+    {
+      "name": "tab-labels",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "panels",
+      "type": "richtext",
+      "required": true
+    }
+  ]
+}

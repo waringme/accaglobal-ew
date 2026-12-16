@@ -1,0 +1,2844 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T11:00:45.288Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-learning-provider-learningproviders-exemptions-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T04:21:57.640Z",
+   "contentHash": "sha256:f884d0e034d10ca97bf90fe79de4084521c0262bba0a69dfada960642073cf4a"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+  "at": "2026-12-16T04:21:57.640Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3955,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5724222"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "n": 997,
+    "level": 2,
+    "text": "exemption accreditation ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 324,
+    "w": 131,
+    "h": 20,
+    "n": 1005,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 344,
+    "w": 176,
+    "h": 20,
+    "n": 1007,
+    "text": "Exemption accreditation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-menu > div.menu-toggle.visible-xs > span.closed-text",
+    "x": 38,
+    "y": 412,
+    "w": 84,
+    "h": 17,
+    "n": 1013,
+    "text": "Section Menu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h2",
+    "x": 19,
+    "y": 532,
+    "w": 322,
+    "h": 108,
+    "n": 1072,
+    "level": 2,
+    "text": "what is exemption accreditation?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 660,
+    "w": 322,
+    "h": 144,
+    "n": 1073,
+    "text": "Exemption accreditation enables ACCA to award a specific level of exemption to g"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 844,
+    "w": 322,
+    "h": 84,
+    "n": 1074,
+    "level": 3,
+    "text": "why does acca award exemption?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 948,
+    "w": 322,
+    "h": 216,
+    "n": 1075,
+    "text": "There are several routes to ACCA membership and many students undertake prior le"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 1204,
+    "w": 322,
+    "h": 84,
+    "n": 1079,
+    "level": 3,
+    "text": "what level of exemption can acca award?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h4",
+    "x": 19,
+    "y": 1308,
+    "w": 322,
+    "h": 36,
+    "n": 1080,
+    "level": 4,
+    "text": "acca qualification"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1364,
+    "w": 322,
+    "h": 48,
+    "n": 1081,
+    "text": "Exemption from all Applied Knowledge and Applied Skills exams can be considered."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1439,
+    "w": 322,
+    "h": 48,
+    "n": 1082,
+    "text": "No exemption is awarded from any exam at Strategic Professional."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-container > li.accordion-item > button.accordion-item__trigger",
+    "x": 20,
+    "y": 1528,
+    "w": 320,
+    "h": 64,
+    "n": 1084,
+    "text": "acca qualification structure"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 1673,
+    "w": 322,
+    "h": 84,
+    "n": 1168,
+    "level": 3,
+    "text": "foundation level qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1777,
+    "w": 322,
+    "h": 96,
+    "n": 1169,
+    "text": "Exemption accreditation can be considered from all qualifications within the Fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1899,
+    "w": 322,
+    "h": 168,
+    "n": 1170,
+    "text": "Whilst exemption from the Foundation-level suite of awards is available, any ins"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-container > li.accordion-item > button.accordion-item__trigger",
+    "x": 20,
+    "y": 2108,
+    "w": 320,
+    "h": 64,
+    "n": 1173,
+    "text": "foundation level structure"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h3",
+    "x": 19,
+    "y": 2253,
+    "w": 322,
+    "h": 42,
+    "n": 1233,
+    "level": 3,
+    "text": "further information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2316,
+    "w": 219,
+    "h": 42,
+    "n": 1236,
+    "text": "find out more about exemption accreditation",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2373,
+    "w": 200,
+    "h": 20,
+    "n": 1238,
+    "text": "the benefits of accreditation",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2407,
+    "w": 236,
+    "h": 20,
+    "n": 1240,
+    "text": "apply for exemption accreditation",
+    "href": "/start-application/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel__heading > div.related-panel__heading-content > h3.related-panel__title",
+    "x": 105,
+    "y": 2540,
+    "w": 205,
+    "h": 48,
+    "n": 1246,
+    "level": 3,
+    "text": "a redesigned qualification for a redefined profession"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel.related-panel--additional-info > div.related-panel__content > p.related-panel__description",
+    "x": 50,
+    "y": 2639,
+    "w": 260,
+    "h": 48,
+    "n": 1248,
+    "text": "From 2027 the ACCA Qualification is changing."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a.rf-btn.rf-btn--full-width",
+    "x": 50,
+    "y": 2707,
+    "w": 260,
+    "h": 52,
+    "n": 1250,
+    "text": "find out more",
+    "href": "/gb/en/campaigns/accountancy-redefined.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel__heading > div.related-panel__heading-content > h3.related-panel__title",
+    "x": 105,
+    "y": 2858,
+    "w": 97,
+    "h": 24,
+    "n": 1258,
+    "level": 3,
+    "text": "related links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 80,
+    "y": 2944,
+    "w": 134,
+    "h": 17,
+    "n": 1263,
+    "text": "exemptions calculator",
+    "href": "/gb/en/help/exemptions-calculator.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 3046,
+    "w": 292,
+    "h": 24,
+    "n": 1268,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 3090,
+    "w": 225,
+    "h": 225,
+    "n": 1273,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 3090,
+    "w": 225,
+    "h": 225,
+    "n": 1274,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3487,
+    "w": 324,
+    "h": 48,
+    "n": 1283,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3487,
+    "w": 324,
+    "h": 48,
+    "n": 1283,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3536,
+    "w": 324,
+    "h": 48,
+    "n": 1299,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3536,
+    "w": 324,
+    "h": 48,
+    "n": 1299,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3585,
+    "w": 324,
+    "h": 48,
+    "n": 1318,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 3585,
+    "w": 324,
+    "h": 48,
+    "n": 1318,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 3684,
+    "w": 90,
+    "h": 20,
+    "n": 1341,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 3771,
+    "w": 24,
+    "h": 24,
+    "n": 1345,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 3771,
+    "w": 25,
+    "h": 24,
+    "n": 1349,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 3771,
+    "w": 25,
+    "h": 24,
+    "n": 1353,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 3771,
+    "w": 25,
+    "h": 24,
+    "n": 1357,
+    "text": "",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 3771,
+    "w": 24,
+    "h": 24,
+    "n": 1361,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 3829,
+    "w": 86,
+    "h": 20,
+    "n": 1369,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 3829,
+    "w": 96,
+    "h": 20,
+    "n": 1371,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 3865,
+    "w": 181,
+    "h": 20,
+    "n": 1373,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 3865,
+    "w": 79,
+    "h": 20,
+    "n": 1375,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 3901,
+    "w": 61,
+    "h": 20,
+    "n": 1377,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 3901,
+    "w": 75,
+    "h": 20,
+    "n": 1379,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1407,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1409,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1409,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1608,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 45,
+    "controls": 36,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions",
+  "at": "2026-12-16T11:00:45.224Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 3961,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5727082"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 168,
+    "text": "",
+    "file": "media_1f4fc0971e38b5c9a89d41f35f764caf7b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#exemption-accreditation",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "exemption accreditation ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 324,
+    "w": 131,
+    "h": 20,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 344,
+    "w": 188,
+    "h": 20,
+    "text": "Exemption accreditation"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h2#what-is-exemption-accreditation",
+    "x": 19,
+    "y": 470,
+    "w": 322,
+    "h": 108,
+    "level": 2,
+    "text": "what is exemption accreditation?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 598,
+    "w": 322,
+    "h": 144,
+    "text": "Exemption accreditation enables ACCA to award a specific level of exemption to g"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#why-does-acca-award-exemption",
+    "x": 19,
+    "y": 782,
+    "w": 322,
+    "h": 84,
+    "level": 3,
+    "text": "why does acca award exemption?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 886,
+    "w": 322,
+    "h": 216,
+    "text": "There are several routes to ACCA membership and many students undertake prior le"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#what-level-of-exemption-can-acca-award",
+    "x": 19,
+    "y": 1162,
+    "w": 322,
+    "h": 84,
+    "level": 3,
+    "text": "what level of exemption can acca award?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h4#acca-qualification",
+    "x": 19,
+    "y": 1266,
+    "w": 322,
+    "h": 36,
+    "level": 4,
+    "text": "acca qualification"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1322,
+    "w": 322,
+    "h": 48,
+    "text": "Exemption from all Applied Knowledge and Applied Skills exams can be considered."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1397,
+    "w": 322,
+    "h": 48,
+    "text": "No exemption is awarded from any exam at Strategic Professional."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > div#accordion-1-button",
+    "x": 20,
+    "y": 1486,
+    "w": 320,
+    "h": 64,
+    "text": "acca qualification structure"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > div#accordion-1-button",
+    "x": 20,
+    "y": 1486,
+    "w": 320,
+    "h": 64,
+    "label": "trigger",
+    "value": "acca qualification structure",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#foundation-level-qualifications",
+    "x": 19,
+    "y": 1651,
+    "w": 322,
+    "h": 84,
+    "level": 3,
+    "text": "foundation level qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1755,
+    "w": 322,
+    "h": 96,
+    "text": "Exemption accreditation can be considered from all qualifications within the Fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1877,
+    "w": 322,
+    "h": 168,
+    "text": "Whilst exemption from the Foundation-level suite of awards is available, any ins"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > div#accordion-2-button",
+    "x": 20,
+    "y": 2086,
+    "w": 320,
+    "h": 64,
+    "text": "foundation level structure"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > div#accordion-2-button",
+    "x": 20,
+    "y": 2086,
+    "w": 320,
+    "h": 64,
+    "label": "trigger",
+    "value": "foundation level structure",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h3#further-information",
+    "x": 19,
+    "y": 2251,
+    "w": 322,
+    "h": 42,
+    "level": 3,
+    "text": "further information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2314,
+    "w": 219,
+    "h": 42,
+    "text": "find out more about exemption accreditation",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2371,
+    "w": 200,
+    "h": 20,
+    "text": "the benefits of accreditation",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 49,
+    "y": 2405,
+    "w": 236,
+    "h": 20,
+    "text": "apply for exemption accreditation",
+    "href": "/start-application/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel > div.related-panel-heading > h3#a-redesigned-qualification-for-a-redefined-profession",
+    "x": 105,
+    "y": 2538,
+    "w": 205,
+    "h": 48,
+    "level": 3,
+    "text": "a redesigned qualification for a redefined profession"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel > div.related-panel-description-container > p.related-panel-description",
+    "x": 50,
+    "y": 2645,
+    "w": 260,
+    "h": 48,
+    "text": "From 2027 the ACCA Qualification is changing."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel > div.related-panel-button-container > a.related-panel-button",
+    "x": 50,
+    "y": 2713,
+    "w": 260,
+    "h": 52,
+    "text": "find out more",
+    "href": "/gb/en/campaigns/accountancy-redefined"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-panel > div.related-panel-heading > h3#related-links",
+    "x": 105,
+    "y": 2864,
+    "w": 97,
+    "h": 24,
+    "level": 3,
+    "text": "related links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 80,
+    "y": 2950,
+    "w": 134,
+    "h": 17,
+    "text": "exemptions calculator",
+    "href": "/gb/en/help/exemptions-calculator.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 3052,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 3096,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 3096,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3493,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3493,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3542,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3542,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3591,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 3591,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 3690,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 3777,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 3777,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 3777,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 3777,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/learning-provider/learningproviders-exemptions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 3777,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 3835,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 3835,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 3871,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 3871,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 3907,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 3907,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 38,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "exemption accreditation .",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what is exemption accreditation?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "why does acca award exemption?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "what level of exemption can acca award?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "foundation level qualifications",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "further information",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "a redesigned qualification for a redefined profession",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "related links",
+   "variable": true,
+   "origin": {
+    "link": 14,
+    "button": 3,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 14,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"related links\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 102,
+    "y": 184,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 79,
+    "y": 224,
+    "w": 193,
+    "h": 39
+   },
+   {
+    "x": 272,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 324,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 344,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 412,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 19,
+    "y": 538,
+    "w": 273,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 592,
+    "w": 207,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 662,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 686,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 710,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 734,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 758,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 782,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 849,
+    "w": 272,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 891,
+    "w": 134,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 950,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 974,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 998,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1022,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1046,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1070,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1094,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1118,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1142,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1209,
+    "w": 284,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1251,
+    "w": 210,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1312,
+    "w": 192,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1366,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1390,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1441,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1465,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 1550,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1678,
+    "w": 203,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1720,
+    "w": 157,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1779,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1803,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1827,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1851,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1901,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 1901,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1925,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1949,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1973,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1997,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2021,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2045,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2130,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2258,
+    "w": 230,
+    "h": 32
+   },
+   {
+    "x": 49,
+    "y": 2316,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2339,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2373,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2407,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2542,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2566,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2641,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2665,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 137,
+    "y": 2724,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 2860,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 80,
+    "y": 2944,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 34,
+    "y": 3048,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3501,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3550,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3599,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3829,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3829,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3865,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3865,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3901,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3901,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 102,
+    "y": 184,
+    "w": 156,
+    "h": 39
+   },
+   {
+    "x": 79,
+    "y": 224,
+    "w": 193,
+    "h": 39
+   },
+   {
+    "x": 272,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 324,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 324,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 344,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 476,
+    "w": 273,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 530,
+    "w": 207,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 600,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 624,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 648,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 672,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 696,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 720,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 787,
+    "w": 272,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 829,
+    "w": 134,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 888,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 936,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 960,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 984,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1008,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1032,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1056,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1080,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1167,
+    "w": 284,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1209,
+    "w": 210,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1270,
+    "w": 192,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 1324,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1348,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1399,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1423,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 1508,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1656,
+    "w": 203,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1698,
+    "w": 157,
+    "h": 32
+   },
+   {
+    "x": 19,
+    "y": 1757,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1781,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1805,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1829,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1879,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 1879,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1903,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1927,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1951,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1975,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1999,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2023,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2108,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2256,
+    "w": 230,
+    "h": 32
+   },
+   {
+    "x": 49,
+    "y": 2314,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2337,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2371,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2405,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2540,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 2564,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2647,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2671,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 137,
+    "y": 2730,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 2866,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 80,
+    "y": 2950,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 129,
+    "y": 3054,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3507,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3556,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3605,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3835,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3835,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3871,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3871,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3907,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3907,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

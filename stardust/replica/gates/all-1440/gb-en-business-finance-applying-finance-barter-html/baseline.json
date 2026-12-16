@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T23:34:41.170Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 2318,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2318,
+    "pct": 0.15,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2318,
+    2318
+  ],
+  "noiseFloor": 1.21,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 14.6
+    }
+  ],
+  "variableShare": 11.04,
+  "maskArg": "712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-15T23:35:18.098Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T23:34:36.390Z",
+    "contentHash": "sha256:70e32f2adf1d4c7709a54f453b1bf241387da2f60d4b9ded95524f5cd7941b07"
+  }
+}

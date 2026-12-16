@@ -1,0 +1,47 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/live-snapshot.json (frozen 2026-12-15T20:41:12.843Z) — no live navigation
+root "main"
+  source: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  build: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 35
+  attributes (placeholder/aria-label/title): source 7 / build 9; icons: source 7 / build 7
+root "header"
+  source: 389 text nodes — 0 headings, 0 eyebrows, 316 CTAs, 73 body; 2 img
+  build: 389 text nodes — 0 headings, 0 eyebrows, 317 CTAs, 72 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 17 / build 17
+  attributes (placeholder/aria-label/title): source 10 / build 12; icons: source 17 / build 8
+root "footer"
+  source: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  build: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 7 / build 8
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 5 / build 5
+  accepted (invisible, nothing lost): 5 SAME IMAGE — "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/LinkedIn.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconLinkedIn.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Twitter.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTwitter.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/YouTube.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconYouTube.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Tiktok.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTiktok.svg")" …
+
+Findings: 25 (10 structural 🔴)
+Tiers: looks-same 🔴 10 · nothing-lost 🟡 1 · accepted 🟢 5 (owner 0, auto 5) · advisory 14
+  🔴 ROLE SWAP [header]: "Global" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "back" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "apply now" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "request info" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:Chevron-down-big.svg (16×16) at "region selector, global". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [header]: source css icon mask:Chevron-right.svg (0×0) at "americas" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon mask:Chevron-right.svg (0×0) at "europe" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon mask:Chevron-right.svg (0×0) at "middle east" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon mask:Chevron-right.svg (0×0) at "africa" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon mask:Chevron-right.svg (0×0) at "asia" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA TITLE [main]: build <iframe> title="We’re redesigning our qualification for a redefi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <aside> aria-label="Advertisement" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Back" has no build <button> with that aria-label (build <button> aria-labels: "Submit search", "Search Bar Open", "Search Bar Close"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <div> title="Region selector, Global" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Utility" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="ACCA - Think Ahead" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="ACCA - Think Ahead" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [header]: source image logo-square-red.svg (64×64) at "/gb/en.html" is at "acca - think ahead" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [header]: source image logo-square-white.svg (64×64) at "/gb/en.html" is at "acca - think ahead" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [header]: source css icon mask:Location.svg (24×24) at "can't find your location/region listed? " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Search.svg (0×0) at "search bar open". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "search bar close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Hamburger.svg (0×0) at "menu open". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "menu close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

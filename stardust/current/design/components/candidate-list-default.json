@@ -1,0 +1,12 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-list-default",
+  "title": "list-default",
+  "properties": [
+    {
+      "name": "items",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T12:05:53.067Z",
+  "tol": 4,
+  "n": 4,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+  "at": "2026-12-16T12:04:47.197Z",
+  "docH": 4701
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+  "at": "2026-12-16T12:05:52.945Z",
+  "docH": 4438
+ },
+ "results": [
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-bc2fdc605e-item-6e8b8f5cf7-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "audit and assurance (aa)",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 296,
+       "h": 32,
+       "absY": 1634,
+       "hidden": false,
+       "fs": 24,
+       "lh": 32,
+       "fw": "700",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "text:audit and assurance (aa)"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1678,
+       "w": 360,
+       "h": 72
+      },
+      "eds": {
+       "x": 144,
+       "y": 1614,
+       "w": 360,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-bc2fdc605e-item-202698b81e-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-1"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "financial management (fm)",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 296,
+       "h": 64,
+       "absY": 1706,
+       "hidden": false,
+       "fs": 24,
+       "lh": 32,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:financial management (fm)"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1750,
+       "w": 360,
+       "h": 104
+      },
+      "eds": {
+       "x": 144,
+       "y": 1686,
+       "w": 360,
+       "h": 104
+      },
+      "dx": 0,
+      "dy": -64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-bc2fdc605e-item-54c35559b0-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-2"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "financial reporting (fr)",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 296,
+       "h": 32,
+       "absY": 1810,
+       "hidden": false,
+       "fs": 24,
+       "lh": 32,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:financial reporting (fr)"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1854,
+       "w": 360,
+       "h": 72
+      },
+      "eds": {
+       "x": 144,
+       "y": 1790,
+       "w": 360,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-bc2fdc605e-item-21c4243faa-tab"
+     },
+     "eds": {
+      "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-3"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "performance management (pm)",
+       "boxed": false,
+       "x": 32,
+       "y": 20,
+       "w": 296,
+       "h": 64,
+       "absY": 1882,
+       "hidden": false,
+       "fs": 24,
+       "lh": 32,
+       "fw": "700",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "text:performance management (pm)"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1926,
+       "w": 360,
+       "h": 104
+      },
+      "eds": {
+       "x": 144,
+       "y": 1862,
+       "w": 360,
+       "h": 104
+      },
+      "dx": 0,
+      "dy": -64,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-list-default__items-wrapper.cmp-list-default__items-wrapper--short-list > ul.cmp-list-default__standard-item-list.cmp-list-default__standard-item-list--2 > li.cmp-list-default__item"
+     },
+     "eds": {
+      "path": "div#tabs-1-panel-0 > ul.tabs-cards > li.tabs-card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 446,
+        "h": 298
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 438,
+        "h": 292,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -8,
+       "dh": -6,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/32/400"
+       }
+      },
+      {
+       "key": "text:audit and assurance (aa) learning and re",
+       "role": "text",
+       "text": "audit and assurance (aa) learning and revision course",
+       "edsText": "audit and assurance (aa) learning and revision course",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 0,
+        "w": 446,
+        "h": 64
+       },
+       "eds": {
+        "x": 462,
+        "y": 0,
+        "w": 438,
+        "h": 64,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -8,
+       "dy": 0,
+       "dw": -8,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/800",
+        "eds": "24/32/800"
+       }
+      },
+      {
+       "key": "text:prepare for the march 2027 audit and ass",
+       "role": "text",
+       "text": "prepare for the march 2027 audit and assurance (aa) exam wit",
+       "edsText": "prepare for the march 2027 audit and assurance (aa) exam wit",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 76,
+        "w": 446,
+        "h": 96
+       },
+       "eds": {
+        "x": 462,
+        "y": 76,
+        "w": 438,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -8,
+       "dy": 0,
+       "dw": -8,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-list-default__anchor#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 244,
+        "w": 24,
+        "h": 54
+       },
+       "eds": {
+        "x": 462,
+        "y": 238,
+        "w": 24,
+        "h": 54,
+        "sel": "a.tabs-card-anchor",
+        "role": "link"
+       },
+       "dx": -8,
+       "dy": -6,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 552,
+       "y": 1678,
+       "w": 916,
+       "h": 298
+      },
+      "eds": {
+       "x": 552,
+       "y": 1614,
+       "w": 900,
+       "h": 292
+      },
+      "dx": 0,
+      "dy": -64,
+      "dw": -16,
+      "dh": -6
+     },
+     "summary": {
+      "elements": 4,
+      "within": 0,
+      "off": 4,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-list-default__items-wrapper.cmp-list-default__items-wrapper--short-list > ul.cmp-list-default__standard-item-list.cmp-list-default__standard-item-list--2 > li.cmp-list-default__item"
+     },
+     "eds": {
+      "path": "div#tabs-1-panel-0 > ul.tabs-cards > li.tabs-card"
+     },
+     "rows": [
+      {
+       "key": "image:happy student walking down hallway with ",
+       "role": "image",
+       "text": "happy student walking down hallway with other students in th",
+       "edsText": "happy student walking down hallway with other students in th",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 446,
+        "h": 298
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 438,
+        "h": 292,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -8,
+       "dh": -6,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/32/400"
+       }
+      },
+      {
+       "key": "text:audit and assurance (aa) resit course",
+       "role": "text",
+       "text": "audit and assurance (aa) resit course",
+       "edsText": "audit and assurance (aa) resit course",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 0,
+        "w": 446,
+        "h": 32
+       },
+       "eds": {
+        "x": 462,
+        "y": 0,
+        "w": 438,
+        "h": 32,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -8,
+       "dy": 0,
+       "dw": -8,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/800",
+        "eds": "24/32/800"
+       }
+      },
+      {
+       "key": "text:prepare for the december 2026 audit and ",
+       "role": "text",
+       "text": "prepare for the december 2026 audit and assurance (aa) exam ",
+       "edsText": "prepare for the december 2026 audit and assurance (aa) exam ",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 44,
+        "w": 446,
+        "h": 72
+       },
+       "eds": {
+        "x": 462,
+        "y": 44,
+        "w": 438,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -8,
+       "dy": 0,
+       "dw": -8,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-list-default__anchor#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 470,
+        "y": 244,
+        "w": 24,
+        "h": 54
+       },
+       "eds": {
+        "x": 462,
+        "y": 238,
+        "w": 24,
+        "h": 54,
+        "sel": "a.tabs-card-anchor",
+        "role": "link"
+       },
+       "dx": -8,
+       "dy": -6,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1500,
+       "y": 1678,
+       "w": 916,
+       "h": 298
+      },
+      "eds": {
+       "x": 1516,
+       "y": 1614,
+       "w": 900,
+       "h": 292
+      },
+      "dx": 16,
+      "dy": -64,
+      "dw": -16,
+      "dh": -6
+     },
+     "summary": {
+      "elements": 4,
+      "within": 0,
+      "off": 4,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-d2b8c572fe"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:have your questions answered",
+       "role": "heading",
+       "text": "have your questions answered",
+       "edsText": "have your questions answered",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40,
+        "sel": "h2#have-your-questions-answered",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:visit our faq page for answers to common",
+       "role": "text",
+       "text": "visit our faq page for answers to common questions.",
+       "edsText": "visit our faq page for answers to common questions.",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 24
+       },
+       "eds": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 129,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 49,
+        "y": 129,
+        "w": 24,
+        "h": 88,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2464,
+       "w": 715,
+       "h": 296
+      },
+      "eds": {
+       "x": 144,
+       "y": 2306,
+       "w": 715,
+       "h": 296
+      },
+      "dx": 0,
+      "dy": -158,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-d0fa53d9cd"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:meet study hub+ tutors",
+       "role": "heading",
+       "text": "meet study hub+ tutors",
+       "edsText": "meet study hub+ tutors",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40,
+        "sel": "h2#meet-study-hub-tutors",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:meet the expert tutors that will inspire",
+       "role": "text",
+       "text": "meet the expert tutors that will inspire, support, and guide",
+       "edsText": "meet the expert tutors that will inspire, support, and guide",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 24
+       },
+       "eds": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 129,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 49,
+        "y": 129,
+        "w": 24,
+        "h": 88,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 2464,
+       "w": 715,
+       "h": 296
+      },
+      "eds": {
+       "x": 923,
+       "y": 2306,
+       "w": 715,
+       "h": 296
+      },
+      "dx": 0,
+      "dy": -158,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-c63d483356"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:view terms and conditions",
+       "role": "heading",
+       "text": "view terms and conditions",
+       "edsText": "view terms and conditions",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 617,
+        "h": 40,
+        "sel": "h2#view-terms-and-conditions",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:our terms & conditions page outline the ",
+       "role": "text",
+       "text": "our terms & conditions page outline the rules and guidelines",
+       "edsText": "our terms & conditions page outline the rules and guidelines",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 48
+       },
+       "eds": {
+        "x": 49,
+        "y": 105,
+        "w": 617,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 153,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 49,
+        "y": 153,
+        "w": 24,
+        "h": 88,
+        "sel": "a.teaser-card-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1701,
+       "y": 2464,
+       "w": 715,
+       "h": 296
+      },
+      "eds": {
+       "x": 1701,
+       "y": 2306,
+       "w": 715,
+       "h": 296
+      },
+      "dx": 0,
+      "dy": -158,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 9,
+  "off": 8,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 8
+ }
+}

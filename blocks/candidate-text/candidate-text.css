@@ -1,0 +1,317 @@
+/* candidate-text — campaign rich text (program + campaign templates).
+ * Page side padding --text-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600). */
+
+.candidate-text {
+  --text-pad: 24px;
+  --text-accent: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+
+  display: flow-root;
+  margin-bottom: 16px;
+  padding: 0 var(--text-pad);
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-text .text-inner > * {
+  margin: 0 0 16px;
+}
+
+.candidate-text .text-inner > :last-child {
+  margin-bottom: 0;
+}
+
+.candidate-text p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* section title: bold, accent bar under it */
+.candidate-text h2 {
+  margin-bottom: 24px;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-text h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--text-accent);
+}
+
+.candidate-text h3 {
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 32px;
+}
+
+.candidate-text strong {
+  font-weight: 700;
+}
+
+.candidate-text a:any-link {
+  color: #000;
+  font-weight: 700;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+.candidate-text a:any-link:hover {
+  color: #c80000;
+}
+
+.candidate-text ul {
+  padding-left: 24px;
+  list-style: none;
+}
+
+.candidate-text ul li {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.candidate-text ul li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 6px;
+  height: 6px;
+  background: #c80000;
+}
+
+/* primary button: a paragraph holding one link only */
+.candidate-text .text-inner > p.text-actions {
+  margin-top: 24px;
+}
+
+.candidate-text a.text-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #c80000;
+  border-radius: 2px;
+  background-color: #c80000;
+  box-shadow: 0 1px 6px 0 rgb(0 0 0 / 16%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+  transition: background-color 0.25s, border-color 0.25s;
+}
+
+.candidate-text a.text-cta:is(:hover, :focus) {
+  border-color: #a00;
+  background-color: #a00;
+  color: #fff;
+}
+
+.candidate-text .text-cta-icon::after {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+  background-color: currentcolor;
+  mask: url("/icons/rl-ArrowRight-16.svg") no-repeat center / contain;
+}
+
+/* title: a section title alone (the block below supplies its own top spacing) */
+.candidate-text.title {
+  margin-bottom: 24px;
+}
+
+/* intro: the large standfirst (its paragraph keeps its bottom margin) */
+.candidate-text.intro .text-inner > :last-child {
+  margin-bottom: 16px;
+}
+
+.candidate-text.intro p {
+  max-width: 832px;
+  font-size: 20px;
+  line-height: 32px;
+}
+
+/* ---------- cluster-campaign modifiers (additive)
+ * wide    intro paragraphs at full width (source text width--full)
+ * narrow  paragraphs at most 832 px wide
+ * end     a closing line: bold, right-aligned from 1024
+ * jump    grey band: large heading over a row of dotted jump links (source button--link) */
+.candidate-text.narrow p {
+  max-width: 832px;
+}
+
+.candidate-text.end p {
+  font-weight: 700;
+}
+
+.candidate-text.wide.intro p {
+  max-width: none;
+}
+
+/* joined: an intro followed directly by more copy (one source text, its lead paragraph first) */
+.candidate-text.joined {
+  margin-bottom: 0;
+}
+
+/* top: a section title that opens a section after a full-bleed band; button: a lone CTA */
+.candidate-text.top {
+  padding-top: 32px;
+}
+
+.candidate-text.button {
+  margin-bottom: 32px;
+}
+
+.candidate-text.jump {
+  margin-bottom: 32px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  background-color: #fafafa;
+}
+
+.candidate-text.jump h2 {
+  margin-bottom: 24px;
+  color: #2d2d2d;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 32px;
+}
+
+.candidate-text.jump h2::after {
+  content: none;
+}
+
+.candidate-text.jump ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0;
+}
+
+.candidate-text.jump ul li {
+  margin: 0;
+}
+
+.candidate-text.jump ul li::before {
+  content: none;
+}
+
+.candidate-text.jump a:any-link {
+  display: inline-block;
+  padding: 4px 0;
+}
+
+@media (width >= 768px) {
+  .candidate-text {
+    --text-pad: 32px;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-text {
+    --text-pad: 64px;
+
+    margin-bottom: 32px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-text .text-inner > * {
+    margin-bottom: 24px;
+  }
+
+  .candidate-text p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-text h2 {
+    margin-bottom: 48px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-text h2::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+
+  .candidate-text h3 {
+    font-size: 24px;
+  }
+
+  .candidate-text a.text-cta {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-text .text-cta-icon::after {
+    width: 24px;
+    height: 24px;
+    margin-left: 12px;
+    mask-image: url("/icons/rl-ArrowRight-24.svg");
+  }
+
+  .candidate-text.title {
+    margin-bottom: 48px;
+  }
+
+  .candidate-text.intro .text-inner > :last-child {
+    margin-bottom: 24px;
+  }
+
+  .candidate-text.intro p {
+    font-size: 32px;
+    line-height: 48px;
+  }
+
+  .candidate-text.end p {
+    text-align: right;
+  }
+
+  .candidate-text.top {
+    padding-top: 64px;
+  }
+
+  .candidate-text.button {
+    margin-bottom: 64px;
+  }
+
+  .candidate-text.end {
+    padding-bottom: 24px;
+  }
+
+  .candidate-text.jump {
+    margin-bottom: 64px;
+    padding: 48px;
+  }
+
+  .candidate-text.jump h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .candidate-text.jump ul {
+    display: grid;
+    grid-template-columns: repeat(6, 192px);
+    gap: 32px;
+  }
+
+  .candidate-text.jump ul li:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-text {
+    --text-pad: 144px;
+  }
+}

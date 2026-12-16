@@ -1,0 +1,358 @@
+/* candidate-accordion — campaign accordion (program + campaign templates).
+ * Page side padding --accordion-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600). */
+
+.candidate-accordion {
+  --accordion-pad: 24px;
+
+  display: flow-root;
+  margin-bottom: 32px;
+  padding: 0 var(--accordion-pad);
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-accordion .accordion-heading {
+  margin-bottom: 16px;
+}
+
+.candidate-accordion .accordion-heading :is(h2, h3, h4) {
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 32px;
+}
+
+.candidate-accordion .accordion-note {
+  margin-bottom: 16px;
+  color: #2d2d2d;
+}
+
+.candidate-accordion .accordion-note p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.candidate-accordion .accordion-group {
+  margin-bottom: 16px;
+  border-top: 1px solid #b9b9b9;
+}
+
+.candidate-accordion .accordion-group:last-child {
+  margin-bottom: 0;
+}
+
+.candidate-accordion .accordion-item {
+  border-bottom: 1px solid #b9b9b9;
+}
+
+.candidate-accordion .accordion-header {
+  margin: 0;
+  font: inherit;
+}
+
+.candidate-accordion .accordion-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 32px 0;
+  cursor: pointer;
+}
+
+.candidate-accordion .accordion-title {
+  flex: 1 1 auto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.candidate-accordion .accordion-icon {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  background-color: currentcolor;
+  mask: url("/icons/Chevron-down-big.svg") no-repeat center / contain;
+  transition: transform 0.2s;
+}
+
+.candidate-accordion .accordion-item-open .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.candidate-accordion .accordion-panel {
+  padding: 0 0 32px;
+  color: #2d2d2d;
+}
+
+.candidate-accordion .accordion-panel > * {
+  margin: 0 0 16px;
+}
+
+.candidate-accordion .accordion-panel > :last-child {
+  margin-bottom: 0;
+}
+
+.candidate-accordion .accordion-panel ul {
+  padding-left: 24px;
+}
+
+.candidate-accordion .accordion-panel a:any-link {
+  color: #000;
+  font-weight: 700;
+  text-decoration: underline 2px dotted #3f3f3f;
+}
+
+/* split section: copy (left, 5 of 12 columns) | accordion (right, 6 of 12) */
+main .section.split {
+  --split-pad: 24px;
+
+  display: flow-root;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  padding: 0 var(--split-pad);
+}
+
+main .section.split :is(.candidate-text, .candidate-accordion) {
+  margin-bottom: 0;
+  padding: 0;
+}
+
+main .section.split > div + div {
+  margin-top: 32px;
+}
+
+@media (width >= 768px) {
+  .candidate-accordion {
+    --accordion-pad: 32px;
+  }
+
+  main .section.split {
+    --split-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  main .section.split {
+    display: grid;
+    grid-template-columns: 5fr 1fr 6fr;
+    align-items: start;
+  }
+
+  main .section.split > div + div {
+    grid-column: 3;
+    margin-top: 0;
+  }
+
+  main .section.split > div:first-child {
+    grid-column: 1;
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-accordion {
+    --accordion-pad: 64px;
+
+    margin-bottom: 64px;
+  }
+
+  main .section.split {
+    --split-pad: 64px;
+
+    margin-top: 64px;
+    margin-bottom: 64px;
+  }
+
+  .candidate-accordion .accordion-heading {
+    margin-bottom: 24px;
+  }
+
+  .candidate-accordion .accordion-heading :is(h2, h3, h4) {
+    font-size: 24px;
+  }
+
+  .candidate-accordion .accordion-note {
+    margin-bottom: 32px;
+  }
+
+  .candidate-accordion .accordion-note p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .candidate-accordion .accordion-group {
+    margin-bottom: 32px;
+  }
+
+  .candidate-accordion .accordion-button {
+    gap: 48px;
+    padding: 24px 0 25px;
+  }
+
+  .candidate-accordion .accordion-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-accordion .accordion-panel {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-accordion {
+    --accordion-pad: 144px;
+  }
+
+  main .section.split {
+    --split-pad: 144px;
+  }
+}
+
+/* ---- Variant article (source .article-container .accordion-item): one bordered item in the
+   article column, bold label, solid down arrow; the open item's trigger turns black ---- */
+.candidate-accordion.article {
+  margin: 40px 0 0;
+  padding: 0;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-accordion.article .accordion-group {
+  margin: 0;
+  border-top: 0;
+}
+
+.candidate-accordion.article .accordion-item {
+  border: 1px solid #e5e5e5;
+}
+
+.candidate-accordion.article .accordion-item + .accordion-item {
+  margin-top: 10px;
+}
+
+.candidate-accordion.article .accordion-button {
+  position: relative;
+  display: block;
+  padding: 20px 45px 20px 30px;
+  background-color: #fff;
+}
+
+.candidate-accordion.article .accordion-button:hover {
+  background-color: #fafafa;
+}
+
+.candidate-accordion.article .accordion-title {
+  color: #000;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+}
+
+.candidate-accordion.article .accordion-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  width: 15px;
+  height: 15px;
+  margin-top: -7.5px;
+  background: none;
+  mask: none;
+  color: #000;
+  font-size: 1.5rem;
+  line-height: 15px;
+  transition: transform 150ms ease-in-out;
+}
+
+.candidate-accordion.article .accordion-icon::after {
+  content: "\e912";
+  font-family: icomoon, sans-serif;
+  font-style: normal;
+  font-weight: normal;
+}
+
+.candidate-accordion.article .accordion-item-open .accordion-button {
+  background-color: #000;
+}
+
+.candidate-accordion.article .accordion-item-open :is(.accordion-title, .accordion-icon) {
+  color: #fff;
+}
+
+.candidate-accordion.article .accordion-panel {
+  margin: 0;
+  padding: 40px 30px;
+}
+
+.candidate-accordion.article .accordion-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.candidate-accordion.article .accordion-panel :is(td, th) {
+  padding: 10px;
+  border-bottom: 1px solid #e5e5e5;
+  color: #595959;
+  text-align: left;
+  vertical-align: top;
+}
+
+.candidate-accordion.article .accordion-panel :is(td, th) :is(p, h4) {
+  margin: 0;
+}
+
+/* the article copy after an accordion item (source .accordion-item + *:not(.accordion-item)) */
+.candidate-accordion-wrapper + .candidate-body-copy-wrapper > .candidate-body-copy.article {
+  margin-top: 80px;
+}
+
+/* ---------- grey (cluster-campaign): the accordion on a full-bleed light band with a section
+ * title (source container-background--grey + title + accordion) */
+.candidate-accordion.grey {
+  margin-bottom: 0;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  background-color: #fafafa;
+}
+
+.candidate-accordion.grey .accordion-heading {
+  margin-bottom: 32px;
+}
+
+.candidate-accordion.grey .accordion-heading h2 {
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.candidate-accordion.grey .accordion-heading h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  background: linear-gradient(143.57deg, #c80000 31.5%, #e50068);
+}
+
+@media (width >= 1320px) {
+  .candidate-accordion.grey {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .candidate-accordion.grey .accordion-heading {
+    margin-bottom: 48px;
+  }
+
+  .candidate-accordion.grey .accordion-heading h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .candidate-accordion.grey .accordion-heading h2::after {
+    height: 4px;
+    margin-top: 12px;
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "source": "http://localhost:8791/gb-en-html-proposed.html",
+  "width": 1280,
+  "profile": "eds",
+  "sections": [
+    {
+      "section": "page-hero",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Accountancy redefined"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Being introduced in 2027, the future ACCA Qualification gets you ready for now – and for what comes next. In a world transformed by AI and rapid change, we’ve redefined what accountants can be, do and achieve – opening up a world of possibility."
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "Explore the future ACCA qualification",
+          "href": "/gb/en/campaigns/accountancy-redefined.html"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": []
+    },
+    {
+      "section": {
+        "tag": "div",
+        "cls": "cta-band",
+        "note": "added: the prototype band is a div (section-schema reads <section> only); no repeats"
+      },
+      "items": [],
+      "imgCount": 0,
+      "editableTexts": [],
+      "repeats": []
+    },
+    {
+      "section": "s10-wtd",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "What do you want to do today?"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Thinking of joining ACCA?"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Thinking of joining ACCA?"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Students"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Affiliates"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Members"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Employers"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Learning providers"
+        },
+        {
+          "role": "cta",
+          "order": 8,
+          "text": "Find your starting point Whether you're leaving school, graduating from university, changing careers or returning to education, there's a route into ACCA for you.",
+          "href": "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey.html"
+        },
+        {
+          "role": "cta",
+          "order": 9,
+          "text": "Explore our qualifications Explore the different levels of the ACCA Qualification, our specialist qualifications and university partnership programmes.",
+          "href": "/gb/en/study-with-acca/getting-started/our-qualifications.html"
+        },
+        {
+          "role": "cta",
+          "order": 10,
+          "text": "Understand your tuition options Study online or in the classroom, with a learning provider or university, or access free and affordable tuition for the early levels of the ACCA Qualification through ACCA-X.",
+          "href": "/gb/en/study-with-acca/tuition-options.html"
+        },
+        {
+          "role": "cta",
+          "order": 11,
+          "text": "Register as a student Applying to become an ACCA student can take less than 10 minutes. Our registration pages guide you through the process and everything you need to get started.",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": [
+        {
+          "unitSelector": "LI",
+          "count": 4,
+          "unit": {
+            "headings": 0,
+            "ctas": 0,
+            "imgs": 0,
+            "textRuns": 2
+          },
+          "uniform": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:44:50.259Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/trade-credit.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 3578,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 13,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3578,
+    "pct": 0.81,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3578,
+    3578
+  ],
+  "noiseFloor": 0.92,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 15.2
+    }
+  ],
+  "variableShare": 7.15,
+  "maskArg": "712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:45:24.109Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:44:45.392Z",
+    "contentHash": "sha256:ae57027d09bf6ffc17accf81bbf092937f8608773c0d9209c8477510bd1cf7bb"
+  }
+}

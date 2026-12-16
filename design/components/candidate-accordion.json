@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-accordion",
+  "title": "Campaign accordion",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "article",
+      "class": "article",
+      "description": "one bordered item in the article column: bold label, solid arrow, black trigger when open; panel may hold a table"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".accordion-inner"
+    },
+    {
+      "part": "group",
+      "selector": ".accordion-group",
+      "description": "one bordered group per run of consecutive items"
+    },
+    {
+      "part": "item",
+      "selector": ".accordion-item"
+    },
+    {
+      "part": "button",
+      "selector": ".accordion-button",
+      "description": "the item toggle: title + chevron icon"
+    },
+    {
+      "part": "title",
+      "selector": ".accordion-title"
+    },
+    {
+      "part": "icon",
+      "selector": ".accordion-icon",
+      "description": "chevron, rotates when open"
+    },
+    {
+      "part": "panel",
+      "selector": ".accordion-panel",
+      "description": "closed by default; copy, lists, links"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "description": "two-cell rows: label | panel content",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "title"
+        },
+        {
+          "name": "content",
+          "type": "richtext",
+          "part": "panel"
+        }
+      ]
+    },
+    {
+      "name": "group-heading",
+      "type": "text",
+      "part": "group",
+      "description": "one-cell heading row: an h3 above the next group"
+    },
+    {
+      "name": "note",
+      "type": "richtext",
+      "part": "group",
+      "description": "one-cell copy row: a note between groups"
+    }
+  ]
+}

@@ -1,0 +1,7588 @@
+{
+ "url": "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/launch-EN4c8bea9d45114431a8bc35a4ce50e9d9.min.js",
+ "pages": 4,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-12-09T12:40:57Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "B2DBFF2554F5FFC40A4C98C6@AdobeOrg",
+ "extensions": [
+  "Contentsquare",
+  "Confirmit Digital Feedback",
+  "Adobe Client Data Layer",
+  "Experience Cloud ID Service",
+  "Time and Scroll Event",
+  "Adobe Analytics",
+  "Common Analytics Plugins",
+  "LinkedIn Insight Tag",
+  "Adobe Target v2",
+  "SDI Toolkit",
+  "Google Data Layer",
+  "Core"
+ ],
+ "webSdk": null,
+ "target": {
+  "atjs": "adobe-target-v2",
+  "renderRules": [],
+  "prehiding": false
+ },
+ "dataElements": [
+  {
+   "name": "ACDL | Fees Owed - String",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "SITE_PAGE_NAME",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | accaportal top 15 articles",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Step",
+   "type": "datalayerComputedState",
+   "source": "form.formStep",
+   "selectors": []
+  },
+  {
+   "name": "ADOBE_CAMPAIGN_LABEL",
+   "type": "queryStringParameter",
+   "source": "campaignlabel",
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Session Storage | registrationJourneyType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Date and Time",
+   "type": "datalayerComputedState",
+   "source": "product.dateAndTime",
+   "selectors": []
+  },
+  {
+   "name": "SITE_PAGE_URL_SESSION",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Pauses",
+   "type": "datalayerComputedState",
+   "source": "videoPause.value",
+   "selectors": []
+  },
+  {
+   "name": "OneTrust: Social Media Cookies Accepted",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "itm_campaign URL-Parameter",
+   "type": "queryStringParameter",
+   "source": "itm_campaign",
+   "selectors": []
+  },
+  {
+   "name": "CJS | ACCA Global Domain Stage Dev Only",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Prod OneTrust Domains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Result Title Selected",
+   "type": "datalayerComputedState",
+   "source": "search.resultTitle",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Type",
+   "type": "datalayerComputedState",
+   "source": "course.courseType",
+   "selectors": []
+  },
+  {
+   "name": "CJS | CPD Teaser",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".teaser-hero-cpd .cmp-teaser__description"
+   ]
+  },
+  {
+   "name": "CJS | OneTrust Domains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Currency",
+   "type": "datalayerComputedState",
+   "source": "transaction.currencyCode",
+   "selectors": []
+  },
+  {
+   "name": "GUID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_ConversionResult",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.conversion-result",
+   "selectors": []
+  },
+  {
+   "name": "Login | Object | Session Storage | Field Error Message",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Session Storage | Application Type",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Views",
+   "type": "datalayerComputedState",
+   "source": "prodViews.value",
+   "selectors": []
+  },
+  {
+   "name": "CJS | CDP Product Flags",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "SITE_SECTION",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Calculator Starts",
+   "type": "datalayerComputedState",
+   "source": "calculatorStarts.value",
+   "selectors": []
+  },
+  {
+   "name": "GA4_myACCA",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Result Selected",
+   "type": "datalayerComputedState",
+   "source": "searchResultSelected.value",
+   "selectors": []
+  },
+  {
+   "name": "IR | Derived | Purchase ID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "SITE_PAGE_URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Link Position",
+   "type": "datalayerComputedState",
+   "source": "linkInfo.linkPosition",
+   "selectors": []
+  },
+  {
+   "name": "a21_location",
+   "type": "cookie",
+   "source": "acca-mb-region-id",
+   "selectors": []
+  },
+  {
+   "name": "Onetrust Consent Groups",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Institution Degree",
+   "type": "datalayerComputedState",
+   "source": "institution.degree",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product ID",
+   "type": "datalayerComputedState",
+   "source": "product.productId",
+   "selectors": []
+  },
+  {
+   "name": "CJS | ciamJourneyState",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "h1"
+   ]
+  },
+  {
+   "name": "ACDL | Discount Amount",
+   "type": "datalayerComputedState",
+   "source": "transaction.discountAmount",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Age",
+   "type": "datalayerComputedState",
+   "source": "user.age",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | User ID",
+   "type": "datalayerComputedState",
+   "source": "user.accaId",
+   "selectors": []
+  },
+  {
+   "name": "GCLID",
+   "type": "queryStringParameter",
+   "source": "gclid",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Product Price Optional String",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Page Views",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_LocationAllTerms",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.Location-AllTerms",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Enrolments",
+   "type": "datalayerComputedState",
+   "source": "courseEnrolments.value",
+   "selectors": []
+  },
+  {
+   "name": "IR | Derived | Qualification Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Pages Not Found",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Currency Code",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "careernavigator_skill",
+   "type": "data_element_translator",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "AdobeAnalytics_Domains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "webchat_event_value",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | 50 Progress Marker",
+   "type": "datalayerComputedState",
+   "source": "videoProgresses50.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Page Type",
+   "type": "datalayerComputedState",
+   "source": "page.pageType",
+   "selectors": []
+  },
+  {
+   "name": "CJS | ACCA Global Domain Prod Stage Dev",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Session Storage | Forsta Survey Shown",
+   "type": "sessionStorage",
+   "source": "SurveyShown",
+   "selectors": []
+  },
+  {
+   "name": "launch_environment",
+   "type": "launch_build_info",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Search Results Bucketed",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Method",
+   "type": "datalayerComputedState",
+   "source": "search.searchMethod",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | ACCA Status",
+   "type": "datalayerComputedState",
+   "source": "user.accaStatus",
+   "selectors": []
+  },
+  {
+   "name": "GA_no_refer_domain",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "SITE_PAGE_URL_FULL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product CPD ID",
+   "type": "datalayerComputedState",
+   "source": "product.cpdId",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Enrolment Clicks",
+   "type": "datalayerComputedState",
+   "source": "enrolmentClicks.value",
+   "selectors": []
+  },
+  {
+   "name": "UTM_CONTENT",
+   "type": "queryStringParameter",
+   "source": "utm_content",
+   "selectors": []
+  },
+  {
+   "name": "Education Hub | Page Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".category-title",
+    "h2.title"
+   ]
+  },
+  {
+   "name": "ACDL | Checkouts",
+   "type": "datalayerComputedState",
+   "source": "checkouts.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | CRO Interaction Value",
+   "type": "datalayerComputedState",
+   "source": "croInteractionValue",
+   "selectors": []
+  },
+  {
+   "name": "UTM_SOURCE",
+   "type": "queryStringParameter",
+   "source": "utm_source",
+   "selectors": []
+  },
+  {
+   "name": "a21_URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "reportingSuiteProd",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | CPD Overdue - String",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Step Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Flattened Exemptions Object",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Name",
+   "type": "datalayerComputedState",
+   "source": "form.formName",
+   "selectors": []
+  },
+  {
+   "name": "itm_source URL-Parameter",
+   "type": "queryStringParameter",
+   "source": "itm_source",
+   "selectors": []
+  },
+  {
+   "name": "Track download filename",
+   "type": "javascriptVariable",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Payment Amount",
+   "type": "datalayerComputedState",
+   "source": "transaction.paymentAmount",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Exemptions",
+   "type": "datalayerComputedState",
+   "source": "exemptions",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Plays",
+   "type": "datalayerComputedState",
+   "source": "videoPlays.value",
+   "selectors": []
+  },
+  {
+   "name": "reportingSuiteStage",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | ACCA ID",
+   "type": "datalayerComputedState",
+   "source": "user.accaId",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Error Detail",
+   "type": "datalayerComputedState",
+   "source": "error.errorDetail",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | CTA Link Clicks",
+   "type": "datalayerComputedState",
+   "source": "ctaLinkClicks.value",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Video Exists",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Effort Required",
+   "type": "datalayerComputedState",
+   "source": "product.effortRequired",
+   "selectors": []
+  },
+  {
+   "name": "itm_content_slot",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Merchant Reference",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "myacca_GA_Account",
+   "type": "data_element_translator",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Name",
+   "type": "datalayerComputedState",
+   "source": "course.courseName",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Query String Parameter",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Interaction Name",
+   "type": "datalayerComputedState",
+   "source": "interaction.interactionName",
+   "selectors": []
+  },
+  {
+   "name": "QSP | Application ID",
+   "type": "queryStringParameter",
+   "source": "applicationid",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Source/Medium",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Term",
+   "type": "datalayerComputedState",
+   "source": "search.searchTerm",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | ACCA Price",
+   "type": "datalayerComputedState",
+   "source": "product.accaPrice",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Detail",
+   "type": "datalayerComputedState",
+   "source": "form.formDetail",
+   "selectors": []
+  },
+  {
+   "name": "OneTrust: Functional Cookies Accepted",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Exam Progress",
+   "type": "datalayerComputedState",
+   "source": "user.examProgress",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Calculator Completed",
+   "type": "datalayerComputedState",
+   "source": "calculatorCompletes.value",
+   "selectors": []
+  },
+  {
+   "name": "CJS | URL Condition",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "itm_source_slot",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Result Position Selected",
+   "type": "datalayerComputedState",
+   "source": "search.resultPosition",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Event Type",
+   "type": "datalayerComputedState",
+   "source": "product.eventType",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Result Link Selected",
+   "type": "datalayerComputedState",
+   "source": "search.resultLink",
+   "selectors": []
+  },
+  {
+   "name": "SITE_DOMAIN",
+   "type": "javascriptVariable",
+   "source": "location.host",
+   "selectors": []
+  },
+  {
+   "name": "careernavigator_skill_raw",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Field Name ",
+   "type": "datalayerComputedState",
+   "source": "form.formField[0].formFieldName",
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Application Object",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "careernavigator_GA_Account",
+   "type": "data_element_translator",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | 95 Progress Marker",
+   "type": "datalayerComputedState",
+   "source": "videoProgresses95.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Provider ",
+   "type": "datalayerComputedState",
+   "source": "product.courseProvider",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Age Banding",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | CPD Overdue",
+   "type": "datalayerComputedState",
+   "source": "user.cpdStatus",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | URL (without country)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | MyACCA Error Type",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".xrm-attribute-value-encoded.xrm-attribute-value",
+    "h1",
+    "h2"
+   ]
+  },
+  {
+   "name": "Practice Platform | Page Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Time Zone",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ExperienceCloud_ID",
+   "type": "ecid",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Discount Code",
+   "type": "datalayerComputedState",
+   "source": "transaction.discountCode",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Error Detail Check",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Purchase ID",
+   "type": "datalayerComputedState",
+   "source": "transaction.purchaseId",
+   "selectors": []
+  },
+  {
+   "name": "OneTrust: Targeting Cookies Accepted",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "OneTrust: Performance Cookies Accepted",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Timestamp",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | loginStatus (accaportal)",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "#navbarContent > ul > li > a"
+   ]
+  },
+  {
+   "name": "UTM_MEDIUM",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | CPD On Demand",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Knowledge base title",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "h1"
+   ]
+  },
+  {
+   "name": "CJS | Search Term (accaportal)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Prod Views",
+   "type": "datalayerComputedState",
+   "source": "prodViews.value",
+   "selectors": []
+  },
+  {
+   "name": "ADOBE_CAMPAIGN_MARKET",
+   "type": "queryStringParameter",
+   "source": "market",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Accordion Interactions",
+   "type": "datalayerComputedState",
+   "source": "accordionInteractions.value",
+   "selectors": []
+  },
+  {
+   "name": "itm_campaign_keyword",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Interaction Container",
+   "type": "datalayerComputedState",
+   "source": "interaction.interactionContainer",
+   "selectors": []
+  },
+  {
+   "name": "itm_source_keyword",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | PER Status",
+   "type": "datalayerComputedState",
+   "source": "user.perStatus",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Selected Qualification",
+   "type": "datalayerComputedState",
+   "source": "user.selectedQualification",
+   "selectors": []
+  },
+  {
+   "name": "webchat_event_exit",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Cart Adds",
+   "type": "datalayerComputedState",
+   "source": "cartAdds.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Number of Search Results",
+   "type": "datalayerComputedState",
+   "source": "search.searchResultsTotal",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Page Views",
+   "type": "datalayerComputedState",
+   "source": "pageViews.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Institution Graduation Year",
+   "type": "datalayerComputedState",
+   "source": "institution.graduationYear",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Payment Method",
+   "type": "datalayerComputedState",
+   "source": "transaction.paymentMethod",
+   "selectors": []
+  },
+  {
+   "name": "ACDL |  Video Interaction Selected",
+   "type": "datalayerComputedState",
+   "source": "video.interactionSelected",
+   "selectors": []
+  },
+  {
+   "name": "itm_content URL-Parameter",
+   "type": "queryStringParameter",
+   "source": "itm_content",
+   "selectors": []
+  },
+  {
+   "name": "IR | DOM | Error Message (Live)",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".error-message",
+    ".field-validation-error",
+    ".text-danger",
+    "#ValidationSummaryEntityFormView",
+    "li a, li"
+   ]
+  },
+  {
+   "name": "ACDL | Product CPD Units",
+   "type": "datalayerComputedState",
+   "source": "product.units",
+   "selectors": []
+  },
+  {
+   "name": "IR | Derived | Form Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "JSV - ACCA | User Id",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "UTM_DATE",
+   "type": "queryStringParameter",
+   "source": "utm_date",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Price Optional",
+   "type": "datalayerComputedState",
+   "source": "product.priceOptional",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Long String User ID",
+   "type": "datalayerComputedState",
+   "source": "user.id",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Currency",
+   "type": "datalayerComputedState",
+   "source": "product.priceCurrency",
+   "selectors": []
+  },
+  {
+   "name": "spa: page-name",
+   "type": "javascriptVariable",
+   "source": "window.digitalData.page.pageInfo.pageName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Logins",
+   "type": "datalayerComputedState",
+   "source": "logins.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Access ",
+   "type": "datalayerComputedState",
+   "source": "product.courseAccess",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Site Search Events",
+   "type": "datalayerComputedState",
+   "source": "siteSearch.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Name",
+   "type": "datalayerComputedState",
+   "source": "video.videoName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Cart Removes",
+   "type": "datalayerComputedState",
+   "source": "cartRemoves.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Name",
+   "type": "datalayerComputedState",
+   "source": "product.productName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Flags",
+   "type": "datalayerComputedState",
+   "source": "product.flags",
+   "selectors": []
+  },
+  {
+   "name": "GA4_jobs",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "IR | DOM | Field Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "#ValidationSummaryEntityFormView",
+    "#mainContent > div.alert.alert-block.alert-danger"
+   ]
+  },
+  {
+   "name": "ACDL | Product CPD Topic",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Ethics Status",
+   "type": "datalayerComputedState",
+   "source": "user.ethicsStatus",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Campaign Tracking Code",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Course Name (Product Card)",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".cmp-teaser__title"
+   ]
+  },
+  {
+   "name": "ACDL | CRO Interaction Type",
+   "type": "datalayerComputedState",
+   "source": "croInteractionType",
+   "selectors": []
+  },
+  {
+   "name": "Adobe Previous Consent",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "mid",
+   "type": "queryStringParameter",
+   "source": "mid",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Checkout Step Name ",
+   "type": "datalayerComputedState",
+   "source": "checkouts.stepName",
+   "selectors": []
+  },
+  {
+   "name": "Authentication state",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Field Interaction",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Link Region",
+   "type": "datalayerComputedState",
+   "source": "linkInfo.linkRegion",
+   "selectors": []
+  },
+  {
+   "name": "cid",
+   "type": "queryStringParameter",
+   "source": "cid",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Error Code",
+   "type": "datalayerComputedState",
+   "source": "error.errorCode",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Registration Completed",
+   "type": "datalayerComputedState",
+   "source": "registrationCompleted.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Cart Views",
+   "type": "datalayerComputedState",
+   "source": "cartViews.value",
+   "selectors": []
+  },
+  {
+   "name": "webchat_event_start",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "webchat_category",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Registration Started",
+   "type": "datalayerComputedState",
+   "source": "registrationStarts.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Step Name",
+   "type": "datalayerComputedState",
+   "source": "form.stepName",
+   "selectors": []
+  },
+  {
+   "name": "IR | Object | Session Storage | Payment Amount",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "itm_medium URL-Parameter",
+   "type": "queryStringParameter",
+   "source": "itm_medium",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Starts",
+   "type": "datalayerComputedState",
+   "source": "videoStarts.value",
+   "selectors": []
+  },
+  {
+   "name": "itm_medium_keyword",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Scrubber Interactions",
+   "type": "datalayerComputedState",
+   "source": "videoScrubberInteractions.value",
+   "selectors": []
+  },
+  {
+   "name": "itm_content_keyword",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | Cookie Domain Periods",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "UTM_CAMPAIGN",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_JobRole",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Previous Page URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Title",
+   "type": "datalayerComputedState",
+   "source": "product.title",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Rule Name",
+   "type": "runtimeEnvironment",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "myacca: customer type",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Form Field Error Message",
+   "type": "datalayerComputedState",
+   "source": "form.formField[0].formFieldErrorMessage",
+   "selectors": []
+  },
+  {
+   "name": "CJS | CPD Available",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "CJS | ACCA Global Domain Only",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Login | DOM | Field Error Message",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "#localAccountForm div.error.pageLevel[role="
+   ]
+  },
+  {
+   "name": "IR | DOM | Payment Amount",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "#totalAmount"
+   ]
+  },
+  {
+   "name": "CurrentDomain",
+   "type": "javascriptVariable",
+   "source": "document.location.hostname",
+   "selectors": []
+  },
+  {
+   "name": "CJS | OneTrust Stage Dev Domains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL |  Video Interaction Name ",
+   "type": "datalayerComputedState",
+   "source": "video.interactionName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Institution Name",
+   "type": "datalayerComputedState",
+   "source": "institution.name",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Search Result Category Selected",
+   "type": "datalayerComputedState",
+   "source": "search.resultCategory",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Knowledge base customer type",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "IR | DOM | Error Message",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    ".error-message",
+    ".field-validation-error",
+    ".text-danger",
+    "#ValidationSummaryEntityFormView",
+    "li a, li"
+   ]
+  },
+  {
+   "name": "ACDL | 25 Progress Marker",
+   "type": "datalayerComputedState",
+   "source": "videoProgresses25.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Tab Interactions ",
+   "type": "datalayerComputedState",
+   "source": "tabInteractions.value",
+   "selectors": []
+  },
+  {
+   "name": "CJS | CDP Featured Event",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Registration Code",
+   "type": "datalayerComputedState",
+   "source": "transaction.registrationCode",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Link Name",
+   "type": "datalayerComputedState",
+   "source": "linkInfo.linkName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Link Destination",
+   "type": "datalayerComputedState",
+   "source": "linkInfo.linkDestination",
+   "selectors": []
+  },
+  {
+   "name": "accaportal | Object | User ID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Navigation Link Clicks",
+   "type": "datalayerComputedState",
+   "source": "navigationLinkClicks.value",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Course Topic ",
+   "type": "datalayerComputedState",
+   "source": "product.courseTopic",
+   "selectors": []
+  },
+  {
+   "name": "itm_term URL-Parameter",
+   "type": "queryStringParameter",
+   "source": "itm_term",
+   "selectors": []
+  },
+  {
+   "name": "itm_campaign_slot",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_Sector",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.Sector",
+   "selectors": []
+  },
+  {
+   "name": "itm_term_slot",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | 75 Progress Marker ",
+   "type": "datalayerComputedState",
+   "source": "videoProgresses75.value",
+   "selectors": []
+  },
+  {
+   "name": "Referrer",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_Job_id",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "itm_medium_slot",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "facebook_id",
+   "type": "data_element_translator",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Jobs_Recruiter",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.recruiter",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Video Completes",
+   "type": "datalayerComputedState",
+   "source": "videoCompletes.value",
+   "selectors": []
+  },
+  {
+   "name": "Jobs_ApplicationMethod",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.ApplicationMethod",
+   "selectors": []
+  },
+  {
+   "name": "SITE_LANGUAGE",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Interaction Type",
+   "type": "datalayerComputedState",
+   "source": "interaction.interactionType",
+   "selectors": []
+  },
+  {
+   "name": "ADOBE_CAMPAIGN_REGION",
+   "type": "queryStringParameter",
+   "source": "region",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Learning Mode",
+   "type": "datalayerComputedState",
+   "source": "product.learningMode",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Fees Owed",
+   "type": "datalayerComputedState",
+   "source": "user.feesOwed",
+   "selectors": []
+  },
+  {
+   "name": "spa: page-url",
+   "type": "javascriptVariable",
+   "source": "window.digitalData.page.pageInfo.url",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Player Name",
+   "type": "datalayerComputedState",
+   "source": "video.playerName",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Encrypted ID",
+   "type": "datalayerComputedState",
+   "source": "user.encryptedId",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Product Price",
+   "type": "datalayerComputedState",
+   "source": "product.price",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Error Type",
+   "type": "datalayerComputedState",
+   "source": "error.errorType",
+   "selectors": []
+  },
+  {
+   "name": "Jobs_User_id",
+   "type": "javascriptVariable",
+   "source": "ClientGoogleTagManagerDataLayer.0.UserId",
+   "selectors": []
+  },
+  {
+   "name": "myacca_portal_events",
+   "type": "javascriptVariable",
+   "source": "window.digitalData.events",
+   "selectors": []
+  },
+  {
+   "name": "spa: page-path",
+   "type": "javascriptVariable",
+   "source": "window.digitalData.page.pageInfo.path",
+   "selectors": []
+  },
+  {
+   "name": "CJS | Error Type Check",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "rid",
+   "type": "queryStringParameter",
+   "source": "rid",
+   "selectors": []
+  },
+  {
+   "name": "ACDL | Category ",
+   "type": "datalayerComputedState",
+   "source": "product.productCategory",
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL00f6732cdef94215b801ad5c9a4907f2",
+   "name": "AA - Light Registration Set Cookie",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/B2C_1A_Static_PowerPages_SignUpSignIn/api/SelfAsserted/confirmed"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL01db08e653c84752b8c6a7c42f9387fd",
+   "name": "PLR--accaglobal|ILA|students--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/audiences/students.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC679f8feb150a4729891f053716092955-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL046b12e9bf8245ed8b34efe3c8f85e37",
+   "name": "EBR--accaglobal|ProDipSust|Buynow--linkedIn|Meta--conversion--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/qualifications/glance/professional-diploma-in-sustainability/"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a",
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(10) > a",
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(2) > a",
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(3) > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf5fd098e2b5940d8874f8d30a6052345-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7dc5928c8d6941238cdaf0250d75120e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL06006936e2174fcebcf6a855f324ff9c",
+   "name": "AA - CPD Keyword Searched",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Keyword Searched"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL06ae3c743d20483285d17941102487f8",
+   "name": "PLR\\u2014accaglobal|byallaccounts--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "pathAndQuerystring",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/by-all-accounts\\\\.html\\\\?status=success"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCafc9abd083ad41e2864ff1f0d68dfe27-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCcbd22e123dc04fe7b7783ce3469e51e6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL07adeb5b57c746efb1a5788b7f290f87",
+   "name": "Jobs Successful Job Application",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC5fb8fe1ae0ef47f591b23a0485f3d2cf-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCcb2b1af77c7a43b7bc874ed8801c24f3-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa9fcc4f21579481b970ace30a6c4d0ed-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1507334f7c2c4cbfbe219ad957d4e9d3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "click.appcast.io",
+    "tnrecruitdb.azurewebsites.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0836b21f28944f8497b3a90cf44c17cb",
+   "name": "EBR--ciam|createaccount--gtag--conversion--omnicom",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/b2c_1a_static_powerpages_signupsignin/oauth2/v2.0/authorize"
+   ],
+   "selectors": [
+    "#SetIsSignUpExchange"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3ca3e460c6144665995fb10fcd460fed-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0960eb42963441dc8b57d6aaf57962c1",
+   "name": "PLR--accaglobal|IR--FB--Base--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro.html",
+    "/before-you-start-your-application.html",
+    "/support-from-your-organisation.html",
+    "/apply-for-apprenticeship.html",
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC870c5941ec464c5b828a1c191717786b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL09bb6c21965d416d9ef79cc29d5a4a58",
+   "name": "PLR--accaglobal|ILA|affiliates--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC68857119645a40d09f2bdddb63b440cc-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0a55ada6f7334c57b728f2841ec706c2",
+   "name": "PLR--accaglobal only--marketing tags--targeting ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/*/en/member/find-an-accountant/directory-of-member",
+    "/*/en/study-with-acca/campaigns/see-what-i-see.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7846a7583f1c49518df7d6c8c9badf26-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8363adaeed124023b80ac395ec87a12c-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd44300a3b0b54a7882332ee359992bd3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com",
+    "px.ads.linkedin.com",
+    "www.accaglobal.com",
+    "ad.doubleclick.net",
+    "sc-static.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0a7ebf748d224228987467a94c605f6f",
+   "name": "PLR--accaglobal|ACCAlearning--LinkedIn--targeting",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/*/en/member/find-an-accountant/directory-of-member"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0d944e4a16b04fb0ad7fc0c93719c272",
+   "name": "EBR--accaglobal|IR_Triage|Apprenticeship--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro.html"
+   ],
+   "selectors": [
+    "#teaser-outline-7471b19bd8"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa4226bc6c83048f58b164f1fac0327f1-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe6e5f1a072cb44dcb93634d2f0bbb39d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0e0e17fdf5ce48b7bcfaebbe173b6d67",
+   "name": "GoogleAnalytics accaglobal.com - performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7d00e96e15ab414298cfc4e863ac9db0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0e31ca7cc57c4203b85845047ebb89eb",
+   "name": "AA - Video Completed - Education Hub",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0f4edc10f2f348a298f633a1184bc8eb",
+   "name": "PLR--accaglobal|ILA|members--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/audiences/members.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb60176d3cabc4e98939ceb2f569efe31-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0f60f4a7af0541749ed4a76629a1fd26",
+   "name": "PLR--accaglobal|ILA|employers--gtag conversion--targeting--Ptarmigan ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/audiences/employers.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC059d425e8e664a6f8cf6636bdd668491-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL10773d4cc57d45fc9a0297389fe4c307",
+   "name": "Jobs View Job",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison",
+    "pathAndQuerystring"
+   ],
+   "paths": [
+    "^/job/"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC225b80be61d54f3286e60ae844aaec27-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb86971cfad834b17a4ee2da8b047122e-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8f67d9d0ea1a4d0a9f0943b88e34ee58-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC191be84702fc484e946dd3854d4827a7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "click.appcast.io",
+    "tnrecruitdb.azurewebsites.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1176088f600740bd91ef6d268732fd88",
+   "name": "EBR--accaglobal|brilliance-africa--config--schbang--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/accounting-for-brilliance-africa.html"
+   ],
+   "selectors": [
+    "#teaser-text-box-c55894276e-cta-3533e7f35e"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC381377b579d141a6994532bf4ecd8c4e-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf7ffc832d301475d9f5ff8dbadc21f6d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL135359be2ba64801aa2f05a5bdd8b9d6",
+   "name": "AA - Region Selector Click",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [
+    "#header-region-select > a > span.rf-country-selector-trigger__text.country"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL154186f9ee554526ba4f221e65965d92",
+   "name": "PLR--accaglobal|OneStepAhead--DC--pageview--targeting--Ptarmigan-EEMA",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/cam/acca-one-step-ahead.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9cf2dca4f42e461bab2bd5fac8673518-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL156c86974ee54216a4f87a8118717305",
+   "name": "AA \\u2013 IR \\u2013 Field Error",
+   "events": [
+    "elementExists",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "#mainContent > div.alert.alert-block.alert-danger"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL15dc595ec21145a1965fc193559ebb4f",
+   "name": "chatbot launch--performance",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "#webchat-launch-button"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC03e8cf1f17c544c5be4d11ac5203caeb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL16bf649d696f4060bdcdd27e4057a5b3",
+   "name": "AA - Form Field Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Field Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL171e6c7e43db457696744762ef55772e",
+   "name": "EBR--accaglobal|OneStepAhead--DC--ContactTeam--targeting--Ptarmigan-EEMA",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/cam/acca-one-step-ahead.html"
+   ],
+   "selectors": [
+    "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.columnSplitter.section > div > div > div.col-xs-12.col-sm-6.col-md-8 > div > div.linkList.section > div > ul > li > a, #main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a, #main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a > span.rf-btn__icon-container a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7d5d93b8e64d4b28b6377e2c1d823a4e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL17d30871ef924999bc4404bdbc36c49e",
+   "name": "EBR--accaglobal|DiscoverYourPotential--LI--conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/discover-your-potential.html"
+   ],
+   "selectors": [
+    "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe66fdb58fff346e9988d6d8ce7f51e65-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1950833cc3cb45a5b4a5271374bb6719",
+   "name": "OneTrust Cookie Banner staging",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC48811be392ee4bdab98487c7b01ccc4e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "cdn.cookielaw.org"
+   ],
+   "otDomainScripts": [
+    "0190c628-ca83-7526-8943-e9b4aeffb07a-test"
+   ]
+  },
+  {
+   "id": "RL1a6f0fe37ff7423d8dee4327ac6f837e",
+   "name": "AA - Product Card Apply Now Clicks",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path"
+   ],
+   "paths": [
+    "/choose-your-qualification.html",
+    "/apply-for-apprenticeship.html"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1ad45ec49df4442cada94c88326151ac",
+   "name": "EBR--accaglobal|acca-in|register--GA4--performance--Schbang",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in.html"
+   ],
+   "selectors": [
+    "#teaser-text-box-8546aff441-cta-0a686f4e0e"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3789d4167d094f9281e4cac170acafb6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1b31b42295d54632ba3710f696e9852e",
+   "name": "PLR--accaglobal|changers|thankyou--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe1be97ef7b284231a2c3c51c52ae8cdf-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC30d39ec61fa247b290d0df60d3a31ee2-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1b9348776a7945d7a02f1b9f35bcdedb",
+   "name": "AA - IR - Product Views",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1c113858bae24e14ae3d11bdacd49f54",
+   "name": "AA - IR - Cart Additions",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1c85529f10c34568bf41026a445f4b8f",
+   "name": "EBR--accaglobal|ByAllAccounts|subscribetopodcast--LI--conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/by-all-accounts.html"
+   ],
+   "selectors": [
+    "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCdc1f14ae492744d8bfebad3dfe3c7666-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1cdc4cee24fd4c1bb75c2b7051959dfb",
+   "name": "EBR--accaglobal|strongpublicservices---gtag--targeting--ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [
+    "/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC73d86aba24134e4fb267ef1ce25460cf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1cf6d9294db54ed1996b79348db050a6",
+   "name": "AA - Scroll Depth - 100% homepage",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1d5b5171c1f84871bcd77304c3c4b3ca",
+   "name": "EBR--accaglobal|strongps|requestinfo--gtag--conversion--omnicom--targeting copy",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb23142e8fb4547719b1c1d513e486142-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1f339deb689a4f388672a827c8be7619",
+   "name": "EBR--accaglobal|affiliates_MyACCA--LI--conversion--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/affiliates/choosing-the-right-objectives.html"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a",
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div:nth-child(6) > div > div > p:nth-child(6) > a",
+    "#footer-top > div > div > div:nth-child(2) > ul > li:nth-child(1) > a",
+    "#header-main-right > div.rf-header-controls__buttons > a.rf-header-controls__button.rf-btn.rf-btn--hollow.rf-btn--iconed > span.rf-btn__text",
+    "#header-main-right > div.rf-header-controls__buttons > a.rf-header-controls__button.rf-btn.rf-btn--hollow.rf-btn--iconed > span.rf-btn__icon-container > span:nth-child(1)"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC92f712bf78ee45599003892b2faa1078-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1f98e489ea14418d8303290491e4c4dd",
+   "name": "Jobs JBE Signup",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC79a941f27d1540df9750b801f2467dff-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7b7a614883bf45288518de2f959f592a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1fa864b0783540cf803bc20947df7ec1",
+   "name": "PLR--accaportal--apty--Performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4574c169e7154ae9ab738b79cc04401b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "client.eu1.apty.io"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2399e0bcbbd842239be624e818130ff1",
+   "name": "PLR--accaportal | Light Registration Complete -- targeting",
+   "events": [
+    "domReady",
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "subdomain",
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc389e9b5d7b24b86b63ad5b9a0d1b09b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2407977174324c7297887ab0d3e0740c",
+   "name": "Shorthand GA",
+   "events": [],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa6ba01c28ebb4a51a710d75fda06658b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL26e11544735b43c8ad9dedbbd0bbb108",
+   "name": "EBR--accaglobal|EnterAnExam_BookYourExamNowButton--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/student/exam-entry-and-administration/enter-an-exam\\\\.html"
+   ],
+   "selectors": [
+    "#main > div > div.grid-row > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div > div.article-container > div.topInsertnull > div.rf-hub-trio-container > div > div > div > a > div > div"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC60330d818ed64b8293a51e4614d22bea-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL282fd187898b49adbec180de3d07b038",
+   "name": "PLR--accaglobal|global passport AQ|global passport FIA--gtag config--targeting--Creative Junction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/global-passport-acca-qualification",
+    "/en/study-with-acca/campaigns/global-passport-fia"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC847dadebc3024f98bc7c37acb0981998-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL29e77a9fd0c94ba2bc22716067d95917",
+   "name": "PLR--accaglobal|StudentsSubs--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/student/your-subscription\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd66cedae9e1e4596a6ffe61a640183e4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2a99ab64bbac4f8e88fdc05967c5f528",
+   "name": "AA - Calculator Started",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Calculator Started"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2acbbe750ab8454bb9de0cb64feb8c4e",
+   "name": "AA \\u2013 Login \\u2013 Field Error",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "pathAndQuerystring"
+   ],
+   "paths": [
+    "/b2c_1a_static_powerpages_signupsignin/"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2b6296c3b996493086a08286fbdba3a3",
+   "name": "AA - Accordion Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Accordion Interactions"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2ee47870c9704c1d86bf1fe5f551396c",
+   "name": "AA - Scroll Depth - 100%",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2f10572ed05445cea018e763aca5bf2f",
+   "name": "PLR--accaglobal|seewhatisee--LI--conversion--targeting--INL",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/*/en/study-with-acca/campaigns/see-what-i-see.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd111a582c12548abbdf82b6389b89e9c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2f19a87014b24075b7a6c7088db7c392",
+   "name": "EBR--accaglobal|ByAllAccounts_SubscribeUpdates--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/by-all-accounts\\\\.html"
+   ],
+   "selectors": [
+    "#anchor > div.cmp-teaser__content > div > a",
+    "#list-ac020d25ec > div.cmp-episodes-list__container > button > div.cmp-episodes-list-teaser__content__container > div.cmp-episodes-list-teaser__cta > span.cmp-episodes-list-teaser__link.subscribe-action"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa2003c4864f040a6bfecef5e1d68e62a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL30e32557d758496d9ae19325e880d2ef",
+   "name": "EBR--login.ciam--GA4--event--performance--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/accaglobalciam.onmicrosoft.com/"
+   ],
+   "selectors": [
+    "#next"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC627111e88e664e50bc1d3f9445c82f2f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL32f8cd03199e4b71ac0b37aae24596b8",
+   "name": "EBR--accaglobal|members|MyACCAbutton--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/member"
+   ],
+   "selectors": [
+    ".button--myacca a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC806a33f6cd324da78fdcbc070de8cc65-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL33d0a378ac264845b4fe349f82b93ff5",
+   "name": "EBR--accaglobal|psapprent|contactus--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/uk/en/employer/acca-apprenticeships/our-apprenticeships/england/public-sector-apprenticeship.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6997fd0fa4524032b41afe2bf0d951a0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL33fbb3073663479d97115186d9fca1f5",
+   "name": "AA - Calculator Step Encountered",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Calculator Step Encountered"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL36696edf246b4f05b5607c9e78ced0b6",
+   "name": "AA - Video Played",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Played"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3a442e92c2b7466997c9c55bbb7ff6bd",
+   "name": "EBR--accaglobal|IR_Choose|ACCA--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [
+    "#product-card-c53b197262-cta-986e2e892c"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9c6fb6f8a5ac4c969bf48b7e0aea3354-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCafae90547ada4f8a8c60446fb0539bf6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3ad42742a49540229e93f7b859a93d7a",
+   "name": "EBR--accaglobal|affiliatesSubs|RenewNow--DC|LI--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC075e3826a49645a8b9cdf18e64bf1da1-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC456b5a51a7154de3b8496c627390029c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3bcb14bb9ae6441fa5b64a3a185d7e5a",
+   "name": "GoogleAnalytics subdomain: events",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC459f0c472c8a41f6b3b84c562ff80be5-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3d33b7a1aa594e649861adccf39fea85",
+   "name": "PLR--accaglobal|nouni|thankyou--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCbaa26ed35f1543e4b99e54ff93265a6e-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb4657ab427074c3da211d1d72256cdc9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3dd1e00ed82e4d578fc45ace9e0c9c8a",
+   "name": "AA - IR - Checkouts",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3decc1fff15e4babaf5bdd03856d5f54",
+   "name": "Login Field Error - sessionStorage.setItem - loginError",
+   "events": [
+    "elementExists",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe475fd3a59fe442fa661322d2e34e038-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3f31f2f93c744aadac520e2e7c0f58b1",
+   "name": "PLR--accaglobal stage--Forsta--Performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC49a2507c26ce4405a412a345ba7de3f9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "digitalfeedback.euro.confirmit.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3f5916a01fa1420f8813d2bb4766a601",
+   "name": "PLR\\u2014accaglobal|discoveryourpotential|thankyou--lead--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/discover-your-potential/thank-you\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3cf358d498d84970be0b2ecc02aec88e-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4c435db08e514088a5de39dba55ab0e2-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4a8539a0c65c4b38ab2b8e1e089952b8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4000bd50c7ff455dbeac30fa2054960e",
+   "name": "EBR--accaglobal|renewsub--gtag|FB--targeting--ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/gb/en/campaigns/renew-your-subscription.html"
+   ],
+   "selectors": [
+    "#button-5d2830bc6d",
+    "#teaser-promo-b0d488e67c-cta-f4e7abaf45",
+    "#teaser-video-5d2793570a-cta-5ff2b0a6ad > span",
+    "#teaser-video-4b00d503b8-cta-059942ab2d > span",
+    "#teaser-mega-cta-eef924173d-cta-339a79f2d8",
+    "#teaser-hero-5b7bf4f50c > div.cmp-teaser__content > div > p:nth-child(1) > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCea2cebb6a70e4835be7a9bf028753d5d-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC24569ecfcdea48089ddfa969766c5bfd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL40c87e30fe8942dc9d1f678c21b29e90",
+   "name": "LinkedIn Recruiters \\u2013 Recruiter Registration",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/register-confirmation/ "
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe026e06f3efb4e13a8923e7bf4964077-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com",
+    "px.ads.linkedin.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL40f0684958c946bcabb61be351bd4b43",
+   "name": "GoogleAnalytics acca-x",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC26daee0fb690404385ce4ed2887823b6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4342112e0fd44050ac175ec0e8784427",
+   "name": "AA - Form Field Errors",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Field Errors"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL43fe601acdcc4814bc2ade56c08a41bc",
+   "name": "AA - Progress Marker - 95",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Progress Marker - 95"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL44bfb9c1fba347e09dceb5f5fbf11d5c",
+   "name": "EBR--accaglobal|ByAllAccounts_SubscribeToListen--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/by-all-accounts\\\\.html"
+   ],
+   "selectors": [
+    "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe9e419faae8f4eb7b04df0b8ac5cc31f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL44d876a725ed4971be447ba24fe80768",
+   "name": "AA - Progress Marker - 25",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Progress Marker - 25"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL46014fb8160f48879b4029bba58da9af",
+   "name": "AA - Time on Page - 30 seconds",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL48b1c9c1cb8b4c1c8aee8be3003ec602",
+   "name": "AA - IR - Payment Amount Storage ",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "#btnAdyen"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCaacc52679cae4cb69825b3ec7557ae9e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL49c6d0f78dd540c4b38a10aacf9a2178",
+   "name": "AA - Product View - ACCA Learning",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL49d164c75dcd4436a019090098087727",
+   "name": "AA - Scroll Depth - 100% bsc professional accountancy qualification",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4a45ef4dac3f4c1db80be24d7ded2a3d",
+   "name": "AA - Enrolment Click",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Enrolment Click"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4ae556ac29624284b3e84f2b893aa1de",
+   "name": "PLR--accaglobal|acca-x--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/student/tuition-study-options/different-tuition/acca-x-online-courses-from-acca.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC351cd55be55e4bb5b0368ca996d656d3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4b5aefb21486465abaa17289bbc3b63e",
+   "name": "EBR--accaglobal|IR_Choose|DipIFR--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [
+    "#product-card-0c1dc8fabf-cta-a68db865bb"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC99971eca40564f1db87ce46828b07023-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6f36475750b24a7b885878f7ac386ff5-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4c35319ab3894fe2b72db6636a644d57",
+   "name": "PLR--accaglobal|changers--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf86b736c6d1e4ded9cf409027bf56ba5-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4ce8a7555ea848f7890b640fdf6eecc3",
+   "name": "PLR--accaglobal|brilliance-africa--conversion--schbang--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/accounting-for-brilliance-africa/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC70b28284f7d047a99f1b4cacda8bc565-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc4897682e2b84dbf89b2b1748e6054a8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4e802f99116144daa393a824bb589d87",
+   "name": "GoogleAnalytics All data OneTrustDomains--performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCdbf0efa06ca74a869d8e951bced49e8e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4ebe66f08c6747ffac89ba5a8a99acff",
+   "name": "PLR--OneTrustDomains--GoogleConsentMode",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCfa8a559322e944c8a655e978bc131f8f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4ec7a17967d54129ad7e288e8c7f42c4",
+   "name": "PLR--accaglobal only--ContentSquare--performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5001a04fbee946fdac602c04b424b9b2",
+   "name": "Migrated from DTM: Adobe Analytics - Send Beacon on every page",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison",
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/future-acca-qualification-transition-tool"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL51ebae58a271469f8c3967165288c13f",
+   "name": "PLR--accaglobal|ILA|timeline--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb507c678a6aa4c58b0ae23fb3273db9f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5300058e858b411997327ce523884120",
+   "name": "EBR--accaglobal|affiliatesSubs|ContactUs--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div:nth-child(3) > div.related-panel__button-container.rf-btn-container > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC68253e1f071c4bfa86a6936c1a4063f7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL54a2d00161ee46198b5fbeffbd6eff00",
+   "name": "PLR--OneTrust domains--SiteImprove--Performance ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC103144220cb1478f939333ffa2b64bcd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "uk1.siteimprove.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL55cc96afb04f431db071636f79070a28",
+   "name": "PLR--accaglobal|EnterAnExam--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/student/exam-entry-and-administration/enter-an-exam\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8d8410a86f7148afa390b8f8fcdac812-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL565ee41153d94c73a667c243dcb83e24",
+   "name": "AA - Add to Cart - events.accaglobal",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL56c9e7e5426e4887918bbc1955248ed1",
+   "name": "AA - Page Load - Practice Platform Initial page load",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL57740a9f9b95403eb4789464c9cf77a7",
+   "name": "EBR--accaglobal|acca-in|book_timeslot--Meta--targeting--Schbang",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in.html"
+   ],
+   "selectors": [
+    "#teaser-outline-f510d7d566-cta-1a49c48cfe > span"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8a5906ac4b9949cfb60025d8ba3f27cb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL58bb6f8335f1497181a326e5d87d1033",
+   "name": "AA - Time on Page - 60 seconds",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5ada584d8f894db9a94c66476a30e805",
+   "name": "PLR--accaglobal|ILA|LPs--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC02cd671cfb054a42aae7ce104e7f1ce0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5b13716e4edc47b18896d50953d8a294",
+   "name": "AA - Scroll Depth - 25% bsc professional accountancy qualification",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5bf6a06bab7d4060ba1e96d8e108c900",
+   "name": "Contact us chatbot",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe6786ebc4fa94281a48770545213837e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5bf71d99c1044698861b298486c5eb19",
+   "name": "Careernavigator rolodex skill level",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    ".tabs-nav__link "
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCed4ca0cef6914ab8bc6dcaac9c23b784-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5d6c2bc10a7f44208b9a3a6d2bb9753e",
+   "name": "PLR--accaglobal|STEM|thankyou--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9a423b4c20fc43929694001fc349cd47-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCbfc110de9d6d4f84b7fbcb18487c90dd-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC310f173aeddf464b99e8bb28d55d3847-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL60e1b719fad3458d916a6e7cb008ec17",
+   "name": "ACCA-X Cookie Banner",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL624be7b2670c4a01b8b37f7f9780bb2c",
+   "name": "AA - Form Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL629087e9ea8e4543bb20b08bf61f5f42",
+   "name": "PLR--accaglobal|brilliance|thankyou--gtag|meta--conversion--schbang--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/accounting-for-brilliance/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC37a33309de1d4bf4bde1612684596489-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC24765d9eaf8944ee97919067b8fbbc76-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL632c09dca41f4b94b24ba7d2ed9e43bd",
+   "name": "AA - Purchase - ACCA Learning",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL67d8de1bce1240b494500fec8b297a6a",
+   "name": "Careernavigator navigator social share",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    ".social-share-btn"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC49fa5ad38bdc4be6a720237df64492df-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL68f440bd11bf4925809568b5ab4a905a",
+   "name": "EBR--accaglobal--search--performance",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8cd099c148f0401abbb863629206b8b2-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6bbb227e554048f98d8fd856fecb5ed5",
+   "name": "AA - Library Loaded Page Top Console Logging",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6d6d8947c3b043c1801c934b04cc515b",
+   "name": "EBR--accaglobal|strongps|explore--gtag--conversion--omnicom--targeting copy",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC5aa49d5179cf479c82b33bacdf18856c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6d71a2a7df1f47b9b88849398e7c4310",
+   "name": "GoogleAnalytics abmagazine",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC43718d120a1945afb386f502aebf71be-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6f948c6e757742eeb2c7233a5d69c7e5",
+   "name": "EBR--accaglobal|OneStepAhead--DC--VideoPlay--targeting--Ptarmigan-EEMA",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/cam/acca-one-step-ahead.html"
+   ],
+   "selectors": [
+    "#main-content_hubgridblock_7398_hubGridPar_hubblockvideo_3945 > div.content > span > i"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8b1512d0aee84238b54820f5b5d663bc-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL70956f11e34b47169be314b3eb555f61",
+   "name": "PLR--accaglobal|ADFBR_Form_Submission--FB--Conversion--WDD",
+   "events": [
+    "domReady",
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    " OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/adfbr/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC0e12ec2be71947a785fff18338a9dafe-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL709d322ed92e4000b5fd18e62378956f",
+   "name": "EBR--accaglobal|swaccaformsubmission--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+   ],
+   "selectors": [
+    "#form-button-1905633515",
+    "#form-button-361069200",
+    "#form-button-1524334744",
+    "#form-button-1422116471",
+    "#form-button-729759342"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc4f430c045634582b3ae04727fa0227c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL72712500702f41419258fc22ba9cd3de",
+   "name": "PLR--accaglobal|accgrad|thankyou--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd357558a18e04766b1e452c59d2f95e0-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3a5ecc70807e41baa31f1b5092622a98-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8a217ee231874eb8819b2cc38b1d07ed-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL72d5696735cb4059ad8c5ddc5f69cd3e",
+   "name": "PLR--accaglobal|strongpublicservices--gtag--targeting--ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/*/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4c76e2f177d54a0480f3e70e84f1e84e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL73e02959c9ec42379294d8d533dfcc67",
+   "name": "spa: event-listener",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC921f1db2c528479b994bf8117f7acc1f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL73e9faf5e20040f2b1daa4652b21788d",
+   "name": "AA - Video Interaction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Interaction"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL74628c398e484f10bcbb3647b31f27e9",
+   "name": "PLR--accaglobal|seewhatisee--LI--targeting--INL",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/*/en/study-with-acca/campaigns/see-what-i-see"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7a443c7484fd422ba3a8a1b777b13113-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com",
+    "px.ads.linkedin.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL74ef46b8ab644c4883d4e4cfca430777",
+   "name": "AA - Video Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7672c368505d46eaab963a57d6177852",
+   "name": "AA - ILA Form Submitted",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Submitted"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76a8158e582c4f56a1fa8668b715bd68",
+   "name": "AA - Scroll Depth - 100% accaportal",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76b97c897e0949aa9e0be0303e2b66b5",
+   "name": "AA - Form Step Encountered ",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Step Encountered"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL76ba1d1680794f48b5b5418780d8fd79",
+   "name": "EBR--accaglobal|strongps|applynow--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC136d809bdfec4cbb8142cf636d250634-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL77d2205664c8444a8f2a4014fa52d41a",
+   "name": "PLR--accaglobal|ILA|transitiontool--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/future-acca-qualification-transition-tool.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa86993e31abb46d888ebe3a21e4be712-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL782e8f49d0334998a7d3e1c11520c28e",
+   "name": "careernavigator homepage grid",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/",
+    "/gb/en.html"
+   ],
+   "selectors": [
+    "div.home-grid-item"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4bab0e21502e4693bd071225a7589217-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL784fd9f08bc546779633e75dc755ee93",
+   "name": "AA - CTA Link Clicks",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "CTA Link Clicked"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL78bd64a8b1864f7d9590a8759205b74d",
+   "name": "AA - Scroll Depth - 25% homepage",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7c53e2bdbc674c42ad100695fc7d1ea6",
+   "name": "AA - Light Registration Complete",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7ec28a8b6b1a4b9687d5b03cbde0b9bd",
+   "name": "PLR--education hub--Forsta--performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC0e0285c91d384cafacbedab5e6e5d06d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "digitalfeedback.euro.confirmit.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7f30bf6e797a4f7eb29356de3ae0bb52",
+   "name": "Jobs Profile Complete CV Uploaded",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd5e586bb6c2a402eabfd1185732d6774-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCbb2d6042966643edb0ed4e8cc51b447d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL80dadd4ec57d429c9c92c1a101ba071e",
+   "name": "PLR--accaglobal|discoveryourpotential--DC--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/discover-your-potential\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa876f841230a42bd8033336f55d0cdfe-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL80de4ce6ef8c4bca82822171b976c9e7",
+   "name": "AA - Registration Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Registration Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL811b8db2bc334ff292a906b1e560bae2",
+   "name": "Jobs Registration Complete",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC92a7921769174cc29b1a5e382dcd4af4-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC48da080338bc438ab10408926ca12ddb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL818c2023a40b43c3ae1727d51dd52cfe",
+   "name": "EBR--accaglobal|ILA|watchpremier--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined.html"
+   ],
+   "selectors": [
+    "#teaser-hero-da0542c884-cta-bb0cca37aa"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3b99007ecfbe4ee0bc5df8fe3447678e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL827260244e754d628bd905193a206d79",
+   "name": "AA - Calculator Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Calculator Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL828a780349be45a6993f2222228a1e4d",
+   "name": "PLR--accaglobal|global passport AQ--gtag conversion--targeting--Creative Junction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/global-passport-acca-qualification/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCfe366eb77b734ee1ac717bb7a1cd6ae8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL82f88a42a1b04691b5bbe53d9c33de07",
+   "name": "EBR--accaglobal|affiliates|MyACCAbutton--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/affiliates"
+   ],
+   "selectors": [
+    ".button--myacca a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc064909d3b6e41c3bdfedf0bcd7b667f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8675857f04794bf09b2208894d9d5d63",
+   "name": "AA - Time on Page - 180 seconds",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL88b99cabefff4da5876f284265d295be",
+   "name": "AA - Add to Cart - ACCA Learning",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL88d933b75d02475bb3ff890721c7f8a8",
+   "name": "AA - Scroll Depth - 50%",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL88dafef71b0b4128a966f76c6b5491c8",
+   "name": "spa: link-tracking",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL88ea54fdb6c8410b86e42410c028c307",
+   "name": "GoogleAnalytics compass",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCea6dd31ff9474b25a4445af7b6bd0aa8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8920429d8532460990a4e548bf052434",
+   "name": "PLR--accaglobal|ADFBRdiploma_Form_Submission--FB--Targeting--WDD",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/adfbr-diploma/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC66c4c39c5f474a78b1a3c59c309188da-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8bf9236b21944bf480b037cc122e7ec9",
+   "name": "AA - Navigation Link Clicked",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Navigation Link Clicked"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8c25803ac34a490d9e9ae0ceb800f251",
+   "name": "PLR--accaglobal|unrelated|thankyou--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6089c10ed4e24e8186f44df7332d65c1-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc57a06c4fdd9481a9ef341b230046a28-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe1c776500af34700afd4c2d0feae4a07-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8ca1df8efc7e41dcad2cc939e2cf232f",
+   "name": "GoogleAnalytics learning",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC031c998fe15e4519b8669cfb6d416e1b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8f9697bb138f4a89bad010b26f911255",
+   "name": "EBR--accaglobal|StudentsSubs|ContactUs--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/student/your-subscription\\\\.html"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div:nth-child(3) > div.related-panel__button-container.rf-btn-container > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC478d7627e9484abab97cf5e22b240559-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8fc11b184c3144b08a75217342d94fe1",
+   "name": "Careernavigator navigator social share copy url",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    ".social-copy-url-btn"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC677badee5e9342c3966f8ea2ecdb0a99-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL91ed41565c2340749dd1e40c7aafdfd1",
+   "name": "AA - Product View",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Page Load"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL924d0be5d294423da248f5bed068141f",
+   "name": "GoogleAnalytics Applications AWS (Live)",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC899b6a467eac4690b95534e1fcbfb09f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9267430b98a944fabd5bd4c1ace1d1ce",
+   "name": "PLR--accaportal | IR | purchase--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2f0e59b921594a378bd151e527ed595f-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2a8f1861a51a4c8a82a86afe3f04cdee-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9325676b79ab46508a7d80f85e4df2e0",
+   "name": "EBR--accaglobal|IR_Choose|ADFBR--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [
+    "#product-card-0b9e51acfd-cta-92467a6f33"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC76ee6f50d7ce48699f331159d5cd7e51-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1a96e71fc40a46909b13f7708dc3b98f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL93660baef5d447a39a30c4cf6f44cc47",
+   "name": "PLR--accaportal | IR | payment--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCedef98c9272f482382ca5c9176ff9927-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3d2b095fbf71491987c69945a61cc132-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL941458489cf645a08901897a844c263e",
+   "name": "PLR--accaglobal|domain--global marketing tags--targeting",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "path",
+    "subdomain"
+   ],
+   "paths": [
+    "/en/member/find-an-accountant/directory-of-member/results"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa38187094b114cdb95997ac35736be7c-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa4a0163ea55d4cf7b5eddff43a8496a0-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCeb93d4834a164d309d922958ef0d073b-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC813fc34becc34e358bad3829c89e3557-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com",
+    "analytics.tiktok.com",
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL959cd8bf8d564c13b63425132fe636f2",
+   "name": "spa: external link tracking",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9683f243f1024c1ea109246b82b005af",
+   "name": "EBR--accalearning|addtocart--FB--conversion--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe82dc643083d43fe8e07da5c38bea03f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9777a56818c1431e9e289ba83fac482a",
+   "name": "OneTrust Cookie Banner",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC3bcc3205d97f485b84fab335c60b67fb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "cdn.cookielaw.org"
+   ],
+   "otDomainScripts": [
+    "0190c628-ca83-7526-8943-e9b4aeffb07a"
+   ]
+  },
+  {
+   "id": "RL97c05c148c584642aae4cf11abcd58df",
+   "name": "EBR--login.ciam--DC|FB--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/accaglobalciam.onmicrosoft.com/B2C_1A_Static_SSO_WebAgent/samlp/sso/login"
+   ],
+   "selectors": [
+    "#next"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1e77458520c3407cbad19c2080b803e6-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2d3f27d4db6744f89340b6e382c169bb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "portal.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL980d34e52cc64983865d2dff22b82cef",
+   "name": "PLR--accaglobal|global passport FIA--gtag conversion--targeting--Creative Junction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/global-passport-fia/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa5d141af16b64726a82b53e73f24cc27-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL98449e604ade4a8f85dc9642727d053f",
+   "name": "PLR--accaglobal|IR_Preparation--FB|DC--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/before-you-start-your-application.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC65e1e80d1f2447cba9b67c6f11871662-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6a9f3249ac664ea39481aa5292fd3947-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL990db882449f49119b0246df3c211e7d",
+   "name": "AA - Login Completed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Login Completed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL99a052e74c874c2eb7f690c02f580a99",
+   "name": "EBR--accaglobal|grad|apply--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html"
+   ],
+   "selectors": [
+    "#teaser-text-box-bbcc4cbe6c-cta-961b31749b"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCcec3fd4706934c1e8b8a6bfa159b0e1c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9d650091d31544109e84ad65218a3807",
+   "name": "AA - Video Started - Education Hub",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    ".video-js button.vjs-big-play-button"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa005c5a1b75f4ae69fb2651267fbabb2",
+   "name": "AA - Video Started",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Started"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa0f48fc7ac41450dabc17b41bf7bb69e",
+   "name": "ACCA Recruiters \\u2013 LinkedIn Site Tracking",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1d9d774792d3418ab7a492749ee179a0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa131324dec1d42638aca63f1752993f5",
+   "name": "AA - Resource Link Clicks - Education Hub",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa2fff55cf5c74a839e97ceecdfc34add",
+   "name": "PLR--accaglobal|global passport FIA--Meta--conversion--targeting--Creative Junction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/global-passport-fia/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC5ec99b29d63a48898a380f150b506cd2-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa3f7ea1b104a4232b122b2dcede11b06",
+   "name": "AA - Registration Started",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Registration Started"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa451e7b60a294ec7ace02cff65dc7a6c",
+   "name": "EBR--accaglobal|acca-in|book_timeslot--GA4--performance--Schbang",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in.html"
+   ],
+   "selectors": [
+    "#teaser-outline-f510d7d566-cta-1a49c48cfe > span"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa48b76259afe485cb4fa094bc4d56e40-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa51abf4a9750411599fa5d3f229527c9",
+   "name": "PLR--accaportal | IR | start--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9b86052a77924ebb9ae676cb435462c9-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1bb1308178414a81af392cf9254e8093-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa64e5dd73d4a4d748df132613ad55ae5",
+   "name": "AA - Site Search Performed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Site Search Performed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa8568e14f438459388bbb6b96a345c84",
+   "name": "PLR--accaglobal|global passport AQ--Meta--conversion--targeting--Creative Junction",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/global-passport-acca-qualification/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC51def20189294bb3a4f7098db8ddd9a3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa99ce0d265b34dc6b7a0a3781e771224",
+   "name": "EBR--accaglobal|IR_Triage|Supported---FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro.html"
+   ],
+   "selectors": [
+    "#teaser-outline-be884798a3"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8d53c45050d646eeacf69ede083a295a-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf91638174a6e444ca118546d1797ffd6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa9aacd72207346ec95eb6209208c09a4",
+   "name": "PLR--accaglobal--Forsta--Performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd0423f1685174fd587dfa7cf9a713570-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "digitalfeedback.euro.confirmit.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaa422ed6d7e6449193b1217f6b17bab4",
+   "name": "EBR--accaglobal|StudentsSubs|RenewNow--DC|LI--conversion--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/student/your-subscription\\\\.html",
+    "/.*/en/student/Your-2024-subscription\\\\.html"
+   ],
+   "selectors": [
+    "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a > span"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC7ebf95d7cfd247eb812847571b8eaa7d-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC50c86bc000544dde87154ed763aae460-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaa6f82f51c354d7aa2f2d8f52bfe01e0",
+   "name": "Registration Resumed - sessionStorage.setItem - registrationJourneyType - Registration journey step names",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLad1f2ad9a9544d18932c5069264f7908",
+   "name": "PLR--accaglobal|accgrad--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd4dee161db4b4011bfa89dc702596522-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLad774386dd574ec0b23c8ba216f7d5cc",
+   "name": "AA - Form Submitted",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Submitted"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLade5b05dfe1742f787a7aeaf2679d0a2",
+   "name": "AA - Product View - events.accaglobal",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaec7a88c3e6d4fc38d1ebbc637143b9c",
+   "name": "AA \\u2013 IR \\u2013 Field Interaction",
+   "events": [
+    "change"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [
+    "#EntityFormView input, #EntityFormView select, #EntityFormView textarea",
+    "input.fileInput"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaf54365ca4474bfcb31409caff8121e0",
+   "name": "PLR--OneTrustDomains--global marketing tags--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9dc02c00a4d346708884f586cf963c7b-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC63ac119a2bbb44fc9a9b07aa14893bc4-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC89119e93ff9047cb87fc5e0735a9251a-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC702dccfa5b8b41c1aa06ba4a3a869a65-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com",
+    "analytics.tiktok.com",
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaf84edaeb81f4ccc9bf5fea887becfdd",
+   "name": "LinkedIn Recruiters \\u2013 Job Upload",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/order/?"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC74a6c3f69f3f43a9843c89f32bb70667-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com",
+    "px.ads.linkedin.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb01ec04d947c42bb8a500a0026f35921",
+   "name": "PLR--accaglobal only--adbutler--strictly necessary",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/*/en/member/find-an-accountant/directory-of-member"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1cbe71ffa7604ffda6597b10d7eb8de4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "accaitdev.atlassian.net",
+    "servedbyadbutler.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb08b35a53be74647bbbe840cde53e536",
+   "name": "AA - Registration Resumed",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Registration Resumed"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb12ae692cb464168ab6c8ec7c8397d1f",
+   "name": "PLR--accaglobal|IR_Triage--FB|DC--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4161fdb24ca943339278f2e650881674-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCcf47b98d22124953b961967ed75a1d75-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb2ce78f34e0b4db7a0ddcc456e3e8dc6",
+   "name": "AA - Video Scrubber Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Scrubber Interactions"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb46abfc296ab40f396b4c630d474e632",
+   "name": "PLR--accaglobal|STEM--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2b171e3cc8a1451dbaf275f3ac3b6f45-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb490ddeaa0bf49e7a043d23e6e537079",
+   "name": "AA - Scroll Depth - 50% bsc professional accountancy qualification",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb49bbb9436bf437d8c5763dfd68238a6",
+   "name": "PLR--accaportal | IR | steps--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf8416b49bab147b58ace9b10dafaa205-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe91edb0aef8244ad91273ede72638f10-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb632edeb97744ca79fd2d0a4df36b452",
+   "name": "EBR--learning.ethics|EPSM login--LI|FB--conversion",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [
+    "/ilp/pages/login.jsf"
+   ],
+   "selectors": [
+    "#j_id_1j\\\\:3\\\\:loginform\\\\:loginButton"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe458652610d94d79a780f34f74f3c4ee-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa2d49c1150e14f3a913f7a5845e98f94-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb6540ca31f974e12840f94b41562962c",
+   "name": "career navigator: event listener",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC559f8619f08d4e868a099a9a18988742-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb85ab3f87bb34e709151208567f40826",
+   "name": "PLR--accaportal--Forsta--Performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8e385b5ff39f480e8ed9a19c8a328330-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "digitalfeedback.euro.confirmit.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb94aa4ab579146eeba35dc8f54058f95",
+   "name": "AA - HTML5 Video",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCfa3f8582df7f4ad6a6ca3910da506e46-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb9ac521a6e14442eb59f12ffb1b3d6a3",
+   "name": "EBR--accaglobal|brilliance|register--gtag|meta--conversion--schbang--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/accounting-for-brilliance.html"
+   ],
+   "selectors": [
+    "#teaser-text-box-a0624963d2-cta-0f10994e6d"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe7f1c28ea5dd43a996d387cd14e4159a-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCda6eb3334005453db9b7207774620d34-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbb940452478548cb89bdc64851e48419",
+   "name": "AA - Knowledge Base Search ",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbb9842368ac242a08eedfd6583ab2cb1",
+   "name": "spa: initial app load",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbc635589cd2742669fc7b290767be628",
+   "name": "AA - Add to Cart",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Add to Cart"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbc788ee463ab47dd94b8652361052ada",
+   "name": "PLR--accaportal | IR | order summary--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb2576fb3528e4748bd6df9aa924a4e77-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc6f922a3ce534180bb5079736c53cb41-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbd056944e590417dbd5221f07a66d0eb",
+   "name": "AA - Tab Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Tab Interactions"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbd8e78fcb3e745cd8de3d5ef188ef957",
+   "name": "PLR--accaglobal|adfbr--facebook--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/adfbr.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC472fd258855e4a84a8032772059d202d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbe063b3961e547afb4409873da10926a",
+   "name": "AA - IR - Purchase",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbef19c6c618844aea291f555d18b710e",
+   "name": "EBR--accaglobal|subscribetostayconnected--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html",
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+   ],
+   "selectors": [
+    "#teaser-text-box-11af85ff73-cta-41156db422",
+    "#teaser-text-box-8ccaaa9342-cta-da16453b73",
+    "#teaser-text-box-bbcc4cbe6c-cta-961b31749b",
+    "#teaser-text-box-d7f3add17d-cta-88e542c3f4",
+    "#teaser-text-box-80d1bdb215-cta-1fc08203f1"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC0672956ddc2a4fe88d490af61dbb750b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbf068f89cbcf4b28ba7ee93d23384294",
+   "name": "PLR--accaglobal|swaccahub--DC--pageview--targeting--Ptarmigan-EEMA",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC78d98eb257714aba8a70e2aa3f1b6f8c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbfa487f8afbb46a4a1e3fcb69790c11f",
+   "name": "Registration Resumed - sessionStorage.setItem - registrationJourneyType - Continue application button",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "#btn_continueApplication"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc23ad17bf0184a0da71b37ed634980c9",
+   "name": "AdButler ads ABMAG",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc2d7a6f93707456e814a797a76455f80",
+   "name": "EBR--accaglobal|OneStepAhead--LI--conversion--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/cam/acca-one-step-ahead.html"
+   ],
+   "selectors": [
+    "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.columnSplitter.section > div > div > div.col-xs-12.col-sm-6.col-md-8 > div > div.linkList.section > div > ul > li > a",
+    "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2cc1681315434be18045d33aa94ceed8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc2f9c35aec3042c4a89ba7e0481b98c1",
+   "name": "AA - Product Card Explore Clicks",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path"
+   ],
+   "paths": [
+    "/choose-your-qualification.html",
+    "/apply-for-apprenticeship.html"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc50205c937114d9bb268536d392f1924",
+   "name": "PLR--accaglobal|acca-in--Conversion--GA4--Performance--Schbang",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6a2379b0e1af4818b1953b0e1c07de32-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc6739a63b44546f29ad496d3210f25d6",
+   "name": "AA - Page Load - Education Hub",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc708c94470f34a34a421a54742b31427",
+   "name": "PLR--SiteImprove--Performance ",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC69c56381379a4af38cafcf4d5a860303-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "uk1.siteimprove.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc7b3b88ebc934c53b73e401c4597355e",
+   "name": "chatbot exit--performance",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "#webchat-close-button"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe11c0df5402c4dc5bf78115cbad0fbcc-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc918307f05294003bd5ead5d791d63bb",
+   "name": "PLR--accaglobal|affiliatesSubs--DC--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc398748faa5b46a38dc4beb38f942709-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcb7d47dd81e04bea85e7ca564fb88a57",
+   "name": "GoogleAnalytics Staging Only--performance",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc38a2e00f8a54ddeb1a9d6d1964aaffb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcbd53983748b4e108615009181d9b9bc",
+   "name": "AA - Scroll Depth - 75%",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcd496d47e78e479192678c98afc603b8",
+   "name": "AA - Page Load - accaportal",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcdbaf01d60dc4cf18ed90cbb7e4c6708",
+   "name": "AA \\u2013 IR \\u2013 Registration Resumed",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLce21f297365f46f0893c966b612b7758",
+   "name": "AA - Scroll Depth - 50% accaportal",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLce353163e4964613bd65ec766226501a",
+   "name": "PLR--accaglobal|nouni--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe8750392d82a44178dd77ae4f4bc8966-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcfe6fc6565c04240a0d837aaab809ce7",
+   "name": "AA - Video Paused",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Video Paused"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd0d8c5ee5003405789604c653e42f34e",
+   "name": "PLR--accaglobal|Applynow--DC--pageview--targeting--Ptarmigan-EEMA",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/study-with-acca/getting-started/apply-now\\\\.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4251de95a0d84bc0966b9d1759cdc9eb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd151a57548ec4db79600de0c480e5c6b",
+   "name": "AA - Scroll Depth - 50% homepage",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd1d89e3080914d449b38e2710e5c22b7",
+   "name": "EBR--accaglobal|student|MyACCAbutton--gtag--conversion--omnicom--targeting ",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/student"
+   ],
+   "selectors": [
+    ".button--myacca a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC19472f7cd8874c8eae5e72c5294a9f3d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd25a7a480e62439691ec182ed97e88bb",
+   "name": "acca-x facebook base code",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa6743532d1504d94bffe3c0ef488981a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd28181142a994469a56d156dcdd615de",
+   "name": "AA - Form Exited",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Exited"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd315cdedd9e84125858107f0d6e5d9cc",
+   "name": "Careers Job Board - LinkedIn Site Tracking",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa974062f50c140b79496ec4c83d531fd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "snap.licdn.com",
+    "px.ads.linkedin.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd466484f81574b008a7b856c9d0b252a",
+   "name": "PLR--accaglobal|adfbr|thankyou--facebook--conversion--targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/campaigns/adfbr/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC280ce0fcec7e4d3e8c0b3eebdba60e70-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6adf709140b4e69bad92a1fbbd10080",
+   "name": "Forms outbound Link",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    "a[data-clickable-id]"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6c1d737bfeda470eb3508382a3dab3ec-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6b657877aa845b582a86d31bb14305e",
+   "name": "AA - Registration Step Encountered",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Registration Step Encountered"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd7077a3b13a84086ac65239696c70728",
+   "name": "AA - Forsta Survey Shown",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd85cd113a1724d02bbd535f2bed2439f",
+   "name": "AA - Progress Marker - 75",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Progress Marker - 75"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd9e601adf7ed4560b7ef225084c6c281",
+   "name": "AA - Contact Us Banner Impression",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Contact Us Banner Impression"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLda3ce336cfb249be82c95ceae3e28136",
+   "name": "AA - Scroll Depth - 25% accaportal",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLda55cb2dc51044539f0888f468e281c0",
+   "name": "AA - Page Load - Practice Platform SPA navigation",
+   "events": [
+    "historyChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLda62ea0910164dfa9ef96c18563b1948",
+   "name": "GoogleAnalytics All data--exc.OneTrustDomains--performance",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9ccdb0edb7304033bfafeef3d258e69c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdaad59bcd32f4349804552b60cc5b3f4",
+   "name": "PLR--IR--Facebook--Targeting",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC2543160e92a34f42b5997fbad8cd7e3b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdb023cb75eb043bfa4b9895c725a3a44",
+   "name": "EBR--accaglobal|IR_Choose|FIA--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [
+    "#product-card-8e6589b4e2-cta-914fc6b758"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC5f36d4c3202b4b73a6d18e642058f0d3-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf8dbd50e8224463eae1307da12b0c668-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdb971a43233c460e967532f107a20b70",
+   "name": "AA - Search Result Selected",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Search Result Selected"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdc5deeee9c3246659f164a458202f07f",
+   "name": "EBR--accalearning|initiatecheckout--FB--conversion--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC54760c484020441a9ccc66d67c855033-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdd04169b28e945fe91cef2ab699b9b34",
+   "name": "AA - IR - Form Submitted",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdd79c5ef9a68442a9edd1c61f8ec81f4",
+   "name": "GoogleAnalytics careernavigator",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1a01080da9824bc7b3a32a2daf723f1d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLddf6cb8184d349eda04b84a51fc93cae",
+   "name": "PLR--accaglobal|acca-in--gtag--targeting--schbang",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8464f18de82d430cb6dd147261aa327e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdfaeebf701984586aa5265ddae1462b3",
+   "name": "PLR--accaglobal|IR_Apprenticeship--FB|DC--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/apply-for-apprenticeship.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC355196e650d54a32be84dc240f4ca5aa-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe4c576b6b75147648de4d4f717732c64-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe076d19c6bbb4f28a6538b655e89e983",
+   "name": "AA - Scroll Depth - 25%",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe27d02be240648578b9c05be5ff7ee05",
+   "name": "EBR--accaglobal|strongps|learn--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1327f5376ecd4700a4871e3ff59738a7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe78130b5db39419185d8a18d75993961",
+   "name": "PLR--accaglobal|IR_Choose--FB|DC--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/choose-your-qualification.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCf59b8bd9e93746e99d1b986daff2f130-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC5db0711d37a64288968094b426f8a6a0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe791ec8941f74815be5b05d95b7a1968",
+   "name": "EBR--accaglobal|IR_Triage|Independent--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/acca-registration-intro.html"
+   ],
+   "selectors": [
+    "#teaser-outline-ac4818dff7"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC6a9f148f54f24aba8e07e8ad6756a03f-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCda828649d282424c8c75ee23fac63a9e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe81e92289a524ca2940f0d1ed649d331",
+   "name": "AA - Form Started",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Form Started"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe91700919baa4ae68008920f850b0178",
+   "name": "EBR--accaglobal|otherbodies|applynow--gtag--conversion--omnicom--targeting ",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/member/membership/apply-from-other-bodies/uk-bodies.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC942eb9ed13414322bb558d23a6e552fe-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLeaa59c56bebd4eacb52d47ffa03036b8",
+   "name": "AA - ACCA Learning links clicked",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/.*/en/qualifications/glance/professional-diploma-in-sustainability"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLed3b5e5bc10e4fd1a6b21d06c7be8c0d",
+   "name": "EBR--accaglobal|IR_Preparation|Choose--FB|DC--Conversion--Targeting--Ptarmigan",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/before-you-start-your-application.html"
+   ],
+   "selectors": [
+    "#teaser-8803ccef6b-cta-3efb5be793",
+    "#teaser-mega-cta-740b2ebfc5-cta-9dc56bcbde"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC36fda0bcdebe4597a13cbb828e039246-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCed41eb9747674569a3f8c38cb34a90ef-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLed71ca39a820453c9694242111e03f90",
+   "name": "AA - Scroll Depth - 75% bsc professional accountancy qualification",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLef72060fb3604e5e83fcad70f113844b",
+   "name": "PLR--accaglobal|ACCAAdvantage--DC--pageview--Targeting--Ptarmigan-EEMA",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/*/en/qualifications/why-acca/university-programme-acca-advantage.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC8116cc7fc3f141f2b6e176fe2ca8cd91-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLefa838127a7545baa47051c149dc74e7",
+   "name": "PLR--accaglobal|unrelated--gtag--conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCb955c3b8ec67437b8fa0df59924ed013-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf0d5fa9475ac427e94aa75532920c48e",
+   "name": "PLR--jobs|recruiter|stories--Forsta",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC732ad54acb49463c9bc2e023b30caca3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "digitalfeedback.euro.confirmit.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf13b56c9fb6e4b5c948fdd38efce8d0d",
+   "name": "AA - Scroll Depth - 75% accaportal",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf15a2c99b3464452a9901f4dbaff3408",
+   "name": "Careernavigator navigator flyout",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    "button.navigator-item__nav-trigger.navigator-item__nav-trigger--sub"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC51a16eeb19a34a848105972a3fd9f59f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf2cffa4f98ba4423850e2c0480431069",
+   "name": "Cookie Banner footer",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf334ed315c0445d380a28448ebb566e8",
+   "name": "AA - Progress Marker - 50",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Progress Marker - 50"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf355a9a494584269a39713850962cd00",
+   "name": "AA - Page Load",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "Page Load"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf43e902bf0d54db58906f9f7d51a382a",
+   "name": "AA - Purchase - events.accaglobal.com",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path"
+   ],
+   "paths": [
+    "/confirmpurchase"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf68ebf3731ce42fdb8483713c84d220f",
+   "name": "AA - CRO Interactions",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "croInteraction"
+   ],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf7b0a275782b484c918bdd9a42424042",
+   "name": "spa: myACCA virtual-page-view",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [
+    "body"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC719e4c15012c4ff697147fb6ca402624-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf7e6bd2613a2443494f35d86105dbd34",
+   "name": "AT - Global Load Target",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf88fddfe8983438abfb571fc4340b104",
+   "name": "AA - accaportal - Form Start",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf893411694974001b0e49701e26bddbf",
+   "name": "NEW Cookie Banner",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd609098334294dceafc2a0fbedc92351-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "cdnjs.cloudflare.com",
+    "www.accaglobal.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf8cb891e18e1485083c69f436e2c5aa5",
+   "name": "AA - Scroll Depth - 75% homepage",
+   "events": [
+    "combinedTimeSpentAndScrollDepth"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf8e6e74df5f34075bc9ed9fb7dd716cf",
+   "name": "PLR--accaglobal|acca-in--Conversion--LI|AW|Meta--Targeting--Schbang",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/study-with-acca/campaigns/acca-in/thank-you.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC1090c63ef62c47e6a3b293b5997b479c-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCa4ce84aad19243b2938262fffdf315f6-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCe374cf91b760440c8f63bdb480f5b170-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf9b6039884d640a38bff66014881b6e7",
+   "name": "Careers alljobs paid social retargeting linkedin",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf9f870dfdd404afd9e61c12ee30a1431",
+   "name": "EBR--accaglobal|other|MyACCAbutton--gtag--conversion--omnicom--targeting",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/student",
+    "/en/member",
+    "/en/affiliates"
+   ],
+   "selectors": [
+    ".button--myacca a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCc7fd53a4f5e34a2ba5ec85e2a4af1de6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfc5385c5f083419bbd51749989b0565a",
+   "name": "Jobsite domain wide rules",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "subdomain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC103f5edefeb94748a570d5082feb80eb-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC0ea5cbc1b3264985a64670592f174f8a-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC9f135d018a294b269ecf9b858268def8-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC4d9c65da4f414a94bd46efbedcb43f47-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com",
+    "connect.facebook.net",
+    "www.facebook.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfcf611b1ac904868b2cc895d5784a7d1",
+   "name": "PLR--accaglobal|ILA|qualification--gtag conversion--targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC45009d89e58e4d3bbda45684af909982-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.accaglobal.com",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfe1835e60fe64722a54ec536289bce33",
+   "name": "AA - Time on Page - 120 seconds",
+   "events": [
+    "timeOnPage"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfeb7504a243141c5899e2e45e94dc82f",
+   "name": "PLR--accaglobal|IR_Supported--FB|DC--Targeting--Ptarmigan",
+   "events": [
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/support-from-your-organisation.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCff5e681b8e4348f882bc0af7444fed30-source.min.js",
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RC12bc51495d344d109fef2d3f4c661618-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfed7bfc638de4f67bd9f0de1cc915255",
+   "name": "PLR--accaportal|lightreg--clear cookie",
+   "events": [
+    "domReady",
+    "datalayerPushListener"
+   ],
+   "pushEvents": [
+    "OneTrustGroupsUpdated"
+   ],
+   "conditions": [
+    "subdomain",
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/89f29f976f96/RCd03c5e4ccc284dac82d8178778cf680d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

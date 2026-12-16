@@ -1,0 +1,4506 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/gb-en-html-proposed.html",
+ "at": "2026-12-15T19:28:07.981Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "ACCA - Think Ahead",
+     "key": "acca think ahead",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(2)>a",
+     "href": "http://localhost:8791/gb/en.html",
+     "expanded": null,
+     "rect": [
+      20,
+      -20,
+      64,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search Bar Open",
+     "key": "search bar open",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>div:nth-of-type(1)>div:nth-of-type(3)>button:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      267,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         122
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__search"
+        }
+       ],
+       "shot": "390-001-Search-Bar-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         142
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__search"
+        }
+       ],
+       "shot": "390-002-Search-Bar-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search here....",
+       "key": "search here",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header-search>form>input",
+       "expanded": null,
+       "rect": [
+        20,
+        156,
+        351,
+        46
+       ],
+       "actions": {},
+       "search": {
+        "probe": "begin",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:8791/gb/en/search.html?q={q}"
+       }
+      },
+      {
+       "name": "Search Bar Close",
+       "key": "search bar close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "body>header>div>div:nth-of-type(1)>div:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        267,
+        76,
+        48,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           267,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__search"
+          }
+         ],
+         "shot": "390-003-Search-Bar-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           267,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__search"
+          }
+         ],
+         "shot": "390-004-Search-Bar-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      }
+     ]
+    },
+    {
+     "name": "Menu Open",
+     "key": "menu open",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#menu-open",
+     "expanded": "false",
+     "rect": [
+      323,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "http://localhost:8791/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "http://localhost:8791/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "http://localhost:8791/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "http://localhost:8791/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "http://localhost:8791/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "http://localhost:8791/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "http://localhost:8791/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "http://localhost:8791/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "http://localhost:8791/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "About us",
+          "href": "http://localhost:8791/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "http://localhost:8791/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close",
+         "Global"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        }
+       ],
+       "shot": "390-005-Menu-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "http://localhost:8791/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "http://localhost:8791/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "http://localhost:8791/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "http://localhost:8791/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "http://localhost:8791/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "http://localhost:8791/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "http://localhost:8791/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "http://localhost:8791/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "http://localhost:8791/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "About us",
+          "href": "http://localhost:8791/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "http://localhost:8791/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close",
+         "Global"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        }
+       ],
+       "shot": "390-006-Menu-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Menu Close",
+       "key": "menu close",
+       "role": "toggle",
+       "kind": "drawer",
+       "sel": "#menu-close",
+       "expanded": null,
+       "rect": [
+        323,
+        76,
+        48,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "http://localhost:8791/gb/en.html"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu Open"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           80
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo-item"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "header.cmp-header"
+          },
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          }
+         ],
+         "shot": "390-007-Menu-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "http://localhost:8791/gb/en.html"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu Open"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           80
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo-item"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "header.cmp-header"
+          },
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          }
+         ],
+         "shot": "390-008-Menu-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Begin your accountancy journey",
+       "key": "begin your accountancy journey",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(1)>a",
+       "href": "http://localhost:8791/gb/en/study-with-acca.html",
+       "expanded": null,
+       "rect": [
+        20,
+        140,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Our qualifications",
+       "key": "our qualifications",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(2)>a",
+       "href": "http://localhost:8791/gb/en/qualifications.html",
+       "expanded": null,
+       "rect": [
+        20,
+        188,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Employers",
+       "key": "employers",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/employer.html",
+       "expanded": null,
+       "rect": [
+        20,
+        236,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Learning providers",
+       "key": "learning providers",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider.html",
+       "expanded": null,
+       "rect": [
+        20,
+        284,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Members",
+       "key": "members",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>a",
+       "href": "http://localhost:8791/gb/en/member.html",
+       "expanded": null,
+       "rect": [
+        20,
+        332,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Students",
+       "key": "students",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/student.html",
+       "expanded": null,
+       "rect": [
+        20,
+        380,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Affiliates",
+       "key": "affiliates",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>a",
+       "href": "http://localhost:8791/gb/en/affiliates.html",
+       "expanded": null,
+       "rect": [
+        20,
+        428,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and insights",
+       "key": "policy and insights",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>a",
+       "href": "http://localhost:8791/policy-and-insights.html",
+       "expanded": null,
+       "rect": [
+        20,
+        476,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Global",
+       "key": "global",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-navigation>div:nth-of-type(2)>div:nth-of-type(1)>div>div>a",
+       "expanded": "false",
+       "rect": [
+        277,
+        620,
+        93,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Canada",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "USA",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bahamas",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Guyana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Jamaica",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "OECS",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Americas",
+           "Europe",
+           "Middle East"
+          ],
+          "options": 0,
+          "rect": [
+           127,
+           668,
+           263,
+           176
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-009-Global-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Canada",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "USA",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bahamas",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Guyana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Jamaica",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "OECS",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Americas",
+           "Europe",
+           "Middle East"
+          ],
+          "options": 0,
+          "rect": [
+           127,
+           668,
+           263,
+           176
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-010-Global-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": "depth 2 at Search Bar Open > Search Bar Close",
+   "loads": 19,
+   "requests": 612,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "ACCA - Think Ahead",
+     "key": "acca think ahead",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(2)>a",
+     "href": "http://localhost:8791/gb/en.html",
+     "expanded": null,
+     "rect": [
+      90,
+      -15,
+      64,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         64,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        }
+       ],
+       "shot": "1440-001-ACCA---Think-Ahead-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Search here....",
+     "key": "search here",
+     "role": "input",
+     "kind": "search",
+     "sel": "#header-search>form>input",
+     "expanded": null,
+     "rect": [
+      659,
+      2,
+      310,
+      46
+     ],
+     "actions": {},
+     "search": {
+      "probe": "begin",
+      "typeahead": {
+       "links": 0,
+       "options": 0
+      },
+      "submit": "http://localhost:8791/gb/en/search.html?q={q}"
+     }
+    },
+    {
+     "name": "Apply now",
+     "key": "apply now",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>a",
+     "href": "https://www.accaglobal.com/acca-registration-intro.html",
+     "expanded": null,
+     "rect": [
+      998,
+      1,
+      127,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         569,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header__apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header__apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header__apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header__apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-header__apply"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        }
+       ],
+       "shot": "1440-002-Apply-now-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "MyACCA",
+     "key": "myacca",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>a",
+     "href": "http://localhost:8791/gb/en/footer-toolbar/myacca.html",
+     "expanded": null,
+     "rect": [
+      1149,
+      1,
+      94,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         569,
+         49
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.page-hero__chevron"
+        }
+       ],
+       "shot": "1440-003-MyACCA-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Global",
+     "key": "global",
+     "role": "toggle",
+     "kind": "locale",
+     "sel": "body>header>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>a",
+     "expanded": "false",
+     "rect": [
+      1257,
+      1,
+      93,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         569,
+         49
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        }
+       ],
+       "shot": "1440-004-Global-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Canada",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "USA",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Bahamas",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Barbados",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Bermuda",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Cayman Islands",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Guyana",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Jamaica",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "OECS",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Trinidad & Tobago",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Virgin Islands (British)",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "global website",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         1400,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        }
+       ],
+       "shot": "1440-005-Global-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Canada",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "USA",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Bahamas",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Barbados",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Bermuda",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Cayman Islands",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Guyana",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Jamaica",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "OECS",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Trinidad & Tobago",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "Virgin Islands (British)",
+          "href": "http://localhost:8791/gb-en-html-proposed.html#"
+         },
+         {
+          "text": "global website",
+          "href": "http://localhost:8791/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         1400,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.page-hero__chevron"
+        }
+       ],
+       "shot": "1440-006-Global-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Americas",
+       "key": "americas",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        842,
+        237,
+        68,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Europe",
+       "key": "europe",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        934,
+        237,
+        51,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Kingdom",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ireland",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Armenia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Azerbaijan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Belarus",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Czech Republic",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Estonia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Georgia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Hungary",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Latvia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Lithuania",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Poland",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Russia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Slovakia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ukraine",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Europe-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Kingdom",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ireland",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Armenia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Azerbaijan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Belarus",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Czech Republic",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Estonia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Georgia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Hungary",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Latvia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Lithuania",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Poland",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Russia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Slovakia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ukraine",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-Europe-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Middle East",
+       "key": "middle east",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(3)>button",
+       "expanded": null,
+       "rect": [
+        1008,
+        237,
+        81,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Arab Emirates",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Oman",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bahrain",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Kuwait",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Saudi Arabia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Egypt",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Jordan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Iran",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Yemen",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "State of Palestine",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Iraq",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Lebanon",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Syrian Arab Republic",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Middle-East-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "United Arab Emirates",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Oman",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bahrain",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Kuwait",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Saudi Arabia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Egypt",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Jordan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Iran",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Yemen",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "State of Palestine",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Iraq",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Lebanon",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Syrian Arab Republic",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Middle-East-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Africa",
+       "key": "africa",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(4)>button",
+       "expanded": null,
+       "rect": [
+        1114,
+        237,
+        40,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "Nigeria",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "South Africa",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Zambia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Zimbabwe",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Mauritius",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ghana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Uganda",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Kenya",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Malawi",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Botswana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Africa (other)",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-011-Africa-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "Nigeria",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "South Africa",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Zambia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Zimbabwe",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Mauritius",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Ghana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Uganda",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Kenya",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Malawi",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Botswana",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Africa (other)",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Africa-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Asia",
+       "key": "asia",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#country-selector>div>ul>li:nth-of-type(5)>button",
+       "expanded": null,
+       "rect": [
+        1178,
+        237,
+        30,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "Australia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bangladesh",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "China",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Hong Kong SAR of China",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "India",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Malaysia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "New Zealand",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Pakistan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Singapore",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Sri Lanka",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Vietnam",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Asia-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "Australia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Bangladesh",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "China",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Hong Kong SAR of China",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "India",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Malaysia",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "New Zealand",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Pakistan",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Singapore",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Sri Lanka",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           },
+           {
+            "text": "Vietnam",
+            "href": "http://localhost:8791/gb-en-html-proposed.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           266,
+           602,
+           244
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-014-Asia-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Canada",
+       "key": "canada",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        284,
+        54,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "USA",
+       "key": "usa",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        320,
+        31,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Bahamas",
+       "key": "bahamas",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        356,
+        65,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Barbados",
+       "key": "barbados",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        392,
+        67,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Bermuda",
+       "key": "bermuda",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        428,
+        64,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Cayman Islands",
+       "key": "cayman islands",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(6)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        464,
+        110,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Guyana",
+       "key": "guyana",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        284,
+        54,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Jamaica",
+       "key": "jamaica",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        320,
+        57,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "OECS",
+       "key": "oecs",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        356,
+        42,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Trinidad & Tobago",
+       "key": "trinidad tobago",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        392,
+        127,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Virgin Islands (British)",
+       "key": "virgin islands british",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        428,
+        149,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Begin your accountancy journey",
+     "key": "begin your accountancy journey",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(1)>a",
+     "href": "http://localhost:8791/gb/en/study-with-acca.html",
+     "expanded": null,
+     "rect": [
+      90,
+      66,
+      249,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Getting started.",
+          "href": "http://localhost:8791/gb/en/study-with-acca/getting-started.html"
+         },
+         {
+          "text": "Find your starting point",
+          "href": "http://localhost:8791/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey.html"
+         },
+         {
+          "text": "Discover our qualifications",
+          "href": "http://localhost:8791/gb/en/study-with-acca/getting-started/our-qualifications.html"
+         },
+         {
+          "text": "Taking exams",
+          "href": "http://localhost:8791/gb/en/study-with-acca/getting-started/taking-exams.html"
+         },
+         {
+          "text": "Learn how to apply",
+          "href": "http://localhost:8791/gb/en/study-with-acca/getting-started/apply-now.html"
+         },
+         {
+          "text": "Tuition options",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options.html"
+         },
+         {
+          "text": "Approved learning partners",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options/approved-learning-partners.html"
+         },
+         {
+          "text": "University options",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options/university-options.html"
+         },
+         {
+          "text": "Free and affordable tuition",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options/acca-x.html"
+         },
+         {
+          "text": "Tuition styles",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options/tuition-styles.html"
+         },
+         {
+          "text": "Your career",
+          "href": "http://localhost:8791/gb/en/study-with-acca/your-career.html"
+         },
+         {
+          "text": "Why choose accountancy?",
+          "href": "http://localhost:8791/gb/en/study-with-acca/your-career/why-accountancy.html"
+         },
+         {
+          "text": "Explore sectors and roles",
+          "href": "http://localhost:8791/gb/en/study-with-acca/your-career/sectors-industries-roles.html"
+         },
+         {
+          "text": "Why ACCA?",
+          "href": "http://localhost:8791/gb/en/study-with-acca/why-acca.html"
+         },
+         {
+          "text": "Student stories and guides",
+          "href": "http://localhost:8791/gb/en/study-with-acca/blog.html"
+         },
+         {
+          "text": "Best careers for work-life balance",
+          "href": "http://localhost:8791/gb/en/study-with-acca/blog/best-careers-work-life-balance.html"
+         },
+         {
+          "text": "Unboxed. Life beyond labels",
+          "href": "http://localhost:8791/gb/en/study-with-acca/blog/unboxed-acca-docuseries.html"
+         },
+         {
+          "text": "Sign-up to our industry newsletter",
+          "href": "http://localhost:8791/gb/en/study-with-acca/discover-your-potential.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         483
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-015-Begin-your-accountancy-journey-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": []
+    },
+    {
+     "name": "Our qualifications",
+     "key": "our qualifications",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/gb/en/qualifications.html",
+     "expanded": null,
+     "rect": [
+      339,
+      66,
+      160,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+         },
+         {
+          "text": "Apply to become an ACCA student",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "Why choose to study ACCA?",
+          "href": "http://localhost:8791/gb/en/qualifications/why-acca.html"
+         },
+         {
+          "text": "ACCA accountancy qualifications",
+          "href": "http://localhost:8791/gb/en/qualifications/glance.html"
+         },
+         {
+          "text": "Getting started with ACCA",
+          "href": "http://localhost:8791/gb/en/qualifications/accountancy-career.html"
+         },
+         {
+          "text": "ACCA Learning",
+          "href": "http://localhost:8791/gb/en/qualifications/acca-learning.html"
+         },
+         {
+          "text": "Sign-up to our industry newsletter",
+          "href": "http://localhost:8791/gb/en/study-with-acca/discover-your-potential.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         598
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-016-Our-qualifications-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Why choose to study ACCA?",
+       "key": "why choose to study acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/qualifications/why-acca.html",
+       "expanded": null,
+       "rect": [
+        363,
+        444,
+        199,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Getting started with ACCA",
+       "key": "getting started with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(5)>a",
+       "href": "http://localhost:8791/gb/en/qualifications/accountancy-career.html",
+       "expanded": null,
+       "rect": [
+        363,
+        566,
+        183,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA Learning",
+       "key": "acca learning",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/qualifications/acca-learning.html",
+       "expanded": null,
+       "rect": [
+        363,
+        615,
+        107,
+        20
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Employers",
+     "key": "employers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/gb/en/employer.html",
+     "expanded": null,
+     "rect": [
+      500,
+      66,
+      108,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Why train your staff with ACCA?",
+          "href": "http://localhost:8791/gb/en/employer/why-train-with-acca.html"
+         },
+         {
+          "text": "Recruit finance talent with ACCA Careers",
+          "href": "http://localhost:8791/gb/en/employer/recruit-finance-staff.html"
+         },
+         {
+          "text": "Train and develop finance talent",
+          "href": "http://localhost:8791/gb/en/employer/train-and-develop-finance-talent.html"
+         },
+         {
+          "text": "ACCA Approved Employer programme",
+          "href": "http://localhost:8791/gb/en/employer/approved-employer-programme.html"
+         },
+         {
+          "text": "Employer support | Employer support services",
+          "href": "http://localhost:8791/gb/en/employer/employer-help-and-guidance.html"
+         },
+         {
+          "text": "Resources to help your organisation stay one step ahead | ACCA",
+          "href": "http://localhost:8791/gb/en/employer/acca-one-step-ahead.html"
+         },
+         {
+          "text": "Sector resources | ACCA Global",
+          "href": "http://localhost:8791/gb/en/employer/sector-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         694
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-017-Employers-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Why train your staff with ACCA?",
+       "key": "why train your staff with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(1)>a",
+       "href": "http://localhost:8791/gb/en/employer/why-train-with-acca.html",
+       "expanded": null,
+       "rect": [
+        524,
+        298,
+        168,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Recruit finance talent with ACCA Careers",
+       "key": "recruit finance talent with acca careers",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(2)>a",
+       "href": "http://localhost:8791/gb/en/employer/recruit-finance-staff.html",
+       "expanded": null,
+       "rect": [
+        524,
+        371,
+        180,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Train and develop finance talent",
+       "key": "train and develop finance talent",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/employer/train-and-develop-finance-talent.html",
+       "expanded": null,
+       "rect": [
+        524,
+        444,
+        181,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA Approved Employer programme",
+       "key": "acca approved employer programme",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(4)>a",
+       "href": "http://localhost:8791/gb/en/employer/approved-employer-programme.html",
+       "expanded": null,
+       "rect": [
+        524,
+        517,
+        186,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Employer support | Employer support services",
+       "key": "employer support employer support services",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(5)>a",
+       "href": "http://localhost:8791/gb/en/employer/employer-help-and-guidance.html",
+       "expanded": null,
+       "rect": [
+        524,
+        590,
+        202,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Resources to help your organisation stay one step ahead | ACCA",
+       "key": "resources to help your organisation stay one step ahead acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/employer/acca-one-step-ahead.html",
+       "expanded": null,
+       "rect": [
+        524,
+        663,
+        185,
+        68
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sector resources | ACCA Global",
+       "key": "sector resources acca global",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(7)>a",
+       "href": "http://localhost:8791/gb/en/employer/sector-resources.html",
+       "expanded": null,
+       "rect": [
+        524,
+        760,
+        172,
+        44
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Learning providers",
+     "key": "learning providers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/gb/en/learning-provider.html",
+     "expanded": null,
+     "rect": [
+      608,
+      66,
+      168,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+         },
+         {
+          "text": "Support for Approved Learning Partners",
+          "href": "http://localhost:8791/gb/en/learning-provider/support-for-approved-learning-partners.html"
+         },
+         {
+          "text": "Becoming an ACCA Approved Learning Partner",
+          "href": "http://localhost:8791/gb/en/learning-provider/approved-learning-partner.html"
+         },
+         {
+          "text": "Tutor support",
+          "href": "http://localhost:8791/gb/en/learning-provider/acca-tutor-resources.html"
+         },
+         {
+          "text": "ACCA Study Hub for learning providers",
+          "href": "http://localhost:8791/gb/en/learning-provider/studyhub.html"
+         },
+         {
+          "text": "Computer-Based Exam (CBE) centres",
+          "href": "http://localhost:8791/gb/en/learning-provider/computer-based-exam-cbe-centres.html"
+         },
+         {
+          "text": "Registered Learning Partner",
+          "href": "http://localhost:8791/gb/en/learning-provider/registered-learning-partner.html"
+         },
+         {
+          "text": "Exemption accreditation",
+          "href": "http://localhost:8791/gb/en/learning-provider/learningproviders-exemptions.html"
+         },
+         {
+          "text": "University partnerships",
+          "href": "http://localhost:8791/gb/en/learning-provider/why-partner-with-acca.html"
+         },
+         {
+          "text": "Tuition options",
+          "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         769
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-018-Learning-providers-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Support for Approved Learning Partners",
+       "key": "support for approved learning partners",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(2)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/support-for-approved-learning-partners.html",
+       "expanded": null,
+       "rect": [
+        632,
+        371,
+        152,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Becoming an ACCA Approved Learning Partner",
+       "key": "becoming an acca approved learning partner",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/approved-learning-partner.html",
+       "expanded": null,
+       "rect": [
+        632,
+        444,
+        189,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Tutor support",
+       "key": "tutor support",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(4)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/acca-tutor-resources.html",
+       "expanded": null,
+       "rect": [
+        632,
+        517,
+        94,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Computer-Based Exam (CBE) centres",
+       "key": "computerbased exam cbe centres",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/computer-based-exam-cbe-centres.html",
+       "expanded": null,
+       "rect": [
+        632,
+        639,
+        161,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Exemption accreditation",
+       "key": "exemption accreditation",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(8)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/learningproviders-exemptions.html",
+       "expanded": null,
+       "rect": [
+        632,
+        761,
+        169,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "University partnerships",
+       "key": "university partnerships",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(9)>a",
+       "href": "http://localhost:8791/gb/en/learning-provider/why-partner-with-acca.html",
+       "expanded": null,
+       "rect": [
+        632,
+        810,
+        161,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Tuition options",
+       "key": "tuition options",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(10)>a",
+       "href": "http://localhost:8791/gb/en/study-with-acca/tuition-options.html",
+       "expanded": null,
+       "rect": [
+        632,
+        859,
+        103,
+        20
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Members",
+     "key": "members",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>a",
+     "href": "http://localhost:8791/gb/en/member.html",
+     "expanded": null,
+     "rect": [
+      775,
+      66,
+      100,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "CPD events and resources",
+          "href": "http://localhost:8791/learning-and-events.html"
+         },
+         {
+          "text": "Your CPD",
+          "href": "http://localhost:8791/gb/en/member/cpd.html"
+         },
+         {
+          "text": "Your membership",
+          "href": "http://localhost:8791/gb/en/member/membership.html"
+         },
+         {
+          "text": "Member networks",
+          "href": "http://localhost:8791/gb/en/member/member-networks.html"
+         },
+         {
+          "text": "AB magazine",
+          "href": "https://abmagazine.accaglobal.com/"
+         },
+         {
+          "text": "Sectors and industries",
+          "href": "http://localhost:8791/gb/en/member/sectors.html"
+         },
+         {
+          "text": "Practising certificates and licences",
+          "href": "http://localhost:8791/gb/en/member/practising-certificates-and-licences.html"
+         },
+         {
+          "text": "Regulation and standards",
+          "href": "http://localhost:8791/gb/en/member/regulation.html"
+         },
+         {
+          "text": "Advocacy and mentoring",
+          "href": "http://localhost:8791/gb/en/member/advocacy-and-mentoring.html"
+         },
+         {
+          "text": "Council, elections and AGM",
+          "href": "http://localhost:8791/gb/en/member/council-elections.html"
+         },
+         {
+          "text": "Wellbeing",
+          "href": "http://localhost:8791/gb/en/member/wellbeing.html"
+         },
+         {
+          "text": "Career support services",
+          "href": "http://localhost:8791/gb/en/member/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         771
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-019-Members-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Your CPD",
+       "key": "your cpd",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(2)>a",
+       "href": "http://localhost:8791/gb/en/member/cpd.html",
+       "expanded": null,
+       "rect": [
+        799,
+        347,
+        67,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Your membership",
+       "key": "your membership",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/member/membership.html",
+       "expanded": null,
+       "rect": [
+        799,
+        396,
+        123,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sectors and industries",
+       "key": "sectors and industries",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/member/sectors.html",
+       "expanded": null,
+       "rect": [
+        799,
+        543,
+        156,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Practising certificates and licences",
+       "key": "practising certificates and licences",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(7)>a",
+       "href": "http://localhost:8791/gb/en/member/practising-certificates-and-licences.html",
+       "expanded": null,
+       "rect": [
+        799,
+        592,
+        179,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Regulation and standards",
+       "key": "regulation and standards",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(8)>a",
+       "href": "http://localhost:8791/gb/en/member/regulation.html",
+       "expanded": null,
+       "rect": [
+        799,
+        665,
+        178,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Advocacy and mentoring",
+       "key": "advocacy and mentoring",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(9)>a",
+       "href": "http://localhost:8791/gb/en/member/advocacy-and-mentoring.html",
+       "expanded": null,
+       "rect": [
+        799,
+        714,
+        175,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Council, elections and AGM",
+       "key": "council elections and agm",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(10)>a",
+       "href": "http://localhost:8791/gb/en/member/council-elections.html",
+       "expanded": null,
+       "rect": [
+        799,
+        763,
+        193,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Wellbeing",
+       "key": "wellbeing",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(11)>a",
+       "href": "http://localhost:8791/gb/en/member/wellbeing.html",
+       "expanded": null,
+       "rect": [
+        799,
+        812,
+        70,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Career support services",
+       "key": "career support services",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(12)>a",
+       "href": "http://localhost:8791/gb/en/member/careers-support-resources.html",
+       "expanded": null,
+       "rect": [
+        799,
+        861,
+        167,
+        20
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Students",
+     "key": "students",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>a",
+     "href": "http://localhost:8791/gb/en/student.html",
+     "expanded": null,
+     "rect": [
+      875,
+      66,
+      97,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/students.html"
+         },
+         {
+          "text": "Getting started with ACCA",
+          "href": "http://localhost:8791/gb/en/student/getting-started.html"
+         },
+         {
+          "text": "Preparing for exams",
+          "href": "http://localhost:8791/gb/en/student/prepare-for-exams.html"
+         },
+         {
+          "text": "Study support resources",
+          "href": "http://localhost:8791/gb/en/student/exam-support-resources.html"
+         },
+         {
+          "text": "Exams",
+          "href": "http://localhost:8791/gb/en/student/exam-entry-and-administration.html"
+         },
+         {
+          "text": "Practical experience",
+          "href": "http://localhost:8791/gb/en/student/practical-experience-per.html"
+         },
+         {
+          "text": "Our ethics modules",
+          "href": "http://localhost:8791/gb/en/student/ethics.html"
+         },
+         {
+          "text": "Student Accountant",
+          "href": "http://localhost:8791/gb/en/student/sa.html"
+         },
+         {
+          "text": "Regulation and standards for students",
+          "href": "http://localhost:8791/gb/en/student/regulation-and-standards.html"
+         },
+         {
+          "text": "Wellbeing",
+          "href": "http://localhost:8791/gb/en/student/wellbeing.html"
+         },
+         {
+          "text": "Career support resources",
+          "href": "http://localhost:8791/gb/en/student/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         746
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-020-Students-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Getting started with ACCA",
+       "key": "getting started with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(2)>a",
+       "href": "http://localhost:8791/gb/en/student/getting-started.html",
+       "expanded": null,
+       "rect": [
+        899,
+        371,
+        183,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Preparing for exams",
+       "key": "preparing for exams",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/student/prepare-for-exams.html",
+       "expanded": null,
+       "rect": [
+        899,
+        420,
+        140,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Exams",
+       "key": "exams",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(5)>a",
+       "href": "http://localhost:8791/gb/en/student/exam-entry-and-administration.html",
+       "expanded": null,
+       "rect": [
+        899,
+        518,
+        46,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Practical experience",
+       "key": "practical experience",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/gb/en/student/practical-experience-per.html",
+       "expanded": null,
+       "rect": [
+        899,
+        567,
+        142,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Our ethics modules",
+       "key": "our ethics modules",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(7)>a",
+       "href": "http://localhost:8791/gb/en/student/ethics.html",
+       "expanded": null,
+       "rect": [
+        899,
+        616,
+        136,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Student Accountant",
+       "key": "student accountant",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(8)>a",
+       "href": "http://localhost:8791/gb/en/student/sa.html",
+       "expanded": null,
+       "rect": [
+        899,
+        665,
+        138,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Regulation and standards for students",
+       "key": "regulation and standards for students",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(9)>a",
+       "href": "http://localhost:8791/gb/en/student/regulation-and-standards.html",
+       "expanded": null,
+       "rect": [
+        899,
+        714,
+        201,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Wellbeing",
+       "key": "wellbeing",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(10)>a",
+       "href": "http://localhost:8791/gb/en/student/wellbeing.html",
+       "expanded": null,
+       "rect": [
+        899,
+        787,
+        70,
+        20
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Affiliates",
+     "key": "affiliates",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>a",
+     "href": "http://localhost:8791/gb/en/affiliates.html",
+     "expanded": null,
+     "rect": [
+      972,
+      66,
+      96,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+         },
+         {
+          "text": "Completing your EPSM",
+          "href": "http://localhost:8791/gb/en/affiliates/completing-your-epsm.html"
+         },
+         {
+          "text": "Completing your PER",
+          "href": "http://localhost:8791/gb/en/affiliates/completing-your-per.html"
+         },
+         {
+          "text": "Finding a great supervisor",
+          "href": "http://localhost:8791/gb/en/affiliates/finding-a-great-supervisor.html"
+         },
+         {
+          "text": "Choosing the right objectives for you",
+          "href": "http://localhost:8791/gb/en/affiliates/choosing-the-right-objectives.html"
+         },
+         {
+          "text": "Regularly recording your PER",
+          "href": "http://localhost:8791/gb/en/affiliates/recording-your-per.html"
+         },
+         {
+          "text": "The next phase of your journey",
+          "href": "http://localhost:8791/gb/en/affiliates/the-next-phase.html"
+         },
+         {
+          "text": "Apply for membership",
+          "href": "http://localhost:8791/gb/en/affiliates/affiliate-apply-membership.html"
+         },
+         {
+          "text": "Your future once qualified",
+          "href": "http://localhost:8791/gb/en/affiliates/your-future.html"
+         },
+         {
+          "text": "Mentoring and networks",
+          "href": "http://localhost:8791/gb/en/affiliates/affiliate-community.html"
+         },
+         {
+          "text": "Advance e-magazine",
+          "href": "http://localhost:8791/gb/en/affiliates/advance-ezine.html"
+         },
+         {
+          "text": "Affiliate video support",
+          "href": "http://localhost:8791/gb/en/affiliates/affiliate-video-support.html"
+         },
+         {
+          "text": "Career support resources",
+          "href": "http://localhost:8791/gb/en/affiliates/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         790
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-021-Affiliates-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Completing your PER",
+       "key": "completing your per",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/gb/en/affiliates/completing-your-per.html",
+       "expanded": null,
+       "rect": [
+        996,
+        420,
+        149,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Finding a great supervisor",
+       "key": "finding a great supervisor",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(4)>a",
+       "href": "http://localhost:8791/gb/en/affiliates/finding-a-great-supervisor.html",
+       "expanded": null,
+       "rect": [
+        996,
+        469,
+        183,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Choosing the right objectives for you",
+       "key": "choosing the right objectives for you",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(5)>a",
+       "href": "http://localhost:8791/gb/en/affiliates/choosing-the-right-objectives.html",
+       "expanded": null,
+       "rect": [
+        996,
+        518,
+        129,
+        44
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Your future once qualified",
+       "key": "your future once qualified",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(9)>a",
+       "href": "http://localhost:8791/gb/en/affiliates/your-future.html",
+       "expanded": null,
+       "rect": [
+        996,
+        786,
+        180,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Advance e-magazine",
+       "key": "advance emagazine",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(11)>a",
+       "href": "http://localhost:8791/gb/en/affiliates/advance-ezine.html",
+       "expanded": null,
+       "rect": [
+        996,
+        884,
+        148,
+        20
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "http://localhost:8791/gb/en.html"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           20,
+           143,
+           1400,
+           80
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo-item"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "a.cmp-navigation__link--level-0"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "span.rf-country-selector-trigger__icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "header.cmp-header"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "a.rf-country-selector-trigger"
+          }
+         ],
+         "shot": "1440-022-Advance-e-magazine-hover.png"
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "leave": false
+       }
+      }
+     ]
+    },
+    {
+     "name": "Policy and insights",
+     "key": "policy and insights",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>a",
+     "href": "http://localhost:8791/policy-and-insights.html",
+     "expanded": null,
+     "rect": [
+      1067,
+      66,
+      167,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "http://localhost:8791/gb/en.html"
+         },
+         {
+          "text": "Key focus areas",
+          "href": "http://localhost:8791/policy-and-insights/key-focus.html"
+         },
+         {
+          "text": "Explore ACCA policy and insights",
+          "href": "http://localhost:8791/policy-and-insights/explore.html"
+         },
+         {
+          "text": "Policy and public affairs",
+          "href": "http://localhost:8791/policy-and-insights/policy-public-affairs.html"
+         },
+         {
+          "text": "Policy and insights reports",
+          "href": "http://localhost:8791/policy-and-insights/reports.html"
+         },
+         {
+          "text": "Our Policy and insights team",
+          "href": "http://localhost:8791/policy-and-insights/our-team.html"
+         },
+         {
+          "text": "ACCA global forums",
+          "href": "http://localhost:8791/policy-and-insights/global-forums.html"
+         },
+         {
+          "text": "Take part in our research",
+          "href": "http://localhost:8791/policy-and-insights/take-part-in-our-research.html"
+         },
+         {
+          "text": "Sustainability reporting hub",
+          "href": "http://localhost:8791/policy-and-insights/sustainability-reporting-hub.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         110,
+         1440,
+         575
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__link--level-0"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo-item"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        }
+       ],
+       "shot": "1440-023-Policy-and-insights-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Key focus areas",
+       "key": "key focus areas",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(1)>a",
+       "href": "http://localhost:8791/policy-and-insights/key-focus.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        298,
+        111,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and public affairs",
+       "key": "policy and public affairs",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(3)>a",
+       "href": "http://localhost:8791/policy-and-insights/policy-public-affairs.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        420,
+        165,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and insights reports",
+       "key": "policy and insights reports",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(4)>a",
+       "href": "http://localhost:8791/policy-and-insights/reports.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        469,
+        184,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA global forums",
+       "key": "acca global forums",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(6)>a",
+       "href": "http://localhost:8791/policy-and-insights/global-forums.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        567,
+        142,
+        20
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sustainability reporting hub",
+       "key": "sustainability reporting hub",
+       "role": "link",
+       "kind": "link",
+       "sel": "#header-navigation>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(8)>a",
+       "href": "http://localhost:8791/policy-and-insights/sustainability-reporting-hub.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        665,
+        191,
+        20
+       ],
+       "actions": {}
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 110,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 162,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 162,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 110,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 23,
+   "truncated": "depth 2 at Global > Europe",
+   "loads": 23,
+   "requests": 667,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "begin"
+}

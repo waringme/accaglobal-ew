@@ -1,0 +1,267 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T21:03:20.487Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 5870,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "proxima-nova, Arial, sans-serif",
+    "n": 42
+   }
+  ],
+  "loadedFaces": [
+   "proxima-nova 400 normal",
+   "proxima-nova 700 normal",
+   "proxima-nova 800 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 21,
+    "roles": {
+     "p": 8,
+     "div": 3,
+     "link": 10
+    },
+    "sample": "Study Hub+ has recently launched new courses to support students sitting Applie…"
+   },
+   {
+    "key": "20/28 700 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "h2": 2,
+     "li": 4,
+     "p": 1
+    },
+    "sample": "Explore Applied Skills courses"
+   },
+   {
+    "key": "24/32 700 proxima-nova",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Have your questions answered"
+   },
+   {
+    "key": "32/40 800 proxima-nova",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h2": 1
+    },
+    "sample": "Applied Skills courses"
+   },
+   {
+    "key": "20/28 800 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "div": 2
+    },
+    "sample": "Audit and Assurance (AA) learning and revision course"
+   },
+   {
+    "key": "16/24 700 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Contact us"
+   },
+   {
+    "key": "16/20 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Audit and Assurance (AA) learning and revision course"
+   },
+   {
+    "key": "32/48 400 proxima-nova",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "I liked the expert tutors. They both made concepts really relatable which made …"
+   },
+   {
+    "key": "20/24 800 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "800",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Still have questions about Study Hub+?"
+   },
+   {
+    "key": "20/28 400 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Study Hub+ student based in Africa"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 25
+   },
+   {
+    "color": "rgb(45, 45, 45)",
+    "n": 10
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 4
+   },
+   {
+    "color": "rgb(250, 250, 250)",
+    "n": 2
+   },
+   {
+    "color": "rgb(63, 63, 63)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 24,
+    "n": 23
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":80,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.experiencefragment.aem-GridColumn","firstText":"Contact us"},
+  {"i":1,"region":"main","y":80,"h":5101,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Applied Skills courses"},
+  {"i":2,"region":"main","y":5213,"h":366,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.advertisement.separator","firstText":"Advertisement"},
+  {"i":3,"region":"footer","y":5579,"h":291,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.experiencefragment.aem-GridColumn","firstText":"opens in a new tab"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"ACCA Global - Logo","x":24,"y":0,"w":64,"h":64,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[112,112],"src":"https://www.accaglobal.com/content/experience-fragments/accarelaunch/us/en/site/header/simplified-studyhub/_jcr_content/root/header/logo.coreimg.svg/1789048977623/logo-square-red.svg","href":"/gb/en/campaigns/study-hub-plus.html"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Contact us","x":208,"y":14,"w":128,"h":50,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:studyhubplus@accaglobal.com"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Applied Skills courses","x":24,"y":112,"w":312,"h":80,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":40,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Study Hub+ has recently launched new courses to support students sitting Applie…","x":24,"y":208,"w":312,"h":144,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Apply now","x":49,"y":397,"w":77,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://forms.cloud.microsoft/e/8PkJc9weD9"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Applications for the Applied Skills Learning and Revision courses for March 202…","x":24,"y":498,"w":312,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The resit courses will open in due course.","x":24,"y":586,"w":312,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Still have questions about Study Hub+?","x":24,"y":642,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":24,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Watch the webinar to find out more about our Applied Skills courses.","x":24,"y":706,"w":312,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Study Hub+ Applied Skills information webinar","x":24,"y":770,"w":312,"h":176,"fit":"fill","shape":{"pos":"50% 50%"},"src":"https://www.youtube.com/embed/hgShpKdaPWA?enablejsapi=1&wmode=opaque&origin=https%3A%2F%2Fwww.accaglobal.com"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Explore Applied Skills courses","x":24,"y":1042,"w":312,"h":38,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Audit and Assurance (AA)","x":24,"y":1104,"w":312,"h":68,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Financial Management (FM)","x":24,"y":1172,"w":312,"h":68,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Financial Reporting (FR)","x":24,"y":1240,"w":312,"h":68,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Performance management (PM)","x":24,"y":1308,"w":312,"h":96,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":24,"y":1436,"w":312,"h":208,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,240],"src":"https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses/_jcr_content/root/container/container/container/tabs_copy_copy/item_1783502283049/list_default_copy.coreimg.85.480.jpe…"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Audit and Assurance (AA) learning and revision course","x":24,"y":1668,"w":312,"h":56,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Prepare for the March 2027 Audit and Assurance (AA) exam with our 11-week learn…","x":24,"y":1736,"w":312,"h":120,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Audit and Assurance (AA) learning and revision course","x":24,"y":1856,"w":24,"h":53,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/campaigns/study-hub-plus/applied-skills-courses/learning-and-revision-courses/aa-learning-and-revision-course.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"happy student walking down hallway with other students in the background","x":24,"y":1941,"w":312,"h":208,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,240],"src":"https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses/_jcr_content/root/container/container/container/tabs_copy_copy/item_1783502283049/list_default_copy.coreimg.85.480.jpe…"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Audit and Assurance (AA) resit course","x":24,"y":2173,"w":312,"h":56,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Prepare for the December 2026 Audit and Assurance (AA) exam session with our 5-…","x":24,"y":2241,"w":312,"h":120,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Audit and Assurance (AA) resit course","x":24,"y":2361,"w":24,"h":53,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/campaigns/study-hub-plus/applied-skills-courses/resit-courses/aa-resit-course.html"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Learn more about Study Hub+","x":24,"y":2526,"w":312,"h":38,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Have your questions answered","x":49,"y":2637,"w":262,"h":64,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Visit our FAQ page for answers to common questions.","x":49,"y":2717,"w":262,"h":48,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Meet Study Hub+ tutors","x":49,"y":2956,"w":262,"h":32,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Meet the expert tutors that will inspire, support, and guide you to exam succes…","x":49,"y":3004,"w":262,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"View terms and conditions","x":49,"y":3267,"w":262,"h":64,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":32,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Our terms & conditions page outline the rules and guidelines for accessing and …","x":49,"y":3347,"w":262,"h":120,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"I liked the expert tutors. They both made concepts really relatable which made …","x":24,"y":3761,"w":312,"h":768,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":16},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Anonymous","x":24,"y":4553,"w":308,"h":28,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Study Hub+ student based in Africa","x":24,"y":4585,"w":308,"h":28,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Get ready to pass your next ACCA exam.","x":24,"y":4917,"w":312,"h":120,"fontFamily":"proxima-nova","fontSize":32,"lineHeight":40,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Expert tuition for Applied Skills students – whether you’re sitting an exam for…","x":24,"y":5045,"w":312,"h":72,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(45, 45, 45)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Smiling person wearing scarf looking skywards","x":100,"y":4709,"w":160,"h":160,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[270,186],"src":"https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses/_jcr_content/root/container/container/teaser_mega_cta_copy.coreimg.85.480.jpeg/1789657062571/thumbnail-woman-looking-u…"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Advertisement","x":48,"y":5245,"w":264,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(63, 63, 63)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":68,"y":5285,"w":225,"h":225,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[225,225],"src":"https://servedbyadbutler.com/getad.img/;libID=3296057","href":"https://servedbyadbutler.com/redirect.spark?MID=177208&plid=1660277&setID=389775&channelID=0&CID=604059&banID=520549330&PID=0&textadID=0&tc=1&rnd=3981151&scheduleID=1597737&placementScheduleId=1597737&adItemScheduleId=0&adSize=225x225&metadata=%5B%5D&mt=1797368582059164&sw=360&sh=900&spr=1&referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstudy-hub-plus%2Fapplied-skills-courses.html&request_uuid=b8b1e01f-8528-43aa-a6fa-1c45fa343ca5&hc=9005cb12b5b0db1f6aec057a6e31d8ef31ec3860&location="},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"ACCA Global - Footer Logo","x":132,"y":5611,"w":96,"h":10,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[96,10],"src":"https://www.accaglobal.com/content/experience-fragments/accarelaunch/us/en/site/footer/simplified/_jcr_content/root/footer/logo.coreimg.svg/1742373169284/logo-think-ahead.svg","href":"/gb/en.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":88,"y":5686,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/company/acca"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":128,"y":5686,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://twitter.com/ACCAOfficial"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":168,"y":5686,"w":25,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.youtube.com/user/accaofficial"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"opens in a new tab","x":248,"y":5686,"w":24,"h":24,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.facebook.com/ACCA.Official"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":83,"y":5744,"w":86,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/access.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal policies","x":181,"y":5744,"w":96,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/legal.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data protection & cookies","x":44,"y":5780,"w":181,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/privacy.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Advertising","x":237,"y":5780,"w":79,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/advertising.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site map","x":106,"y":5816,"w":61,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/site-map.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":179,"y":5816,"w":75,"h":20,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/gb/en/footertoolbar/contact-us.html"}
+ ]
+}

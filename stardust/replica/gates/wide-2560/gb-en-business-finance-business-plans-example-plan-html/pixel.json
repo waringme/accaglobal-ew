@@ -1,0 +1,120 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-example-plan-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-example-plan-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2154,
+    "mode": "overlap"
+  },
+  "heightDelta": 119,
+  "differingPixels": 88725,
+  "pct": 2.31,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-example-plan-html/diff.png",
+  "masks": [
+    {
+      "yA": 252,
+      "h": 396,
+      "yB": 252
+    },
+    {
+      "yA": 1452,
+      "h": 256,
+      "yB": 1452
+    }
+  ],
+  "maskedRows": 652,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2154,
+      "pct": 1.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.31,
+    "differingPixels": 88725,
+    "compared": {
+      "width": 2560,
+      "height": 2154,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2154,
+        "pct": 1.9,
+        "unaligned": 1.9
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 9.15,
+      "steps": 2,
+      "totalShift": 119
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 9.75%)"
+}

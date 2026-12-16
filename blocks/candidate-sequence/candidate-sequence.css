@@ -1,0 +1,143 @@
+/* candidate-sequence — numbered step boxes (AEM teaser-sequence). Measured on the live source
+ * at 360 / 1440 (gb/en/campaigns/aaa-study-hub-plus-resit-course,
+ * strong-public-services-start-with-strong-public-finance). */
+
+.candidate-sequence {
+  --sequence-pad: 24px;
+  --sequence-band: #fff;
+
+  display: flow-root;
+  margin-bottom: 32px;
+  padding: 0 var(--sequence-pad);
+  background-color: var(--sequence-band);
+  color: #000;
+}
+
+.candidate-sequence.grey {
+  --sequence-band: #fafafa;
+
+  margin-bottom: 0;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.candidate-sequence .sequence-title :is(h1, h2, h3, h4) {
+  margin: 0 0 36px;
+  color: #000;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-sequence .sequence-items {
+  display: flex;
+  flex-direction: column;
+  gap: 92px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-sequence .sequence-item {
+  position: relative;
+  padding: 32px 16px 16px;
+  border: 1px solid #000;
+}
+
+/* chevron to the next step: below the box on mobile, in the column gap from 1024 */
+.candidate-sequence .sequence-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  bottom: -58px;
+  left: calc(50% - 12px);
+  width: 24px;
+  height: 24px;
+  background-color: #000;
+  mask: url("/icons/Chevron-down-big.svg") no-repeat center / contain;
+}
+
+.candidate-sequence .sequence-heading {
+  display: flex;
+  position: absolute;
+  top: -20px;
+  left: 8px;
+  align-items: center;
+  max-width: calc(100% - 16px);
+  padding: 0 8px 0 0;
+  background-color: var(--sequence-band);
+}
+
+.candidate-sequence .sequence-index {
+  flex: 0 0 auto;
+  margin: 0 12px 0 8px;
+  color: #c80000;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+}
+
+.candidate-sequence .sequence-heading .sequence-item-title {
+  margin: 0;
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+}
+
+.candidate-sequence .sequence-desc p {
+  margin: 0;
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .candidate-sequence {
+    --sequence-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .candidate-sequence .sequence-items {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: 72px;
+  }
+
+  .candidate-sequence .sequence-item {
+    padding: 40px 24px 24px;
+  }
+
+  .candidate-sequence .sequence-item:not(:last-child)::after {
+    inset: calc(50% - 12px) -48px auto auto;
+    transform: rotate(-90deg);
+  }
+}
+
+@media (width >= 1320px) {
+  .candidate-sequence {
+    --sequence-pad: 64px;
+  }
+
+  .candidate-sequence:not(.grey) {
+    padding-top: 24px;
+  }
+
+  .candidate-sequence.grey {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .candidate-sequence .sequence-title :is(h1, h2, h3, h4) {
+    margin-bottom: 52px;
+    font-size: 56px;
+    line-height: 64px;
+  }
+}
+
+@media (width >= 1600px) {
+  .candidate-sequence {
+    --sequence-pad: 144px;
+  }
+}

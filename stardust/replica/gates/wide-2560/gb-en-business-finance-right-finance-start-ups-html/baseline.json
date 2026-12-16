@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:32:15.524Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/start-ups.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 2948,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2948,
+    "pct": 11.18,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2948,
+    2948
+  ],
+  "noiseFloor": 11.18,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 396,
+      "pct": 91.6
+    },
+    {
+      "y": 772,
+      "h": 256,
+      "pct": 8.5
+    }
+  ],
+  "variableShare": 22.12,
+  "maskArg": "252:396,772:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:32:51.869Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:32:10.278Z",
+    "contentHash": "sha256:f733dce3b302fba2194245899785d9914fc36bed8d92fbe8c57766f80c7be1d2"
+  }
+}

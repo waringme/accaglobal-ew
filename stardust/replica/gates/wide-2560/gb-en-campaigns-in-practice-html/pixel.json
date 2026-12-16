@@ -1,0 +1,311 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-in-practice-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-in-practice-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8826,
+    "mode": "overlap"
+  },
+  "heightDelta": 705,
+  "differingPixels": 7660520,
+  "pct": 34.35,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-in-practice-html/diff.png",
+  "masks": [
+    {
+      "yA": 8712,
+      "h": 256,
+      "yB": 8712
+    }
+  ],
+  "maskedRows": 114,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 27.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 37.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 24.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 63
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 65
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 14.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 36.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 46
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 71.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 69.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 44.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 20.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 41.9
+    },
+    {
+      "y0": 8500,
+      "y1": 8826,
+      "pct": 2.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 32.79,
+    "differingPixels": 8031693,
+    "compared": {
+      "width": 2560,
+      "height": 9567,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 175,
+        "shift": -31,
+        "cumulative": -31
+      },
+      {
+        "y": 540,
+        "shift": -24,
+        "cumulative": -55
+      },
+      {
+        "y": 732,
+        "shift": -121,
+        "cumulative": -176
+      },
+      {
+        "y": 1078,
+        "shift": -40,
+        "cumulative": -216
+      },
+      {
+        "y": 1674,
+        "shift": -24,
+        "cumulative": -240
+      },
+      {
+        "y": 2247,
+        "shift": -48,
+        "cumulative": -288
+      },
+      {
+        "y": 2528,
+        "shift": -4,
+        "cumulative": -292
+      },
+      {
+        "y": 4121,
+        "shift": 292,
+        "cumulative": 0
+      },
+      {
+        "y": 8826,
+        "shift": -705,
+        "cumulative": -705
+      }
+    ],
+    "maxOffset": 705,
+    "totalShift": 1289,
+    "insertedRows": 292,
+    "deletedRows": 997,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 10.4,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 30,
+        "unaligned": 37.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.1,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 8.5,
+        "unaligned": 63
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.5,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.4,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 25.3,
+        "unaligned": 65
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 46.1,
+        "unaligned": 14.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 11.5,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 36.2,
+        "unaligned": 36.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 46,
+        "unaligned": 46
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 71.7,
+        "unaligned": 71.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 69.2,
+        "unaligned": 69.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 44.3,
+        "unaligned": 44.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 20.2,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 41.9,
+        "unaligned": 41.9
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 16,
+        "unaligned": null
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 100,
+        "unaligned": null
+      },
+      {
+        "y0": 9500,
+        "y1": 9531,
+        "pct": 100,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-in-practice-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 95,
+    "totalShift": 1289,
+    "pass": false
+  },
+  "reason": "pixel aligned 32.79% (unaligned 34.35%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)"
+}

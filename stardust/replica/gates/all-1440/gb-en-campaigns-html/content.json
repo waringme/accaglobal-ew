@@ -1,0 +1,3725 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:19:31.035Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/gb-en-campaigns-html/live-snapshot.json",
+   "capturedAt": "2026-12-15T23:40:00.729Z",
+   "contentHash": "sha256:466e667f754d6697a86f3ae18df3cf442bcaa44839c77ac0206c06ea443c4c1e"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns.html",
+  "at": "2026-12-15T23:40:00.729Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4308,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__utilitybar--inner > div.cmp-header__headline > p",
+    "x": 64,
+    "y": 7,
+    "w": 316,
+    "h": 24,
+    "n": 17,
+    "text": "The global body for professional accountants"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 1158,
+    "y": 6,
+    "w": 63,
+    "h": 24,
+    "n": 24,
+    "text": "about us",
+    "href": "/gb/en/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 1252,
+    "y": 6,
+    "w": 124,
+    "h": 24,
+    "n": 27,
+    "text": "help and support",
+    "href": "/gb/en/help.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-dcf31ce808 > a.cmp-image__link",
+    "x": 64,
+    "y": 37,
+    "w": 64,
+    "h": 64,
+    "n": 36,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-dcf31ce808 > a.cmp-image__link > img.cmp-image__image",
+    "x": 64,
+    "y": 37,
+    "w": 64,
+    "h": 64,
+    "n": 37,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.search-bar-wrapper > div.search-bar-container.collapsed > button.search-icon",
+    "x": 795,
+    "y": 65,
+    "w": 24,
+    "h": 24,
+    "n": 50,
+    "text": "submit search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button.button--primary > a#button-9099b55963",
+    "x": 860,
+    "y": 51,
+    "w": 127,
+    "h": 50,
+    "n": 53,
+    "text": "apply now",
+    "href": "/acca-registration-intro.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button > a#button-605a118d44",
+    "x": 1011,
+    "y": 51,
+    "w": 141,
+    "h": 50,
+    "n": 58,
+    "text": "request info",
+    "href": "/gb/en/study-with-acca/discover-your-potential.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions-extra > div.button--myacca > a#button-afd4136766",
+    "x": 1176,
+    "y": 52,
+    "w": 94,
+    "h": 48,
+    "n": 64,
+    "text": "myacca",
+    "href": "/gb/en/footer-toolbar/myacca.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-region-selector-wrapper > form#header-region-select > div.cmp-region-selector-trigger.selected-country",
+    "x": 1283,
+    "y": 52,
+    "w": 93,
+    "h": 48,
+    "n": 72,
+    "text": "global"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-region-selector-wrapper > form#header-region-select > div.cmp-region-selector-trigger.selected-country",
+    "x": 1283,
+    "y": 52,
+    "w": 93,
+    "h": 48,
+    "n": 72,
+    "label": "region selector, global",
+    "value": "global",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 64,
+    "y": 118,
+    "w": 249,
+    "h": 44,
+    "n": 259,
+    "text": "begin your accountancy journey",
+    "href": "/gb/en/study-with-acca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 313,
+    "y": 118,
+    "w": 160,
+    "h": 44,
+    "n": 302,
+    "text": "our qualifications",
+    "href": "/gb/en/qualifications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 474,
+    "y": 118,
+    "w": 108,
+    "h": 44,
+    "n": 354,
+    "text": "employers",
+    "href": "/gb/en/employer.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 582,
+    "y": 118,
+    "w": 168,
+    "h": 44,
+    "n": 430,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 749,
+    "y": 118,
+    "w": 100,
+    "h": 44,
+    "n": 509,
+    "text": "members",
+    "href": "/gb/en/member.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 849,
+    "y": 118,
+    "w": 97,
+    "h": 44,
+    "n": 635,
+    "text": "students",
+    "href": "/gb/en/student.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 946,
+    "y": 118,
+    "w": 96,
+    "h": 44,
+    "n": 762,
+    "text": "affiliates",
+    "href": "/gb/en/affiliates.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation__group > li.cmp-navigation__item.cmp-navigation__item--level-0 > a.cmp-navigation__item-link",
+    "x": 1041,
+    "y": 118,
+    "w": 167,
+    "h": 44,
+    "n": 814,
+    "text": "policy and insights",
+    "href": "/policy-and-insights.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#list-cards-58cd8f0edc > div.cmp-list-cards__headline > p",
+    "x": 64,
+    "y": 226,
+    "w": 1312,
+    "h": 32,
+    "n": 944,
+    "text": "Getting started"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > div.cmp-list-cards__title",
+    "x": 64,
+    "y": 322,
+    "w": 640,
+    "h": 28,
+    "n": 948,
+    "text": "Tuition and study options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > p.cmp-list-cards__description",
+    "x": 64,
+    "y": 362,
+    "w": 640,
+    "h": 48,
+    "n": 949,
+    "text": "Study full-time, part-time, or online – wherever you are. Pick the approach that"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > a.cmp-list-cards__item-link",
+    "x": 64,
+    "y": 422,
+    "w": 125,
+    "h": 44,
+    "n": 950,
+    "text": "compare options",
+    "href": "/gb/en/student/tuition-study-options.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > div.cmp-list-cards__title",
+    "x": 736,
+    "y": 322,
+    "w": 640,
+    "h": 28,
+    "n": 953,
+    "text": "Approved Learning Partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > p.cmp-list-cards__description",
+    "x": 736,
+    "y": 362,
+    "w": 640,
+    "h": 48,
+    "n": 954,
+    "text": "Join one of our Approved Learning Partners to maximise your chances of success w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-list-cards__item > div > a.cmp-list-cards__item-link",
+    "x": 736,
+    "y": 422,
+    "w": 119,
+    "h": 44,
+    "n": 955,
+    "text": "search directory",
+    "href": "/gb/en/student/tuition-study-options/approved-learning-partners.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-cards__footer > div.button.button--arrow-right > a.cmp-button",
+    "x": 64,
+    "y": 514,
+    "w": 147,
+    "h": 58,
+    "n": 958,
+    "text": "view more",
+    "href": "/gb/en/campaigns/getting-started.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 64,
+    "y": 700,
+    "w": 1312,
+    "h": 48,
+    "n": 964,
+    "text": "Why accountancy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 64,
+    "y": 796,
+    "w": 1312,
+    "h": 64,
+    "n": 965,
+    "level": 3,
+    "text": "be in demand, anywhere"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-dce05d8c0d-image > img.cmp-image__image",
+    "x": 64,
+    "y": 908,
+    "w": 551,
+    "h": 458,
+    "n": 969,
+    "text": "sailboat sailing towards urban shoreline",
+    "file": "cityscape-with-boat"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 908,
+    "w": 729,
+    "h": 160,
+    "n": 972,
+    "text": "Business and economies worldwide depend on accountants to create and deliver fin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 1084,
+    "w": 729,
+    "h": 128,
+    "n": 973,
+    "text": "Although, a career in accountancy means more than limitless opportunity for care"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 1228,
+    "w": 729,
+    "h": 32,
+    "n": 974,
+    "text": "So, want a career where you can see, do, make and give more?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-default-dce05d8c0d-cta-e76ab9c8c9",
+    "x": 647,
+    "y": 1308,
+    "w": 213,
+    "h": 58,
+    "n": 976,
+    "text": "find out more",
+    "href": "/content/accaglobal/gb/en/campaigns/your-career/why-accountancy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-7de401a36d > div.cmp-teaser__content > p.cmp-teaser__pretitle",
+    "x": 289,
+    "y": 1493,
+    "w": 838,
+    "h": 28,
+    "n": 982,
+    "text": "By All Accounts..."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-7de401a36d > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 289,
+    "y": 1525,
+    "w": 832,
+    "h": 40,
+    "n": 983,
+    "level": 3,
+    "text": "‘is accountancy boring?’"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 289,
+    "y": 1569,
+    "w": 832,
+    "h": 24,
+    "n": 985,
+    "text": "Join us for our brand new podcast series to explore this and other topics."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-7de401a36d-cta-e9b254a2f4",
+    "x": 1151,
+    "y": 1514,
+    "w": 208,
+    "h": 58,
+    "n": 987,
+    "text": "listen now",
+    "href": "/content/accaglobal/gb/en/campaigns/by-all-accounts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-7de401a36d-image > img.cmp-image__image",
+    "x": 105,
+    "y": 1471,
+    "w": 144,
+    "h": 144,
+    "n": 992,
+    "text": "by all accounts logo",
+    "file": "by-all-accounts-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs.panelcontainer > div#tabs-6029ee26a4 > div.cmp-tabs__headline",
+    "x": 64,
+    "y": 1784,
+    "w": 1312,
+    "h": 48,
+    "n": 995,
+    "text": "Find your starting point"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-6029ee26a4-item-7da0983388-tab",
+    "x": 64,
+    "y": 1880,
+    "w": 384,
+    "h": 68,
+    "n": 998,
+    "label": "tab selected",
+    "value": "school leaver",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.aem-GridColumn > div#text-af49e08bb4 > p",
+    "x": 480,
+    "y": 1880,
+    "w": 832,
+    "h": 64,
+    "n": 1007,
+    "text": "Depending on the qualification you have left school with, you will either join u"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.aem-GridColumn > div#text-af49e08bb4 > p",
+    "x": 480,
+    "y": 1968,
+    "w": 832,
+    "h": 96,
+    "n": 1008,
+    "text": "To start studying for our Applied Knowledge exams you must be qualified to unive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--dark > a#button-3dac05ce2e",
+    "x": 480,
+    "y": 2088,
+    "w": 195,
+    "h": 58,
+    "n": 1010,
+    "text": "foundations",
+    "href": "/gb/en/qualifications/glance/foundation-level.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--dark > a#button-0c01c1d32e",
+    "x": 480,
+    "y": 2178,
+    "w": 351,
+    "h": 58,
+    "n": 1015,
+    "text": "applied knowledge and skills",
+    "href": "/content/accaglobal/gb/en/campaigns/our-qualifications/fundamentals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > p.cmp-teaser__pretitle",
+    "x": 64,
+    "y": 2476,
+    "w": 896,
+    "h": 48,
+    "n": 1058,
+    "text": "Your career"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 64,
+    "y": 2572,
+    "w": 896,
+    "h": 128,
+    "n": 1059,
+    "level": 1,
+    "text": "the world’s leading body for professional accountants."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-fdaa626b21-image > img.cmp-image__image",
+    "x": 0,
+    "y": 2300,
+    "w": 1440,
+    "h": 400,
+    "n": 1062,
+    "text": "falkirk wheel at night",
+    "file": "falkirk-wheel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 2748,
+    "w": 1024,
+    "h": 40,
+    "n": 1066,
+    "text": "When you choose to study with ACCA, you choose a future full of possibilities."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-fdaa626b21-cta-9e285ed9ab",
+    "x": 64,
+    "y": 2836,
+    "w": 217,
+    "h": 58,
+    "n": 1068,
+    "text": "discover more",
+    "href": "/content/accaglobal/gb/en/campaigns/your-career"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-default.aem-GridColumn > div#list-a1d62d3081 > div.cmp-list-default__headline",
+    "x": 64,
+    "y": 3022,
+    "w": 1312,
+    "h": 48,
+    "n": 1073,
+    "text": "Our blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__footer > div.button.button--link > a.cmp-button.cmp-list-default__btn-view-more",
+    "x": 1151,
+    "y": 3166,
+    "w": 225,
+    "h": 40,
+    "n": 1079,
+    "text": "read more from the blog",
+    "href": "/gb/en/campaigns/blog.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 104,
+    "y": 3311,
+    "w": 1232,
+    "h": 24,
+    "n": 1086,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 608,
+    "y": 3351,
+    "w": 225,
+    "h": 231,
+    "n": 1092,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 608,
+    "y": 3351,
+    "w": 225,
+    "h": 225,
+    "n": 1093,
+    "text": "",
+    "file": ";libID=5599508"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-4e1f8f6c15 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 64,
+    "y": 3744,
+    "w": 832,
+    "h": 40,
+    "n": 1100,
+    "level": 3,
+    "text": "direct to your inbox"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 3788,
+    "w": 832,
+    "h": 24,
+    "n": 1102,
+    "text": "Stay up to date with our industry newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-4e1f8f6c15-cta-74422f9612",
+    "x": 1200,
+    "y": 3749,
+    "w": 176,
+    "h": 58,
+    "n": 1104,
+    "text": "subscribe",
+    "href": "/content/accaglobal/gb/en/campaigns/discover-your-potential"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-ac673c3bf4 > p.cmp-list__headline-text",
+    "x": 64,
+    "y": 3918,
+    "w": 166,
+    "h": 24,
+    "n": 1117,
+    "text": "Our sites"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 64,
+    "y": 3957,
+    "w": 62,
+    "h": 20,
+    "n": 1121,
+    "text": "myacca",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 64,
+    "y": 3994,
+    "w": 107,
+    "h": 20,
+    "n": 1125,
+    "text": "acca learning",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 64,
+    "y": 4031,
+    "w": 101,
+    "h": 20,
+    "n": 1129,
+    "text": "acca careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 64,
+    "y": 4068,
+    "w": 166,
+    "h": 20,
+    "n": 1133,
+    "text": "acca career navigator",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-2ca6305707 > p.cmp-list__headline-text",
+    "x": 499,
+    "y": 3918,
+    "w": 163,
+    "h": 24,
+    "n": 1138,
+    "text": "Useful links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 499,
+    "y": 3957,
+    "w": 116,
+    "h": 20,
+    "n": 1142,
+    "text": "make a payment",
+    "href": "/gb/en/footertoolbar/payment.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 499,
+    "y": 3994,
+    "w": 163,
+    "h": 20,
+    "n": 1146,
+    "text": "acca-x online courses",
+    "href": "/global/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 499,
+    "y": 4031,
+    "w": 134,
+    "h": 20,
+    "n": 1150,
+    "text": "find an accountant",
+    "href": "/gb/en/member/find-an-accountant.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 499,
+    "y": 4068,
+    "w": 113,
+    "h": 20,
+    "n": 1154,
+    "text": "acca rulebook",
+    "href": "/gb/en/member/standards/rules-and-standards.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__top-item > div#footer-links-830044ba56 > p.cmp-list__headline-text",
+    "x": 931,
+    "y": 3918,
+    "w": 175,
+    "h": 24,
+    "n": 1159,
+    "text": "Most popular"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-list__item > a.cmp-list__item-link > span.cmp-list__item-title",
+    "x": 931,
+    "y": 3957,
+    "w": 130,
+    "h": 20,
+    "n": 1164,
+    "text": "Policy and insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 931,
+    "y": 3994,
+    "w": 134,
+    "h": 20,
+    "n": 1167,
+    "text": "acca qualification",
+    "href": "/gb/en/qualifications/glance/acca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 931,
+    "y": 4031,
+    "w": 175,
+    "h": 20,
+    "n": 1171,
+    "text": "member events and cpd",
+    "href": "/learning-and-events.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-list__list > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 931,
+    "y": 4068,
+    "w": 136,
+    "h": 20,
+    "n": 1175,
+    "text": "supporting ukraine",
+    "href": "/gb/en/cam/ukraine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-e1b6d90000 > a.cmp-image__link",
+    "x": 1280,
+    "y": 4153,
+    "w": 96,
+    "h": 10,
+    "n": 1184,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-0c09ccb073",
+    "x": 64,
+    "y": 4146,
+    "w": 24,
+    "h": 24,
+    "n": 1188,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-822a0a06e2",
+    "x": 104,
+    "y": 4146,
+    "w": 25,
+    "h": 24,
+    "n": 1192,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-990e770e7f",
+    "x": 144,
+    "y": 4146,
+    "w": 25,
+    "h": 24,
+    "n": 1196,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-8adcddf661",
+    "x": 184,
+    "y": 4146,
+    "w": 25,
+    "h": 24,
+    "n": 1200,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-0f14b3fde4",
+    "x": 224,
+    "y": 4146,
+    "w": 24,
+    "h": 24,
+    "n": 1204,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 371,
+    "y": 4238,
+    "w": 86,
+    "h": 20,
+    "n": 1213,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 481,
+    "y": 4238,
+    "w": 96,
+    "h": 20,
+    "n": 1216,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 601,
+    "y": 4238,
+    "w": 181,
+    "h": 20,
+    "n": 1219,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 806,
+    "y": 4238,
+    "w": 79,
+    "h": 20,
+    "n": 1222,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 909,
+    "y": 4238,
+    "w": 61,
+    "h": 20,
+    "n": 1225,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 994,
+    "y": 4238,
+    "w": 75,
+    "h": 20,
+    "n": 1228,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 1396,
+    "y": 260,
+    "w": 50,
+    "h": 44,
+    "n": 1245,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 1247,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 1247,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 14,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1446,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 74,
+    "controls": 56,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns",
+  "at": "2026-12-16T10:19:30.974Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4371,
+  "root": "main",
+  "items": [
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-utilitybar-inner > div.cmp-header-headline > p",
+    "x": 64,
+    "y": 6,
+    "w": 316,
+    "h": 24,
+    "text": "The global body for professional accountants"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-header-mininav-list > li > a.cmp-header-mininav-link",
+    "x": 1158,
+    "y": 8,
+    "w": 63,
+    "h": 20,
+    "text": "about us",
+    "href": "/gb/en/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-header-mininav-list > li > a.cmp-header-mininav-link",
+    "x": 1252,
+    "y": 8,
+    "w": 124,
+    "h": 20,
+    "text": "help and support",
+    "href": "/gb/en/help.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 64,
+    "y": 37,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 64,
+    "y": 37,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls-right > div.cmp-header-actions > a.cmp-header-apply",
+    "x": 848,
+    "y": 51,
+    "w": 127,
+    "h": 50,
+    "text": "apply now",
+    "href": "/acca-registration-intro.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-actions > div.cmp-header-actions-extra > a.cmp-header-myacca",
+    "x": 999,
+    "y": 51,
+    "w": 141,
+    "h": 50,
+    "text": "request info",
+    "href": "/gb/en/study-with-acca/discover-your-potential.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-actions > div.cmp-header-actions-extra > a.cmp-header-myacca",
+    "x": 1164,
+    "y": 52,
+    "w": 94,
+    "h": 48,
+    "text": "myacca",
+    "href": "/gb/en/footer-toolbar/myacca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-actions-extra > div.cmp-header-country-selector > a.rf-country-selector-trigger",
+    "x": 1283,
+    "y": 52,
+    "w": 93,
+    "h": 48,
+    "text": "global",
+    "href": "/gb/en/campaigns"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 64,
+    "y": 118,
+    "w": 249,
+    "h": 44,
+    "text": "begin your accountancy journey",
+    "href": "/gb/en/study-with-acca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 313,
+    "y": 118,
+    "w": 160,
+    "h": 44,
+    "text": "our qualifications",
+    "href": "/gb/en/qualifications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 474,
+    "y": 118,
+    "w": 108,
+    "h": 44,
+    "text": "employers",
+    "href": "/gb/en/employer.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 582,
+    "y": 118,
+    "w": 168,
+    "h": 44,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 749,
+    "y": 118,
+    "w": 100,
+    "h": 44,
+    "text": "members",
+    "href": "/gb/en/member.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 849,
+    "y": 118,
+    "w": 97,
+    "h": 44,
+    "text": "students",
+    "href": "/gb/en/student.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 946,
+    "y": 118,
+    "w": 96,
+    "h": 44,
+    "text": "affiliates",
+    "href": "/gb/en/affiliates.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-navigation-group-level-0 > li.cmp-navigation-item.cmp-navigation-item-level-0 > a.cmp-navigation-link-level-0",
+    "x": 1041,
+    "y": 118,
+    "w": 167,
+    "h": 44,
+    "text": "policy and insights",
+    "href": "/policy-and-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-inner > div.cards-head > h2#getting-started",
+    "x": 64,
+    "y": 226,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "getting started"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-title > h3#tuition-and-study-options",
+    "x": 64,
+    "y": 322,
+    "w": 640,
+    "h": 28,
+    "level": 3,
+    "text": "tuition and study options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-description > p",
+    "x": 64,
+    "y": 362,
+    "w": 640,
+    "h": 48,
+    "text": "Study full-time, part-time, or online – wherever you are. Pick the approach that"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-actions > p > a.cards-link",
+    "x": 64,
+    "y": 422,
+    "w": 125,
+    "h": 32,
+    "text": "compare options",
+    "href": "/gb/en/student/tuition-study-options.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-title > h3#approved-learning-partners",
+    "x": 736,
+    "y": 322,
+    "w": 640,
+    "h": 28,
+    "level": 3,
+    "text": "approved learning partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-description > p",
+    "x": 736,
+    "y": 362,
+    "w": 640,
+    "h": 48,
+    "text": "Join one of our Approved Learning Partners to maximise your chances of success w"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-actions > p > a.cards-link",
+    "x": 736,
+    "y": 422,
+    "w": 119,
+    "h": 32,
+    "text": "search directory",
+    "href": "/gb/en/student/tuition-study-options/approved-learning-partners.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-more > p > a.cards-more-button",
+    "x": 64,
+    "y": 502,
+    "w": 147,
+    "h": 58,
+    "text": "view more",
+    "href": "/gb/en/campaigns/getting-started.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 64,
+    "y": 688,
+    "w": 1312,
+    "h": 48,
+    "text": "Why accountancy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#be-in-demand-anywhere",
+    "x": 64,
+    "y": 784,
+    "w": 1312,
+    "h": 64,
+    "level": 3,
+    "text": "be in demand, anywhere"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 896,
+    "w": 729,
+    "h": 160,
+    "text": "Business and economies worldwide depend on accountants to create and deliver fin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 1072,
+    "w": 729,
+    "h": 128,
+    "text": "Although, a career in accountancy means more than limitless opportunity for care"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 1216,
+    "w": 729,
+    "h": 32,
+    "text": "So, want a career where you can see, do, make and give more?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 647,
+    "y": 1296,
+    "w": 213,
+    "h": 58,
+    "text": "find out more",
+    "href": "/content/accaglobal/gb/en/campaigns/your-career/why-accountancy"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 64,
+    "y": 896,
+    "w": 551,
+    "h": 458,
+    "text": "sailboat sailing towards urban shoreline",
+    "file": "media_161dd6a93166e078dc9ca07925dd43ca39"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 289,
+    "y": 1481,
+    "w": 832,
+    "h": 28,
+    "text": "By All Accounts..."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#is-accountancy-boring",
+    "x": 289,
+    "y": 1513,
+    "w": 832,
+    "h": 40,
+    "level": 3,
+    "text": "‘is accountancy boring?’"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 289,
+    "y": 1557,
+    "w": 832,
+    "h": 24,
+    "text": "Join us for our brand new podcast series to explore this and other topics."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 1151,
+    "y": 1502,
+    "w": 208,
+    "h": 58,
+    "text": "listen now",
+    "href": "/content/accaglobal/gb/en/campaigns/by-all-accounts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 105,
+    "y": 1459,
+    "w": 144,
+    "h": 144,
+    "text": "by all accounts logo",
+    "file": "media_181845bb74de27912274f7c8c91e9afb02"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-inner > div.tabs-headline > p",
+    "x": 64,
+    "y": 1772,
+    "w": 1312,
+    "h": 32,
+    "text": "Find your starting point"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0",
+    "x": 64,
+    "y": 1868,
+    "w": 384,
+    "h": 68,
+    "label": "tab selected",
+    "value": "school leaver",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 480,
+    "y": 1868,
+    "w": 832,
+    "h": 64,
+    "text": "Depending on the qualification you have left school with, you will either join u"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > div#tabs-1-panel-0 > p",
+    "x": 480,
+    "y": 1956,
+    "w": 832,
+    "h": 96,
+    "text": "To start studying for our Applied Knowledge exams you must be qualified to unive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-actions > p > a.tabs-cta",
+    "x": 480,
+    "y": 2076,
+    "w": 195,
+    "h": 58,
+    "text": "foundations",
+    "href": "/gb/en/qualifications/glance/foundation-level.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-actions > p > a.tabs-cta",
+    "x": 480,
+    "y": 2134,
+    "w": 351,
+    "h": 58,
+    "text": "applied knowledge and skills",
+    "href": "/content/accaglobal/gb/en/campaigns/our-qualifications/fundamentals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 64,
+    "y": 2432,
+    "w": 1312,
+    "h": 48,
+    "text": "Your career"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#the-worlds-leading-body-for-professional-accountants",
+    "x": 64,
+    "y": 2528,
+    "w": 896,
+    "h": 128,
+    "level": 1,
+    "text": "the world’s leading body for professional accountants."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 2704,
+    "w": 1024,
+    "h": 40,
+    "text": "When you choose to study with ACCA, you choose a future full of possibilities."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 64,
+    "y": 2792,
+    "w": 181,
+    "h": 58,
+    "text": "discover more",
+    "href": "/content/accaglobal/gb/en/campaigns/your-career"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 2256,
+    "w": 1440,
+    "h": 400,
+    "text": "falkirk wheel at night",
+    "file": "media_18fe82f27ce7d5d9ce8ede6b71da427db6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > h2#our-blog",
+    "x": 64,
+    "y": 3042,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "our blog"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-more > p > a",
+    "x": 1151,
+    "y": 3138,
+    "w": 225,
+    "h": 40,
+    "text": "read more from the blog",
+    "href": "/gb/en/campaigns/blog.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 104,
+    "y": 3347,
+    "w": 1232,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 608,
+    "y": 3387,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 608,
+    "y": 3387,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5727081"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#direct-to-your-inbox",
+    "x": 64,
+    "y": 3762,
+    "w": 832,
+    "h": 40,
+    "level": 3,
+    "text": "direct to your inbox"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 3806,
+    "w": 832,
+    "h": 24,
+    "text": "Stay up to date with our industry newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 1200,
+    "y": 3767,
+    "w": 200,
+    "h": 58,
+    "text": "subscribe",
+    "href": "/content/accaglobal/gb/en/campaigns/discover-your-potential"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > p.cmp-footer-top-item-text",
+    "x": 64,
+    "y": 3982,
+    "w": 166,
+    "h": 24,
+    "text": "Our sites"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-0 > li > a",
+    "x": 64,
+    "y": 4020,
+    "w": 62,
+    "h": 20,
+    "text": "myacca",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-0 > li > a",
+    "x": 64,
+    "y": 4057,
+    "w": 107,
+    "h": 20,
+    "text": "acca learning",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-0 > li > a",
+    "x": 64,
+    "y": 4094,
+    "w": 101,
+    "h": 20,
+    "text": "acca careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-0 > li > a",
+    "x": 64,
+    "y": 4131,
+    "w": 166,
+    "h": 20,
+    "text": "acca career navigator",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > p.cmp-footer-top-item-text",
+    "x": 499,
+    "y": 3982,
+    "w": 163,
+    "h": 24,
+    "text": "Useful links"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-1 > li > a",
+    "x": 499,
+    "y": 4020,
+    "w": 116,
+    "h": 20,
+    "text": "make a payment",
+    "href": "/gb/en/footertoolbar/payment.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-1 > li > a",
+    "x": 499,
+    "y": 4057,
+    "w": 163,
+    "h": 20,
+    "text": "acca-x online courses",
+    "href": "/global/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-1 > li > a",
+    "x": 499,
+    "y": 4094,
+    "w": 134,
+    "h": 20,
+    "text": "find an accountant",
+    "href": "/gb/en/member/find-an-accountant.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-1 > li > a",
+    "x": 499,
+    "y": 4131,
+    "w": 113,
+    "h": 20,
+    "text": "acca rulebook",
+    "href": "/gb/en/member/standards/rules-and-standards.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > p.cmp-footer-top-item-text",
+    "x": 931,
+    "y": 3982,
+    "w": 175,
+    "h": 24,
+    "text": "Most popular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-2 > li > a",
+    "x": 931,
+    "y": 4020,
+    "w": 130,
+    "h": 20,
+    "text": "policy and insights",
+    "href": "/gb/en/professional-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-2 > li > a",
+    "x": 931,
+    "y": 4057,
+    "w": 134,
+    "h": 20,
+    "text": "acca qualification",
+    "href": "/gb/en/qualifications/glance/acca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-2 > li > a",
+    "x": 931,
+    "y": 4094,
+    "w": 175,
+    "h": 20,
+    "text": "member events and cpd",
+    "href": "/learning-and-events.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#footer-links-2 > li > a",
+    "x": 931,
+    "y": 4131,
+    "w": 136,
+    "h": 20,
+    "text": "supporting ukraine",
+    "href": "/gb/en/cam/ukraine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 1280,
+    "y": 4212,
+    "w": 96,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 64,
+    "y": 4210,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 104,
+    "y": 4210,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 144,
+    "y": 4210,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 184,
+    "y": 4210,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 224,
+    "y": 4210,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 371,
+    "y": 4301,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 481,
+    "y": 4301,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 601,
+    "y": 4301,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 806,
+    "y": 4301,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 909,
+    "y": 4301,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 994,
+    "y": 4301,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 72,
+    "controls": 53,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "be in demand, anywhere",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 4,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "‘is accountancy boring?’",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "the world’s leading body for professional accountants.",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "direct to your inbox",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"getting started\" (y 226) has no origin heading",
+   "text": "getting started"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"tuition and study options\" (y 322) has no origin heading",
+   "text": "tuition and study options"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"approved learning partners\" (y 322) has no origin heading",
+   "text": "approved learning partners"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"our blog\" (y 3042) has no origin heading",
+   "text": "our blog"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"the world’s leading body for professional accountants.\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 4,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 64,
+    "y": 9,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 1158,
+    "y": 9,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 1252,
+    "y": 9,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 885,
+    "y": 66,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 1036,
+    "y": 66,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 1208,
+    "y": 66,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1295,
+    "y": 66,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 128,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 329,
+    "y": 128,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 490,
+    "y": 128,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 598,
+    "y": 128,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 765,
+    "y": 128,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 128,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 962,
+    "y": 128,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 1057,
+    "y": 128,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 227,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 324,
+    "w": 234,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 364,
+    "w": 604,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 388,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 428,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 324,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 736,
+    "y": 364,
+    "w": 638,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 388,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 428,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 531,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 701,
+    "w": 192,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 793,
+    "w": 638,
+    "h": 69
+   },
+   {
+    "x": 647,
+    "y": 912,
+    "w": 712,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 944,
+    "w": 702,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 976,
+    "w": 705,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1008,
+    "w": 728,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1040,
+    "w": 182,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1088,
+    "w": 727,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1120,
+    "w": 685,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1152,
+    "w": 656,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1184,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1232,
+    "w": 552,
+    "h": 24
+   },
+   {
+    "x": 672,
+    "y": 1325,
+    "w": 127,
+    "h": 24
+   },
+   {
+    "x": 289,
+    "y": 1495,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 289,
+    "y": 1525,
+    "w": 348,
+    "h": 39
+   },
+   {
+    "x": 289,
+    "y": 1571,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 1531,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1785,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 1902,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 1970,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2038,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1884,
+    "w": 810,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1916,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1972,
+    "w": 756,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2004,
+    "w": 814,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2036,
+    "w": 397,
+    "h": 24
+   },
+   {
+    "x": 505,
+    "y": 2105,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 505,
+    "y": 2195,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2477,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2569,
+    "w": 732,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 2633,
+    "w": 663,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 2753,
+    "w": 817,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 2853,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3023,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 1151,
+    "y": 3174,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 3313,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3744,
+    "w": 285,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 3790,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 1225,
+    "y": 3766,
+    "w": 90,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3920,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3957,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3994,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4031,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4068,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 3920,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 3957,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 3994,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4031,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4068,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 3920,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 3957,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 3994,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4031,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4068,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 4238,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 4238,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 4238,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 4238,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 4238,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 4238,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 1414,
+    "y": 321,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1409,
+    "y": 352,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 64,
+    "y": 8,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 1158,
+    "y": 8,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 1252,
+    "y": 8,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 873,
+    "y": 66,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 1024,
+    "y": 66,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 1196,
+    "y": 66,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 1295,
+    "y": 66,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 128,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 329,
+    "y": 128,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 490,
+    "y": 128,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 598,
+    "y": 128,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 765,
+    "y": 128,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 128,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 962,
+    "y": 128,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 1057,
+    "y": 128,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 227,
+    "w": 164,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 324,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 364,
+    "w": 604,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 388,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 428,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 324,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 736,
+    "y": 364,
+    "w": 638,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 388,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 736,
+    "y": 428,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 519,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 689,
+    "w": 192,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 781,
+    "w": 638,
+    "h": 69
+   },
+   {
+    "x": 647,
+    "y": 900,
+    "w": 712,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 932,
+    "w": 702,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 964,
+    "w": 705,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 996,
+    "w": 728,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1028,
+    "w": 182,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1076,
+    "w": 727,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1108,
+    "w": 685,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1140,
+    "w": 656,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1172,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1220,
+    "w": 552,
+    "h": 24
+   },
+   {
+    "x": 672,
+    "y": 1313,
+    "w": 127,
+    "h": 24
+   },
+   {
+    "x": 289,
+    "y": 1483,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 289,
+    "y": 1513,
+    "w": 348,
+    "h": 39
+   },
+   {
+    "x": 289,
+    "y": 1559,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 1519,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1773,
+    "w": 254,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 1890,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 1958,
+    "w": 138,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2026,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1872,
+    "w": 810,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1904,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1960,
+    "w": 756,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1992,
+    "w": 814,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2024,
+    "w": 397,
+    "h": 24
+   },
+   {
+    "x": 505,
+    "y": 2093,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 505,
+    "y": 2151,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2433,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2525,
+    "w": 732,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 2589,
+    "w": 663,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 2709,
+    "w": 817,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 2809,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3043,
+    "w": 95,
+    "h": 29
+   },
+   {
+    "x": 1151,
+    "y": 3146,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 3349,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 3762,
+    "w": 285,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 3808,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 1237,
+    "y": 3784,
+    "w": 90,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3984,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4020,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4057,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4094,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 4131,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 3984,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4020,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4057,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4094,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 499,
+    "y": 4131,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 3984,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4020,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4057,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4094,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 931,
+    "y": 4131,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 4301,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 4301,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 4301,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 4301,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 4301,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 4301,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

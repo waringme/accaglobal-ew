@@ -1,0 +1,117 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-list-default",
+  "title": "Campaign list of page teasers",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "grid",
+      "class": "grid",
+      "description": "image cards, four to a row"
+    },
+    {
+      "name": "split",
+      "class": "split",
+      "description": "image beside text, two to a row"
+    },
+    {
+      "name": "featured",
+      "class": "featured",
+      "description": "first item large on the left, the rest a ruled list on the right"
+    },
+    {
+      "name": "grey",
+      "class": "grey",
+      "description": "grey band"
+    },
+    {
+      "name": "inset",
+      "class": "inset",
+      "description": "grey box inside the page padding"
+    },
+    {
+      "name": "rule",
+      "class": "rule",
+      "description": "closing rule under the list"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".list-inner"
+    },
+    {
+      "part": "head",
+      "selector": ".list-head",
+      "description": "the list headline (h2, accent bar)"
+    },
+    {
+      "part": "body",
+      "selector": ".list-body"
+    },
+    {
+      "part": "items",
+      "selector": ".list-items",
+      "description": "the item list (.list-rest: the ruled list beside the featured item)"
+    },
+    {
+      "part": "item",
+      "selector": ".list-item",
+      "description": "one teaser; the whole item is its title link hit area (.list-item-anchor)"
+    },
+    {
+      "part": "content",
+      "selector": ".list-item-content",
+      "description": "h3 title link + description"
+    },
+    {
+      "part": "arrow",
+      "selector": ".list-item-arrow"
+    },
+    {
+      "part": "more",
+      "selector": ".list-more",
+      "description": "the more link under the list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "headline",
+      "type": "text",
+      "part": "head",
+      "description": "heading row without a link"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "items",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "item"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "content",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "content"
+        }
+      ]
+    },
+    {
+      "name": "more",
+      "type": "link",
+      "part": "more",
+      "description": "a row holding one lone link only"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2434,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 67395,
+  "pct": 1.48,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html/diff.png",
+  "masks": [
+    {
+      "yA": 252,
+      "h": 496,
+      "yB": 252
+    },
+    {
+      "yA": 872,
+      "h": 156,
+      "yB": 872
+    }
+  ],
+  "maskedRows": 652,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2434,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.44,
+    "differingPixels": 65967,
+    "compared": {
+      "width": 2560,
+      "height": 1786,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1317,
+        "shift": -3,
+        "cumulative": -3
+      },
+      {
+        "y": 1989,
+        "shift": 4,
+        "cumulative": 1
+      },
+      {
+        "y": 2343,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 3,
+    "totalShift": 8,
+    "insertedRows": 4,
+    "deletedRows": 4,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.5,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.4,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.5,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2434,
+        "pct": 0.3,
+        "unaligned": 0.5
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 24,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 13.25%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+      "source": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "30e78310d1d25cd7",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "7334b00b586ff0af",
+      "instruments": "5014c7b0f991df80",
+      "page content": "c04afce0587e6515",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 75,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T12:17:20.801Z"
+  }
+}

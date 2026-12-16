@@ -1,0 +1,542 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T07:25:07.211Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course.html",
+  "at": "2026-12-16T06:39:38.835Z",
+  "docH": 9321
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+  "at": "2026-12-16T07:25:07.132Z",
+  "docH": 9339
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-031e6d2b02"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "text:important information",
+       "role": "text",
+       "text": "important information",
+       "edsText": "important information",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:supported exam variants",
+       "role": "heading",
+       "text": "supported exam variants",
+       "edsText": "supported exam variants",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 57,
+        "w": 262,
+        "h": 64
+       },
+       "eds": {
+        "x": 25,
+        "y": 57,
+        "w": 262,
+        "h": 64,
+        "sel": "h2#supported-exam-variants",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:fro students siting aaa, this resit cour",
+       "role": "text",
+       "text": "fro students siting aaa, this resit course supports students",
+       "edsText": "fro students siting aaa, this resit course supports students",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 137,
+        "w": 262,
+        "h": 96
+       },
+       "eds": {
+        "x": 25,
+        "y": 137,
+        "w": 262,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:international (int)",
+       "role": "text",
+       "text": "international (int)",
+       "edsText": "international (int)",
+       "byPosition": false,
+       "origin": {
+        "x": 52,
+        "y": 187,
+        "w": 131,
+        "h": 20
+       },
+       "eds": {
+        "x": 25,
+        "y": 187,
+        "w": 131,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": -27,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1748,
+       "w": 312,
+       "h": 258
+      },
+      "eds": {
+       "x": 24,
+       "y": 1764,
+       "w": 312,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-7f43a3a71c"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "heading:how study hub+ differs from study hub",
+       "role": "heading",
+       "text": "how study hub+ differs from study hub",
+       "edsText": "how study hub+ differs from study hub",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 262,
+        "h": 64,
+        "sel": "h3#how-study-hub-differs-from-study-hub",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "text:online structured learning programme",
+       "role": "text",
+       "text": "online structured learning programme",
+       "edsText": "online structured learning programme",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 105,
+        "w": 238,
+        "h": 48
+       },
+       "eds": {
+        "x": 49,
+        "y": 105,
+        "w": 238,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:technical videos with supporting notes",
+       "role": "text",
+       "text": "technical videos with supporting notes",
+       "edsText": "technical videos with supporting notes",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 165,
+        "w": 238,
+        "h": 48
+       },
+       "eds": {
+        "x": 49,
+        "y": 165,
+        "w": 238,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:exam technique guidance",
+       "role": "text",
+       "text": "exam technique guidance",
+       "edsText": "exam technique guidance",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 225,
+        "w": 238,
+        "h": 24
+       },
+       "eds": {
+        "x": 49,
+        "y": 225,
+        "w": 238,
+        "h": 24,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:exam question walkthrough videos",
+       "role": "text",
+       "text": "exam question walkthrough videos",
+       "edsText": "exam question walkthrough videos",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 261,
+        "w": 238,
+        "h": 48
+       },
+       "eds": {
+        "x": 49,
+        "y": 261,
+        "w": 238,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:weekly marked homework with personalised",
+       "role": "text",
+       "text": "weekly marked homework with personalised feedback",
+       "edsText": "weekly marked homework with personalised feedback",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 321,
+        "w": 238,
+        "h": 48
+       },
+       "eds": {
+        "x": 49,
+        "y": 321,
+        "w": 238,
+        "h": 48,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:expert acca tutor support",
+       "role": "text",
+       "text": "expert acca tutor support",
+       "edsText": "expert acca tutor support",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 381,
+        "w": 238,
+        "h": 24
+       },
+       "eds": {
+        "x": 49,
+        "y": 381,
+        "w": 238,
+        "h": 24,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:study hub+ logo",
+       "role": "image",
+       "text": "study hub+ logo",
+       "edsText": "study hub+ logo",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 453,
+        "w": 132,
+        "h": 132
+       },
+       "eds": {
+        "x": 25,
+        "y": 453,
+        "w": 132,
+        "h": 132,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 25,
+       "y": 453,
+       "w": 262,
+       "h": 132,
+       "absY": 5351,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 4905,
+       "w": 312,
+       "h": 610
+      },
+      "eds": {
+       "x": 24,
+       "y": 4898,
+       "w": 312,
+       "h": 610
+      },
+      "dx": 0,
+      "dy": -7,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 11,
+  "off": 1,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 1
+ }
+}

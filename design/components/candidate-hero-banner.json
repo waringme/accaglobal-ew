@@ -1,0 +1,46 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-hero-banner",
+  "title": "Hero banner",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".hero-banner-media",
+      "description": "full-bleed photo, darkened 50 %, cropped top centre"
+    },
+    {
+      "part": "title",
+      "selector": ".hero-banner-title",
+      "description": "centred page title; CSS adds the pink full stop"
+    },
+    {
+      "part": "text",
+      "selector": ".hero-banner-text",
+      "description": "optional centred line under the title"
+    }
+  ],
+  "properties": [
+    {
+      "name": "background",
+      "type": "image",
+      "part": "media"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "the page's h1, without the trailing full stop"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    }
+  ]
+}

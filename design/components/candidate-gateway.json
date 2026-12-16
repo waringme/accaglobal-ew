@@ -1,0 +1,49 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-gateway",
+  "title": "Gateway cards",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".gateway-card",
+      "description": "whole card is the link"
+    },
+    {
+      "part": "image",
+      "selector": ".gateway-image",
+      "description": "square image (60px thumbnail below 768px)"
+    },
+    {
+      "part": "title",
+      "selector": ".gateway-title",
+      "description": "bold title with an arrow"
+    },
+    {
+      "part": "description",
+      "selector": ".gateway-description",
+      "description": "grey copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "title",
+      "type": "link",
+      "part": "title"
+    },
+    {
+      "name": "description",
+      "type": "text",
+      "part": "description"
+    }
+  ]
+}

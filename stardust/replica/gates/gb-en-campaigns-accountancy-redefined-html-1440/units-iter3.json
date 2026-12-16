@@ -1,0 +1,1610 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T21:00:02.966Z",
+  "tol": 4,
+  "n": 6,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "at": "2026-12-15T20:59:48.584Z",
+  "docH": 4437
+ },
+ "eds": {
+  "url": "http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html",
+  "at": "2026-12-15T21:00:02.875Z",
+  "docH": 4436
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item",
+   "family": "footer-columns",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "text:our sites",
+       "role": "text",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 24,
+        "sel": "p.cmp-footer__top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:myacca",
+       "role": "link",
+       "text": "myacca",
+       "edsText": "myacca",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 39,
+        "w": 62,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 62,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca learning",
+       "role": "link",
+       "text": "acca learning",
+       "edsText": "acca learning",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 76,
+        "w": 107,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 107,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca careers",
+       "role": "link",
+       "text": "acca careers",
+       "edsText": "acca careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 113,
+        "w": 101,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 112,
+        "w": 101,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca career navigator",
+       "role": "link",
+       "text": "acca career navigator",
+       "edsText": "acca career navigator",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 150,
+        "w": 166,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 166,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 4047,
+       "w": 166,
+       "h": 172
+      },
+      "eds": {
+       "x": 64,
+       "y": 4047,
+       "w": 166,
+       "h": 172
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "text:useful links",
+       "role": "text",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 24,
+        "sel": "p.cmp-footer__top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:make a payment",
+       "role": "link",
+       "text": "make a payment",
+       "edsText": "make a payment",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 39,
+        "w": 116,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 116,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca-x online courses",
+       "role": "link",
+       "text": "acca-x online courses",
+       "edsText": "acca-x online courses",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 76,
+        "w": 163,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 163,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:find an accountant",
+       "role": "link",
+       "text": "find an accountant",
+       "edsText": "find an accountant",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 113,
+        "w": 134,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 112,
+        "w": 134,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca rulebook",
+       "role": "link",
+       "text": "acca rulebook",
+       "edsText": "acca rulebook",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 150,
+        "w": 113,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 113,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 499,
+       "y": 4047,
+       "w": 163,
+       "h": 172
+      },
+      "eds": {
+       "x": 499,
+       "y": 4047,
+       "w": 163,
+       "h": 172
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "rows": [
+      {
+       "key": "text:most popular",
+       "role": "text",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 24,
+        "sel": "p.cmp-footer__top-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:policy and insights",
+       "role": "text",
+       "text": "policy and insights",
+       "edsText": "policy and insights",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 39,
+        "w": 130,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 38,
+        "w": 130,
+        "h": 20,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:acca qualification",
+       "role": "link",
+       "text": "acca qualification",
+       "edsText": "acca qualification",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 76,
+        "w": 134,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 134,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:member events and cpd",
+       "role": "link",
+       "text": "member events and cpd",
+       "edsText": "member events and cpd",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 113,
+        "w": 175,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 112,
+        "w": 175,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:supporting ukraine",
+       "role": "link",
+       "text": "supporting ukraine",
+       "edsText": "supporting ukraine",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 150,
+        "w": 136,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 149,
+        "w": 136,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 4047,
+       "w": 175,
+       "h": 172
+      },
+      "eds": {
+       "x": 931,
+       "y": 4047,
+       "w": 175,
+       "h": 172
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.audience-card__box",
+   "family": "program-audience-cards",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-0acddf5bc8"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca students",
+       "role": "heading",
+       "text": "acca students",
+       "edsText": "acca students",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:find out more about the changes and how ",
+       "role": "text",
+       "text": "find out more about the changes and how they’ll help your fu",
+       "edsText": "find out more about the changes and how they’ll help your fu",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "eds": {
+       "x": 64,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-46cfcd9d95"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca affiliates",
+       "role": "heading",
+       "text": "acca affiliates",
+       "edsText": "acca affiliates",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:find out why now is the best time to tra",
+       "role": "text",
+       "text": "find out why now is the best time to transition to membershi",
+       "edsText": "find out why now is the best time to transition to membershi",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 512,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "eds": {
+       "x": 512,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-ff62a30156"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:acca members",
+       "role": "heading",
+       "text": "acca members",
+       "edsText": "acca members",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:keeping your qualification cutting-edge ",
+       "role": "text",
+       "text": "keeping your qualification cutting-edge boosts your continue",
+       "edsText": "keeping your qualification cutting-edge boosts your continue",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 960,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "eds": {
+       "x": 960,
+       "y": 1638,
+       "w": 416,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-2614476359"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:employers",
+       "role": "heading",
+       "text": "employers",
+       "edsText": "employers",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:we’re developing the talent with the ski",
+       "role": "text",
+       "text": "we’re developing the talent with the skills you need for suc",
+       "edsText": "we’re developing the talent with the skills you need for suc",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "eds": {
+       "x": 64,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-9eac31f1b8"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:learning providers",
+       "role": "heading",
+       "text": "learning providers",
+       "edsText": "learning providers",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 40,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:the future acca qualification will enhan",
+       "role": "text",
+       "text": "the future acca qualification will enhance your business and",
+       "edsText": "the future acca qualification will enhance your business and",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 97,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 145,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 512,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "eds": {
+       "x": 512,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-43796e29ec"
+     },
+     "eds": {
+      "path": "div.audience-grid__inner > div.audience-card > div.audience-card__box"
+     },
+     "rows": [
+      {
+       "key": "heading:considering joining us?",
+       "role": "heading",
+       "text": "considering joining us?",
+       "edsText": "considering joining us?",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 80
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 80,
+        "sel": "h3.audience-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:get a flying start with the qualificatio",
+       "role": "text",
+       "text": "get a flying start with the qualification for a changed worl",
+       "edsText": "get a flying start with the qualification for a changed worl",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 137,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 137,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:a.cmp-teaser__link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 185,
+        "w": 24,
+        "h": 88
+       },
+       "eds": {
+        "x": 41,
+        "y": 185,
+        "w": 24,
+        "h": 88,
+        "sel": "a.audience-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 960,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "eds": {
+       "x": 960,
+       "y": 1950,
+       "w": 416,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab",
+   "family": "program-vertical-tabs",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-b2bb06e6fb-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-b2bb06e6fb-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 2494,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 2494,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-b6e8494f65-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-b6e8494f65-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 2562,
+       "w": 384,
+       "h": 96
+      },
+      "eds": {
+       "x": 64,
+       "y": 2562,
+       "w": 384,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-4f4421bd1c-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-4f4421bd1c-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 2658,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 2658,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#anchor-item-8f9f0ab993-tab"
+     },
+     "eds": {
+      "path": "div.v-tabs__body > ol.v-tabs__tablist > li#anchor-item-8f9f0ab993-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 2726,
+       "w": 384,
+       "h": 68
+      },
+      "eds": {
+       "x": 64,
+       "y": 2726,
+       "w": 384,
+       "h": 68
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 13,
+  "within": 33,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

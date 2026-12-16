@@ -1,0 +1,615 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-15T17:47:35.314Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/",
+      "stardust/current/assets/css/"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "1.0.0",
+    "notes": [
+      "Palette capped at 8; dropped: #b9b9b9 (borders), #747678 (share buttons), #6aaae4 (OneTrust floating button — consent UI, not brand), #3f3f3f, #a8a9aa, #1a1a1a, translucent scrims #ffffff26 #000000b3 #00000080.",
+      "Radius 100px pill mode comes from the OneTrust floating consent button; brand radius is 2px."
+    ]
+  },
+  "site": {
+    "name": "ACCA Global",
+    "tagline": "ACCA (the Association of Chartered Certified Accountants) is the global body for professional accountants.",
+    "originUrl": "https://www.accaglobal.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.accaglobal.com",
+      "role": "primary",
+      "pages": 83
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "header .cmp-image__image[alt=\"ACCA Global - Logo\"]",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 112,
+    "intrinsicHeight": 112,
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "renderedSize": {
+      "w": 64,
+      "h": 64
+    },
+    "url": "https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/logo-square-RED.svg"
+  },
+  "favicon": {
+    "localPath": "stardust/current/assets/favicon.ico",
+    "url": "https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/icons/favicon.ico"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 3647,
+      "sourceSelectors": [
+        "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > a > span > span:nth-of-type(1)",
+        "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > a > span > span:nth-of-type(1)",
+        "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > a > span > span:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+        "https://www.accaglobal.com/gb/en/campaigns.html",
+        "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+        "https://www.accaglobal.com/gb/en/campaigns/in-practice.html"
+      ],
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#2d2d2d",
+      "occurrences": 10198,
+      "sourceSelectors": [
+        "body > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > p",
+        "body > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > p",
+        "body > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > p"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en.html",
+        "https://www.accaglobal.com/gb/en/business-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#c80000",
+      "occurrences": 2503,
+      "sourceSelectors": [
+        "div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+        "#main > div:nth-of-type(2) > div > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+        "div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > p > a:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en/business-finance/right-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/types-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/right-finance/costs-finance.html"
+      ],
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ]
+    },
+    {
+      "role": "heading",
+      "value": "#000000",
+      "occurrences": 6297,
+      "sourceSelectors": [
+        "div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a > span > span:nth-of-type(1)",
+        "div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a > span > span:nth-of-type(1)",
+        "div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a > span > span:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en/campaigns/in-practice.html",
+        "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html",
+        "https://www.accaglobal.com/gb/en/campaigns.html",
+        "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html"
+      ],
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#dcdcdc",
+      "occurrences": 7066,
+      "sourceSelectors": [
+        "nav > ul > li:nth-of-type(1) > div > ul > li:nth-of-type(1) > ul",
+        "nav > ul > li:nth-of-type(1) > div > ul > li:nth-of-type(1) > ul",
+        "nav > ul > li:nth-of-type(1) > div > ul > li:nth-of-type(1) > ul"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en.html",
+        "https://www.accaglobal.com/gb/en/business-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html"
+      ],
+      "usedAs": [
+        "border",
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#f2f2f2",
+      "occurrences": 376,
+      "sourceSelectors": [
+        "body > div:nth-of-type(1)",
+        "body > div:nth-of-type(2) > div:nth-of-type(1)",
+        "#header-cee8d4f13c > div > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en.html",
+        "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html",
+        "https://www.accaglobal.com/gb/en/campaigns.html",
+        "https://www.accaglobal.com/gb/en/business-finance.html"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#595959",
+      "occurrences": 2218,
+      "sourceSelectors": [
+        "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)",
+        "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)",
+        "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en/business-finance/right-finance/starting-business.html",
+        "https://www.accaglobal.com/gb/en/business-finance/types-finance/EIS.html",
+        "https://www.accaglobal.com/gb/en/business-finance/right-finance/costs-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html"
+      ],
+      "usedAs": [
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "accent-1",
+      "value": "#e50068",
+      "occurrences": 122,
+      "sourceSelectors": [
+        "#main > div:nth-of-type(1) > div > h2 > span",
+        "#main > div:nth-of-type(1) > div > h2 > span",
+        "#main > div:nth-of-type(1) > div > h2 > span"
+      ],
+      "sources": [
+        "https://www.accaglobal.com/gb/en/business-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Barter.html",
+        "https://www.accaglobal.com/gb/en/business-finance/applying-finance/Business-Credit-Cards.html"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "proxima-nova",
+      "stack": "'proxima-nova', Arial, sans-serif",
+      "weights": [
+        700,
+        800
+      ],
+      "sizes": [
+        "64px",
+        "56px",
+        "32px",
+        "26px",
+        "22px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3",
+        "h4"
+      ]
+    },
+    "bodyFamily": {
+      "name": "proxima-nova",
+      "stack": "'proxima-nova', Arial, sans-serif",
+      "weights": [
+        400,
+        700
+      ],
+      "sizes": [
+        "16px",
+        "14px",
+        "20px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p",
+        "li",
+        "a"
+      ]
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontSize": 64,
+        "fontWeight": "800",
+        "count": 10,
+        "score": 404.77
+      },
+      "h2": {
+        "fontSize": 64,
+        "fontWeight": "800",
+        "count": 62,
+        "score": 1007.87
+      },
+      "h3": {
+        "fontSize": 26,
+        "fontWeight": "700",
+        "count": 112,
+        "score": 481.53
+      },
+      "h4": {
+        "fontSize": 22,
+        "fontWeight": "700",
+        "count": 258,
+        "score": 618.4
+      }
+    },
+    "sizeCensus": [
+      {
+        "px": 64,
+        "count": 72,
+        "headings": 72,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 56,
+        "count": 24,
+        "headings": 24,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 40,
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 38,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 34,
+        "count": 20,
+        "headings": 20,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 32,
+        "count": 164,
+        "headings": 162,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 26,
+        "count": 113,
+        "headings": 112,
+        "text": 1,
+        "buttons": 0
+      },
+      {
+        "px": 24,
+        "count": 156,
+        "headings": 142,
+        "text": 14,
+        "buttons": 0
+      },
+      {
+        "px": 22,
+        "count": 364,
+        "headings": 258,
+        "text": 106,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 277,
+        "headings": 85,
+        "text": 141,
+        "buttons": 51
+      },
+      {
+        "px": 18,
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 16,
+        "count": 1468,
+        "headings": 53,
+        "text": 1234,
+        "buttons": 181
+      },
+      {
+        "px": 14,
+        "count": 1071,
+        "headings": 0,
+        "text": 274,
+        "buttons": 797
+      },
+      {
+        "px": 12,
+        "count": 5,
+        "headings": 0,
+        "text": 5,
+        "buttons": 0
+      }
+    ],
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.14,
+        1.75,
+        1.23,
+        1.18
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "auto",
+    "files": [
+      {
+        "url": "https://assets.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-Regular.woff2",
+        "family": "proxima-nova",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/ProximaNova-Regular.woff2",
+        "sourceCssRule": "@font-face { font-family: 'proxima-nova'; src: url('/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://assets.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-Bold.woff2",
+        "family": "proxima-nova",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/ProximaNova-Bold.woff2",
+        "sourceCssRule": "@font-face { font-family: 'proxima-nova'; src: url('/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://assets.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-ExtraBold.woff2",
+        "family": "proxima-nova",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/ProximaNova-ExtraBold.woff2",
+        "sourceCssRule": "@font-face { font-family: 'proxima-nova'; src: url('/etc.clientlibs/accarelaunch/clientlibs/clientlib-fonts/resources/fonts/ProximaNova-ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; }",
+        "licensingFlag": "private"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      64
+    ],
+    "sectionPadding": null,
+    "containerMaxWidth": null,
+    "gridGap": "24px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "2px",
+      "secondary": null,
+      "pill": "100px",
+      "primarySources": [
+        "https://www.accaglobal.com/gb/en.html",
+        "https://www.accaglobal.com/gb/en/business-finance.html"
+      ],
+      "occurrences": {
+        "100px": 332,
+        "2px": 172,
+        "6px": 124
+      }
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px",
+        "uses": "buttons"
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.16) 0px 1px 6px 0px",
+        "uses": "buttons"
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(143.57deg, rgb(200, 0, 0) 31.5%, rgb(229, 0, 104))",
+        "uses": "hero-scrim"
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%), url(\"https://www.accaglobal.com/content/dam/ACCA_Global/img/website/banner-images/018_54926_UP553112257b60e_541066446.jpg\")",
+        "uses": "hero-scrim"
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%), url(\"https://www.accaglobal.com/content/dam/ACCA_Global/img/website/banner-images/017_54927_UP55311259e13e2_541067224.jpg\")",
+        "uses": "hero-scrim"
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "cmp-hero-banner on 61 guide pages: full-bleed photo, white 64px/800 title with a brand-red full stop"
+      },
+      {
+        "name": "section-menu",
+        "evidence": "left section menu with back link on 61 guide pages"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "home story boxes and campaign teasers"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "home generic-cta row (Members CPD hub / Plan or book exams / Make a payment)"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "three link columns + social row + legal row on every global page"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "global header with 8 top-level items and dropdown panels"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#c80000",
+        "color": "#ffffff",
+        "borderRadius": "2px",
+        "padding": "12px 24px",
+        "fontWeight": 700,
+        "shadow": "rgba(0, 0, 0, 0.16) 0px 1px 6px 0px",
+        "hoverDelta": "background #d33333, border #a00000"
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "0px",
+      "padding": "24px",
+      "shadow": null,
+      "border": "1px solid #dcdcdc"
+    },
+    "inputs": {
+      "borderRadius": "2px",
+      "padding": "8px 12px",
+      "border": "1px solid #dcdcdc",
+      "focusRing": null
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "pages": "all global pages",
+      "evidence": "cmp-header with utility bar, search, Apply now, MyACCA, Global"
+    },
+    {
+      "name": "campaign-header",
+      "pages": "campaign pages",
+      "evidence": "logo-only header from the accarelaunch experience fragment"
+    },
+    {
+      "name": "site-footer",
+      "pages": "all",
+      "evidence": "cmp-footer"
+    },
+    {
+      "name": "breadcrumb",
+      "pages": "guide pages",
+      "evidence": "cmp-breadcrumb-container"
+    },
+    {
+      "name": "advert-sidebar",
+      "pages": "guide pages + home",
+      "evidence": "advert-container--side-bar"
+    }
+  ],
+  "iconFont": {
+    "family": "icomoon",
+    "filePath": null,
+    "map": {
+      "link-list__icon icon-right": "U+E907",
+      "icon-left": "U+E906",
+      "rf-page-share-item__icon icon-copy-to-clipboard": "U+E933",
+      "rf-page-share-item__icon icon-email": "U+E92F",
+      "rf-page-share-item__icon icon-social-facebook": "U+E937",
+      "rf-page-share-item__icon icon-social-linkedin-inverted": "U+E93A",
+      "rf-page-share-item__icon icon-social-twitter": "U+E938",
+      "rf-page-video-stage__close-icon icon-close": "U+E917",
+      "related-panel__icon icon-related-link": "U+E923",
+      "icon-chevron-up": "U+E90F",
+      "icon-section pull-right": "U+E915",
+      "related-panel__icon icon-related-document": "U+E94A",
+      "related-panel__item-icon icon-download": "U+E945",
+      "related-panel__icon icon-info": "U+E91B",
+      "icon-right": "U+E907",
+      "rf-btn__icon icon-right": "U+E907",
+      "accordion-item__icon icon-arrow-down": "U+E912",
+      "fa fa-play": "U+F04B",
+      "gateway-sub-section-item__link icon-right": "U+E907",
+      "rf-date-promo__icon icon-webchat liveChatCol2": "U+E92D"
+    }
+  },
+  "voice": {
+    "heroHeadline": "Accountancy redefined",
+    "firstParagraph": "Being introduced in 2027, the future ACCA Qualification gets you ready for now – and for what comes next. In a world transformed by AI and rapid change, we’ve redefined what accountants can be, do and achieve – opening up a world of possibility.",
+    "ctaLabels": [
+      "Apply now",
+      "Explore the future ACCA qualification",
+      "Find out more"
+    ],
+    "linkList": [
+      "https://servedbyadbutler.com/redirect.spark?MID=177208&plid=3734764&setID=389773&channelID=0&CID=1844600&banID=524711378&PID=0&textadID=0&tc=1&rnd=2705512&scheduleID=3977341&placementScheduleId=3977341&adItemScheduleId=0&adSize=728x90&metadata=%5B%5D&mt=1797356829395060&sw=1440&sh=900&spr=1&referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html&request_uuid=3d47f1aa-0ceb-4a1d-bb8c-79428dc0bf4e&hc=25e7c0b1fa252fc2027f5bbb94ce55a67ec52993&location=",
+      "https://www.accaglobal.com/gb/en/about-us.html",
+      "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1",
+      "https://www.accaglobal.com/gb/en/member/find-an-accountant.html",
+      "https://www.accaglobal.com/gb/en/technical-activities.html",
+      "https://www.accaglobal.com/gb/en/help.html",
+      "https://www.accaglobal.com/gb/en.html",
+      "https://www.accaglobal.com/acca-registration-intro.html"
+    ],
+    "heroImage": null,
+    "heroMedium": null
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "brand"
+}

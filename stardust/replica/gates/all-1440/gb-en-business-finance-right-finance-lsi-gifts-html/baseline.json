@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T01:23:45.638Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/lsi-gifts.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 2240,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 13,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2240,
+    "pct": 1.09,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2240,
+    2240
+  ],
+  "noiseFloor": 0.77,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 14.2
+    }
+  ],
+  "variableShare": 11.43,
+  "maskArg": "712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T01:24:17.362Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T01:23:40.318Z",
+    "contentHash": "sha256:fb456dc3a9e09e29518aa418ee4caaf0c2dc30c863112762ee16a666bd6d324a"
+  }
+}

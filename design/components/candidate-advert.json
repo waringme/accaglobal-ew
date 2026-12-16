@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-advert",
+  "title": "advert",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "article",
+      "class": "article",
+      "description": "sidebar of the article layout: the column supplies the container (no grid-container padding)"
+    },
+    {
+      "name": "leaderboard",
+      "class": "leaderboard",
+      "description": "728x90 placement at the foot of a hub column (scales down)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "legend",
+      "type": "text",
+      "part": "legend"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "creative"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "part": "creative",
+      "description": "AdButler redirect link (MID + setID select the placement)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "legend",
+      "selector": ".advert-legend",
+      "description": "\"Advertisement\" legend"
+    },
+    {
+      "part": "creative",
+      "selector": ".advert",
+      "description": "225x225 creative in its link; AdButler rotates it per load"
+    }
+  ]
+}

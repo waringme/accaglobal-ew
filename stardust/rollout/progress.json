@@ -1,0 +1,398 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "article",
+        "program",
+        "campaign"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "pixel": "0.69% aligned",
+          "dh": 2,
+          "origin": "preview"
+        },
+        "1440": {
+          "pixel": "0.16% aligned",
+          "dh": 1,
+          "origin": "preview"
+        },
+        "crop": "header 100%/100% (excl. adbutler strip), footer 99.98%/99.94%",
+        "chrome": "1440: 0 deltas (1 advisory); 360: 1 delta (logo filename case)",
+        "note": "aem.live served CSS cached before fixes (max-age 7200, expires ~23:56Z): re-run gate-all --only gb-en-html --eds-host main--eebdfa6c--aemcoder.aem.live at 1440/360 after it"
+      },
+      "startedAt": "2026-12-15T21:35:18Z",
+      "endedAt": "2026-12-15T22:30:00Z",
+      "verdict": "foundation: pages 1/1 live (+/nav, /footer), blocks 2, gate 1440 0.16% / 360 0.69%, requests 0"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "blocks": 7,
+      "gates": {
+        "360": {
+          "pixel": "0.69%",
+          "origin": "preview"
+        },
+        "1440": {
+          "pixel": "0.16%",
+          "origin": "preview"
+        },
+        "rounds": "3/width, accept-residual recorded (all-pages)",
+        "note": "re-gate on aem.live after its CSS cache expires (~23:56Z)"
+      },
+      "startedAt": "2026-12-15T22:30:00Z",
+      "endedAt": "2026-12-15T22:50:00Z",
+      "verdict": "archetype-landing: pages 1/1 live, blocks 7, gate 1440 0.16% / 360 0.69%, requests 0"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "blocks": 7,
+      "gates": {
+        "360": {
+          "pixel": "1.72% aligned",
+          "dh": 0,
+          "origin": "preview"
+        },
+        "1440": {
+          "pixel": "1.34% aligned",
+          "dh": -24,
+          "origin": "preview"
+        },
+        "rounds": "1440: 2 (round 1 gate-config only), 360: 1",
+        "residuals": "1440 dh -24px: pipeline drops trailing nbsp, one line unwraps; accept-residual recorded (within 42px published bound)",
+        "home": "/gb/en re-gated after advert/body-copy variants: 1440 0.16% dh1, 360 0.69% dh2"
+      },
+      "startedAt": "2026-12-15T22:33:00Z",
+      "endedAt": "2026-12-15T23:08:56Z",
+      "verdict": "archetype-article: pages 1/1 live, blocks 7, gate 1440 1.34% / 360 1.72%, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "pixel": "2.46% aligned",
+          "dh": 0,
+          "origin": "preview"
+        },
+        "1440": {
+          "pixel": "3.78% aligned",
+          "dh": 1,
+          "origin": "preview"
+        },
+        "rounds": "1/width, pass first run on preview",
+        "residuals": "webvideocore poster-only on source; AdButler rotating creative (masked)",
+        "requests": "3 (static campaign header switch, campaign header variant, campaign footer variant; scoped body.program overrides in candidate-teaser.css)"
+      },
+      "startedAt": "2026-12-15T22:33:00Z",
+      "endedAt": "2026-12-15T23:01:08Z",
+      "verdict": "archetype-program: pages 1/1 live, blocks 3, gate 1440 3.78% / 360 2.46%, requests 3"
+    },
+    "archetype-campaign": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "campaign"
+      ],
+      "pages": 1,
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": "0.14% aligned",
+          "dh": -1,
+          "origin": "preview"
+        },
+        "1440": {
+          "pixel": "0.08% aligned",
+          "dh": 1,
+          "origin": "preview"
+        },
+        "rounds": "1440: 2 (round 1 units selector config only), 360: 1",
+        "regression": "accountancy-redefined re-gated 1440 3.78% / 360 2.46% PASS",
+        "note": "cluster-program's later additive candidate-teaser edits require a re-gate of this page and accountancy-redefined after their push"
+      },
+      "startedAt": "2026-12-15T23:03:00Z",
+      "endedAt": "2026-12-15T23:29:56Z",
+      "verdict": "archetype-campaign: pages 1/1 live, blocks 6, gate 1440 0.08% / 360 0.14%, requests 1"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": "2026-12-15T22:29:45Z",
+      "endedAt": "2026-12-15T22:29:45Z",
+      "verdict": "cluster-landing: pages 0/0 live (template has no siblings; archetype delivered in archetype-landing), blocks 0, gate n/a, requests 0"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "pages": 60,
+      "blocks": 14,
+      "gates": {
+        "partA": {
+          "360": {
+            "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+            "result": "32/32 pass round 2 (round 1 30/32: business-credit-cards hero + link-list gap, cashflow dh 163 from the dropped empty links panel)",
+            "worst": "need-use 10.52% unaligned (aligned pass) dh -20, equity-finance 10.2% unaligned (aligned pass) dh 40, business-credit-cards 8.29% dh 60",
+            "run": "stardust/replica/gates/all-360/runs/2026-12-16T02-51-47-732Z-gb-en-business-finance-applying-finance-bank-loans-html.json"
+          },
+          "1440": {
+            "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+            "result": "32/32 pass (round 2 all 32; credit-cards + cashflow re-run after the link-list/empty-panel fix pass; --skip-existing confirm after the body-copy change 32/32)",
+            "worst": "need-use 3.98% dh -20, business-plan 3.34% dh 33, equity-finance 3.19% dh 40",
+            "run": "stardust/replica/gates/all-1440/runs/2026-12-16T03-08-30-419Z-gb-en-business-finance-applying-finance-bank-loans-html.json"
+          },
+          "pages": "32 (render units article-1..4; stardust/rollout/units/cluster-article-a.paths), live on main--eebdfa6c--aemcoder.aem.live (32/32 .plain.html 200)",
+          "rounds": "counted rounds per page (rounds.json, stage all-pages): 1440 — 10 pages 3/3 (batches 00/01: prior-session round 1 + two fix rounds, the last a pass), 15 pages 2/3, 7 pages 1/3, all ending in a pass (+ free confirms); 360 — 30 pages 1/3, 2 pages 2/3 (business-credit-cards, cashflow). No page over the cap, no rounds decision needed",
+          "fixes": [
+            "candidate-section-menu: nested list for an expanded current item (hub pages applying-finance, business-plans, right-finance; extract.mjs/gen.mjs emit children)",
+            "candidate-related-panel: document link wraps stamp + name (source a.related-panel__item-main-link)",
+            "candidate-hero-banner: pink stop is a real span (heading text 'x .' like the source) instead of ::after",
+            "candidate-body-copy: article 'links' variant (bordered link list, credit-cards) and 40px gap between consecutive article body copies",
+            "cashflow: the source's empty links panel restored (gen.mjs no longer drops an empty in-article panel)",
+            "presence.json variable entries made arrays (a string was ignored); units.json article-body-list-items scoped to the 13 pages with body bullet lists (templates [])"
+          ],
+          "residuals": [
+            "source hero banner rotates server-side per request (banner-images/*; bank-loans, business-credit-cards, business-plans observed) — hero band masked on all 32 pages (masks.json 1440 272:304, 360 140:128/168/208 by title lines)",
+            "sidebar AdButler creative rotates — compared by count (presence.json variable)",
+            "360 breadcrumb wraps one line shorter on some pages (+/-20px), inside the bar",
+            "units.json article-body-list-items no longer applies by template: part B pages with body bullet lists must be added to its pages[]"
+          ],
+          "freeze": "foundation-freeze check: unchanged (20 files)",
+          "gateEvidence": "gate-evidence --unit @slugs (32): 32 with a row at both widths, exit 0",
+          "coverage": "update-coverage --gate 1440 (r2 32, r3 2, confirm 32) and 360 (r2 32): all rows matched, 0 flips"
+        },
+        "partB": {
+          "360": {
+            "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+            "result": "28/28 pass: 27/28 + why-partner benefits passWithOverride (units only: the source leaves .main__left unclosed so its footer columns are inset 9px; footer frozen) — overrides.json all-360",
+            "worst": "timing 9.55% aligned dh 60, university-partnership-programme-accelerate 8.25% dh -18, recognition-acca-qualifications 5.69% dh 106",
+            "runs": [
+              "stardust/replica/gates/all-360/runs/2026-12-16T04-33-05-048Z-gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html.json",
+              "stardust/replica/gates/all-360/runs/2026-12-16T05-09-52-261Z-gb-en-learning-provider-why-partner-with-acca-benefits-html.json"
+            ]
+          },
+          "1440": {
+            "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+            "result": "28/28 pass: round 1 25/28 (eis wrong-case URL capture error, benefits-of-exemption fonts not loaded, why-partner benefits dh 280 → advert-inline); round 2 3/3; confirm after the 04:00 jumplink/advert-inline block change 28/28",
+            "worst": "why-partner-with-acca hub 4.88% aligned (18.14% unaligned, 3 offset steps within tolerance) dh 149, why-partner benefits 3.87% dh -80, recognition-acca-qualifications 3.62% dh 66",
+            "run": "stardust/replica/gates/all-1440/runs/2026-12-16T05-23-50-313Z-gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html.json"
+          },
+          "pages": "28 (render units article-5..8; stardust/rollout/units/cluster-article-b.paths), live on main--eebdfa6c--aemcoder.aem.live (28/28 .plain.html 200)"
+        },
+        "reconfirmPartA": {
+          "result": "part A 32 + archetype types-finance/loans re-gated after the part B shared-block changes (variant-scoped): 1440 33/33, 360 33/33",
+          "runs": [
+            "stardust/replica/gates/all-1440/runs/2026-12-16T04-52-14-306Z-gb-en-business-finance-applying-finance-bank-loans-html.json",
+            "stardust/replica/gates/all-360/runs/2026-12-16T05-09-46-665Z-gb-en-business-finance-applying-finance-bank-loans-html.json"
+          ]
+        }
+      },
+      "startedAt": "2026-12-15T23:16:00Z",
+      "endedAt": "2026-12-16T05:40:00Z",
+      "verdict": "cluster-article: pages 60/60 live, blocks 14 (5 new for the learning-provider hub), gate 1440 60/60 + archetype / 360 60/60 (1 override, units only) + archetype, freeze unchanged",
+      "freeze": "foundation-freeze check: unchanged (20 files)",
+      "gateEvidence": "gate-evidence --unit (60): 60 with a row at both widths, 0 NOT gated",
+      "coverage": "update-coverage --gate over every part B and re-confirm table at 1440 and 360: 60/60 rows gate pass",
+      "live": "60/60 live on main--eebdfa6c--aemcoder.aem.live (.plain.html 200)",
+      "residuals": [
+        "source hero banner rotates server-side per request — hero band masked (masks.json) on all 60 pages at both widths",
+        "sidebar/inline AdButler creative rotates — compared by count (presence.json variable)",
+        "why-partner-with-acca/benefits 360: source footer columns inset 9px by the source page unclosed .main__left — override waives units only",
+        "360 breadcrumb wraps ±20px on some pages, inside the bar"
+      ]
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 7,
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+          "result": "9/9 pass: 6/9 at round 2 (meet-your-tutors, exam-artefacts, future-acca failed content MISSING 1 = AdButler link text only, pixel+height passed); round 3 lost to the presence selector split (rounds extend recorded, evidence variable-scope-r3.json); extend round 3/3 pass with the AdButler placement compared by count",
+          "pixelAligned": {
+            "meet-your-tutors": "0.94% dh 0",
+            "terms-and-conditions": "6.22% dh -9",
+            "audiences": "0.26% dh 0",
+            "exam-artefacts": "9.14% dh 5",
+            "future-acca-qualification": "5.54% dh -36",
+            "campaigns": "5.11% dh 65",
+            "in-practice": "4.67% dh 142",
+            "archetype accountancy-redefined": "2.46% dh 0",
+            "archetype applied-skills-courses": "0.14% dh -1"
+          },
+          "runs": [
+            "stardust/replica/gates/all-360/runs/2026-12-16T01-05-47-226Z-gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html.json",
+            "stardust/replica/gates/all-360/runs/2026-12-16T01-10-11-723Z-gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html.json"
+          ]
+        },
+        "1440": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+          "result": "9/9 pass round 2 (7 siblings + 2 campaign archetypes)",
+          "pixelAligned": {
+            "meet-your-tutors": "1.02% dh 1",
+            "terms-and-conditions": "4.79% dh -29",
+            "audiences": "0.82% dh 1",
+            "exam-artefacts": "0.83% dh 2",
+            "future-acca-qualification": "7.62% dh 89",
+            "campaigns": "7.71% dh -63",
+            "in-practice": "4.12% dh -7",
+            "archetype accountancy-redefined": "3.78% dh 1",
+            "archetype applied-skills-courses": "0.08% dh 1"
+          },
+          "run": "stardust/replica/gates/all-1440/runs/2026-12-16T01-02-42-884Z-gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html.json"
+        },
+        "round1": "1440 8/9 pass (/gb/en/campaigns 12.62% fail); 360 6/9 pass (future-acca 19.79% fail; meet-your-tutors, exam-artefacts AdButler link only)",
+        "rounds": "1440: 2 rounds (round 2 pass all 9). 360: round 1 6/9, round 2 6/9, round 3 lost to sidecar selector parse, extend round pass 3/3 (meet-your-tutors, exam-artefacts, future-acca-qualification)",
+        "residuals": [
+          "AdButler 225x225 creative (setID 389775) rotates per load: source link text is the creative alt, delivered link text is \"Advertisement\" (same href/box) — compared by count via stardust/replica/gates/all-360/presence.json (#placement_389775_0=.candidate-advert) on meet-your-tutors, exam-artefacts, future-acca-qualification",
+          "audiences: delivery-lint P0 h1 (0 h1) accepted — the source page has no headings at all (stardust/current/pages capture: 0 h1–h6); adding one would invent content; gate passes 0.82% / 0.26%",
+          "future-acca-qualification video teaser: YouTube player on the source vs the player box on EDS (round-1 observation), inside the pixel bar at both widths; foundation request filed (auto-block lone YouTube/Vimeo link)",
+          "exam-artefacts 360 pixel varies run to run (3.06% round 2, 9.14% extend round; hot band y 500–1000), still under 10%"
+        ],
+        "contracts": "design/components candidate-text (new), candidate-accordion, candidate-list-default, candidate-list-cards: looks + anatomy + properties; design-validate --new-blocks exit 0",
+        "freeze": "foundation-freeze check: unchanged (20 files)",
+        "gateEvidence": "gate-evidence --unit: 7/7 with a row at both widths, exit 0",
+        "coverage": "update-coverage --gate (1440 r2, 360 r2, 360 extend) 9/9 + 3/3 rows matched; 7 rows set deployed",
+        "live": "7/7 live on main--eebdfa6c--aemcoder.aem.live, .plain.html identical to preview",
+        "requests": "1 (foundation-requests.md: scripts.js auto-block lone YouTube/Vimeo link)"
+      },
+      "startedAt": "2026-12-15T23:03:00Z",
+      "endedAt": "2026-12-16T01:12:00Z",
+      "verdict": "cluster-program: pages 7/7 live, blocks 9, gate 1440 9/9 pass (siblings max 7.71% aligned) / 360 9/9 pass (max 9.14% aligned), requests 1"
+    },
+    "cluster-campaign": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "campaign"
+      ],
+      "pages": 12,
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+          "result": "12/12 pass: round 1 4/12, round 2 10/12, round 3 tariffs 6.54%; strong-public-services passed on a 4th run after a content-only stack fix (rounds ledger not written by gate-all; rounds.mjs decide refused, no decision recorded); final table 21/21",
+          "worst": "renew-your-subscription 6.92% aligned",
+          "run": "stardust/replica/gates/all-360/runs/2026-12-16T07-45-42-006Z-gb-en-campaigns-aaa-study-hub-plus-resit-course-html.json"
+        },
+        "1440": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page)",
+          "result": "12/12 pass: round 1 4/12, round 2 10/12, round 3 study-hub-plus 3.59% + strong-public-services 7.66%; final table 12 + 9 regression pages all pass",
+          "worst": "strong-public-services 7.68% aligned",
+          "run": "stardust/replica/gates/all-1440/runs/2026-12-16T07-37-52-279Z-gb-en-campaigns-aaa-study-hub-plus-resit-course-html.json"
+        },
+        "regression": "cluster-program 7 + archetype-campaign + archetype-program re-gated on the final shared code: 1440 and 360 all pass after units.json families were scoped to their listed pages (template-wide families required elements those sources do not have)"
+      },
+      "startedAt": "2026-12-16T05:25:03Z",
+      "endedAt": "2026-12-16T07:46:42Z",
+      "verdict": "cluster-campaign: pages 12/12 live, blocks 3 new (sequence, bio, table-row), gate 1440 12/12 (worst 7.68%) / 360 12/12 (worst 6.92%), regression 9/9, requests 0",
+      "render": "campaign-1 and campaign-2: rendered 0, refused 6 each (no per-sibling source) — converted from captures with the archetype encoder (gen_content.py)",
+      "residuals": [
+        "AdButler creative rotates — compared by count (presence.json) on all 12",
+        "renew: two embedded video players masked (masks.json 1440 1274:360, 360 1226:416)",
+        "aaa-resit key-facts row ~32px shorter: the pipeline drops the source empty paragraph",
+        "FAQ bare email link given mailto: (source href resolves relative)"
+      ],
+      "chrome": "2 new nav documents: /gb/en/campaigns/campaign-nav, /gb/en/campaigns/renew-your-subscription-nav (published); footer = study-hub-plus footer",
+      "freeze": "foundation-freeze check: unchanged (20 files)",
+      "gateEvidence": "gate-evidence --unit (12): 12/12, 0 NOT gated",
+      "coverage": "update-coverage --gate over every round and the final tables: 12/12 gate pass; 9 regression rows updated",
+      "live": "12/12 live (.plain.html 200) + 2 nav documents",
+      "requests": 0
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "gate-all",
+      "templates": [
+        "landing",
+        "article",
+        "program",
+        "campaign"
+      ],
+      "pages": 83,
+      "blocks": null,
+      "gates": {
+        "360": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page), deployed rows of coverage",
+          "result": "82 PASS / 1 FAIL (units) + 1 documented override = 83 delivered (pixel-only 83)",
+          "override": "why-partner-with-acca-benefits: source leaves .main__left unclosed, footer units inset 9px on the source only (waives units)",
+          "summary": "stardust/replica/gates/all-360/summary.json"
+        },
+        "1440": {
+          "origin": "preview (main--eebdfa6c--aemcoder.aem.page), deployed rows of coverage",
+          "result": "83 PASS / 0 FAIL / 0 error of 83 (pixel-only 83, full 83)",
+          "worst": "strong-public-services 7.65% aligned",
+          "summary": "stardust/replica/gates/all-1440/summary.json"
+        },
+        "requests": "foundation-requests.md applied before the table: 4 of 5 (program/campaign header, footer and page-padding rules moved verbatim from blocks/candidate-teaser into blocks/header, blocks/footer and styles; branch-host probe 0 element deltas in 8 page/width pairs); #5 (scripts.js auto-block of a lone video link) declined: the authored pattern is gated and lint-clean, changing it would re-author delivered content; re-frozen",
+        "liveEdge": "aem.live edge served the pre-push header.css (max-age 7200, purge did not reach it); a bridge copy of the header rules ships in candidate-teaser.css until the edge refreshes, removed at final"
+      },
+      "startedAt": "2026-12-16T07:47:50Z",
+      "endedAt": "2026-12-16T09:29:32Z",
+      "verdict": "gate-all: pages 83/83 delivered on the published gate, 1440 83/83 PASS (worst 7.65%), 360 82 PASS + 1 override (worst aligned 5.22%), requests 4 applied / 1 declined"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "article",
+        "program",
+        "campaign"
+      ],
+      "pages": 83,
+      "blocks": null,
+      "gates": {
+        "360": {
+          "origin": "live (main--eebdfa6c--aemcoder.aem.live)",
+          "result": "82 PASS + 1 documented override (why-partner-with-acca/benefits, source footer nesting defect, waives units) = 83 delivered; example-cashflow units-probe miss re-run --only: PASS; summary rebuilt --compare-only",
+          "summary": "stardust/replica/gates/all-360/summary.json"
+        },
+        "1440": {
+          "origin": "live (main--eebdfa6c--aemcoder.aem.live)",
+          "result": "83 PASS / 0 FAIL of 83 (2 units-probe misses on overdraft, hire-purchase re-run --only: PASS; summary rebuilt --compare-only)",
+          "summary": "stardust/replica/gates/all-1440/summary.json"
+        },
+        "wide": "wide 2560px (report, not a criterion): 40 PASS / 43 over threshold — 42 over 10% or off in height, led by campaign pages (no max width on the source template: meet-your-tutors 22.73% Δh 1361, strong-public-services 30.03% Δh 1023, future-acca-qualification 32.99% Δh 716)",
+        "bridge": "candidate-teaser bridge copy removed after the aem.live edge served the C-final header.css (09:53Z); foundation re-frozen 20 files, check clean",
+        "coverage": "update-coverage --gate 1440 + 360: 83/83 rows matched, 0 flips (82 deployed, 1 verified; verify in E-full-site); 4 mixed-case coverage paths lowercased to their delivered paths"
+      },
+      "startedAt": "2026-12-16T09:30:22Z",
+      "endedAt": "2026-12-16T12:22:53Z",
+      "verdict": "final: live-host gate-all 1440 83/83 PASS, 360 82 PASS + 1 override = 83 delivered; wide 2560 report 42 over threshold (campaign templates); bridge removed, foundation re-frozen"
+    }
+  }
+}

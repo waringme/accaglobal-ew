@@ -1,0 +1,187 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-audiences-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-audiences-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1067,
+    "mode": "overlap"
+  },
+  "heightDelta": -23,
+  "differingPixels": 24413,
+  "pct": 2.09,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-campaigns-accountancy-redefined-audiences-html/diff.png",
+  "masks": [
+    {
+      "yA": 272,
+      "h": 256,
+      "yB": 272
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 8.03,
+  "textBoxes": 40,
+  "textPixels": 86692,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1067,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.09,
+    "differingPixels": 24413,
+    "compared": {
+      "width": 1440,
+      "height": 1067,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1067,
+        "pct": 2.1,
+        "unaligned": 2.1
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 3.51,
+      "steps": 1,
+      "totalShift": 23
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 2.73%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/audiences",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/audiences",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "8a9d0203c520c6bb",
+      "reference": "adf4d9e686e974b8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "151547f226e42b37",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f4dbf9ac81eb412a",
+      "shared code": "67cf39d0e83b0e66",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 3,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 39,
+          "controls": 41,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 40,
+          "controls": 44,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T12:36:01.521Z"
+  }
+}

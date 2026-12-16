@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T02:23:33.673Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/right-finance/mg-stores.html",
+  "width": 360,
+  "vh": 900,
+  "height": 3636,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3636,
+    "pct": 2.4,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3636,
+    3636
+  ],
+  "noiseFloor": 4.8,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 156,
+      "pct": 84.2
+    },
+    {
+      "y": 2752,
+      "h": 256,
+      "pct": 54.5
+    }
+  ],
+  "variableShare": 11.33,
+  "maskArg": "132:156,2752:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T02:24:04.774Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T02:23:29.212Z",
+    "contentHash": "sha256:c0115cf773e5a5fd4e332ce8c8da38536a1b2ec5b91461e0cabd814670fccf66"
+  }
+}

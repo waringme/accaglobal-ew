@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/loans.html",
+  "width": 360,
+  "vh": 900,
+  "height": 6078,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T19:57:42.363Z",
+    "contentHash": "sha256:8f76e70ad39ee1a7606983679a319f9d95c3bf9c14d5899aadf5650b714360e1"
+  },
+  "at": "2026-12-15T19:57:47.632Z"
+}

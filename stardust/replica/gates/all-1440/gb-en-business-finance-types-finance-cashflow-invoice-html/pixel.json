@@ -1,0 +1,249 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-business-finance-types-finance-cashflow-invoice-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-business-finance-types-finance-cashflow-invoice-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3459,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 4231,
+  "pct": 0.1,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-business-finance-types-finance-cashflow-invoice-html/diff.png",
+  "masks": [
+    {
+      "yA": 272,
+      "h": 304,
+      "yB": 272
+    },
+    {
+      "yA": 252,
+      "h": 336,
+      "yB": 252
+    },
+    {
+      "yA": 712,
+      "h": 256,
+      "yB": 712
+    }
+  ],
+  "maskedRows": 592,
+  "textPct": 0.34,
+  "textBoxes": 137,
+  "textPixels": 631733,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3459,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.1,
+    "differingPixels": 4231,
+    "compared": {
+      "width": 1440,
+      "height": 3459,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3459,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.1,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, cluster-article part A 2026-12-16); EDS serves the captured banner — the hero band (y 272, 304 rows at 1440, measured on the source) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 5.45%)",
+  "capturesDropped": {
+    "masks": [
+      "272:304"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/cashflow-invoice",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/types-finance/cashflow-invoice",
+      "source": "https://www.accaglobal.com/gb/en/business-finance/types-finance/cashflow-invoice.html",
+      "masks": "b40776fef28e4ba7",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "14469426d24b8eec",
+      "options": "8a9d0203c520c6bb",
+      "reference": "838626dcbcdde3b8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "51aa00d430ec498a",
+      "instruments": "5014c7b0f991df80",
+      "page content": "58190ea88cba5c78",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 16,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 17,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 103,
+          "controls": 73,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 105,
+          "controls": 76,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:10:38.406Z"
+  }
+}

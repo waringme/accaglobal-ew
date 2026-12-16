@@ -1,0 +1,199 @@
+/* Campaign template (simplified Study Hub+ chrome) — gb/en/campaigns/study-hub-plus/applied-skills-courses.html.
+   Cumulative: loads after canon.css and the program layer (gb-en-campaigns-accountancy-redefined-html.css),
+   which provide the campaign shell (--pg-pad 24/32/64/144, .campaign-main), .teaser-hero, .section-title,
+   .audience-card (teaser-outline), .v-tabs, .teaser-quote, .ad-slot and the campaign footer spacing.
+   This file adds only the new variants/modules. Values lifted from the relaunch clientlib (clientlib-site)
+   and the source-spec capture. Breakpoints: base (<768) · 768 · 1024 · 1320 · 1600 (source scale). */
+
+/* ---------- simplified header (cmp-header.simplified-cta.simplified): logo + one outline button ---------- */
+.cmp-header--simplified .cmp-header-controls--right { display: block; }
+.cmp-header--simplified .cmp-header-controls { border-bottom: 0; }
+.cmp-header--simplified .cmp-header__request { height: auto; }
+
+/* ---------- simplified footer (cmp-footer--simplified): no link columns, middle row without top margin ---------- */
+.site-footer .cmp-footer--simplified { margin-bottom: 32px; }
+.site-footer .cmp-footer--simplified .cmp-footer__middle { margin: 0; }
+
+/* ---------- red hero (teaser-hero-red-bg): gradient band, 32/64 content padding, dark full stop ---------- */
+.teaser-hero--red { background: linear-gradient(143.57deg, #c80000 31.5%, #e50068); }
+.teaser-hero--red .teaser-hero__content { padding: 32px 0; }
+.teaser-hero--red .teaser-hero__title::after { color: #6d071a; }
+.teaser-hero--red { margin-bottom: 32px; }
+@media (min-width: 1320px) {
+  .teaser-hero--red .teaser-hero__content { padding: 64px 0; }
+  .teaser-hero--red { margin-bottom: 64px; }
+}
+
+/* white primary CTA on the red hero (+ 16/24 px arrow from the program .cta-icon) */
+.cta-solid-light {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid #fff;
+  border-radius: 2px;
+  background-color: #fff;
+  box-shadow: 0 1px 6px 0 rgba(0, 0, 0, .16);
+  color: #000;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  transition: background-color .25s, color .25s, border-color .25s;
+}
+.cta-solid-light:hover, .cta-solid-light:focus { background-color: #f2f2f2; border-color: #e5e5e5; color: #000; }
+.cta-solid-light:active { background-color: #e5e5e5; border-color: #e5e5e5; }
+@media (min-width: 1320px) { .cta-solid-light { font-size: 20px; line-height: 32px; } }
+
+/* ---------- text + video row (AEM grid: default 6 | offset 1 + 5; phone/tablet-small 12) ---------- */
+.split-row, .split-row__col { display: flow-root; }
+.split-row__col--main { margin-bottom: 16px; }
+.split-row__col--side { margin-bottom: 32px; }
+.text-block { display: flow-root; color: #2d2d2d; font-size: 16px; line-height: 24px; }
+.text-block p, .text-block h3 { margin: 0 0 16px; }
+.text-block h3 { font-size: 20px; font-weight: 800; line-height: 24px; }
+.video-embed { aspect-ratio: 16 / 9; margin-bottom: 32px; }
+.video-embed__frame { display: block; width: 100%; height: 100%; border: 0; }
+@media (min-width: 1024px) {
+  .split-row__col { float: left; }
+  .split-row__col--main { width: 50%; }
+  .split-row__col--side { width: 41.6667%; margin-left: 8.3333%; }
+}
+@media (min-width: 1320px) {
+  .split-row__col--main { margin-bottom: 32px; }
+  .split-row__col--side { margin-bottom: 64px; }
+  .text-block { font-size: 20px; line-height: 32px; }
+  .text-block p, .text-block h3 { margin-bottom: 24px; }
+  .text-block h3 { font-size: 24px; line-height: 32px; }
+  .video-embed { margin-bottom: 0; }
+}
+
+/* ---------- grey vertical tabs (container-background--grey + tabs--vertical) ---------- */
+.v-tabs--grey { background: #fafafa; color: #000; margin-bottom: 32px; }
+.v-tabs--grey .v-tabs__title { margin: 0 0 24px; }
+.v-tabs--grey .v-tabs__tab { background-color: #fafafa; color: #000; }
+.v-tabs--grey .cmp-tabs__tab--active { background: linear-gradient(143.57deg, #c80000 31.5%, #e50068); color: #fff; }
+.v-tabs--grey .v-tabs__panel { padding-bottom: 32px; }
+@media (min-width: 1320px) {
+  .v-tabs--grey { margin-bottom: 64px; }
+  .v-tabs--grey .v-tabs__title { margin-bottom: 48px; }
+  .v-tabs--grey .v-tabs__panel { padding-bottom: 64px; }
+}
+
+/* course list (list-default--50-50-grid, short list of 2) */
+.course-list { margin: 0; padding: 0; list-style: none; }
+.course-card { position: relative; margin-bottom: 32px; }
+.course-card:last-child { margin-bottom: 0; }
+.course-card__image { margin-bottom: 24px; overflow: hidden; }
+.course-card__image img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition-duration: .5s; }
+.course-card__container { display: flex; flex-direction: column; justify-content: space-between; height: 100%; }
+.course-card__title { color: #000; font-size: 20px; font-weight: 800; line-height: 28px; transition: color .2s; }
+.course-card__date { display: none; }   /* published-date wrapper: authored, hidden on the source */
+.course-card__description { margin-top: 12px; color: #2d2d2d; font-size: 16px; line-height: 24px; }
+.course-card__anchor { align-self: flex-start; color: #000; }
+.course-card__link { display: inline-flex; width: 24px; height: 24px; margin-top: 24px; }
+.course-card__link::after {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  -webkit-mask: url('assets/img/rl-ArrowRight-24.svg') no-repeat center / contain;
+  mask: url('assets/img/rl-ArrowRight-24.svg') no-repeat center / contain;
+}
+/* stretched link (live .cmp-list-default__anchor:after) — hovering the card scales its image (motion-observe: img scale 1.05, .5s) */
+.course-card__anchor::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .course-card:has(.course-card__anchor:hover) .course-card__image img { transform: scale(1.05); }
+  .course-card:has(.course-card__anchor:hover) .course-card__title { color: #c80000; text-decoration: underline; }   /* motion-observe: title color transition .2s fired */
+}
+@media (min-width: 1025px) {
+  .course-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 48px; }
+  .course-card { margin-bottom: 0; }
+}
+@media (min-width: 1320px) {
+  .course-card { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-self: start; }
+  .course-card__image { margin-bottom: 0; }
+}
+
+/* ---------- outline teasers in a gap container (container--gap, 3 x 4/12 from 1320) ---------- */
+.outline-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -16px;   /* measured: no extra gap below the last card row (the cards' own mb--medium is the gap) */
+}
+.outline-grid__head { flex: 0 0 100%; padding: 16px 16px 32px; }
+.outline-grid .audience-card { flex: 0 0 100%; margin-bottom: 32px; }
+.outline-grid .audience-card__title { font-size: 24px; font-weight: 700; line-height: 32px; }
+@media (min-width: 768px) {
+  .outline-grid__head { padding-bottom: 16px; }
+  .outline-grid .audience-card__body { padding: 32px; }
+}
+@media (min-width: 1320px) {
+  .outline-grid .audience-card { flex-basis: 33.3333%; margin-bottom: 64px; }
+  .outline-grid .audience-card__body { padding: 40px; }
+  .outline-grid .audience-card__title { font-size: 32px; line-height: 40px; }
+}
+
+/* ---------- black quote (teaser-quote--black) ---------- */
+.teaser-quote--black { background: #000; }
+.teaser-quote--black .teaser-quote__inner { color: #fff; }
+.teaser-quote--black .teaser-quote__inner::before { background-image: url('assets/img/rl-quote-mark-white.svg'); }
+.teaser-quote--black .teaser-quote__name,
+.teaser-quote--black .teaser-quote__role { color: #fafafa; }
+
+/* ---------- mega CTA (teaser-mega-cta): image + headline, centred row from 768 ---------- */
+.mega-cta {
+  margin: 0 calc(-1 * var(--pg-pad)) 16px;
+  padding: 0 var(--pg-pad);
+}
+.mega-cta__inner { display: flex; flex-direction: column-reverse; padding: 48px 0; }
+.mega-cta__title { margin: 0 0 8px; color: #000; font-size: 32px; font-weight: 800; line-height: 40px; }
+.mega-cta__description { flex-grow: 1; color: #2d2d2d; font-size: 16px; line-height: 24px; }
+.mega-cta__description p { margin: 0; }
+.mega-cta__image { flex-shrink: 0; align-self: center; width: 160px; height: 160px; margin-bottom: 48px; }
+.mega-cta__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 768px) {
+  .mega-cta__inner { flex-direction: row-reverse; justify-content: center; gap: 32px; }
+  .mega-cta__content { display: flex; flex-direction: column; }
+  .mega-cta__title { font-size: 48px; line-height: 56px; }
+  .mega-cta__image { align-self: auto; width: 152px; height: 152px; margin-bottom: 0; }
+}
+@media (min-width: 1024px) {
+  .mega-cta__inner { gap: 48px; }
+  .mega-cta__title, .mega-cta__description { max-width: 832px; }
+  .mega-cta__image { width: 192px; height: 192px; }
+}
+@media (min-width: 1320px) {
+  .mega-cta { margin-bottom: 32px; }
+  .mega-cta__inner { gap: 64px; padding: 64px 0; }
+  .mega-cta__title { font-size: 56px; line-height: 64px; }
+  .mega-cta__description { font-size: 20px; line-height: 32px; }
+}
+
+/* ---------- empty campaign form container (mb--medium) ---------- */
+.campaign-form { margin-bottom: 32px; }
+@media (min-width: 1320px) { .campaign-form { margin-bottom: 64px; } }
+
+/* ---------- ≥1600 (source scale step) ---------- */
+@media (min-width: 1600px) {
+  .teaser-hero--red .teaser-hero__content { padding: 96px 0; }
+  .teaser-hero--red { margin-bottom: 96px; }
+  .cta-solid-light { padding: 16px 24px; font-size: 24px; line-height: 32px; }
+  .split-row__col--main { margin-bottom: 48px; }
+  .split-row__col--side { margin-bottom: 96px; }
+  .v-tabs--grey { margin-bottom: 96px; }
+  .v-tabs--grey .v-tabs__panel { padding-bottom: 96px; }
+  .v-tabs--grey .v-tabs__tab { font-size: 24px; line-height: 32px; }
+  .v-tabs--grey .v-tabs__tablist { flex-basis: 360px; }
+  .v-tabs--grey .v-tabs__body { gap: 48px; }
+  .course-list { gap: 64px; }
+  .course-card__title { font-size: 24px; line-height: 32px; }
+  .outline-grid { margin: 0 -32px; }
+  .outline-grid .audience-card { padding: 32px; margin-bottom: 96px; }
+  .outline-grid .audience-card__body { padding: 48px; }
+  .mega-cta { margin-bottom: 48px; }
+  .mega-cta__inner { gap: 96px; padding: 96px 0; }
+  .mega-cta__title { margin-bottom: 16px; max-width: 960px; font-size: 64px; line-height: 72px; }
+  .mega-cta__content { min-height: 240px; }
+  .mega-cta__image { width: 240px; height: 240px; }
+  .campaign-form { margin-bottom: 96px; }
+}

@@ -1,0 +1,455 @@
+
+Content diff @ 1440px (profile "generic", roots: main#main, header, footer)
+source side: the live snapshot stardust/replica/gates/gb-en-business-finance-types-finance-loans-html-1440/live-snapshot.json (frozen 2026-12-15T19:57:39.881Z) — no live navigation
+root "main#main"
+  source: 92 text nodes — 1 headings, 0 eyebrows, 50 CTAs, 41 body; 2 img
+  build: 92 text nodes — 1 headings, 0 eyebrows, 50 CTAs, 41 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 20 / build 21
+  attributes (placeholder/aria-label/title): source 16 / build 9; icons: source 26 / build 26
+  accepted (invisible, nothing lost): 5 SAME IMAGE — "url("https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/social/iconLinkedIn.svg") ↔ url("http://localhost:8791/assets/icons/iconLinkedIn.svg")", "url("https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/social/iconTwitter.svg") ↔ url("http://localhost:8791/assets/icons/iconTwitter.svg")", "url("https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/social/iconYouTube.svg") ↔ url("http://localhost:8791/assets/icons/iconYouTube.svg")", "url("https://www.accaglobal.com/etc.clientlibs/acca/clientlibs/static-assets/resources/img/social/iconTiktok.svg") ↔ url("http://localhost:8791/assets/icons/iconTiktok.svg")" …
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 392 text nodes — 0 headings, 0 eyebrows, 384 CTAs, 8 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 17
+  attributes (placeholder/aria-label/title): source 0 / build 9; icons: source 0 / build 8
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 437 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 5 (owner 0, auto 5) · advisory 437
+  🟠 EXTRA [header]: build cta "About us" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Search jobs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Find an accountant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Technical resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Help & support" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Apply now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "MyACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Canada" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "USA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahamas" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Barbados" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bermuda" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cayman Islands" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Guyana" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jamaica" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "OECS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Trinidad & Tobago" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Virgin Islands (British)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United Kingdom" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ireland" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Armenia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Azerbaijan" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Belarus" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Czech Republic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Estonia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Georgia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hungary" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Latvia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lithuania" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Poland" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Russia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Slovakia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ukraine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United Arab Emirates" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Oman" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahrain" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kuwait" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Saudi Arabia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Egypt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jordan" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Iran" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Yemen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "State of Palestine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Iraq" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lebanon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Syrian Arab Republic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nigeria" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "South Africa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Zambia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Zimbabwe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mauritius" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghana" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Uganda" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kenya" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malawi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Botswana" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Africa (other)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Australia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bangladesh" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "China" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hong Kong SAR of China" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "India" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malaysia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "New Zealand" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pakistan" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Singapore" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sri Lanka" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Vietnam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "global website" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Begin your accountancy journey" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Getting started." has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Find your starting point" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Discover our qualifications" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Taking exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Learn how to apply" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tuition options" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Approved learning partners" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "University options" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Free and affordable tuition" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tuition styles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your career" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Why choose accountancy?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Explore sectors and roles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Why ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Student stories and guides" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Best careers for work-life balance" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Unboxed. Life beyond labels" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sign-up to our industry newsletter" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Our qualifications" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The future ACCA Qualification" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Apply to become an ACCA student" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Why choose to study ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Where can I study ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "How can I study ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Membership and Fellowship" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Career Navigator" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA accountancy qualifications" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Getting started with ACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Accounting school leaver programmes" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Graduates" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Foundations in accountancy" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Working and studying internationally" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fees and charges" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Learning" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability and ESG training courses" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Data and digital finance courses" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Public sector accounting courses" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Audit and assurance courses online" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Financial management and leadership training" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Learning ezine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Learning advice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sign-up to our industry newsletter" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Employers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Why train your staff with ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Benefits of training with ACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Recruit finance talent with ACCA Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "What is ACCA Careers?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Key features of ACCA Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Virtual careers fairs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Train and develop finance talent" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Expert-led, In-house, customised training soluti" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cost-effective finance learning with ACCA-X" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Accountancy qualifications for your business" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "What skills does the ACCA Qualification develop?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "CPD for your ACCA members" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Approved Employer programme" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "What is the Approved Employer programme?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Structure of the ACCA Approved Employer programm" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Benefits of becoming an ACCA Approved Employer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Start your application" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Help with your ACCA Approved Employer applicatio" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Find an ACCA Approved Employer in our directory" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Approved Employer testimonials" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mergers, acquisitions and your ACCA Approved Emp" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Employer support | Employer support services" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Future-proof your organisation with ACCA trainin" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Resources for ACCA members and students" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Disability and inclusion" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Resources to help your organisation stay one ste" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Learn how we help businesses" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "What do employers think about ACCA?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sector resources | ACCA Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Public Sector Employers | ACCA Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "SMP Employers | ACCA Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "SSO Employers | ACCA Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "BFSI Employers | ACCA Global" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Learning providers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The future ACCA Qualification" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Support for Approved Learning Partners" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Course management" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Delivering a quality student experience" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sales and marketing support" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Becoming an ACCA Approved Learning Partner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Silver Learning Partner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gold Approved Learning Partner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Platinum Approved Learning Partner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Support for Approved Learning Partners" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tutor support" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global Educator Conference 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "CBE Practice Platform" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Digital Train the Trainer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Digital Train the Marker" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Educator Hub" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "English and maths skills" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "PER guidance and resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Teach Accounting e-Magazine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "December 2026 support roundup" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Study Hub for learning providers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Computer-Based Exam (CBE) centres" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "CBE (Computer-Based-Exam) Licence details and fe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Applying for a CBE (Computer-Based Exam) Licence" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Renew your Computer-Based Exam (CBE) Licence" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The CBE Lounge - support resources for licensed " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Registered Learning Partner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exemption accreditation" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Information about the exemption accreditation pr" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Benefits of exemption accreditation and resource" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Apply for exemption accreditation" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Recognition of ACCA qualifications" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "University partnerships" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Benefits of an ACCA partnership" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tuition options" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Approved learning partners" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "University options" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Free and affordable tuition" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tuition styles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Members" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "CPD events and resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your CPD" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your guide to CPD" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Find CPD resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Managing your CPD" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your membership" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Managing your membership" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your place on the register" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lifetime membership (retirement)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fellowship" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Member recognition agreements for ACCA members" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Apply for ACCA membership from other bodies" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Our Benevolent Fund" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Qualifications from our partners" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Membership certificate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Are you ready for membership" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "New to membership?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Membership benefits" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Professional qualification recognition" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Member networks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "AB magazine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sectors and industries" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Public practice and SMP" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Internal audit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Public sector" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Financial services sector" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Corporate and SME sector" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practising certificates and licences" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Do I need a practising certificate?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Become a registered auditor in South Africa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability Assurance Service Provider (Irela" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Other licences and practice information" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practising certificate and licensing renewals" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Preparing to become a UK statutory auditor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exempt regulated activities (UK)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practice information handbook" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practitioner forms" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practising certificate and licensing fees and ch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Regulation and standards" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Auditing and reporting standards" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Regulatory factsheets and guidelines" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Advocacy and mentoring" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Become an advocate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Become a PER practical experience supervisor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Mentoring Programme" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Council, elections and AGM" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The role of Council" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Today's Council" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Standing for election to Council" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Annual General Meeting (AGM)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wellbeing" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mental health" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lifestyle" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wellbeing at work" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "External resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Career support services" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Unlock career success webinar series" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Students" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The future ACCA Qualification" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Getting started with ACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "On Your Marks Podcast" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Student readmission" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Connect with ACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "MyACCA - your personalised ACCA account" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Qualification structure" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Important dates and exam entry deadlines" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fees" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exemptions" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Rules and standards for students" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Student Accountant app: your essential guide to " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Moving to the ACCA Qualification" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Administration applications and forms - students" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Welcome to ACCA" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Preparing for exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Planning your route" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Getting started with exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Establishing good study habits" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Returning to study" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Additional study resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Study support resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About our exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Book an exam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exam attendance docket" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exam results" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Exam timetables" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Rules and regulations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bad weather arrangements" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practical experience" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "36 months' practical experience" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Performance objectives" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practical experience supervisors" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Recording experience" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Approved Employers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Students' FAQs on the PER (Practical Experience " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Practical experience for Foundation Level" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Our ethics modules" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ethics and professional skills module" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Foundations in professionalism" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ethics module rules" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Student Accountant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Study skills" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Professional skills" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Features" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Subscribe to Student Accountant Direct" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Student podcasts and vodcasts" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Regulation and standards for students" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Qualification integrity" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wellbeing" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mental health" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lifestyle" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Community support" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Study well" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Coping with exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wellbeing at work" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Career support resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Affiliates" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The future ACCA Qualification" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Completing your EPSM" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Completing your PER" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Changes to PER" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Finding a great supervisor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Remote practical experience supervisor programme" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Choosing the right objectives for you" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mapping performance objectives to exams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Regularly recording your PER" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The next phase of your journey" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Apply for membership" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your future once qualified" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Your subscription" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Reduced subscriptions" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mentoring and networks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Advance e-magazine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Features and profiles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers advice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "PER progress" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Soft skills" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Affiliate video support" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Career support resources" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Policy and insights" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Key focus areas" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Finance transformation and risk" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Audit, assurance and reporting" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Public sector" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "SMEs and small practices" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Skills and talent" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global economy and tax" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability and ESG" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "AI and technology" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Explore ACCA policy and insights" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Policy and public affairs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA identifies opportunities to enhance EU skil" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Strengthening skills and governance in Banglades" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Collaboratively advancing sustainability in Nige" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Driving forward sustainability in Africa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Driving the AI assurance conversation at Global " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Helping ASEAN shape sustainability reporting" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA drives focus on UK late payment rules" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Driving the ESG conversation at an international" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Policy and insights reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2026 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2025 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2024 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2023 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2022 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2021 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "2020 reports" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global economic conditions survey" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global talent trends" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Our Policy and insights team" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA global forums" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The ACCA Accountancy Futures Academy" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Accountants for Business Global Forum" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Audit and Assurance" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Business Law" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Corporate Reporting" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Education" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Ethics" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Governance, Risk and Perfo" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for the Public Sector" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for SMEs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Sustainability" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Taxation" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ACCA Global Forum for Technology" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Take part in our research" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability reporting hub" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Overview guidance - creating sustainability info" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability reporting: the guide to preparati" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability reporting: SME guide to preparati" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Workshops to help implement the sustainability i" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "IFRS Sustainability Disclosure Standards: video " has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Making information connections for sustainable v" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability reporting: risk and materiality" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Q&A - The EU Omnibus Package" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustainability reporting: track your progress to" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "The SDGs: redefining context, risk and opportuni" has no source source — Unexpected node with no source.
+  🟡 MISSING TITLE [main#main]: source <a> title="MyACCA" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Learning" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Careers" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Career Navigator" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA-X online courses" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Find an accountant" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Rulebook" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="News" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Work for us" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Policy and insights" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Qualification" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Member events and CPD" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Supporting Ukraine" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="Past exam papers" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main#main]: source <a> title="ACCA Mail" has no build <a> with that title (build <a> titles: "Home Link"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main#main]: build <nav> aria-label="Breadcrumb" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <nav> aria-label="Section menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <aside> aria-label="Share this page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <button> aria-label="Share on Twitter" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <button> aria-label="Share on Facebook" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <button> aria-label="Share on LinkedIn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <button> aria-label="Share by email" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main#main]: build <button> aria-label="Copy link to clipboard" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [main#main]: source icon-font glyph U+E938 (icomoon, 20×20) at "button#1" is at "share on twitter" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main#main]: source icon-font glyph U+E937 (icomoon, 20×20) at "button#2" is at "share on facebook" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main#main]: source icon-font glyph U+E93A (icomoon, 20×20) at "button#3" is at "share on linkedin" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main#main]: source icon-font glyph U+E92F (icomoon, 20×20) at "button#4" is at "share by email" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main#main]: source icon-font glyph U+E933 (icomoon, 20×20) at "button#5" is at "copy link to clipboard" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA [header]: build body "The global body for professional accountants" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Americas" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Europe" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Middle East" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Africa" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Asia" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Can't find your location/region listed?" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Please visit our instead" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Utility" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="ACCA - Think Ahead" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="ACCA - Think Ahead" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Search here...." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Search Bar Open" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Search Bar Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu Open" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image logo-square-RED.svg (64×64) at "acca - think ahead" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image logo-square-WHITE.svg (64×64) at "acca - think ahead" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build inline svg 0 0 24 24 / 1 shape(s) (19×19) at "apply now myacca global americas europe " has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon mask:Chevron-down-big.svg (16×16) at "global" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon mask:Search.svg (0×0) at "search bar open" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon mask:Close-thin.svg (0×0) at "search bar close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon mask:Hamburger.svg (0×0) at "menu open" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build css icon mask:Close-thin.svg (0×0) at "menu close" has no source source. Build-only icon — confirm it is intended.

@@ -1,0 +1,37 @@
+/* ---- Black panel ("hero scheme-black") — panel-list tiles ---- */
+.panel-list .panel-list-wrap { overflow: hidden; margin-bottom: -5%; }
+.panel-list .panel-list-panel { margin-bottom: 5%; }
+
+@media (width >= 768px) {
+  .panel-list .panel-list-wrap { margin-bottom: -30px; }
+  .panel-list .panel-list-panel { margin-bottom: 30px; }
+}
+.panel-list .section-heading { min-height: 40px; }
+.panel-list .panel-list-inner { display: flex; flex-wrap: wrap; margin-bottom: 0; }
+.panel-list .panel-list-inner::after { content: none; }
+
+.panel-list .panel-tile {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 40px 30px;
+}
+
+.panel-list .panel-tile-title {
+  font-weight: 700;
+  font-size: 2.6rem;
+  line-height: 4.2rem;
+  margin-bottom: 40px;
+  color: #fff;
+}
+.panel-list .panel-tile-content p { color: #fff; }
+.panel-list .panel-tile-content + * { margin-top: auto; padding-top: 70px; margin-bottom: -10px; }
+.panel-list .panel-tile .rf-btn-container a { height: 24px; }
+
+
+.panel-list .panel-tile-title :is(h2, h3, h4) {
+  font: inherit;
+  color: inherit;
+}

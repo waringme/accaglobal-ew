@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:57:53.793Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 5274,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5274,
+    "pct": 0.25,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5274,
+    5274
+  ],
+  "noiseFloor": 0.31,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4452,
+      "h": 256,
+      "pct": 7.8
+    }
+  ],
+  "variableShare": 4.85,
+  "maskArg": "4452:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:58:36.263Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:57:32.751Z",
+    "contentHash": "sha256:d31a32f5dbb259e7f27217c5ce3f422b6712804b40fbebd2f108d9088f37a0e0"
+  }
+}

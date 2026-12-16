@@ -1,0 +1,176 @@
+[
+ {
+  "domainScript": "0190c628-ca83-7526-8943-e9b4aeffb07a",
+  "version": "202602.1.0",
+  "ruleSets": [
+   {
+    "name": "Global Audience",
+    "type": "GENERIC",
+    "countries": 211,
+    "default": true,
+    "gpc": false,
+    "consentModel": "opt-in",
+    "banner": true,
+    "languages": 1,
+    "groups": [
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "inactive",
+      "hosts": [
+       "youtube.com",
+       "twitter.com",
+       "microsoft.com",
+       "csync.loopme.me",
+       "adnxs.com",
+       "everesttech.net",
+       "googleadservices.com",
+       "assets.adobedtm.com",
+       "px.ads.linkedin.com",
+       "openx.net",
+       "linkedin.com",
+       "doubleclick.net",
+       "bing.com",
+       "www.google.com",
+       "pixel.byspotify.com",
+       "google.com",
+       "tiktok.com"
+      ]
+     },
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "youtube.com",
+       "c.bing.com",
+       "servedbyadbutler.com",
+       "office.com",
+       "microsoft.com",
+       "content.powerapps.com",
+       "c.office.com",
+       "forms.cloud.microsoft",
+       "webvideocore.net",
+       "fonts.net",
+       "adobecqms.net",
+       "adobecqms.com",
+       "forms.office.com",
+       "captcha.onetrust.com"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "inactive",
+      "hosts": [
+       "content.powerapps.com",
+       "everesttech.net",
+       "dpm.demdex.net",
+       "t.contentsquare.net",
+       "region1.google-analytics.com",
+       "demdex.net",
+       "sc-static.net",
+       "js.monitor.azure.com"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "GDPR Audience",
+    "type": "GDPR",
+    "countries": 39,
+    "default": false,
+    "gpc": false,
+    "consentModel": "opt-in",
+    "banner": true,
+    "languages": 1,
+    "groups": [
+     {
+      "id": "C0001",
+      "name": "Strictly Necessary Cookies",
+      "status": "always active",
+      "hosts": [
+       "youtube.com",
+       "c.bing.com",
+       "servedbyadbutler.com",
+       "office.com",
+       "microsoft.com",
+       "content.powerapps.com",
+       "c.office.com",
+       "forms.cloud.microsoft",
+       "webvideocore.net",
+       "fonts.net",
+       "adobecqms.net",
+       "adobecqms.com",
+       "forms.office.com",
+       "captcha.onetrust.com"
+      ]
+     },
+     {
+      "id": "C0004",
+      "name": "Targeting Cookies",
+      "status": "inactive",
+      "hosts": [
+       "youtube.com",
+       "twitter.com",
+       "microsoft.com",
+       "csync.loopme.me",
+       "adnxs.com",
+       "everesttech.net",
+       "googleadservices.com",
+       "assets.adobedtm.com",
+       "px.ads.linkedin.com",
+       "openx.net",
+       "linkedin.com",
+       "doubleclick.net",
+       "bing.com",
+       "www.google.com",
+       "pixel.byspotify.com",
+       "google.com",
+       "tiktok.com"
+      ]
+     },
+     {
+      "id": "C0003",
+      "name": "Functional Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0005",
+      "name": "Social Media Cookies",
+      "status": "inactive",
+      "hosts": []
+     },
+     {
+      "id": "C0002",
+      "name": "Performance Cookies",
+      "status": "inactive",
+      "hosts": [
+       "content.powerapps.com",
+       "everesttech.net",
+       "dpm.demdex.net",
+       "t.contentsquare.net",
+       "region1.google-analytics.com",
+       "demdex.net",
+       "sc-static.net",
+       "js.monitor.azure.com"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

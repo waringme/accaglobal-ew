@@ -1,0 +1,4408 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T11:04:28.242Z",
+  "width": 360,
+  "variable": [
+   ".main > .advert-container"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-learning-provider-why-partner-with-acca-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T04:31:42.744Z",
+   "contentHash": "sha256:fbd533cd33879ad47389d2f79e9c41ba7be3f96ee8cc96ea8c5b0589282a9b04"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html",
+  "at": "2026-12-16T04:31:42.744Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 8101,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_1 > div#placement_389773_1_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_1_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5710207"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "n": 997,
+    "level": 2,
+    "text": "university partnerships ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > div.hero-banner-description",
+    "x": 24,
+    "y": 280,
+    "w": 312,
+    "h": 144,
+    "n": 999,
+    "text": "Universities around the world partner with us to boost their international profi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 484,
+    "w": 42,
+    "h": 20,
+    "n": 1004,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 484,
+    "w": 131,
+    "h": 20,
+    "n": 1006,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 35,
+    "y": 504,
+    "w": 168,
+    "h": 20,
+    "n": 1008,
+    "text": "University partnerships"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-menu > div.menu-toggle.visible-xs > span.closed-text",
+    "x": 38,
+    "y": 572,
+    "w": 84,
+    "h": 17,
+    "n": 1014,
+    "text": "Section Menu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main.grid-col > div.textSection.text > h2",
+    "x": 18,
+    "y": 676,
+    "w": 323,
+    "h": 96,
+    "n": 1062,
+    "level": 2,
+    "text": "partnering with acca delivers more for you and your students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main.grid-col > div.textSection.text > p",
+    "x": 18,
+    "y": 816,
+    "w": 323,
+    "h": 120,
+    "n": 1064,
+    "text": "Partnering with ACCA not only gives your university more recognition, support an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main.grid-col > div.textSection.text > p",
+    "x": 18,
+    "y": 956,
+    "w": 323,
+    "h": 168,
+    "n": 1065,
+    "text": "Join more than 900 universities worldwide who already benefit from our global re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.liveChatWrap.hero > div.liveChatCol1.rf-date-promo__content > h3.rf-date-promo__title",
+    "x": 51,
+    "y": 1214,
+    "w": 194,
+    "h": 72,
+    "n": 1069,
+    "level": 3,
+    "text": "learn more about ways to partner with us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.liveChatWrap.hero > div.liveChatCol1.rf-date-promo__content > p",
+    "x": 51,
+    "y": 1306,
+    "w": 194,
+    "h": 72,
+    "n": 1070,
+    "text": "Our team are here to help with any questions you may have."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.liveChatCol1.rf-date-promo__content > div.links.rf-btn-container > a.rf-btn.rf-btn--hollow",
+    "x": 51,
+    "y": 1418,
+    "w": 149,
+    "h": 52,
+    "n": 1072,
+    "text": "contact us",
+    "href": "/gb/en/footer-toolbar/contact-us/global-offices.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#employerPar_hubgridblock_1bd4_hubGridPar_hubblockvideo_afd3 > div.block-inner > span.block-tag",
+    "x": 258,
+    "y": 1703,
+    "w": 82,
+    "h": 40,
+    "n": 1083,
+    "text": "Video"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block-inner > div.block-title > p",
+    "x": 69,
+    "y": 1765,
+    "w": 240,
+    "h": 44,
+    "n": 1085,
+    "text": "Find out why Universities partner with ACCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.clearfix > div.block.block-image > a",
+    "x": 19,
+    "y": 1848,
+    "w": 321,
+    "h": 300,
+    "n": 1097,
+    "text": "why partner with us? discover all the benefits we bring to universities and thei",
+    "href": "/gb/en/learning-provider/why-partner-with-acca/benefits.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.clearfix > div.block.block-red > a",
+    "x": 19,
+    "y": 2165,
+    "w": 321,
+    "h": 300,
+    "n": 1105,
+    "text": "find out more about acca, our qualifications, purpose and values about acca",
+    "href": "/gb/en/about-us.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block.block-red > a > h2",
+    "x": 49,
+    "y": 2211,
+    "w": 261,
+    "h": 205,
+    "n": 1107,
+    "level": 2,
+    "text": "find out more about acca, our qualifications, purpose and values"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.clearfix > div.block.block-image > a",
+    "x": 19,
+    "y": 2482,
+    "w": 321,
+    "h": 300,
+    "n": 1113,
+    "text": "embedded masters - one programme, two qualifications",
+    "href": "/gb/en/student/tuition-study-options/universities/embedded-masters-programmes.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.quote > div.quote__content > p.quote__message",
+    "x": 80,
+    "y": 2888,
+    "w": 201,
+    "h": 210,
+    "n": 1122,
+    "text": "\"ACCA has given an avenue to our students to be globally competitive.\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote__content > p.quote__author > span.quote__author-name",
+    "x": 80,
+    "y": 3122,
+    "w": 199,
+    "h": 112,
+    "n": 1124,
+    "text": "Mary Weremba, School Manager, SBS Undergraduate Program -"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote__content > p.quote__author > span.quote_author-organisation",
+    "x": 90,
+    "y": 3214,
+    "w": 151,
+    "h": 20,
+    "n": 1125,
+    "text": "Strathmore University"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h2",
+    "x": 50,
+    "y": 3358,
+    "w": 261,
+    "h": 162,
+    "n": 1132,
+    "level": 2,
+    "text": "boost your students' employability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 50,
+    "y": 3540,
+    "w": 261,
+    "h": 168,
+    "n": 1133,
+    "text": "You and your students could benefit from our Approved Employer network as well a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 3769,
+    "w": 261,
+    "h": 68,
+    "n": 1138,
+    "text": "internships and early careers",
+    "href": "/internships/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 3858,
+    "w": 261,
+    "h": 44,
+    "n": 1142,
+    "text": "acca careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 3923,
+    "w": 261,
+    "h": 44,
+    "n": 1146,
+    "text": "career navigator",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 3988,
+    "w": 261,
+    "h": 44,
+    "n": 1150,
+    "text": "virtual career fairs",
+    "href": "/gb/en/cam/acca-virtual-careers-fairs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 4053,
+    "w": 261,
+    "h": 68,
+    "n": 1154,
+    "text": "approved employer programme",
+    "href": "/gb/en/employer/approved-employer-programme/about-the-programme.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 4142,
+    "w": 261,
+    "h": 44,
+    "n": 1158,
+    "text": "acca learning",
+    "href": "/gb/en/qualifications/acca-learning.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.figure.figure--small > figure > img.cq-dd-image",
+    "x": 50,
+    "y": 4230,
+    "w": 241,
+    "h": 161,
+    "n": 1163,
+    "text": "young professional woman in business suit waiting to be inte",
+    "file": "original"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.figure.figure--small > figure > img.cq-dd-image",
+    "x": 50,
+    "y": 4470,
+    "w": 241,
+    "h": 241,
+    "n": 1169,
+    "text": "casually dressed young man sitting by some steps outdoors",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h2",
+    "x": 50,
+    "y": 4728,
+    "w": 261,
+    "h": 108,
+    "n": 1174,
+    "level": 2,
+    "text": "types of partnership"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 50,
+    "y": 4856,
+    "w": 261,
+    "h": 96,
+    "n": 1175,
+    "text": "By accrediting your programme(s) to our world-leading qualification, you make th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 5013,
+    "w": 261,
+    "h": 44,
+    "n": 1180,
+    "text": "embedded masters",
+    "href": "/gb/en/student/tuition-study-options/universities/embedded-masters-programmes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 5078,
+    "w": 261,
+    "h": 44,
+    "n": 1184,
+    "text": "acca accreditation",
+    "href": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h2",
+    "x": 50,
+    "y": 5223,
+    "w": 261,
+    "h": 108,
+    "n": 1192,
+    "level": 2,
+    "text": "support for your students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 50,
+    "y": 5351,
+    "w": 261,
+    "h": 120,
+    "n": 1193,
+    "text": "When you partner with us, your students gain access to a wealth of support and r"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 5532,
+    "w": 261,
+    "h": 44,
+    "n": 1198,
+    "text": "tailored study support",
+    "href": "/gb/en/student/exam-support-resources.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 5597,
+    "w": 261,
+    "h": 68,
+    "n": 1202,
+    "text": "award-winning wellbeing hub",
+    "href": "/gb/en/student/wellbeing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.link-list__item > p.link-list__description > a.link-list__link",
+    "x": 50,
+    "y": 5686,
+    "w": 261,
+    "h": 68,
+    "n": 1206,
+    "text": "acca careers skills builder",
+    "href": "/gb/en/cam/skills-builder.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.figure.figure--small > figure > img.cq-dd-image",
+    "x": 50,
+    "y": 5798,
+    "w": 241,
+    "h": 241,
+    "n": 1211,
+    "text": "three adults studying, looking at a textbook",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > h2",
+    "x": 18,
+    "y": 6210,
+    "w": 323,
+    "h": 108,
+    "n": 1223,
+    "level": 2,
+    "text": "support for our partners"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.row.three-column > li.col-xs-12.col-sm-3rd > a",
+    "x": 44,
+    "y": 6404,
+    "w": 273,
+    "h": 228,
+    "n": 1229,
+    "text": "educator hub this online toolkit gives easy access to learning resources that su",
+    "href": "/gb/en/learning-provider/acca-tutor-resources/alp-vlc.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-sub-section-item__image-container > div.gateway-sub-section-item__image-container-inner.scheme-image > img",
+    "x": 51,
+    "y": 6424,
+    "w": 61,
+    "h": 61,
+    "n": 1232,
+    "text": "",
+    "file": "education-500x500"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.gateway-sub-section-item__content > h4.gateway-sub-section-item__title",
+    "x": 134,
+    "y": 6424,
+    "w": 139,
+    "h": 24,
+    "n": 1234,
+    "level": 4,
+    "text": "educator hub"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.row.three-column > li.col-xs-12.col-sm-3rd > a",
+    "x": 44,
+    "y": 6633,
+    "w": 273,
+    "h": 348,
+    "n": 1240,
+    "text": "professional insights our policy and insights team provides cutting-edge reports",
+    "href": "/gb/en/professional-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-sub-section-item__image-container > div.gateway-sub-section-item__image-container-inner.scheme-image > img",
+    "x": 51,
+    "y": 6653,
+    "w": 61,
+    "h": 61,
+    "n": 1243,
+    "text": "",
+    "file": "pi-500x500"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.gateway-sub-section-item__content > h4.gateway-sub-section-item__title",
+    "x": 134,
+    "y": 6653,
+    "w": 139,
+    "h": 48,
+    "n": 1245,
+    "level": 4,
+    "text": "professional insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.row.three-column > li.col-xs-12.col-sm-3rd > a",
+    "x": 44,
+    "y": 6982,
+    "w": 273,
+    "h": 396,
+    "n": 1251,
+    "text": "partner with acca there are many ways you can partner with us and benefit from o",
+    "href": "/content/dam/ACCA_Global/Learning%20Providers/WhyPartner/ACCA-Universities-Toolkit-2024-25.pdf"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-sub-section-item__image-container > div.gateway-sub-section-item__image-container-inner.scheme-image > img",
+    "x": 51,
+    "y": 7002,
+    "w": 61,
+    "h": 61,
+    "n": 1254,
+    "text": "",
+    "file": "eyeem-100014108-156780460"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.gateway-sub-section-item__content > h4.gateway-sub-section-item__title",
+    "x": 134,
+    "y": 7002,
+    "w": 139,
+    "h": 24,
+    "n": 1256,
+    "level": 4,
+    "text": "partner with acca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 33,
+    "y": 7461,
+    "w": 293,
+    "h": 24,
+    "n": 1267,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 33,
+    "y": 7505,
+    "w": 293,
+    "h": 36,
+    "n": 1272,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 33,
+    "y": 7505,
+    "w": 293,
+    "h": 36,
+    "n": 1273,
+    "text": "",
+    "file": ";libID=5722187"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7633,
+    "w": 324,
+    "h": 48,
+    "n": 1282,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7633,
+    "w": 324,
+    "h": 48,
+    "n": 1282,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7682,
+    "w": 324,
+    "h": 48,
+    "n": 1298,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7682,
+    "w": 324,
+    "h": 48,
+    "n": 1298,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7731,
+    "w": 324,
+    "h": 48,
+    "n": 1317,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 7731,
+    "w": 324,
+    "h": 48,
+    "n": 1317,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 7830,
+    "w": 90,
+    "h": 20,
+    "n": 1340,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 7917,
+    "w": 24,
+    "h": 24,
+    "n": 1344,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 7917,
+    "w": 25,
+    "h": 24,
+    "n": 1348,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 7917,
+    "w": 25,
+    "h": 24,
+    "n": 1352,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 7917,
+    "w": 25,
+    "h": 24,
+    "n": 1356,
+    "text": "",
+    "href": "/gb/en/learning-provider/why-partner-with-acca.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 7917,
+    "w": 24,
+    "h": 24,
+    "n": 1360,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 7975,
+    "w": 86,
+    "h": 20,
+    "n": 1368,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 7975,
+    "w": 96,
+    "h": 20,
+    "n": 1370,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 8011,
+    "w": 181,
+    "h": 20,
+    "n": 1372,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 8011,
+    "w": 79,
+    "h": 20,
+    "n": 1374,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 8047,
+    "w": 61,
+    "h": 20,
+    "n": 1376,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 8047,
+    "w": 75,
+    "h": 20,
+    "n": 1378,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1389,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1391,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1391,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1604,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 60,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/why-partner-with-acca",
+  "at": "2026-12-16T11:04:28.182Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 7868,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5582734"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 328,
+    "text": "",
+    "file": "media_12364239f83a202738354e17d50ef699d0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#university-partnerships",
+    "x": 24,
+    "y": 184,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "university partnerships ."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-text > p",
+    "x": 24,
+    "y": 280,
+    "w": 312,
+    "h": 144,
+    "text": "Universities around the world partner with us to boost their international profi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 484,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 484,
+    "w": 131,
+    "h": 20,
+    "text": "learning providers",
+    "href": "/gb/en/learning-provider.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 18,
+    "y": 504,
+    "w": 181,
+    "h": 20,
+    "text": "University partnerships"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h2#partnering-with-acca-delivers-more-for-you-and-your-students",
+    "x": 19,
+    "y": 634,
+    "w": 322,
+    "h": 96,
+    "level": 2,
+    "text": "partnering with acca delivers more for you and your students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 774,
+    "w": 322,
+    "h": 120,
+    "text": "Partnering with ACCA not only gives your university more recognition, support an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 914,
+    "w": 322,
+    "h": 168,
+    "text": "Join more than 900 universities worldwide who already benefit from our global re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.date-promo > div.date-promo-content > h3#learn-more-about-ways-to-partner-with-us",
+    "x": 51,
+    "y": 1172,
+    "w": 193,
+    "h": 72,
+    "level": 3,
+    "text": "learn more about ways to partner with us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.date-promo > div.date-promo-content > p",
+    "x": 51,
+    "y": 1264,
+    "w": 193,
+    "h": 72,
+    "text": "Our team are here to help with any questions you may have."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.date-promo-content > div.date-promo-links > a.date-promo-button",
+    "x": 51,
+    "y": 1376,
+    "w": 148,
+    "h": 52,
+    "text": "contact us",
+    "href": "/gb/en/footer-toolbar/contact-us/global-offices.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid-image > picture > img",
+    "x": 20,
+    "y": 1489,
+    "w": 320,
+    "h": 300,
+    "text": "",
+    "file": "media_12a0d476cc6aa88b581febd531e2364504"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid > div.hub-grid-tile.hub-grid-photo > a.hub-grid-link",
+    "x": 20,
+    "y": 1489,
+    "w": 320,
+    "h": 300,
+    "text": "video find out why universities partner with acca",
+    "href": "/html5.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid-image > picture > img",
+    "x": 20,
+    "y": 1806,
+    "w": 320,
+    "h": 300,
+    "text": "",
+    "file": "media_1fe1702c8f9a60118612e5710c54d8df68"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid > div.hub-grid-tile.hub-grid-photo > a.hub-grid-link",
+    "x": 20,
+    "y": 1806,
+    "w": 320,
+    "h": 300,
+    "text": "why partner with us? discover all the benefits we bring to universities and thei",
+    "href": "/gb/en/learning-provider/why-partner-with-acca/benefits"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid > div.hub-grid-tile.hub-grid-red > a.hub-grid-link",
+    "x": 20,
+    "y": 2123,
+    "w": 320,
+    "h": 300,
+    "text": "find out more about acca, our qualifications, purpose and values about acca",
+    "href": "/gb/en/about-us.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid-tile.hub-grid-red > a.hub-grid-link > h2#find-out-more-about-acca-our-qualifications-purpose-and-values",
+    "x": 50,
+    "y": 2169,
+    "w": 260,
+    "h": 205,
+    "level": 2,
+    "text": "find out more about acca, our qualifications, purpose and values"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid-image > picture > img",
+    "x": 20,
+    "y": 2440,
+    "w": 320,
+    "h": 300,
+    "text": "",
+    "file": "media_1448653768a705b15835374417fcd71c75"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hub-grid > div.hub-grid-tile.hub-grid-photo > a.hub-grid-link",
+    "x": 20,
+    "y": 2440,
+    "w": 320,
+    "h": 300,
+    "text": "embedded masters - one programme, two qualifications",
+    "href": "/gb/en/student/tuition-study-options/universities/embedded-masters-programmes.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.quote > div.quote-content > p.quote-message",
+    "x": 80,
+    "y": 2846,
+    "w": 200,
+    "h": 210,
+    "text": "\"ACCA has given an avenue to our students to be globally competitive.\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-content > p.quote-author > span.quote-author-name",
+    "x": 80,
+    "y": 3080,
+    "w": 199,
+    "h": 112,
+    "text": "Mary Weremba, School Manager, SBS Undergraduate Program -"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quote-content > p.quote-author > span.quote-author-organisation",
+    "x": 89,
+    "y": 3172,
+    "w": 151,
+    "h": 20,
+    "text": "Strathmore University"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > h2#boost-your-students-employability",
+    "x": 50,
+    "y": 3316,
+    "w": 260,
+    "h": 162,
+    "level": 2,
+    "text": "boost your students' employability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > p",
+    "x": 50,
+    "y": 3498,
+    "w": 260,
+    "h": 168,
+    "text": "You and your students could benefit from our Approved Employer network as well a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 3727,
+    "w": 260,
+    "h": 68,
+    "text": "internships and early careers",
+    "href": "/internships/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 3816,
+    "w": 260,
+    "h": 44,
+    "text": "acca careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 3881,
+    "w": 260,
+    "h": 44,
+    "text": "career navigator",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 3946,
+    "w": 260,
+    "h": 44,
+    "text": "virtual career fairs",
+    "href": "/gb/en/cam/acca-virtual-careers-fairs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 4011,
+    "w": 260,
+    "h": 68,
+    "text": "approved employer programme",
+    "href": "/gb/en/employer/approved-employer-programme/about-the-programme.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 4100,
+    "w": 260,
+    "h": 44,
+    "text": "acca learning",
+    "href": "/gb/en/qualifications/acca-learning.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.text-image-picture > picture > img",
+    "x": 50,
+    "y": 4148,
+    "w": 240,
+    "h": 160,
+    "text": "young professional woman in business suit waiting to be inte",
+    "file": "media_196bcb2fe93c00b90ab6c75bedf5a3fa95"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.text-image-picture > picture > img",
+    "x": 50,
+    "y": 4388,
+    "w": 240,
+    "h": 240,
+    "text": "casually dressed young man sitting by some steps outdoors",
+    "file": "media_1f4001379be9a440a6a392001c702c3030"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > h2#types-of-partnership",
+    "x": 50,
+    "y": 4645,
+    "w": 260,
+    "h": 108,
+    "level": 2,
+    "text": "types of partnership"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > p",
+    "x": 50,
+    "y": 4773,
+    "w": 260,
+    "h": 96,
+    "text": "By accrediting your programme(s) to our world-leading qualification, you make th"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 4930,
+    "w": 260,
+    "h": 44,
+    "text": "embedded masters",
+    "href": "/gb/en/student/tuition-study-options/universities/embedded-masters-programmes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 4995,
+    "w": 260,
+    "h": 44,
+    "text": "acca accreditation",
+    "href": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > h2#support-for-your-students",
+    "x": 50,
+    "y": 5100,
+    "w": 260,
+    "h": 108,
+    "level": 2,
+    "text": "support for your students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-image-col.text-image-copy > div.text-image-body > p",
+    "x": 50,
+    "y": 5228,
+    "w": 260,
+    "h": 120,
+    "text": "When you partner with us, your students gain access to a wealth of support and r"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 5409,
+    "w": 260,
+    "h": 44,
+    "text": "tailored study support",
+    "href": "/gb/en/student/exam-support-resources.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 5474,
+    "w": 260,
+    "h": 68,
+    "text": "award-winning wellbeing hub",
+    "href": "/gb/en/student/wellbeing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 5563,
+    "w": 260,
+    "h": 68,
+    "text": "acca careers skills builder",
+    "href": "/gb/en/cam/skills-builder.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.text-image-picture > picture > img",
+    "x": 50,
+    "y": 5635,
+    "w": 240,
+    "h": 240,
+    "text": "three adults studying, looking at a textbook",
+    "file": "media_1c2142500b2923c02d243e04965254eb39"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > h2#support-for-our-partners",
+    "x": 19,
+    "y": 6044,
+    "w": 322,
+    "h": 108,
+    "level": 2,
+    "text": "support for our partners"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.gateway-grid > li.gateway-item > a.gateway-card",
+    "x": 42,
+    "y": 6236,
+    "w": 276,
+    "h": 228,
+    "text": "educator hub this online toolkit gives easy access to learning resources that su",
+    "href": "/gb/en/learning-provider/acca-tutor-resources/alp-vlc.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-image > picture > img",
+    "x": 49,
+    "y": 6256,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_195290aacb7ff1011b3d489bfe599f96ae"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.gateway-card > div.gateway-content > h4#educator-hub",
+    "x": 132,
+    "y": 6256,
+    "w": 142,
+    "h": 24,
+    "level": 4,
+    "text": "educator hub"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.gateway-grid > li.gateway-item > a.gateway-card",
+    "x": 42,
+    "y": 6464,
+    "w": 276,
+    "h": 348,
+    "text": "professional insights our policy and insights team provides cutting-edge reports",
+    "href": "/gb/en/professional-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-image > picture > img",
+    "x": 49,
+    "y": 6484,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_108725800e704b4adba8c15dd83e9b29ff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.gateway-card > div.gateway-content > h4#professional-insights",
+    "x": 132,
+    "y": 6484,
+    "w": 142,
+    "h": 48,
+    "level": 4,
+    "text": "professional insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.gateway-grid > li.gateway-item > a.gateway-card",
+    "x": 42,
+    "y": 6812,
+    "w": 276,
+    "h": 396,
+    "text": "partner with acca there are many ways you can partner with us and benefit from o",
+    "href": "/content/dam/ACCA_Global/Learning%20Providers/WhyPartner/ACCA-Universities-Toolkit-2024-25.pdf"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gateway-image > picture > img",
+    "x": 49,
+    "y": 6832,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_17378ccbe1ab959698c35a53c57c92e096"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.gateway-card > div.gateway-content > h4#partner-with-acca",
+    "x": 132,
+    "y": 6832,
+    "w": 142,
+    "h": 24,
+    "level": 4,
+    "text": "partner with acca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 7228,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 34,
+    "y": 7272,
+    "w": 292,
+    "h": 36,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 34,
+    "y": 7272,
+    "w": 292,
+    "h": 36,
+    "text": "",
+    "file": ";libID=5710207"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7400,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7400,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7449,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7449,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7498,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 7498,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 7597,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 7684,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 7684,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 7684,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 7684,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/learning-provider/why-partner-with-acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 7684,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 7742,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 7742,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 7778,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 7778,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 7814,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 7814,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 56,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "university partnerships .",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "partnering with acca delivers more for you and your students",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "learn more about ways to partner with us",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "find out more about acca, our qualifications, purpose and values",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "boost your students' employability",
+   "variable": false,
+   "origin": {
+    "link": 6,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "types of partnership",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "support for your students",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "support for our partners",
+   "variable": true,
+   "origin": {
+    "link": 16,
+    "button": 3,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 16,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"video find out why universities partner with acca\" served in band \"learn more about ways to partner with us\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "video find out why universities partner with acca"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"support for our partners\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 5,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 105,
+    "y": 184,
+    "w": 150,
+    "h": 39
+   },
+   {
+    "x": 83,
+    "y": 224,
+    "w": 186,
+    "h": 39
+   },
+   {
+    "x": 269,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 34,
+    "y": 282,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 306,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 330,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 354,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 378,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 402,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 484,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 484,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 504,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 572,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 18,
+    "y": 667,
+    "w": 236,
+    "h": 41
+   },
+   {
+    "x": 18,
+    "y": 691,
+    "w": 309,
+    "h": 41
+   },
+   {
+    "x": 18,
+    "y": 715,
+    "w": 253,
+    "h": 41
+   },
+   {
+    "x": 18,
+    "y": 739,
+    "w": 134,
+    "h": 41
+   },
+   {
+    "x": 18,
+    "y": 818,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 842,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 866,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 890,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 914,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 958,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 982,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1006,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1030,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1054,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1078,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1102,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1210,
+    "w": 134,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1234,
+    "w": 165,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1258,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1308,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1332,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1356,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 67,
+    "y": 1435,
+    "w": 66,
+    "h": 17
+   },
+   {
+    "x": 278,
+    "y": 1713,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1765,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1789,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 2006,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2058,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2082,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2211,
+    "w": 215,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2252,
+    "w": 258,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2293,
+    "w": 215,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2334,
+    "w": 193,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2375,
+    "w": 99,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2418,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 69,
+    "y": 2716,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2740,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 80,
+    "y": 2893,
+    "w": 198,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 2935,
+    "w": 199,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 2977,
+    "w": 169,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 3019,
+    "w": 93,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 3061,
+    "w": 153,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 3122,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3152,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3182,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3212,
+    "w": 10,
+    "h": 22
+   },
+   {
+    "x": 90,
+    "y": 3214,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3364,
+    "w": 161,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3418,
+    "w": 134,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3472,
+    "w": 197,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3542,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3566,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3590,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3614,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3638,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3662,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3686,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3781,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3805,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3870,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3935,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4000,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4065,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4089,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4154,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4734,
+    "w": 126,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 4788,
+    "w": 170,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 4858,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4882,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4906,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4930,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5025,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5090,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5229,
+    "w": 242,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 5283,
+    "w": 128,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 5353,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5377,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5401,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5425,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5449,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5544,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5609,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5633,
+    "w": 28,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5698,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5722,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 6216,
+    "w": 226,
+    "h": 41
+   },
+   {
+    "x": 18,
+    "y": 6270,
+    "w": 124,
+    "h": 41
+   },
+   {
+    "x": 134,
+    "y": 6426,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6470,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6494,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6518,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6542,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6566,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6590,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6655,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6679,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6723,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6747,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6771,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6795,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6819,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6843,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6867,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6891,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6915,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 6939,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7004,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7048,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7072,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7096,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7120,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7144,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7168,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7192,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7216,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7240,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7264,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7288,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7312,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 7336,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 7463,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7647,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7696,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7745,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 7975,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 7975,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8011,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 8011,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 8047,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 8047,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 105,
+    "y": 184,
+    "w": 150,
+    "h": 39
+   },
+   {
+    "x": 83,
+    "y": 224,
+    "w": 186,
+    "h": 39
+   },
+   {
+    "x": 269,
+    "y": 224,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 34,
+    "y": 282,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 306,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 330,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 354,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 378,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 402,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 484,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 484,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 504,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 625,
+    "w": 236,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 649,
+    "w": 309,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 673,
+    "w": 253,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 697,
+    "w": 134,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 776,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 800,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 824,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 848,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 872,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 916,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 940,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 964,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 988,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1012,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1036,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1060,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1168,
+    "w": 134,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1192,
+    "w": 165,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1216,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 51,
+    "y": 1266,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1290,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 51,
+    "y": 1314,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 67,
+    "y": 1393,
+    "w": 66,
+    "h": 17
+   },
+   {
+    "x": 278,
+    "y": 1671,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 70,
+    "y": 1723,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 70,
+    "y": 1747,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 1964,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 70,
+    "y": 2016,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 70,
+    "y": 2040,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 2169,
+    "w": 215,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2210,
+    "w": 258,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2251,
+    "w": 215,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2292,
+    "w": 193,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2333,
+    "w": 99,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2376,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 70,
+    "y": 2674,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 70,
+    "y": 2698,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 80,
+    "y": 2851,
+    "w": 198,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 2893,
+    "w": 199,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 2935,
+    "w": 169,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 2977,
+    "w": 93,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 3019,
+    "w": 153,
+    "h": 32
+   },
+   {
+    "x": 80,
+    "y": 3080,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3110,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3140,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 3170,
+    "w": 5,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 3172,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3322,
+    "w": 161,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3376,
+    "w": 134,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3430,
+    "w": 197,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 3500,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3524,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3548,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3572,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3596,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3620,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 3644,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3739,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3763,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3828,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3893,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 3958,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4023,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4047,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4112,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4651,
+    "w": 126,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 4705,
+    "w": 170,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 4775,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4799,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4823,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 4847,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 4942,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5007,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5106,
+    "w": 242,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 5160,
+    "w": 128,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 5230,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5254,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5278,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5302,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 5326,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5421,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5486,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5510,
+    "w": 28,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5575,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 60,
+    "y": 5599,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 6050,
+    "w": 226,
+    "h": 41
+   },
+   {
+    "x": 19,
+    "y": 6104,
+    "w": 124,
+    "h": 41
+   },
+   {
+    "x": 132,
+    "y": 6258,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6302,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6326,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6350,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6374,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6398,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6422,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6486,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6510,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6554,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6578,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6602,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6626,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6650,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6674,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6698,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6722,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6746,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6770,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6834,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6878,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6902,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6926,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6950,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6974,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 6998,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7022,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7046,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7070,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7094,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7118,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7142,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 132,
+    "y": 7166,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 7230,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7414,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7463,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 7512,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 7742,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 7742,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7778,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 7778,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 7814,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 7814,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

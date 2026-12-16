@@ -1,0 +1,76 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-sequence",
+  "title": "Numbered step sequence",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "grey",
+      "class": "grey"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".sequence-title",
+      "description": "56/64 extra-bold title (32/40 below 1320)"
+    },
+    {
+      "part": "items",
+      "selector": ".sequence-items",
+      "description": "step boxes: one row from 1024 with 72 px gaps and chevrons, stacked below"
+    },
+    {
+      "part": "item",
+      "selector": ".sequence-item",
+      "description": "1 px black box, 40/24/24 padding"
+    },
+    {
+      "part": "index",
+      "selector": ".sequence-index",
+      "description": "red 32/40 number on the top border"
+    },
+    {
+      "part": "item-title",
+      "selector": ".sequence-item-title",
+      "description": "20/24 extra-bold step title beside the number"
+    },
+    {
+      "part": "description",
+      "selector": ".sequence-desc",
+      "description": "16/24 step copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "steps",
+      "type": "list",
+      "part": "items",
+      "of": [
+        {
+          "name": "index",
+          "type": "text",
+          "part": "index",
+          "description": "optional; numbered automatically when left out"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "item-title"
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "description"
+        }
+      ]
+    }
+  ]
+}

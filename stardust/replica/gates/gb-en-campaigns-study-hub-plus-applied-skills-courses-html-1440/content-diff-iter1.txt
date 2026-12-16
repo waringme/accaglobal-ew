@@ -1,0 +1,42 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/live-snapshot.json (frozen 2026-12-15T21:17:49.558Z) — no live navigation
+root "main"
+  source: 59 text nodes — 8 headings, 0 eyebrows, 9 CTAs, 42 body; 10 img
+  build: 51 text nodes — 8 headings, 0 eyebrows, 9 CTAs, 34 body; 10 img
+  editable texts (outermost h*/p/ul/ol): source 24 / build 24
+  attributes (placeholder/aria-label/title): source 4 / build 4; icons: source 9 / build 1
+root "header"
+  source: 1 text nodes — 0 headings, 0 eyebrows, 1 CTAs, 0 body; 1 img
+  build: 1 text nodes — 0 headings, 0 eyebrows, 1 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 1 / build 0; icons: source 3 / build 1
+  accepted (invisible, nothing lost): 1 SAME IMAGE — "logo-square-red.svg ↔ logo-square-RED.svg"
+root "footer"
+  source: 10 text nodes — 0 headings, 0 eyebrows, 10 CTAs, 0 body; 1 img
+  build: 10 text nodes — 0 headings, 0 eyebrows, 10 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 5 / build 5
+  accepted (invisible, nothing lost): 5 SAME IMAGE — "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/LinkedIn.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconLinkedIn.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Twitter.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTwitter.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/YouTube.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconYouTube.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Tiktok.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTiktok.svg")" …
+
+Findings: 19 (2 structural 🔴)
+Tiers: looks-same 🔴 2 · nothing-lost 🟡 1 · accepted 🟢 6 (owner 0, auto 6) · advisory 16
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "back" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "contact us" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "11 Nov 2026"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "11 nov 2026" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Back" has no build <button> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

@@ -1,0 +1,1600 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 5,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 1
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.accaglobal.com/stardust-404-347bde60",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 120000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 5,
+    "pagesWithSameSiteData": 4,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 4,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0190c628-ca83-7526-8943-e9b4aeffb07a/0190c628-ca83-7526-8943-e9b4aeffb07a.json",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "accaglobal.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://accaglobal.tt.omtrdc.net/rest/v1/delivery",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0190c628-ca83-7526-8943-e9b4aeffb07a/0194f079-2810-77e1-95b3-28c96452d428/en.json",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202602.1.0/assets/otFloatingFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202602.1.0/assets/otFloatingFlat.json",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202602.1.0/assets/otCookieSettingsButton.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202602.1.0/assets/otCookieSettingsButton.json",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202602.1.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202602.1.0/assets/v2/otPcTab.json",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202602.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202602.1.0/assets/otCommonStyles.css",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/18580495838/",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "7s-d309b5b93ece4e188e0aa4e9c7906f0f.ecs.us-west-1.on.aws",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://7s-d309b5b93ece4e188e0aa4e9c7906f0f.ecs.us-west-1.on.aws/events",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "digitalfeedback.euro.confirmit.com",
+        "path": "/api/digitalfeedback/loader/prod/program",
+        "query": [
+          "programKey",
+          "programVersion"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://digitalfeedback.euro.confirmit.com/api/digitalfeedback/loader/prod/program",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "k-eu1.az.contentsquare.net",
+        "path": "/v2/recording",
+        "query": [
+          "ct",
+          "let",
+          "pid",
+          "pn",
+          "ri",
+          "rst",
+          "rt",
+          "sn",
+          "uu",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://k-eu1.az.contentsquare.net/v2/recording",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.accaglobal.com",
+        "path": "/libs/granite/csrf/token.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.accaglobal.com/libs/granite/csrf/token.json",
+        "pages": 4,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html",
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=3734765;setID=389775;channelID=0;CID=1844600;BID=524711377;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid={uuid};mt=1797356829395513;hc=1a6400dc28a1f8a9a4a6ac5d48b09328c8fbe0f8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=3734765;setID=389775;channelID=0;CID=1844600;BID=524711377;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid=5a81e6e3-0d19-45ea-aa76-6005d197056e;mt=1797356829395513;hc=1a6400dc28a1f8a9a4a6ac5d48b09328c8fbe0f8",
+        "pages": 1,
+        "examples": [
+          "gb-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=3734764;setID=389773;channelID=0;CID=1844600;BID=524711378;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid={uuid};mt=1797356829395077;hc=a5a5c567a4bcf0a37b903eadf017409e00bd7005",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=3734764;setID=389773;channelID=0;CID=1844600;BID=524711378;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid=3d47f1aa-0ceb-4a1d-bb8c-79428dc0bf4e;mt=1797356829395077;hc=a5a5c567a4bcf0a37b903eadf017409e00bd7005",
+        "pages": 1,
+        "examples": [
+          "gb-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=v959fb862;placementID=3734764;setID=389773;channelID=0;CID=1844600;BID=524711378;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid={uuid};mt=1797356829395072;hc=50ba59059ebf40aad6539d45fe95575b283898eb",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=v959fb862;placementID=3734764;setID=389773;channelID=0;CID=1844600;BID=524711378;TAID=0;place=0;rnd=2705512;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen.html;request_uuid=3d47f1aa-0ceb-4a1d-bb8c-79428dc0bf4e;mt=1797356829395072;hc=50ba59059ebf40aad6539d45fe95575b283898eb",
+        "pages": 1,
+        "examples": [
+          "gb-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=3895936;setID=389775;channelID=0;CID=1948367;BID=524950156;TAID=0;place=0;rnd=7905875;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined%2Faudiences.html;request_uuid={uuid};mt=1797356838628841;hc=65ced1e845ec3bc97e7d953b3a41b6b24ee4e333",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=3895936;setID=389775;channelID=0;CID=1948367;BID=524950156;TAID=0;place=0;rnd=7905875;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined%2Faudiences.html;request_uuid=26c5597a-bb25-4999-b207-a62edaf8996a;mt=1797356838628841;hc=65ced1e845ec3bc97e7d953b3a41b6b24ee4e333",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=v959fb862;placementID=3895936;setID=389775;channelID=0;CID=1948367;BID=524950156;TAID=0;place=0;rnd=7905875;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined%2Faudiences.html;request_uuid={uuid};mt=1797356838628831;hc=e8527d388c3dc99994197eb290aa9668106dd8e8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=v959fb862;placementID=3895936;setID=389775;channelID=0;CID=1948367;BID=524950156;TAID=0;place=0;rnd=7905875;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Faccountancy-redefined%2Faudiences.html;request_uuid=26c5597a-bb25-4999-b207-a62edaf8996a;mt=1797356838628831;hc=e8527d388c3dc99994197eb290aa9668106dd8e8",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=3810346;setID=389775;channelID=0;CID=1889749;BID=524814812;TAID=0;place=0;rnd=3932142;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns.html;request_uuid={uuid};mt=1797356849785371;hc=92832e726225a4fefb90b85be335f487dc9aea3b",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=3810346;setID=389775;channelID=0;CID=1889749;BID=524814812;TAID=0;place=0;rnd=3932142;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns.html;request_uuid=0da0c607-25ec-415f-9b1c-58302cea1397;mt=1797356849785371;hc=92832e726225a4fefb90b85be335f487dc9aea3b",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=3774835;setID=389775;channelID=0;CID=1869132;BID=524768298;TAID=0;place=0;rnd=4849353;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Ftalking-series.html;request_uuid={uuid};mt=1797356889935900;hc=4f593f91ecf0932a79f2d84f8161bd0310d6dee1",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=3774835;setID=389775;channelID=0;CID=1869132;BID=524768298;TAID=0;place=0;rnd=4849353;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Ftalking-series.html;request_uuid=53c57ca4-677f-4977-a474-8c07e211d78d;mt=1797356889935900;hc=4f593f91ecf0932a79f2d84f8161bd0310d6dee1",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=v959fb862;placementID=3774835;setID=389775;channelID=0;CID=1869132;BID=524768298;TAID=0;place=0;rnd=4849353;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Ftalking-series.html;request_uuid={uuid};mt=1797356889935894;hc=4fd1c5e0fa353e17d2faf2f08c977f53ccf96d76",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=v959fb862;placementID=3774835;setID=389775;channelID=0;CID=1869132;BID=524768298;TAID=0;place=0;rnd=4849353;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Ftalking-series.html;request_uuid=53c57ca4-677f-4977-a474-8c07e211d78d;mt=1797356889935894;hc=4fd1c5e0fa353e17d2faf2f08c977f53ccf96d76",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=e959fb862;placementID=1660277;setID=389775;channelID=0;CID=604059;BID=520549330;TAID=0;place=0;rnd=406173;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Fthe-resilient-advocate.html;request_uuid={uuid};mt=1797356898651061;hc=49517860a532463ea905671871882b0b127c2e77",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=e959fb862;placementID=1660277;setID=389775;channelID=0;CID=604059;BID=520549330;TAID=0;place=0;rnd=406173;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Fthe-resilient-advocate.html;request_uuid=fb097955-e1f2-4938-bd75-24fde66e549f;mt=1797356898651061;hc=49517860a532463ea905671871882b0b127c2e77",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "servedbyadbutler.com",
+        "path": "/adserve/;MID=177208;type=v959fb862;placementID=1660277;setID=389775;channelID=0;CID=604059;BID=520549330;TAID=0;place=0;rnd=406173;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Fthe-resilient-advocate.html;request_uuid={uuid};mt=1797356898651053;hc=c02829a7665edb69308af79c91002bc74b1fa800",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://servedbyadbutler.com/adserve/;MID=177208;type=v959fb862;placementID=1660277;setID=389775;channelID=0;CID=604059;BID=520549330;TAID=0;place=0;rnd=406173;referrer=https%3A%2F%2Fwww.accaglobal.com%2Fgb%2Fen%2Fcampaigns%2Fstrong-public-services-start-with-strong-public-finance%2Fthe-resilient-advocate.html;request_uuid=fb097955-e1f2-4938-bd75-24fde66e549f;mt=1797356898651053;hc=c02829a7665edb69308af79c91002bc74b1fa800",
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "digitalfeedback.euro.confirmit.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "servedbyadbutler.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "t.contentsquare.net",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "sc-static.net",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "tr.snapchat.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "uk1.siteimprove.com",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 4,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html",
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      },
+      {
+        "host": "play.webvideocore.net",
+        "pages": 4,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html",
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 4,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html",
+          "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 5,
+        "examples": [
+          "gb-en-html",
+          "gb-en-campaigns-accountancy-redefined-audiences-html",
+          "gb-en-campaigns-html"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.accaglobal.com/en.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [],
+        "pages": 1,
+        "examples": [
+          "gb-en-html"
+        ]
+      },
+      {
+        "action": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [],
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-accountancy-redefined-audiences-html"
+        ]
+      },
+      {
+        "action": "https://www.accaglobal.com/gb/en/campaigns.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [],
+        "pages": 1,
+        "examples": [
+          "gb-en-campaigns-html"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-15T17:09:47.195Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:33:19.802Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/international-assembly-nominations.html",
+            "slug": "gb-en-campaigns-international-assembly-nominations-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:33:41.109Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:35:16.064Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/dipifr.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-dipifr-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:35:18.383Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/explore-further.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-explore-further-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:35:21.250Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/bartering.html",
+            "slug": "gb-en-business-finance-types-finance-bartering-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-15T16:37:23.128Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/acca-x-online-courses-from-acca.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-acca-x-online-courses-from-acca-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:40.654Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/bpp-enhanced-classroom.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-bpp-enhanced-classroom-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:43.247Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/exp-partner-portal.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-exp-partner-portal-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:46.224Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/fi-online.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-fi-online-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:48.892Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/kaplan-digital-extra.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-kaplan-digital-extra-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:51.659Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/learnsignal.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-learnsignal-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:54.279Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/sunwaytes-personalised-i-classrooms.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-sunwaytes-personalised-i-classrooms-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T16:57:56.964Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/teach-accounting.html",
+            "kind": "http",
+            "status": 302,
+            "chain": [
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/teach-accounting.html",
+                "status": 302
+              },
+              {
+                "url": "https://www.accaglobal.com/content/accaglobal/gb/en/learning-provider/acca-tutor-resources/teach-accounting",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources/teach-accounting",
+                "status": 301
+              },
+              {
+                "url": "http://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources/teach-accounting.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources/teach-accounting.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources/teach-accounting.html"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/find-tuition-for-acca-exams.html",
+            "kind": "http",
+            "status": 302,
+            "chain": [
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/find-tuition-for-acca-exams.html",
+                "status": 302
+              },
+              {
+                "url": "https://www.accaglobal.com/content/accaglobal/gb/en/study-with-acca/tuition-options",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options",
+                "status": 301
+              },
+              {
+                "url": "http://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/blogs-articles-interviews.html",
+            "kind": "http",
+            "status": 302,
+            "chain": [
+              {
+                "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/blogs-articles-interviews.html",
+                "status": 302
+              },
+              {
+                "url": "https://www.accaglobal.com/uk/en/member/sectors/public-sector-hub/blogs-and-interviews.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.accaglobal.com/uk/en/member/sectors/public-sector-hub/blogs-and-interviews.html"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/leading-with-purpose-webcasts.html",
+            "kind": "http",
+            "status": 302,
+            "chain": [
+              {
+                "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/leading-with-purpose-webcasts.html",
+                "status": 302
+              },
+              {
+                "url": "https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&eventid=4905431&sessionid=1&key=DAD035E31B6ECC3C13E556D19E863167&groupId=6346255&partnerref=CPDRF&sourcepage=register",
+                "status": 200
+              }
+            ],
+            "target": "https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&eventid=4905431&sessionid=1&key=DAD035E31B6ECC3C13E556D19E863167&groupId=6346255&partnerref=CPDRF&sourcepage=register",
+            "external": true
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/university-accreditation.html",
+            "kind": "http",
+            "status": 302,
+            "chain": [
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca/university-accreditation.html",
+                "status": 302
+              },
+              {
+                "url": "https://www.accaglobal.com/content/accaglobal/gb/en/learning-provider/learningproviders-exemptions",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions",
+                "status": 301
+              },
+              {
+                "url": "http://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html"
+          }
+        ],
+        "notFound": {
+          "url": "https://www.accaglobal.com/stardust-404-3f5bce3a",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-15T17:10:32.124Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 13,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:07.151Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/international-assembly-nominations.html",
+            "slug": "gb-en-campaigns-international-assembly-nominations-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:08.676Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:11.446Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/dipifr.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-dipifr-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:12.679Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/campaigns/build-your-future-in-finance-with-acca-in-egypt/explore-further.html",
+            "slug": "gb-en-campaigns-build-your-future-in-finance-with-acca-in-egypt-explore-further-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:15.684Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/acca-x-online-courses-from-acca.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-acca-x-online-courses-from-acca-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:18.529Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/bpp-enhanced-classroom.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-bpp-enhanced-classroom-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:21.272Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/exp-partner-portal.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-exp-partner-portal-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:24.228Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/fi-online.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-fi-online-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:25.322Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/kaplan-digital-extra.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-kaplan-digital-extra-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:28.369Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/learnsignal.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-learnsignal-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:29.362Z"
+          },
+          {
+            "url": "https://www.accaglobal.com/gb/en/learning-provider/virtual-classrooms/sunwaytes-personalised-i-classrooms.html",
+            "slug": "gb-en-learning-provider-virtual-classrooms-sunwaytes-personalised-i-classrooms-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-15T17:10:32.020Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.accaglobal.com/stardust-404-52405113",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 90000
+      }
+    },
+    {
+      "at": "2026-12-15T17:48:25.445Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 5,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.accaglobal.com/stardust-404-347bde60",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 120000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "gb-en-html",
+      "verdict": "recaptured",
+      "notes": "consent overlay in first capture; re-captured at --wait slow"
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "verdict": "recaptured",
+      "notes": "first capture opened under the nav without the Be in demand, anywhere hero; --wait slow capture shows it"
+    },
+    {
+      "slug": "gb-en-business-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-insights-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-renew-your-subscription-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "verdict": "ok",
+      "notes": "thin source page: header, campaign sub-nav bar, one advert and footer only — no main content on the live page (re-captured at --wait slow, same result)"
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+      "verdict": "ok",
+      "notes": "thin source page: one teaser title and an empty container; blank band is the source (re-captured at --wait slow, same result)"
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+      "verdict": "ok",
+      "notes": "thin source page: one teaser title and an empty container (re-captured at --wait slow, same result)"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-loans-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-bartering-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-angels-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-credit-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-eis-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-friends-family-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-grants-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-options-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-overdraft-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-stock-market-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-start-ups-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-need-use-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-security-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-timing-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lending-code-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-starting-business-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-business-plan-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-plan-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-barter-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-eis-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-grants-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+      "verdict": "ok",
+      "notes": "rendered; hero, logo and content match the record"
+    }
+  ]
+}

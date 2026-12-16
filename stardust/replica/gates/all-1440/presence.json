@@ -1,0 +1,502 @@
+{
+ "gb-en-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared"
+ },
+ "gb-en-business-finance-types-finance-loans-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (same as gb-en-html)"
+ },
+ "gb-en-business-finance-applying-finance-bank-loans-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-barter-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-business-angels-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-business-credit-cards-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-cashflow-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-eis-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-friends-family-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-grants-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-hp-leasing-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-applying-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-business-plans-business-plan-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-business-plans-example-cashflow-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-business-plans-example-plan-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-business-plans-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-costs-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-equity-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-gate-inn-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-large-businesses-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-lending-code-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-lsi-gifts-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-medium-sized-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-mg-engineering-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-mg-stores-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-micro-businesses-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-need-use-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-security-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-sky-chinese-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-small-businesses-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-start-ups-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-starting-business-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-right-finance-timing-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-bartering-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-business-angels-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-business-credit-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-cashflow-invoice-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-eis-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-friends-family-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-grants-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-hire-purchase-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-options-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-overdraft-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-peer-to-peer-finance-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-stock-market-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-trade-credit-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-business-finance-types-finance-trade-loans-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-learningproviders-exemptions-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-university-partnership-programme-accelerate-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-why-partner-with-acca-benefits-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".advert-container--side-bar=.candidate-advert"
+  ]
+ },
+ "gb-en-learning-provider-why-partner-with-acca-html": {
+  "main": "main#main=body",
+  "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the hub-foot AdButler 728x90 creative rotates per load (dynamic F-10) — compared by count only",
+  "variable": [
+   ".main > .advert-container=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-aaa-study-hub-plus-resit-course-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-renew-your-subscription-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-study-hub-plus-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-study-hub-plus-meet-your-tutors-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-study-hub-plus-terms-and-conditions-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-tariffs-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ },
+ "gb-en-campaigns-tariffs-insights-html": {
+  "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+  "variable": [
+   ".advertisement=.candidate-advert"
+  ]
+ }
+}

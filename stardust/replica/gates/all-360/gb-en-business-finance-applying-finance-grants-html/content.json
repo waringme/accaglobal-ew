@@ -1,0 +1,2483 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:32:54.990Z",
+  "width": 360,
+  "variable": [
+   ".advert-container--side-bar"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-business-finance-applying-finance-grants-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T02:07:26.647Z",
+   "contentHash": "sha256:4262d6be23a54a15c833303d1a126a073466289e9115ff8debc86b748d62a858"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/grants.html",
+  "at": "2026-12-16T02:07:26.647Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3351,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0 > div#placement_389773_0_ins > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 10,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#placement_389773_0_ins > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "n": 11,
+    "text": "",
+    "file": ";libID=5646759"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__logo--default > div.cmp-image > a.cmp-image__link",
+    "x": 18,
+    "y": 29,
+    "w": 64,
+    "h": 20,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-image > a.cmp-image__link > img.cmp-image__image",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-RED"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button.cmp-header-controls__mobile-button.cmp-header-controls__mobile-button--search-open",
+    "x": 250,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 38,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.cmp-header__item.cmp-header-controls-mobile--right > div.cmp-header-controls__mobile > button#menu-open",
+    "x": 306,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "n": 42,
+    "text": "menu open"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-hero-banner > div.hero-banner-inner > h2.hero-banner-title",
+    "x": 126,
+    "y": 184,
+    "w": 107,
+    "h": 40,
+    "n": 997,
+    "level": 2,
+    "text": "grants ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "n": 1003,
+    "text": "home",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "n": 1005,
+    "text": "business finance",
+    "href": "/gb/en/business-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > a.cmp-breadcrumb-nav-item-link",
+    "x": 35,
+    "y": 304,
+    "w": 140,
+    "h": 20,
+    "n": 1007,
+    "text": "applying for finance",
+    "href": "/gb/en/business-finance/applying-finance.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-breadcrumb-nav > li.cmp-breadcrumb-nav-item > span.cmp-breadcrumb-nav-item__current",
+    "x": 192,
+    "y": 304,
+    "w": 48,
+    "h": 20,
+    "n": 1009,
+    "text": "Grants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main__left.grid-col > div.article-container > p.page-intro",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 324,
+    "n": 1069,
+    "text": "There are many grants available if your business fits the criteria. A good start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 814,
+    "w": 322,
+    "h": 120,
+    "n": 1073,
+    "text": "Before you apply for a you should make sure that you meet the conditions of the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__content > p > a",
+    "x": 178,
+    "y": 840,
+    "w": 36,
+    "h": 20,
+    "n": 1076,
+    "text": "grant",
+    "href": "/gb/en/business-finance/types-finance/grants.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 961,
+    "w": 322,
+    "h": 120,
+    "n": 1077,
+    "text": "• are ready to put up some of your own money • need the money for a specific pur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1107,
+    "w": 322,
+    "h": 168,
+    "n": 1080,
+    "text": "Before applying for a grant, you can contact the Business Link helpline (0845 60"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1302,
+    "w": 322,
+    "h": 72,
+    "n": 1081,
+    "text": "When you have identified the right grant scheme for your needs, you will have to"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1401,
+    "w": 322,
+    "h": 216,
+    "n": 1082,
+    "text": "• a detailed project description • an explanation of the potential benefits of t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1643,
+    "w": 322,
+    "h": 48,
+    "n": 1088,
+    "text": "Most reviewers will assess your proposal by using the following criteria:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1718,
+    "w": 322,
+    "h": 120,
+    "n": 1089,
+    "text": "• significance • approach • innovation • their assessment of your expertise • ne"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1865,
+    "w": 322,
+    "h": 96,
+    "n": 1095,
+    "text": "Be prepared to wait for anything from a few weeks to a year for a decision. Loca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 1987,
+    "w": 322,
+    "h": 144,
+    "n": 1096,
+    "text": "The grant provider will seek to ensure that the grant has been applied for corre"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy__inner > div.body-copy__content > p",
+    "x": 19,
+    "y": 2158,
+    "w": 322,
+    "h": 144,
+    "n": 1099,
+    "text": "In addition to grants, there are many other sources of finance to explore. From "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container__frame > div.advert-container__frame-inner > p.advert-legend",
+    "x": 34,
+    "y": 2442,
+    "w": 292,
+    "h": 24,
+    "n": 1107,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 2486,
+    "w": 225,
+    "h": 225,
+    "n": 1112,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 2486,
+    "w": 225,
+    "h": 225,
+    "n": 1113,
+    "text": "",
+    "file": ";libID=5646757"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2883,
+    "w": 324,
+    "h": 48,
+    "n": 1122,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2883,
+    "w": 324,
+    "h": 48,
+    "n": 1122,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2932,
+    "w": 324,
+    "h": 48,
+    "n": 1138,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2932,
+    "w": 324,
+    "h": 48,
+    "n": 1138,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2981,
+    "w": 324,
+    "h": 48,
+    "n": 1157,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__top > div.cmp-footer__top-item > button.cmp-footer__top-item-toggle",
+    "x": 18,
+    "y": 2981,
+    "w": 324,
+    "h": 48,
+    "n": 1157,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__middle__content > div.cmp-footer__middle-logo > a",
+    "x": 135,
+    "y": 3080,
+    "w": 90,
+    "h": 20,
+    "n": 1180,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 88,
+    "y": 3167,
+    "w": 24,
+    "h": 24,
+    "n": 1184,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 128,
+    "y": 3167,
+    "w": 25,
+    "h": 24,
+    "n": 1188,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 168,
+    "y": 3167,
+    "w": 25,
+    "h": 24,
+    "n": 1192,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 208,
+    "y": 3167,
+    "w": 25,
+    "h": 24,
+    "n": 1196,
+    "text": "",
+    "href": "/gb/en/business-finance/applying-finance/grants.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a",
+    "x": 248,
+    "y": 3167,
+    "w": 24,
+    "h": 24,
+    "n": 1200,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 83,
+    "y": 3225,
+    "w": 86,
+    "h": 20,
+    "n": 1208,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 181,
+    "y": 3225,
+    "w": 96,
+    "h": 20,
+    "n": 1210,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 44,
+    "y": 3261,
+    "w": 181,
+    "h": 20,
+    "n": 1212,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 237,
+    "y": 3261,
+    "w": 79,
+    "h": 20,
+    "n": 1214,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 106,
+    "y": 3297,
+    "w": 61,
+    "h": 20,
+    "n": 1216,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.utility-links > li > a",
+    "x": 179,
+    "y": 3297,
+    "w": 75,
+    "h": 20,
+    "n": 1218,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 1246,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1248,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 1248,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 1448,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 44,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/business-finance/applying-finance/grants",
+  "at": "2026-12-16T10:32:54.909Z",
+  "status": 200,
+  "settlePasses": 3,
+  "docH": 3311,
+  "root": "body.article.appear",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert.advert-top-page > a",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-top-page > a > img",
+    "x": 20,
+    "y": 10,
+    "w": 320,
+    "h": 40,
+    "text": "",
+    "file": ";libID=5104331"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 18,
+    "y": -20,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-search-open",
+    "x": 238,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "search bar open"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "text": "menu open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-header-controls > div.cmp-header-controls-mobile > button.cmp-header-mobile-button.cmp-header-mobile-button-menu-open",
+    "x": 294,
+    "y": -4,
+    "w": 48,
+    "h": 48,
+    "label": "menu open",
+    "value": "menu open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-media > picture > img",
+    "x": 0,
+    "y": 140,
+    "w": 360,
+    "h": 128,
+    "text": "",
+    "file": "media_1f5934036304dbbbb19b8fc57199087c80"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-banner-inner > div.hero-banner-title > h1#grants",
+    "x": 126,
+    "y": 184,
+    "w": 107,
+    "h": 40,
+    "level": 1,
+    "text": "grants ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20,
+    "text": "home",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20,
+    "text": "business finance",
+    "href": "/gb/en/business-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 31,
+    "y": 304,
+    "w": 140,
+    "h": 20,
+    "text": "applying for finance",
+    "href": "/gb/en/business-finance/applying-finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.breadcrumb-list > ul > li",
+    "x": 171,
+    "y": 304,
+    "w": 61,
+    "h": 20,
+    "text": "Grants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-page-intro.block > div.page-intro > p",
+    "x": 19,
+    "y": 430,
+    "w": 322,
+    "h": 324,
+    "text": "There are many grants available if your business fits the criteria. A good start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 814,
+    "w": 322,
+    "h": 120,
+    "text": "Before you apply for a you should make sure that you meet the conditions of the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy-content > p > a",
+    "x": 178,
+    "y": 840,
+    "w": 36,
+    "h": 20,
+    "text": "grant",
+    "href": "/gb/en/business-finance/types-finance/grants.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 961,
+    "w": 322,
+    "h": 120,
+    "text": "• are ready to put up some of your own money • need the money for a specific pur"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1107,
+    "w": 322,
+    "h": 168,
+    "text": "Before applying for a grant, you can contact the Business Link helpline (0845 60"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1302,
+    "w": 322,
+    "h": 72,
+    "text": "When you have identified the right grant scheme for your needs, you will have to"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1401,
+    "w": 322,
+    "h": 216,
+    "text": "• a detailed project description • an explanation of the potential benefits of t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1643,
+    "w": 322,
+    "h": 48,
+    "text": "Most reviewers will assess your proposal by using the following criteria:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1718,
+    "w": 322,
+    "h": 120,
+    "text": "• significance • approach • innovation • their assessment of your expertise • ne"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1865,
+    "w": 322,
+    "h": 96,
+    "text": "Be prepared to wait for anything from a few weeks to a year for a decision. Loca"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 1987,
+    "w": 322,
+    "h": 144,
+    "text": "The grant provider will seek to ensure that the grant has been applied for corre"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.body-copy > div.body-copy-content > p",
+    "x": 19,
+    "y": 2158,
+    "w": 322,
+    "h": 144,
+    "text": "In addition to grants, there are many other sources of finance to explore. From "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 34,
+    "y": 2402,
+    "w": 292,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 2446,
+    "w": 225,
+    "h": 225,
+    "text": "acca advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 2446,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5582740"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2843,
+    "w": 324,
+    "h": 48,
+    "text": "our sites"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2843,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "our sites",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2892,
+    "w": 324,
+    "h": 48,
+    "text": "useful links"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2892,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "useful links",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2941,
+    "w": 324,
+    "h": 48,
+    "text": "most popular"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-top > div.cmp-footer-top-item > button.cmp-footer-top-item-toggle",
+    "x": 18,
+    "y": 2941,
+    "w": 324,
+    "h": 48,
+    "label": "trigger",
+    "value": "most popular",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 135,
+    "y": 3040,
+    "w": 90,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 3127,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/school/162244"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 3127,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCANews"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 3127,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 3127,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/gb/en/business-finance/applying-finance/grants"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 3127,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 3185,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 3185,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 3221,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 3221,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 3257,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 3257,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "grants .",
+   "variable": true,
+   "origin": {
+    "link": 17,
+    "button": 3,
+    "text": 13,
+    "image": 1
+   },
+   "eds": {
+    "link": 17,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 13,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advertisement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search bar open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "search bar open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"menu open\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "menu open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 3 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"acca advertisement\" served in band \"grants .\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "acca advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 126,
+    "y": 184,
+    "w": 99,
+    "h": 39
+   },
+   {
+    "x": 225,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 35,
+    "y": 304,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 304,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 319,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 311,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 258,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 578,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 614,
+    "w": 298,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 650,
+    "w": 297,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 686,
+    "w": 296,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 722,
+    "w": 235,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 816,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 840,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 178,
+    "y": 840,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 214,
+    "y": 840,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 864,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 888,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 30,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 963,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 987,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1011,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1035,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1059,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1109,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1133,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1157,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1181,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1205,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1229,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1253,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1304,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1328,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1352,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1403,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1427,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1451,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1475,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1499,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1523,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1547,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1571,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1595,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1645,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1669,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1720,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1744,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1768,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1792,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1816,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1867,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1891,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1915,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1939,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1989,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2013,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2037,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2061,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2085,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2109,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2160,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2184,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2208,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2232,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2256,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2280,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 2444,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2897,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2946,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2995,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3225,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3225,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3261,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3261,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3297,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3297,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 126,
+    "y": 184,
+    "w": 99,
+    "h": 39
+   },
+   {
+    "x": 225,
+    "y": 184,
+    "w": 9,
+    "h": 39
+   },
+   {
+    "x": 18,
+    "y": 284,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 284,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 304,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 184,
+    "y": 304,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 434,
+    "w": 319,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 470,
+    "w": 311,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 506,
+    "w": 258,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 542,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 578,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 614,
+    "w": 298,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 650,
+    "w": 297,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 686,
+    "w": 296,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 722,
+    "w": 235,
+    "h": 27
+   },
+   {
+    "x": 19,
+    "y": 816,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 840,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 178,
+    "y": 840,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 214,
+    "y": 840,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 864,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 888,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 912,
+    "w": 30,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 963,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 987,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1011,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1035,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1059,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1109,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1133,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1157,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1181,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1205,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1229,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1253,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1304,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1328,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1352,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1403,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1427,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1451,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1475,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1499,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1523,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1547,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1571,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1595,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1645,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1669,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1720,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1744,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1768,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1792,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1816,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1867,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1891,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1915,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1939,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1989,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2013,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2037,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2061,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2085,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2109,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2160,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2184,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2208,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2232,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2256,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 2280,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2404,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2857,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2906,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2955,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 3185,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 3185,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3221,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 3221,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 3257,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 3257,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

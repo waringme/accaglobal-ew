@@ -1,0 +1,486 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/live-snapshot.json (frozen 2026-12-15T20:41:12.843Z) — no live navigation; proto-full.png = stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-1440/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE ×15: "proxima-nova" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3837,
+  "textLen": 2808,
+  "images": [
+   {
+    "src": "logo-square-red.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-white.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "young-person-in-forest-holding-tablet.jpeg",
+    "natural": "1440x493",
+    "rendered": "1440x516",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail-woman-in-red-coat.jpeg",
+    "natural": "324x223",
+    "rendered": "144x144",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "happy-person-using-a-tablet-and-drinking-coffee-in-urban-office-or-cafe.jpeg",
+    "natural": "252x252",
+    "rendered": "144x144",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ";libID=5710208",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "96x10",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acca-logo.png",
+    "natural": "48x48",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Accountancy redefined",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "New transition guidance released",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We’re redesigning our qualificat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What does this mean for you?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA students",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA affiliates",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA members",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Employers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learning providers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Considering joining us?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sustainability and social impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A force for good in a changed wo",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Driving success by pioneering AI",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "New and expanding roles mean mor",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Use our helpful transition tool",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1128,
+    "left": 248
+   },
+   {
+    "sel": "cmp-teaser__inner",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "text",
+    "width": 896,
+    "left": 480
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 1192,
+    "left": 184
+   },
+   {
+    "sel": "cmp-teaser__person",
+    "width": 1192,
+    "left": 184
+   },
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1046,
+    "left": 289
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3837,
+  "textLen": 2808,
+  "images": [
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ar-hero-young-person-forest.jpeg",
+    "natural": "1440x493",
+    "rendered": "1440x516",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ar-promo-woman-red-coat.jpeg",
+    "natural": "360x248",
+    "rendered": "144x144",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ar-promo-happy-person-tablet.jpeg",
+    "natural": "280x280",
+    "rendered": "144x144",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ad-side-b.gif",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "96x10",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Accountancy redefined",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "New transition guidance released",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We’re redesigning our qualificat",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What does this mean for you?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA students",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA affiliates",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCA members",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Employers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learning providers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Considering joining us?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sustainability and social impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A force for good in a changed wo",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Driving success by pioneering AI",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "New and expanding roles mean mor",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Use our helpful transition tool",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser-hero__content",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "teaser-promo__content",
+    "width": 1128,
+    "left": 248
+   },
+   {
+    "sel": "teaser-video__inner",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "audience-grid__head",
+    "width": 1344,
+    "left": 48
+   },
+   {
+    "sel": "v-tabs__panel",
+    "width": 896,
+    "left": 480
+   },
+   {
+    "sel": "teaser-quote__quote",
+    "width": 1192,
+    "left": 184
+   },
+   {
+    "sel": "teaser-quote__person",
+    "width": 1192,
+    "left": 184
+   },
+   {
+    "sel": "teaser-promo__content",
+    "width": 1046,
+    "left": 289
+   }
+  ]
+ }
+}

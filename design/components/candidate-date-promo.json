@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-date-promo",
+  "title": "Date promo band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "band",
+      "selector": ".date-promo",
+      "description": "grey band, 60px top/bottom, 10% left / 30% right padding"
+    },
+    {
+      "part": "title",
+      "selector": ".date-promo-title",
+      "description": "26px bold grey heading"
+    },
+    {
+      "part": "button",
+      "selector": ".date-promo-button",
+      "description": "outlined red button, text + bordered arrow box"
+    },
+    {
+      "part": "icon",
+      "selector": ".date-promo-icon",
+      "description": "large red webchat glyph on the right (from 768px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "band"
+    },
+    {
+      "name": "button",
+      "type": "link",
+      "part": "button",
+      "description": "a paragraph holding one link only"
+    }
+  ]
+}

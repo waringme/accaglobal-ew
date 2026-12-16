@@ -1,0 +1,26 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "back-to-top",
+  "title": "Back to top",
+  "looks": [
+    {
+      "name": "default",
+      "description": "fixed pink pill, bottom right, shown past two viewports of scroll (200 ms fade/slide)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "control",
+      "selector": ".back-to-top-button",
+      "description": "role=button control holding the authored label and the up arrow"
+    }
+  ],
+  "properties": [
+    {
+      "name": "label",
+      "type": "text",
+      "part": "control",
+      "required": true
+    }
+  ]
+}

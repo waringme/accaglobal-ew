@@ -1,0 +1,113 @@
+/* candidate-gateway — hub gateway cards (source .gateway-sub-section .three-column). */
+.candidate-gateway {
+  margin-top: 40px;
+  padding: 0 5%;
+}
+
+.candidate-gateway .gateway-grid {
+  display: flow-root;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.candidate-gateway .gateway-item {
+  position: relative;
+  padding: 0 2.5%;
+}
+
+.candidate-gateway .gateway-card {
+  position: relative;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.candidate-gateway .gateway-image {
+  position: absolute;
+  top: 20px;
+  left: 7px;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  background-color: #dcdcdc;
+}
+
+.candidate-gateway .gateway-image :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.candidate-gateway .gateway-content {
+  position: relative;
+  padding: 20px 44px 20px 90px;
+}
+
+.candidate-gateway .gateway-title {
+  margin: 0 0 10px;
+  color: #000;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+}
+
+.candidate-gateway .gateway-description {
+  margin: 20px 0 0;
+  color: #595959;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+}
+
+.candidate-gateway .gateway-arrow {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #595959;
+  font-size: 1.4rem;
+  line-height: 14px;
+}
+
+.candidate-gateway .gateway-card:hover .gateway-title {
+  color: #c80000;
+}
+
+@media (width >= 768px) {
+  .candidate-gateway {
+    padding: 0;
+  }
+
+  .candidate-gateway .gateway-grid {
+    margin-bottom: -30px;
+  }
+
+  .candidate-gateway .gateway-item {
+    float: left;
+    width: calc(100% / 3);
+    padding: 0 15px 30px;
+  }
+
+  .candidate-gateway .gateway-image {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    height: auto;
+    margin-bottom: 40px;
+    aspect-ratio: 1;
+  }
+
+  .candidate-gateway .gateway-content {
+    padding: 0;
+  }
+
+  .candidate-gateway .gateway-title {
+    padding-right: 44px;
+  }
+
+  .candidate-gateway .gateway-arrow {
+    top: 5px;
+    right: 15px;
+  }
+}

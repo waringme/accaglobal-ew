@@ -1,0 +1,481 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T11:00:48.360Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+  "at": "2026-12-16T04:21:57.640Z",
+  "docH": 3955
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/learningproviders-exemptions",
+  "at": "2026-12-16T11:00:48.293Z",
+  "docH": 3961
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:our sites",
+       "role": "button",
+       "text": "our sites",
+       "edsText": "our sites",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 3487,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 3493,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:useful links",
+       "role": "button",
+       "text": "useful links",
+       "edsText": "useful links",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 3536,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 3542,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.cmp-footer__content > div.cmp-footer__top > div.cmp-footer__top-item"
+     },
+     "eds": {
+      "path": "div.grid-container > div.cmp-footer-top > div.cmp-footer-top-item"
+     },
+     "rows": [
+      {
+       "key": "button:most popular",
+       "role": "button",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 48,
+        "sel": "button.cmp-footer-top-item-toggle",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 3585,
+       "w": 324,
+       "h": 49
+      },
+      "eds": {
+       "x": 18,
+       "y": 3591,
+       "w": 324,
+       "h": 49
+      },
+      "dx": 0,
+      "dy": 6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".body-copy__content ul li=.body-copy__content ul li, .candidate-body-copy.article .body-copy-content ul li",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:find out more about exemption accreditat",
+       "role": "link",
+       "text": "find out more about exemption accreditation",
+       "edsText": "find out more about exemption accreditation",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 219,
+        "h": 42
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 219,
+        "h": 42,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 2315,
+       "w": 322,
+       "h": 45
+      },
+      "eds": {
+       "x": 19,
+       "y": 2313,
+       "w": 322,
+       "h": 45
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:the benefits of accreditation",
+       "role": "link",
+       "text": "the benefits of accreditation",
+       "edsText": "the benefits of accreditation",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 200,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 200,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 2372,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 2370,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.body-copy__content > ul > li"
+     },
+     "eds": {
+      "path": "div.body-copy-content > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:apply for exemption accreditation",
+       "role": "link",
+       "text": "apply for exemption accreditation",
+       "edsText": "apply for exemption accreditation",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 1,
+        "w": 236,
+        "h": 20
+       },
+       "eds": {
+        "x": 30,
+        "y": 1,
+        "w": 236,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 19,
+       "y": 2406,
+       "w": 322,
+       "h": 22
+      },
+      "eds": {
+       "x": 19,
+       "y": 2404,
+       "w": 322,
+       "h": 22
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

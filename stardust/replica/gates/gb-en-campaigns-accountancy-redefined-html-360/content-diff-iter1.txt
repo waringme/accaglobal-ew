@@ -1,0 +1,40 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/live-snapshot.json (frozen 2026-12-15T20:46:15.307Z) — no live navigation
+root "main"
+  source: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  build: 49 text nodes — 15 headings, 0 eyebrows, 8 CTAs, 26 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 35
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 7 / build 7
+root "header"
+  source: 393 text nodes — 0 headings, 0 eyebrows, 320 CTAs, 73 body; 2 img
+  build: 389 text nodes — 0 headings, 0 eyebrows, 316 CTAs, 73 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 17 / build 17
+  attributes (placeholder/aria-label/title): source 10 / build 10; icons: source 17 / build 14
+  accepted (invisible, nothing lost): 2 SAME IMAGE — "logo-square-red.svg ↔ logo-square-RED.svg", "logo-square-white.svg ↔ logo-square-WHITE.svg"; 2 SAME ICON — "glyph ↔ mask:Search.svg", "glyph ↔ mask:Hamburger.svg"
+root "footer"
+  source: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  build: 29 text nodes — 0 headings, 0 eyebrows, 23 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 7 / build 8
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 5 / build 5
+  accepted (invisible, nothing lost): 5 SAME IMAGE — "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/LinkedIn.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconLinkedIn.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Twitter.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTwitter.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/YouTube.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconYouTube.svg")", "url("https://www.accaglobal.com/etc.clientlibs/accarelaunch/clientlibs/clientlib-site/resources/images/Tiktok.svg") ↔ url("http://127.0.0.1:8791/assets/icons/iconTiktok.svg")" …
+
+Findings: 17 (12 structural 🔴)
+Tiers: looks-same 🔴 12 · nothing-lost 🟡 0 · accepted 🟢 9 (owner 0, auto 9) · advisory 5
+  🔴 MISSING CTA [header]: source cta "Tuition options" → /gb/en/study-with-acca/tuition-options.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Your career" → /gb/en/study-with-acca/your-career.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Student stories and guides" → /gb/en/study-with-acca/blog.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Getting started" → /gb/en/student/getting-started.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "apply now" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "request info" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (16×16) at "region selector, global". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (0×0) at "americas". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (0×0) at "europe". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (0×0) at "middle east". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (0×0) at "africa". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [header]: source css icon mask:Chevron-right.svg (16×16) vs build css icon mask:rl-Chevron-right.svg (0×0) at "asia". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING TITLE [header]: source <div> title="Global" has no build <div> with that title (build <div> titles: "Region selector, Global"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [header]: build <div> title="Region selector, Global" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "search bar close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [header]: source empty icon box (0×0) vs build css icon mask:Close-thin.svg (0×0) at "menu close". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 MISSING ICON [header]: source css icon mask:Location.svg (24×24) at "can't find your location/region listed? " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.

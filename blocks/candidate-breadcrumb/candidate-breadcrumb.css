@@ -1,0 +1,140 @@
+/* ---- Breadcrumb bar (source .cmp-breadcrumb-container) ---- */
+.candidate-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 5%;
+  background: #000;
+}
+
+.candidate-breadcrumb .breadcrumb-inner {
+  width: 100%;
+}
+
+.candidate-breadcrumb .breadcrumb-list :is(ul, ol) {
+  overflow: hidden;
+}
+
+.candidate-breadcrumb .breadcrumb-list :is(ul, ol) li,
+.candidate-breadcrumb .breadcrumb-list p {
+  display: inline-block;
+  float: left;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #fff;
+}
+
+.candidate-breadcrumb .breadcrumb-list li:has(a),
+.candidate-breadcrumb .breadcrumb-list p:has(a) {
+  font-weight: 400;
+}
+
+.candidate-breadcrumb .breadcrumb-list :is(li, p)::before {
+  content: "/";
+  margin: 0 4px;
+  font-weight: 400;
+  color: #e5e5e5;
+}
+
+.candidate-breadcrumb .breadcrumb-list :is(li, p):first-child::before {
+  content: none;
+  margin: 0;
+}
+
+.candidate-breadcrumb .breadcrumb-list a:any-link {
+  color: #e5e5e5;
+}
+
+@media (width >= 1024px) {
+  .candidate-breadcrumb { padding: 16px 70px; }
+}
+
+@media (width >= 1320px) {
+  .candidate-breadcrumb { padding: 16px 0; }
+
+  .candidate-breadcrumb .breadcrumb-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .candidate-breadcrumb .breadcrumb-list {
+    padding-right: 70px;
+    padding-left: 70px;
+  }
+}
+
+/* ---- program / campaign pages: page padding, chevron separators, "Back to" below 768 ---- */
+body:is(.program, .campaign) .candidate-breadcrumb {
+  padding: 16px 24px;
+}
+
+body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-inner {
+  max-width: none;
+}
+
+body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list {
+  padding: 0;
+}
+
+body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list :is(li, p)::before {
+  content: none;
+  margin: 0;
+}
+
+/* below 768 only the nearest ancestor shows, as "Back to <ancestor>" */
+body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list li {
+  display: none;
+}
+
+body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list li:has(a):not(:has(~ li a)) {
+  display: inline-block;
+}
+
+body:is(.program, .campaign)
+  .candidate-breadcrumb .breadcrumb-list li:has(a):not(:only-child)::before {
+  content: "Back to ";
+  white-space: pre;
+  color: #e5e5e5;
+}
+
+@media (width >= 768px) {
+  body:is(.program, .campaign) .candidate-breadcrumb {
+    padding: 16px 32px;
+  }
+
+  body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list li,
+  body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list li:has(a):not(:has(~ li a)) {
+    display: inline-block;
+  }
+
+  body:is(.program, .campaign)
+  .candidate-breadcrumb .breadcrumb-list li:has(a):not(:only-child)::before {
+    content: none;
+  }
+
+  body:is(.program, .campaign) .candidate-breadcrumb .breadcrumb-list li:not(:last-child)::after {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin: 0 12px 0 13px;
+    background-color: #e5e5e5;
+    vertical-align: -3px;
+    mask: url("/icons/Chevron-down-big.svg") no-repeat center / contain;
+    transform: rotate(-90deg);
+  }
+}
+
+@media (width >= 1320px) {
+  body:is(.program, .campaign) .candidate-breadcrumb {
+    padding: 16px 64px;
+  }
+}
+
+@media (width >= 1600px) {
+  body:is(.program, .campaign) .candidate-breadcrumb {
+    padding: 16px 144px;
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-learning-provider-why-partner-with-acca-benefits-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-learning-provider-why-partner-with-acca-benefits-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4933,
+    "mode": "overlap"
+  },
+  "heightDelta": -52,
+  "differingPixels": 233120,
+  "pct": 14.45,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-learning-provider-why-partner-with-acca-benefits-html/diff.png",
+  "masks": [
+    {
+      "yA": 140,
+      "h": 168,
+      "yB": 140
+    },
+    {
+      "yA": 132,
+      "h": 196,
+      "yB": 132
+    },
+    {
+      "yA": 4012,
+      "h": 256,
+      "yB": 4012
+    }
+  ],
+  "maskedRows": 452,
+  "textPct": 12.74,
+  "textBoxes": 112,
+  "textPixels": 427129,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 23
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 23.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8
+    },
+    {
+      "y0": 4500,
+      "y1": 4933,
+      "pct": 5.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.08,
+    "differingPixels": 66263,
+    "compared": {
+      "width": 360,
+      "height": 4516,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1342,
+        "shift": 20,
+        "cumulative": 20
+      },
+      {
+        "y": 1926,
+        "shift": 3,
+        "cumulative": 23
+      },
+      {
+        "y": 2062,
+        "shift": -3,
+        "cumulative": 20
+      },
+      {
+        "y": 2316,
+        "shift": 3,
+        "cumulative": 23
+      },
+      {
+        "y": 2466,
+        "shift": -3,
+        "cumulative": 20
+      },
+      {
+        "y": 2670,
+        "shift": 3,
+        "cumulative": 23
+      },
+      {
+        "y": 4897,
+        "shift": 29,
+        "cumulative": 52
+      }
+    ],
+    "maxOffset": 52,
+    "totalShift": 64,
+    "insertedRows": 58,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.7,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.9,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.9,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.3,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.1,
+        "unaligned": 23
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.3,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.2,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 11.6,
+        "unaligned": 8
+      },
+      {
+        "y0": 4500,
+        "y1": 4933,
+        "pct": 11.7,
+        "unaligned": 5.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-learning-provider-why-partner-with-acca-benefits-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 64,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 64px total — +20px at y=1342, +3px at y=1926, −3px at y=2062, +3px at y=2316, −3px at y=2466, +3px at y=2670, … 1 more (bound 49px)",
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, cluster-article part A 2026-12-16); EDS serves the captured banner — the hero band (y 140, 168 rows at 360, measured on the source: 128 + 40 per extra title line) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 4.03%)"
+}

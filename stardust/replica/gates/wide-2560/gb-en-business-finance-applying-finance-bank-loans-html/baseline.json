@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:07:18.219Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/applying-finance/bank-loans.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 2394,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2394,
+    "pct": 0.72,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2394,
+    2394
+  ],
+  "noiseFloor": 10.3,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 396,
+      "pct": 71.3
+    },
+    {
+      "y": 772,
+      "h": 256,
+      "pct": 8.5
+    }
+  ],
+  "variableShare": 27.23,
+  "maskArg": "252:396,772:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:07:51.371Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:07:13.270Z",
+    "contentHash": "sha256:54a631316aaa4ea1f07202d60cde477b02abd70ff90e32c6a84b2bbd3701a20f"
+  }
+}

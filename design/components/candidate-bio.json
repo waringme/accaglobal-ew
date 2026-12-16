@@ -1,0 +1,72 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-bio",
+  "title": "People bios",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "spaced",
+      "class": "spaced"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".bio-head",
+      "description": "optional section title with the gradient accent bar"
+    },
+    {
+      "part": "list",
+      "selector": ".bio-list",
+      "description": "bios in a row from 768 (304 px each, 32 px gap), stacked below"
+    },
+    {
+      "part": "image",
+      "selector": ".bio-image",
+      "description": "square portrait 96 px (64 below 1320)"
+    },
+    {
+      "part": "name",
+      "selector": ".bio-name",
+      "description": "20/28 bold name"
+    },
+    {
+      "part": "lines",
+      "selector": ".bio-text p",
+      "description": "12/16 grey role and organisation lines"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head",
+      "required": false
+    },
+    {
+      "name": "people",
+      "type": "list",
+      "part": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "image"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "part": "name"
+        },
+        {
+          "name": "lines",
+          "type": "richtext",
+          "part": "lines",
+          "description": "role, organisation"
+        }
+      ]
+    }
+  ]
+}

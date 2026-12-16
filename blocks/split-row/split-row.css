@@ -1,0 +1,171 @@
+/* split-row — campaign text row: main copy | side copy + video (AEM grid 6 | offset 1 + 5).
+ * Values lifted from the approved campaign prototype (.split-row / .text-block / .video-embed).
+ * Page side padding --split-pad: 24 / 32 (>=768) / 64 (>=1320) / 144 (>=1600). */
+
+.split-row {
+  --split-pad: 24px;
+
+  display: flow-root;
+  padding: 0 var(--split-pad);
+  color: #2d2d2d;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.split-row .split-row-col {
+  display: flow-root;
+}
+
+.split-row .split-row-col-main {
+  margin-bottom: 16px;
+}
+
+.split-row .split-row-col-side {
+  margin-bottom: 32px;
+}
+
+.split-row .split-row-text {
+  display: flow-root;
+}
+
+.split-row .split-row-text :is(p, h2, h3, h4) {
+  margin: 0 0 16px;
+}
+
+.split-row .split-row-text :is(h2, h3, h4) {
+  color: #2d2d2d;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+}
+
+.split-row .split-row-text p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.split-row .split-row-video {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 32px;
+}
+
+.split-row .split-row-video-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* the authored player link drives the embed; kept in the DOM for editing, visually hidden */
+.split-row .split-row-video-source {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (width >= 768px) {
+  .split-row {
+    --split-pad: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .split-row .split-row-col {
+    float: left;
+  }
+
+  .split-row .split-row-col-main {
+    width: 50%;
+  }
+
+  .split-row .split-row-col-side {
+    width: 41.6667%;
+    margin-left: 8.3333%;
+  }
+}
+
+@media (width >= 1320px) {
+  .split-row {
+    --split-pad: 64px;
+  }
+
+  .split-row .split-row-col-main {
+    margin-bottom: 32px;
+  }
+
+  .split-row .split-row-col-side {
+    margin-bottom: 64px;
+  }
+
+  .split-row .split-row-text p {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .split-row .split-row-text :is(p, h2, h3, h4) {
+    margin-bottom: 24px;
+  }
+
+  .split-row .split-row-text :is(h2, h3, h4) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .split-row .split-row-video {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1600px) {
+  .split-row {
+    --split-pad: 144px;
+  }
+
+  .split-row .split-row-col-main {
+    margin-bottom: 48px;
+  }
+
+  .split-row .split-row-col-side {
+    margin-bottom: 96px;
+  }
+}
+
+/* ---------- pair (cluster-campaign): two equal columns (two players side by side, source
+ * teaser-video pair); section style `band` paints the light band behind its section */
+main .section.band {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background-color: #fafafa;
+}
+
+main .section.band .candidate-text.title {
+  margin-bottom: 32px;
+}
+
+.split-row.pair .split-row-col {
+  margin-bottom: 32px;
+}
+
+@media (width >= 1024px) {
+  .split-row.pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .split-row.pair .split-row-col {
+    width: auto;
+    margin: 0;
+    float: none;
+  }
+}
+
+@media (width >= 1320px) {
+  main .section.band {
+    margin-bottom: 64px;
+  }
+}

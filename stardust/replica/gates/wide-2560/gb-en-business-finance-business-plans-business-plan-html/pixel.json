@@ -1,0 +1,104 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-business-plan-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-business-plan-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1839,
+    "mode": "overlap"
+  },
+  "heightDelta": 53,
+  "differingPixels": 710488,
+  "pct": 17.53,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-business-plans-business-plan-html/diff.png",
+  "masks": [
+    {
+      "yA": 1072,
+      "h": 256,
+      "yB": 1072
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 38.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 15.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 1839,
+      "pct": 1.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 17.53,
+    "differingPixels": 710488,
+    "compared": {
+      "width": 2560,
+      "height": 1839,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 38.5,
+        "unaligned": 38.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 15.3,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 1839,
+        "pct": 1.5,
+        "unaligned": 1.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 19.85,
+      "steps": 2,
+      "totalShift": 53
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 17.53% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.87%)"
+}

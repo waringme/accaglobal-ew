@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T03:42:45.360Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/peer-to-peer-finance.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 3512,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3512,
+    "pct": 8.07,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3512,
+    3512
+  ],
+  "noiseFloor": 8.31,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 252,
+      "h": 336,
+      "pct": 94.6
+    },
+    {
+      "y": 712,
+      "h": 256,
+      "pct": 13.4
+    }
+  ],
+  "variableShare": 16.86,
+  "maskArg": "252:336,712:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T03:43:21.655Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T03:42:40.483Z",
+    "contentHash": "sha256:eeb710ead72bbafaf544c5d80daa1b49de932b81d126450f7a3af1b1b6f367d5"
+  }
+}

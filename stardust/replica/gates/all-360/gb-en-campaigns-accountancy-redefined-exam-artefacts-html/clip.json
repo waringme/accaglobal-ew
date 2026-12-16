@@ -1,0 +1,67 @@
+{
+ "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+ "at": "2026-12-16T10:54:40.045Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 3,
+  "offPage": 6,
+  "textNodes": 22,
+  "controls": 25,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "div.list-item-content > div.list-item-title > h3#knowledge-level-exam-resources > a.list-item-anchor",
+   "text": "knowledge level exam resources",
+   "cutMin": 184,
+   "cutMax": 184
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "div.list-item-content > div.list-item-title > h3#knowledge-level-exam-resources > a.list-item-anchor",
+   "text": "knowledge level exam resources",
+   "cutMin": 184,
+   "cutMax": 184
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul.list-items",
+   "path": "li.list-item > div.list-item-content > div.list-item-description > p",
+   "text": "explore knowledge level exam resources for the future acca q",
+   "cutMin": 193,
+   "cutMax": 193
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 6,
+   "textNodes": 24,
+   "controls": 28,
+   "total": 0
+  }
+ }
+}

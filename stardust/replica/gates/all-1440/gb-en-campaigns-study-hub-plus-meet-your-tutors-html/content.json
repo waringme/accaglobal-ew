@@ -1,0 +1,2976 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:21:06.022Z",
+  "width": 1440,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/gb-en-campaigns-study-hub-plus-meet-your-tutors-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:30:00.563Z",
+   "contentHash": "sha256:887b067a068aa78adfc51b2479dbb87954064f10e64099b0600dcb8017d0b192"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/meet-your-tutors.html",
+  "at": "2026-12-16T06:30:00.563Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4329,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-bbadba75e3 > a.cmp-image__link",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-bbadba75e3 > a.cmp-image__link > img.cmp-image__image",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button > a#button-ada6dbc4d3",
+    "x": 1248,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "n": 27,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-5ba91803f3 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 64,
+    "y": 144,
+    "w": 1024,
+    "h": 72,
+    "n": 42,
+    "level": 1,
+    "text": "meet your tutors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 232,
+    "w": 832,
+    "h": 30,
+    "n": 44,
+    "text": "Select your study level to explore your tutor team:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-5ba91803f3-cta-609a13bc1d",
+    "x": 64,
+    "y": 310,
+    "w": 340,
+    "h": 58,
+    "n": 46,
+    "text": "explore applied skills tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-5ba91803f3-cta-62c86dc523",
+    "x": 428,
+    "y": 310,
+    "w": 416,
+    "h": 58,
+    "n": 49,
+    "text": "explore strategic professional tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--small > div#as > h2.cmp-title__text",
+    "x": 64,
+    "y": 496,
+    "w": 1312,
+    "h": 48,
+    "n": 54,
+    "level": 2,
+    "text": "applied skills tutors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-07bf9c439e-item-1f5b5749e3-tab",
+    "x": 64,
+    "y": 592,
+    "w": 384,
+    "h": 68,
+    "n": 59,
+    "label": "tab selected",
+    "value": "aa tutors",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 480,
+    "y": 592,
+    "w": 896,
+    "h": 48,
+    "n": 71,
+    "level": 3,
+    "text": "roger gitonga, acca expert tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-1eb88e7282-image > img.cmp-image__image",
+    "x": 480,
+    "y": 688,
+    "w": 376,
+    "h": 400,
+    "n": 75,
+    "text": "roger gitonga",
+    "file": "roger-gitonga-50pc--1-"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 888,
+    "y": 688,
+    "w": 488,
+    "h": 256,
+    "n": 78,
+    "text": "Roger Gitonga is an ACCA Expert Tutor based in Africa and a celebrated educator "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 888,
+    "y": 960,
+    "w": 488,
+    "h": 160,
+    "n": 79,
+    "text": "With a rich background as a consultant, accountant, and lecturer, Roger brings d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 480,
+    "y": 1184,
+    "w": 896,
+    "h": 48,
+    "n": 84,
+    "level": 3,
+    "text": "simon musyoki, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-cbc188161d-image > img.cmp-image__image",
+    "x": 1000,
+    "y": 1280,
+    "w": 376,
+    "h": 400,
+    "n": 88,
+    "text": "simon musyoki",
+    "file": "simon-musyoki"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > b",
+    "x": 480,
+    "y": 1284,
+    "w": 466,
+    "h": 56,
+    "n": 92,
+    "text": "Embrace your potential and an unwavering belief in your AAA exam techniques with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 480,
+    "y": 1360,
+    "w": 488,
+    "h": 160,
+    "n": 93,
+    "text": "Simon will help you unlock your full potential and achieve success in AAA throug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 480,
+    "y": 1536,
+    "w": 488,
+    "h": 128,
+    "n": 94,
+    "text": "Simon’s feedback is detailed and specific, pinpointing exactly what you’re doing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > b",
+    "x": 480,
+    "y": 1684,
+    "w": 449,
+    "h": 24,
+    "n": 96,
+    "text": "Your potential + Simon's feedback = AAA success!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--small > div#title-06b35a1b70 > h2.cmp-title__text",
+    "x": 64,
+    "y": 1840,
+    "w": 1312,
+    "h": 48,
+    "n": 201,
+    "level": 2,
+    "text": "strategic professional tutors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-tabs__inner > ol.cmp-tabs__tablist > li#tabs-99db74a7a7-item-dbb879bce8-tab",
+    "x": 64,
+    "y": 1936,
+    "w": 384,
+    "h": 68,
+    "n": 206,
+    "label": "tab selected",
+    "value": "aaa tutors",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 480,
+    "y": 1936,
+    "w": 896,
+    "h": 48,
+    "n": 219,
+    "level": 3,
+    "text": "simon musyoki, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-03373e2571-image > img.cmp-image__image",
+    "x": 1000,
+    "y": 2032,
+    "w": 376,
+    "h": 400,
+    "n": 223,
+    "text": "simon musyoki",
+    "file": "simon-musyoki"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > b",
+    "x": 480,
+    "y": 2036,
+    "w": 466,
+    "h": 56,
+    "n": 227,
+    "text": "Embrace your potential and an unwavering belief in your AAA exam techniques with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 480,
+    "y": 2112,
+    "w": 488,
+    "h": 160,
+    "n": 228,
+    "text": "Simon will help you unlock your full potential and achieve success in AAA throug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 480,
+    "y": 2288,
+    "w": 488,
+    "h": 128,
+    "n": 229,
+    "text": "Simon’s feedback is detailed and specific, pinpointing exactly what you’re doing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > b",
+    "x": 480,
+    "y": 2436,
+    "w": 449,
+    "h": 24,
+    "n": 231,
+    "text": "Your potential + Simon's feedback = AAA success!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 480,
+    "y": 2528,
+    "w": 896,
+    "h": 48,
+    "n": 236,
+    "level": 3,
+    "text": "maria hampson, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-ecacc67efc-image > img.cmp-image__image",
+    "x": 480,
+    "y": 2624,
+    "w": 376,
+    "h": 448,
+    "n": 240,
+    "text": "maria hampson",
+    "file": "maria-hampson-large"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 888,
+    "y": 2624,
+    "w": 488,
+    "h": 160,
+    "n": 243,
+    "text": "Maria Hampson is a multiple ACCA prize winner, having placed 5th worldwide in Ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 888,
+    "y": 2800,
+    "w": 488,
+    "h": 192,
+    "n": 244,
+    "text": "Maria has been working in online learning since 2022, contributing to the develo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 888,
+    "y": 3008,
+    "w": 488,
+    "h": 96,
+    "n": 245,
+    "text": "Within the Study Hub+ AAA Resit Course, Maria's key responsibilities include act"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-ce5e8e4407 > h2.cmp-title__text",
+    "x": 64,
+    "y": 3248,
+    "w": 1312,
+    "h": 48,
+    "n": 400,
+    "level": 2,
+    "text": "explore further"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 105,
+    "y": 3369,
+    "w": 558,
+    "h": 40,
+    "n": 405,
+    "level": 3,
+    "text": "have questions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 105,
+    "y": 3425,
+    "w": 558,
+    "h": 48,
+    "n": 407,
+    "text": "Visit our FAQ page for answers to commonly asked questions about Study Hub+."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 105,
+    "y": 3473,
+    "w": 24,
+    "h": 88,
+    "n": 409,
+    "text": "have questions?",
+    "href": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 777,
+    "y": 3369,
+    "w": 558,
+    "h": 40,
+    "n": 414,
+    "level": 3,
+    "text": "explore studyhub+ courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 777,
+    "y": 3425,
+    "w": 558,
+    "h": 48,
+    "n": 416,
+    "text": "Return to the Study Hub+ homepage to explore our courses and the exams we provid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content--single-link > div > a.cmp-teaser__link",
+    "x": 777,
+    "y": 3473,
+    "w": 24,
+    "h": 88,
+    "n": 418,
+    "text": "explore studyhub+ courses",
+    "href": "/gb/en/campaigns/study-hub-plus.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 104,
+    "y": 3760,
+    "w": 1232,
+    "h": 24,
+    "n": 425,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 608,
+    "y": 3800,
+    "w": 225,
+    "h": 231,
+    "n": 431,
+    "text": "sustainability's high flyer",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 608,
+    "y": 3800,
+    "w": 225,
+    "h": 225,
+    "n": 432,
+    "text": "sustainability's high flyer",
+    "file": ";libID=5722067"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-d374a47d46 > a.cmp-image__link",
+    "x": 1280,
+    "y": 4190,
+    "w": 96,
+    "h": 10,
+    "n": 444,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-dfa3b48fae",
+    "x": 64,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "n": 448,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-a62391e411",
+    "x": 104,
+    "y": 4183,
+    "w": 25,
+    "h": 24,
+    "n": 452,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-46278e8e16",
+    "x": 144,
+    "y": 4183,
+    "w": 25,
+    "h": 24,
+    "n": 456,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-269d8fb06b",
+    "x": 184,
+    "y": 4183,
+    "w": 25,
+    "h": 24,
+    "n": 460,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-c60e7ea877",
+    "x": 224,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "n": 463,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 371,
+    "y": 4275,
+    "w": 86,
+    "h": 20,
+    "n": 472,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 481,
+    "y": 4275,
+    "w": 96,
+    "h": 20,
+    "n": 475,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 601,
+    "y": 4275,
+    "w": 181,
+    "h": 20,
+    "n": 478,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 806,
+    "y": 4275,
+    "w": 79,
+    "h": 20,
+    "n": 481,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 909,
+    "y": 4275,
+    "w": 61,
+    "h": 20,
+    "n": 484,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 994,
+    "y": 4275,
+    "w": 75,
+    "h": 20,
+    "n": 487,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 1396,
+    "y": 260,
+    "w": 50,
+    "h": 44,
+    "n": 502,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 504,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 504,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 14,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 705,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 47,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+  "at": "2026-12-16T10:21:05.969Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4328,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls-right > div.cmp-header-actions > a.cmp-header-apply",
+    "x": 1224,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#meet-your-tutors",
+    "x": 64,
+    "y": 144,
+    "w": 1024,
+    "h": 72,
+    "level": 1,
+    "text": "meet your tutors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 232,
+    "w": 832,
+    "h": 30,
+    "text": "Select your study level to explore your tutor team:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-solid",
+    "x": 64,
+    "y": 310,
+    "w": 340,
+    "h": 58,
+    "text": "explore applied skills tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-solid",
+    "x": 428,
+    "y": 310,
+    "w": 416,
+    "h": 58,
+    "text": "explore strategic professional tutors",
+    "href": "/gb/en/campaigns/study-hub-plus/meet-your-tutors"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-inner > div.tabs-headline > h2#applied-skills-tutors",
+    "x": 64,
+    "y": 496,
+    "w": 1312,
+    "h": 32,
+    "level": 2,
+    "text": "applied skills tutors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > ol.tabs-tablist > li#tabs-1-tab-0",
+    "x": 64,
+    "y": 592,
+    "w": 384,
+    "h": 68,
+    "label": "tab selected",
+    "value": "aa tutors",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio > div.tabs-bio-title > h3#roger-gitonga-acca-expert-tutor",
+    "x": 480,
+    "y": 592,
+    "w": 832,
+    "h": 48,
+    "level": 3,
+    "text": "roger gitonga, acca expert tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 480,
+    "y": 688,
+    "w": 376,
+    "h": 400,
+    "text": "roger gitonga",
+    "file": "media_1f6fd951a108c919f465712c00994aac3f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 888,
+    "y": 688,
+    "w": 488,
+    "h": 256,
+    "text": "Roger Gitonga is an ACCA Expert Tutor based in Africa and a celebrated educator "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 888,
+    "y": 960,
+    "w": 488,
+    "h": 160,
+    "text": "With a rich background as a consultant, accountant, and lecturer, Roger brings d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio.tabs-bio-right > div.tabs-bio-title > h3#simon-musyoki-acca-support-tutor",
+    "x": 480,
+    "y": 1184,
+    "w": 832,
+    "h": 48,
+    "level": 3,
+    "text": "simon musyoki, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1000,
+    "y": 1280,
+    "w": 376,
+    "h": 400,
+    "text": "simon musyoki",
+    "file": "media_1f2dcc9e78fdc7d4e65118f602aed6df48"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-text > p > strong",
+    "x": 480,
+    "y": 1284,
+    "w": 466,
+    "h": 56,
+    "text": "Embrace your potential and an unwavering belief in your AAA exam techniques with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 480,
+    "y": 1360,
+    "w": 488,
+    "h": 160,
+    "text": "Simon will help you unlock your full potential and achieve success in AAA throug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 480,
+    "y": 1536,
+    "w": 488,
+    "h": 128,
+    "text": "Simon’s feedback is detailed and specific, pinpointing exactly what you’re doing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-text > p > strong",
+    "x": 480,
+    "y": 1684,
+    "w": 449,
+    "h": 24,
+    "text": "Your potential + Simon's feedback = AAA success!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-inner > div.tabs-headline > h2#strategic-professional-tutors",
+    "x": 64,
+    "y": 1840,
+    "w": 1312,
+    "h": 32,
+    "level": 2,
+    "text": "strategic professional tutors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-body > ol.tabs-tablist > li#tabs-2-tab-0",
+    "x": 64,
+    "y": 1936,
+    "w": 384,
+    "h": 68,
+    "label": "tab selected",
+    "value": "aaa tutors",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio.tabs-bio-right > div.tabs-bio-title > h3#simon-musyoki-acca-support-tutor-1",
+    "x": 480,
+    "y": 1936,
+    "w": 832,
+    "h": 48,
+    "level": 3,
+    "text": "simon musyoki, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1000,
+    "y": 2032,
+    "w": 376,
+    "h": 400,
+    "text": "simon musyoki",
+    "file": "media_1f2dcc9e78fdc7d4e65118f602aed6df48"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-text > p > strong",
+    "x": 480,
+    "y": 2036,
+    "w": 466,
+    "h": 56,
+    "text": "Embrace your potential and an unwavering belief in your AAA exam techniques with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 480,
+    "y": 2112,
+    "w": 488,
+    "h": 160,
+    "text": "Simon will help you unlock your full potential and achieve success in AAA throug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 480,
+    "y": 2288,
+    "w": 488,
+    "h": 128,
+    "text": "Simon’s feedback is detailed and specific, pinpointing exactly what you’re doing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-text > p > strong",
+    "x": 480,
+    "y": 2436,
+    "w": 449,
+    "h": 24,
+    "text": "Your potential + Simon's feedback = AAA success!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio > div.tabs-bio-title > h3#maria-hampson-acca-support-tutor",
+    "x": 480,
+    "y": 2528,
+    "w": 832,
+    "h": 48,
+    "level": 3,
+    "text": "maria hampson, acca support tutor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 480,
+    "y": 2624,
+    "w": 376,
+    "h": 400,
+    "text": "maria hampson",
+    "file": "media_197b2a7e74c5ed9cc66e6cb41ff16cb917"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 888,
+    "y": 2624,
+    "w": 488,
+    "h": 160,
+    "text": "Maria Hampson is a multiple ACCA prize winner, having placed 5th worldwide in Ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 888,
+    "y": 2800,
+    "w": 488,
+    "h": 192,
+    "text": "Maria has been working in online learning since 2022, contributing to the develo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs-bio-row > div.tabs-bio-text > p",
+    "x": 888,
+    "y": 3008,
+    "w": 488,
+    "h": 96,
+    "text": "Within the Study Hub+ AAA Resit Course, Maria's key responsibilities include act"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-inner > div.teaser-head > h2#explore-further",
+    "x": 64,
+    "y": 3248,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "explore further"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#have-questions",
+    "x": 105,
+    "y": 3369,
+    "w": 558,
+    "h": 40,
+    "level": 3,
+    "text": "have questions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 105,
+    "y": 3425,
+    "w": 558,
+    "h": 48,
+    "text": "Visit our FAQ page for answers to commonly asked questions about Study Hub+."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 105,
+    "y": 3473,
+    "w": 24,
+    "h": 88,
+    "text": "have questions?",
+    "href": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-title > h3#explore-studyhub-courses",
+    "x": 777,
+    "y": 3369,
+    "w": 558,
+    "h": 40,
+    "level": 3,
+    "text": "explore studyhub+ courses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-content > div.teaser-card-description > p",
+    "x": 777,
+    "y": 3425,
+    "w": 558,
+    "h": 48,
+    "text": "Return to the Study Hub+ homepage to explore our courses and the exams we provid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-card-body > div.teaser-card-link-wrap > a.teaser-card-link",
+    "x": 777,
+    "y": 3473,
+    "w": 24,
+    "h": 88,
+    "text": "explore studyhub+ courses",
+    "href": "/gb/en/campaigns/study-hub-plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 104,
+    "y": 3760,
+    "w": 1232,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 608,
+    "y": 3800,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 608,
+    "y": 3800,
+    "w": 225,
+    "h": 225,
+    "text": "winning ways",
+    "file": ";libID=5722070"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 1280,
+    "y": 4185,
+    "w": 96,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 64,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 104,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 144,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 184,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 224,
+    "y": 4183,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 371,
+    "y": 4274,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 481,
+    "y": 4274,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 601,
+    "y": 4274,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 806,
+    "y": 4274,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 909,
+    "y": 4274,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 994,
+    "y": 4274,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 45,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "meet your tutors",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "applied skills tutors",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "roger gitonga, acca expert tutor",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "simon musyoki, acca support tutor",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "strategic professional tutors",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "simon musyoki, acca support tutor",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "maria hampson, acca support tutor",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "explore further",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "have questions?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "explore studyhub+ courses",
+   "variable": true,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"explore studyhub+ courses\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1273,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 141,
+    "w": 490,
+    "h": 78
+   },
+   {
+    "x": 64,
+    "y": 235,
+    "w": 435,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 327,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 453,
+    "y": 327,
+    "w": 330,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 497,
+    "w": 217,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 614,
+    "w": 86,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 682,
+    "w": 88,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 750,
+    "w": 87,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 818,
+    "w": 83,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 593,
+    "w": 373,
+    "h": 29
+   },
+   {
+    "x": 888,
+    "y": 692,
+    "w": 476,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 724,
+    "w": 484,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 756,
+    "w": 485,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 788,
+    "w": 462,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 820,
+    "w": 440,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 852,
+    "w": 436,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 884,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 916,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 964,
+    "w": 450,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 996,
+    "w": 400,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1028,
+    "w": 415,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1060,
+    "w": 438,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1092,
+    "w": 232,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1185,
+    "w": 394,
+    "h": 29
+   },
+   {
+    "x": 480,
+    "y": 1284,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1316,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1364,
+    "w": 427,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1396,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1428,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1460,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1492,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1540,
+    "w": 468,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1572,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1604,
+    "w": 445,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1636,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1684,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1841,
+    "w": 308,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 1958,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2026,
+    "w": 101,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2094,
+    "w": 102,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2162,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2230,
+    "w": 94,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1937,
+    "w": 394,
+    "h": 29
+   },
+   {
+    "x": 480,
+    "y": 2036,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2068,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2116,
+    "w": 427,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2148,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2180,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2212,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2244,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2292,
+    "w": 468,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2324,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2356,
+    "w": 445,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2388,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2436,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2529,
+    "w": 405,
+    "h": 29
+   },
+   {
+    "x": 888,
+    "y": 2628,
+    "w": 484,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2660,
+    "w": 392,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2692,
+    "w": 465,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2724,
+    "w": 482,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2756,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2804,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2836,
+    "w": 465,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2868,
+    "w": 478,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2900,
+    "w": 469,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2932,
+    "w": 471,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2964,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3012,
+    "w": 462,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3044,
+    "w": 455,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3076,
+    "w": 342,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3249,
+    "w": 162,
+    "h": 29
+   },
+   {
+    "x": 105,
+    "y": 3369,
+    "w": 238,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 3427,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 3451,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 777,
+    "y": 3369,
+    "w": 398,
+    "h": 39
+   },
+   {
+    "x": 777,
+    "y": 3427,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 777,
+    "y": 3451,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 669,
+    "y": 3762,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 4275,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 4275,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 4275,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 4275,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 4275,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 4275,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 1414,
+    "y": 321,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1409,
+    "y": 352,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 1249,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 141,
+    "w": 490,
+    "h": 78
+   },
+   {
+    "x": 64,
+    "y": 235,
+    "w": 435,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 327,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 453,
+    "y": 327,
+    "w": 330,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 497,
+    "w": 217,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 614,
+    "w": 86,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 682,
+    "w": 88,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 750,
+    "w": 87,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 818,
+    "w": 83,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 593,
+    "w": 373,
+    "h": 29
+   },
+   {
+    "x": 888,
+    "y": 692,
+    "w": 476,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 724,
+    "w": 484,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 756,
+    "w": 485,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 788,
+    "w": 462,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 820,
+    "w": 440,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 852,
+    "w": 436,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 884,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 916,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 964,
+    "w": 450,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 996,
+    "w": 400,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1028,
+    "w": 415,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1060,
+    "w": 438,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 1092,
+    "w": 232,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1185,
+    "w": 394,
+    "h": 29
+   },
+   {
+    "x": 480,
+    "y": 1284,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1316,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1364,
+    "w": 427,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1396,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1428,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1460,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1492,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1540,
+    "w": 468,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1572,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1604,
+    "w": 445,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1636,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1684,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1841,
+    "w": 308,
+    "h": 29
+   },
+   {
+    "x": 96,
+    "y": 1958,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2026,
+    "w": 101,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2094,
+    "w": 102,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2162,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 96,
+    "y": 2230,
+    "w": 94,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 1937,
+    "w": 394,
+    "h": 29
+   },
+   {
+    "x": 480,
+    "y": 2036,
+    "w": 466,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2068,
+    "w": 405,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2116,
+    "w": 427,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2148,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2180,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2212,
+    "w": 451,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2244,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2292,
+    "w": 468,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2324,
+    "w": 447,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2356,
+    "w": 445,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2388,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2436,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 480,
+    "y": 2529,
+    "w": 405,
+    "h": 29
+   },
+   {
+    "x": 888,
+    "y": 2628,
+    "w": 484,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2660,
+    "w": 392,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2692,
+    "w": 465,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2724,
+    "w": 482,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2756,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2804,
+    "w": 474,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2836,
+    "w": 465,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2868,
+    "w": 478,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2900,
+    "w": 469,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2932,
+    "w": 471,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 2964,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3012,
+    "w": 462,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3044,
+    "w": 455,
+    "h": 24
+   },
+   {
+    "x": 888,
+    "y": 3076,
+    "w": 342,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3249,
+    "w": 162,
+    "h": 29
+   },
+   {
+    "x": 105,
+    "y": 3369,
+    "w": 238,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 3427,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 105,
+    "y": 3451,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 777,
+    "y": 3369,
+    "w": 398,
+    "h": 39
+   },
+   {
+    "x": 777,
+    "y": 3427,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 777,
+    "y": 3451,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 669,
+    "y": 3762,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 4274,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 4274,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 4274,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 4274,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 4274,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 4274,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

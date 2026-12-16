@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T06:43:56.424Z",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+  "width": 360,
+  "vh": 900,
+  "height": 2703,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2703,
+    "pct": 4.31,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2703,
+    2703
+  ],
+  "noiseFloor": 4.42,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2052,
+      "h": 256,
+      "pct": 61.8
+    }
+  ],
+  "variableShare": 9.47,
+  "maskArg": "2052:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T06:44:25.397Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T06:43:50.697Z",
+    "contentHash": "sha256:0a99047ea9a344266ba6f72edf8a02bfcb6f5df1dc3152e8a8a51f70e97a3177"
+  }
+}

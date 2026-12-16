@@ -1,0 +1,349 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T01:10:11.722Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.accaglobal.com",
+    "eds": "https://main--eebdfa6c--aemcoder.aem.page",
+    "edsHostOverride": "https://main--eebdfa6c--aemcoder.aem.page",
+    "only": [
+      "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 3,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.89,
+      "textPct": 4.36,
+      "heightDelta": 0,
+      "originH": 3366,
+      "edsH": 3366,
+      "alignedPct": 0.94,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 443,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1279,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2799,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3009,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 34,
+      "offsetTolerance": 168,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 2.54%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "noiseFloor": 2.54,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.69,
+      "textPct": 6.46,
+      "heightDelta": 5,
+      "originH": 2013,
+      "edsH": 2008,
+      "alignedPct": 9.14,
+      "alignedUsed": true,
+      "totalShift": 5,
+      "steps": [
+        {
+          "y": 1652,
+          "shift": -5,
+          "cumulative": -5
+        }
+      ],
+      "offsetBound": 20,
+      "offsetTolerance": 100,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 4.84%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "noiseFloor": 4.84,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "500-1000:24.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.58,
+      "textPct": 14.41,
+      "heightDelta": -36,
+      "originH": 7317,
+      "edsH": 7353,
+      "alignedPct": 5.54,
+      "alignedUsed": true,
+      "totalShift": 78,
+      "steps": [
+        {
+          "y": 1584,
+          "shift": 4,
+          "cumulative": 4
+        },
+        {
+          "y": 1831,
+          "shift": 4,
+          "cumulative": 8
+        },
+        {
+          "y": 3112,
+          "shift": -8,
+          "cumulative": 0
+        },
+        {
+          "y": 3694,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 3846,
+          "shift": 32,
+          "cumulative": 40
+        },
+        {
+          "y": 4792,
+          "shift": -12,
+          "cumulative": 28
+        },
+        {
+          "y": 5315,
+          "shift": 8,
+          "cumulative": 36
+        },
+        {
+          "y": 6728,
+          "shift": 1,
+          "cumulative": 37
+        },
+        {
+          "y": 6960,
+          "shift": -1,
+          "cumulative": 36
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 365,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 78px total, largest step 32px (strict bound 73px, tolerance 365px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.38%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "noiseFloor": 1.38,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "0-500:30.2%",
+        "2500-3000:17%",
+        "4000-4500:15.6%",
+        "4500-5000:17.7%",
+        "5000-5500:27.7%",
+        "5500-6000:24.7%",
+        "6000-6500:19.4%"
+      ],
+      "error": null
+    }
+  ]
+}

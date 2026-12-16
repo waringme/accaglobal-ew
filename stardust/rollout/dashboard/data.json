@@ -1,0 +1,814 @@
+{
+  "generatedAt": "2026-12-16T12:58:10.300Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.accaglobal.com/gb/en.html",
+    "liveHost": "main--eebdfa6c--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 84,
+    "prototyped": 84,
+    "deployed": 84,
+    "optimised": 84
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 84
+  },
+  "pages": [
+    {
+      "slug": "gb-en-html",
+      "path": "/gb/en",
+      "stage": "optimised",
+      "templateId": "gb-en-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-html",
+      "path": "/gb/en/business-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-html",
+      "path": "/gb/en/business-finance/applying-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "path": "/gb/en/business-finance/applying-finance/bank-loans",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-barter-html",
+      "path": "/gb/en/business-finance/applying-finance/barter",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-angels-html",
+      "path": "/gb/en/business-finance/applying-finance/business-angels",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-business-credit-cards-html",
+      "path": "/gb/en/business-finance/applying-finance/business-credit-cards",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-cashflow-html",
+      "path": "/gb/en/business-finance/applying-finance/cashflow",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-eis-html",
+      "path": "/gb/en/business-finance/applying-finance/eis",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-friends-family-html",
+      "path": "/gb/en/business-finance/applying-finance/friends-family",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-grants-html",
+      "path": "/gb/en/business-finance/applying-finance/grants",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-applying-finance-hp-leasing-html",
+      "path": "/gb/en/business-finance/applying-finance/hp-leasing",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-html",
+      "path": "/gb/en/business-finance/business-plans",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-business-plan-html",
+      "path": "/gb/en/business-finance/business-plans/business-plan",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-cashflow-html",
+      "path": "/gb/en/business-finance/business-plans/example-cashflow",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-business-plans-example-plan-html",
+      "path": "/gb/en/business-finance/business-plans/example-plan",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-html",
+      "path": "/gb/en/business-finance/right-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-costs-finance-html",
+      "path": "/gb/en/business-finance/right-finance/costs-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-equity-finance-html",
+      "path": "/gb/en/business-finance/right-finance/equity-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-gate-inn-html",
+      "path": "/gb/en/business-finance/right-finance/gate-inn",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-large-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/large-businesses",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lending-code-html",
+      "path": "/gb/en/business-finance/right-finance/lending-code",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-lsi-gifts-html",
+      "path": "/gb/en/business-finance/right-finance/lsi-gifts",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-medium-sized-html",
+      "path": "/gb/en/business-finance/right-finance/medium-sized",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-engineering-html",
+      "path": "/gb/en/business-finance/right-finance/mg-engineering",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-mg-stores-html",
+      "path": "/gb/en/business-finance/right-finance/mg-stores",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-micro-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/micro-businesses",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-need-use-html",
+      "path": "/gb/en/business-finance/right-finance/need-use",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-security-html",
+      "path": "/gb/en/business-finance/right-finance/security",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-sky-chinese-html",
+      "path": "/gb/en/business-finance/right-finance/sky-chinese",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-small-businesses-html",
+      "path": "/gb/en/business-finance/right-finance/small-businesses",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-start-ups-html",
+      "path": "/gb/en/business-finance/right-finance/start-ups",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-starting-business-html",
+      "path": "/gb/en/business-finance/right-finance/starting-business",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-tax-reliefs-and-incentives-html",
+      "path": "/gb/en/business-finance/right-finance/tax-reliefs-and-incentives",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-right-finance-timing-html",
+      "path": "/gb/en/business-finance/right-finance/timing",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-html",
+      "path": "/gb/en/business-finance/types-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-bartering-html",
+      "path": "/gb/en/business-finance/types-finance/bartering",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-angels-html",
+      "path": "/gb/en/business-finance/types-finance/business-angels",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-business-credit-html",
+      "path": "/gb/en/business-finance/types-finance/business-credit",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-cashflow-invoice-html",
+      "path": "/gb/en/business-finance/types-finance/cashflow-invoice",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-eis-html",
+      "path": "/gb/en/business-finance/types-finance/eis",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-friends-family-html",
+      "path": "/gb/en/business-finance/types-finance/friends-family",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-grants-html",
+      "path": "/gb/en/business-finance/types-finance/grants",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-hire-purchase-html",
+      "path": "/gb/en/business-finance/types-finance/hire-purchase",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-loans-html",
+      "path": "/gb/en/business-finance/types-finance/loans",
+      "stage": "optimised",
+      "templateId": "gb-en-business-finance-types-finance-loans-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-options-html",
+      "path": "/gb/en/business-finance/types-finance/options",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-overdraft-html",
+      "path": "/gb/en/business-finance/types-finance/overdraft",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-peer-to-peer-finance-html",
+      "path": "/gb/en/business-finance/types-finance/peer-to-peer-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-stock-market-html",
+      "path": "/gb/en/business-finance/types-finance/stock-market",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-credit-html",
+      "path": "/gb/en/business-finance/types-finance/trade-credit",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-business-finance-types-finance-trade-loans-html",
+      "path": "/gb/en/business-finance/types-finance/trade-loans",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "path": "/gb/en/campaigns",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "path": "/gb/en/campaigns/accountancy-redefined",
+      "stage": "optimised",
+      "templateId": "gb-en-campaigns-accountancy-redefined-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/audiences",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "path": "/gb/en/campaigns/in-practice",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-renew-your-subscription-html",
+      "path": "/gb/en/campaigns/renew-your-subscription",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-talking-series-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/talking-series",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-strong-public-services-start-with-strong-public-finance-the-resilient-advocate-html",
+      "path": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance/the-resilient-advocate",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-html",
+      "path": "/gb/en/campaigns/study-hub-plus",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+      "stage": "optimised",
+      "templateId": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-frequently-asked-questions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/study-hub-plus/meet-your-tutors",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-strategic-professional-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/strategic-professional-courses",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-html",
+      "path": "/gb/en/campaigns/tariffs",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-campaigns-tariffs-insights-html",
+      "path": "/gb/en/campaigns/tariffs-insights",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-apply-for-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/apply-for-exemption-accreditation",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-benefits-of-exemption-accreditation-and-resources-to-help-with-your-application-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/benefits-of-exemption-accreditation-and-resources-to-help-with-your-application",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-information-about-exemption-accreditation-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/information-about-exemption-accreditation",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-learningproviders-exemptions-recognition-acca-qualifications-html",
+      "path": "/gb/en/learning-provider/learningproviders-exemptions/recognition-acca-qualifications",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-how-an-embedded-acca-masters-works-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/how-an-embedded-acca-masters-works",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-university-partnership-programme-accelerate-ways-to-partner-with-us1-html",
+      "path": "/gb/en/learning-provider/university-partnership-programme-accelerate/ways-to-partner-with-us1",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "gb-en-learning-provider-why-partner-with-acca-benefits-html",
+      "path": "/gb/en/learning-provider/why-partner-with-acca/benefits",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "search",
+      "path": "/gb/en/search",
+      "stage": "optimised",
+      "templateId": "search",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "article",
+      "archetype": "gb-en-business-finance-applying-finance-bank-loans-html",
+      "pageCount": 60,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 60
+      }
+    },
+    {
+      "id": "campaign",
+      "archetype": "gb-en-campaigns-aaa-study-hub-plus-resit-course-html",
+      "pageCount": 12,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 12
+      }
+    },
+    {
+      "id": "gb-en-business-finance-types-finance-loans-html",
+      "archetype": "gb-en-business-finance-types-finance-loans-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "gb-en-campaigns-accountancy-redefined-html",
+      "archetype": "gb-en-campaigns-accountancy-redefined-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "archetype": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "gb-en-html",
+      "archetype": "gb-en-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "pageCount": 7,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 7
+      }
+    },
+    {
+      "id": "search",
+      "archetype": "search",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 10,
+    "converted": 10
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      97
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 124
+    },
+    "byAutofix": {}
+  }
+}

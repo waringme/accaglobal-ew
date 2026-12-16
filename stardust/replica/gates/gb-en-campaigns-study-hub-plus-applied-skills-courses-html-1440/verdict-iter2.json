@@ -1,0 +1,57 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/pixel-iter2.json",
+    "pct": 0.07,
+    "alignedPct": 0.07,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 256,
+    "noiseFloor": 0.76,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T21:17:53.609Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3292:256"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/units-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/live-snapshot.json",
+    "capturedAt": "2026-12-15T21:17:49.558Z",
+    "contentHash": "sha256:cd220ed1bb1b47ea40bdf3d7789da6c91739f9aaacc1ca9ec74973ba9c03254a"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T21:20:42.648Z"
+}

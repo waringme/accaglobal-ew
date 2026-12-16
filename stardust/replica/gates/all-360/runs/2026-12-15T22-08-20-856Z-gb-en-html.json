@@ -1,0 +1,171 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-15T22:08:20.855Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.accaglobal.com",
+    "eds": "https://main--eebdfa6c--aemcoder.aem.page",
+    "edsHostOverride": "https://main--eebdfa6c--aemcoder.aem.page",
+    "only": [
+      "gb-en-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "gb-en-html",
+      "path": "/gb/en",
+      "template": "gb-en-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.94,
+      "textPct": 5.57,
+      "heightDelta": -104,
+      "originH": 6167,
+      "edsH": 6271,
+      "alignedPct": 2.83,
+      "alignedUsed": true,
+      "totalShift": 134,
+      "steps": [
+        {
+          "y": 3631,
+          "shift": 40,
+          "cumulative": 40
+        },
+        {
+          "y": 3991,
+          "shift": 40,
+          "cumulative": 80
+        },
+        {
+          "y": 4848,
+          "shift": 39,
+          "cumulative": 119
+        },
+        {
+          "y": 5596,
+          "shift": -1,
+          "cumulative": 118
+        },
+        {
+          "y": 5887,
+          "shift": -7,
+          "cumulative": 111
+        },
+        {
+          "y": 5936,
+          "shift": -7,
+          "cumulative": 104
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 308,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 134px total, largest step 40px (strict bound 62px, tolerance 308px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 30,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 344,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.79%)",
+      "reference": "stardust/replica/gates/gb-en-html-360",
+      "noiseFloor": 1.79,
+      "variableRows": 344,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:24.5%"
+      ],
+      "error": null
+    }
+  ]
+}

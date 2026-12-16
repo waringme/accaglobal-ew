@@ -1,0 +1,4874 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.accaglobal.com/gb/en.html",
+ "at": "2026-12-15T18:05:08.647Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "body>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(2)>div>a",
+     "href": "https://www.accaglobal.com/gb/en.html",
+     "expanded": null,
+     "rect": [
+      20,
+      29,
+      64,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search Bar Open",
+     "key": "search bar open",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>div>button:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      279,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "input"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         125
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.__react-cmp"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__search"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        }
+       ],
+       "shot": "390-001-Search-Bar-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "input"
+        ],
+        "buttons": [
+         "Search Bar Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         145
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.__react-cmp"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__search"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        }
+       ],
+       "shot": "390-002-Search-Bar-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search here....",
+       "key": "search here",
+       "role": "input",
+       "kind": "search",
+       "sel": "#searchbar>div>div>div>input",
+       "expanded": null,
+       "rect": [
+        37,
+        157,
+        273,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "global",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.acca{q}.com/gb/en/search.html?q={q}"
+       }
+      },
+      {
+       "name": "Search Bar Close",
+       "key": "search bar close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(3)>div>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        279,
+        76,
+        48,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           279,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__search"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.__react-cmp"
+          }
+         ],
+         "shot": "390-003-Search-Bar-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Search Bar Open"
+          ],
+          "options": 0,
+          "rect": [
+           279,
+           76,
+           48,
+           48
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__search"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.__react-cmp"
+          }
+         ],
+         "shot": "390-004-Search-Bar-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      }
+     ]
+    },
+    {
+     "name": "Menu Open",
+     "key": "menu open",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#menu-open",
+     "expanded": null,
+     "rect": [
+      335,
+      -4,
+      48,
+      48
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "https://www.accaglobal.com/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "https://www.accaglobal.com/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "https://www.accaglobal.com/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "https://www.accaglobal.com/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "https://www.accaglobal.com/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "https://www.accaglobal.com/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.accaglobal.com/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "https://www.accaglobal.com/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.cmp-header-controls__mobile-button-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        }
+       ],
+       "shot": "390-005-Menu-Open-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "Begin your accountancy journey",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca.html"
+         },
+         {
+          "text": "Our qualifications",
+          "href": "https://www.accaglobal.com/gb/en/qualifications.html"
+         },
+         {
+          "text": "Employers",
+          "href": "https://www.accaglobal.com/gb/en/employer.html"
+         },
+         {
+          "text": "Learning providers",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider.html"
+         },
+         {
+          "text": "Members",
+          "href": "https://www.accaglobal.com/gb/en/member.html"
+         },
+         {
+          "text": "Students",
+          "href": "https://www.accaglobal.com/gb/en/student.html"
+         },
+         {
+          "text": "Affiliates",
+          "href": "https://www.accaglobal.com/gb/en/affiliates.html"
+         },
+         {
+          "text": "Policy and insights",
+          "href": "https://www.accaglobal.com/policy-and-insights.html"
+         },
+         {
+          "text": "Apply now",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "MyACCA",
+          "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html"
+         },
+         {
+          "text": "Global",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.accaglobal.com/gb/en/about-us.html"
+         },
+         {
+          "text": "Search jobs",
+          "href": "https://jobs.accaglobal.com/?utm_source=ACCAglobal&utm_medium=referral&utm_campaign=navbar1"
+         },
+         {
+          "text": "Find an accountant",
+          "href": "https://www.accaglobal.com/gb/en/member/find-an-accountant.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Menu Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         60,
+         390,
+         784
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.cmp-header-controls__mobile-button-icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__navigation"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        }
+       ],
+       "shot": "390-006-Menu-Open-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Menu Close",
+       "key": "menu close",
+       "role": "toggle",
+       "kind": "drawer",
+       "sel": "#menu-close",
+       "expanded": null,
+       "rect": [
+        335,
+        76,
+        48,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu Open"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           80
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "i.cmp-header-controls__mobile-button-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo--default"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo--inverted"
+          }
+         ],
+         "shot": "390-007-Menu-Close-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Menu Open"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           80
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "max-height",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__navigation"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "i.cmp-header-controls__mobile-button-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo--default"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.cmp-header__logo--inverted"
+          }
+         ],
+         "shot": "390-008-Menu-Close-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Begin your accountancy journey",
+       "key": "begin your accountancy journey",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(1)>a",
+       "href": "https://www.accaglobal.com/gb/en/study-with-acca.html",
+       "expanded": null,
+       "rect": [
+        20,
+        140,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Our qualifications",
+       "key": "our qualifications",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(2)>a",
+       "href": "https://www.accaglobal.com/gb/en/qualifications.html",
+       "expanded": null,
+       "rect": [
+        20,
+        188,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Employers",
+       "key": "employers",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer.html",
+       "expanded": null,
+       "rect": [
+        20,
+        236,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Learning providers",
+       "key": "learning providers",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(4)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider.html",
+       "expanded": null,
+       "rect": [
+        20,
+        284,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Members",
+       "key": "members",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(5)>a",
+       "href": "https://www.accaglobal.com/gb/en/member.html",
+       "expanded": null,
+       "rect": [
+        20,
+        332,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Students",
+       "key": "students",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/student.html",
+       "expanded": null,
+       "rect": [
+        20,
+        380,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Affiliates",
+       "key": "affiliates",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(7)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates.html",
+       "expanded": null,
+       "rect": [
+        20,
+        428,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and insights",
+       "key": "policy and insights",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>nav>ul>li:nth-of-type(8)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights.html",
+       "expanded": null,
+       "rect": [
+        20,
+        476,
+        351,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Global",
+       "key": "global",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>a",
+       "expanded": null,
+       "rect": [
+        301,
+        644,
+        69,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Americas",
+           "Europe",
+           "Middle East",
+           "Africa",
+           "Asia"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           784
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 400,
+           "delay": 0,
+           "easing": "cubic-bezier(0.39, 0.575, 0.565, 1)",
+           "target": "i.rf-country-selector-region__name-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "i.cmp-header-controls__mobile-button-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.rf-country-selector"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.rf-country-selector"
+          }
+         ],
+         "shot": "390-009-Global-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Americas",
+           "Europe",
+           "Middle East",
+           "Africa",
+           "Asia"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           60,
+           390,
+           784
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 400,
+           "delay": 0,
+           "easing": "cubic-bezier(0.39, 0.575, 0.565, 1)",
+           "target": "i.rf-country-selector-region__name-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "i.cmp-header-controls__mobile-button-icon"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.rf-country-selector"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 200,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.rf-country-selector"
+          }
+         ],
+         "shot": "390-010-Global-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 60,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": "request-budget",
+   "loads": 18,
+   "requests": 660,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(2)>div>a",
+     "href": "https://www.accaglobal.com/gb/en.html",
+     "expanded": null,
+     "rect": [
+      90,
+      34,
+      64,
+      20
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         64,
+         54
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-001-link-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Search here....",
+     "key": "search here",
+     "role": "input",
+     "kind": "search",
+     "sel": "#searchbar>div>div>div>input",
+     "expanded": null,
+     "rect": [
+      676,
+      2,
+      235,
+      48
+     ],
+     "actions": {},
+     "search": {
+      "probe": "global",
+      "typeahead": {
+       "links": 0,
+       "options": 0
+      },
+      "submit": "https://www.acca{q}.com/gb/en/search.html?q={q}"
+     }
+    },
+    {
+     "name": "Apply now",
+     "key": "apply now",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+     "href": "https://www.accaglobal.com/acca-registration-intro.html",
+     "expanded": null,
+     "rect": [
+      999,
+      1,
+      127,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         565,
+         54
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-002-Apply-now-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "MyACCA",
+     "key": "myacca",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+     "href": "https://www.accaglobal.com/gb/en/footer-toolbar/myacca.html",
+     "expanded": null,
+     "rect": [
+      1150,
+      1,
+      94,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         565,
+         54
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        }
+       ],
+       "shot": "1440-003-MyACCA-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Global",
+     "key": "global",
+     "role": "toggle",
+     "kind": "locale",
+     "sel": "#header-region-select>a",
+     "expanded": null,
+     "rect": [
+      1257,
+      1,
+      93,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         90,
+         0,
+         565,
+         54
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-004-Global-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         1400,
+         386
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.rf-country-selector-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        }
+       ],
+       "shot": "1440-005-Global-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         },
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html#"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Americas",
+         "Europe",
+         "Middle East",
+         "Africa",
+         "Asia"
+        ],
+        "options": 0,
+        "rect": [
+         700,
+         48,
+         650,
+         365
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+         "target": "div.rf-country-selector"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        }
+       ],
+       "shot": "1440-006-Global-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Americas",
+       "key": "americas",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>div>div>ul>li:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        842,
+        75,
+        68,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Europe",
+       "key": "europe",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>div>div>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        934,
+        75,
+        51,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Europe-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-Europe-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Middle East",
+       "key": "middle east",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>div>div>ul>li:nth-of-type(3)>button",
+       "expanded": null,
+       "rect": [
+        1008,
+        75,
+        81,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Middle-East-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Middle-East-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Africa",
+       "key": "africa",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>div>div>ul>li:nth-of-type(4)>button",
+       "expanded": null,
+       "rect": [
+        1114,
+        75,
+        40,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-011-Africa-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Africa-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Asia",
+       "key": "asia",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#header-region-select>div>div>ul>li:nth-of-type(5)>button",
+       "expanded": null,
+       "rect": [
+        1178,
+        75,
+        30,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Asia-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 11,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           },
+           {
+            "text": "",
+            "href": "https://www.accaglobal.com/gb/en.html#"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           724,
+           104,
+           602,
+           220
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-014-Asia-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      },
+      {
+       "name": "Canada",
+       "key": "canada",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        122,
+        54,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        }
+       }
+      },
+      {
+       "name": "USA",
+       "key": "usa",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        158,
+        31,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        }
+       }
+      },
+      {
+       "name": "Bahamas",
+       "key": "bahamas",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        194,
+        65,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Barbados",
+       "key": "barbados",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        230,
+        67,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Bermuda",
+       "key": "bermuda",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        266,
+        64,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Cayman Islands",
+       "key": "cayman islands",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(1)>li:nth-of-type(6)>a",
+       "expanded": null,
+       "rect": [
+        724,
+        302,
+        110,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Guyana",
+       "key": "guyana",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        122,
+        54,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Jamaica",
+       "key": "jamaica",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        158,
+        57,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "OECS",
+       "key": "oecs",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        194,
+        42,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Trinidad & Tobago",
+       "key": "trinidad tobago",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        230,
+        127,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "Virgin Islands (British)",
+       "key": "virgin islands british",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#region-americas>ul:nth-of-type(2)>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        930,
+        266,
+        149,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/caribbean/en.html"
+        }
+       }
+      },
+      {
+       "name": "global website",
+       "key": "global website",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#globalLink",
+       "expanded": null,
+       "rect": [
+        1036,
+        371,
+        77,
+        15
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.accaglobal.com/content/accaglobal/gb/en.html"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Begin your accountancy journey",
+     "key": "begin your accountancy journey",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(1)>a",
+     "href": "https://www.accaglobal.com/gb/en/study-with-acca.html",
+     "expanded": null,
+     "rect": [
+      90,
+      66,
+      249,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "Getting started.",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/getting-started.html"
+         },
+         {
+          "text": "Find your starting point",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey.html"
+         },
+         {
+          "text": "Discover our qualifications",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/getting-started/our-qualifications.html"
+         },
+         {
+          "text": "Taking exams",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/getting-started/taking-exams.html"
+         },
+         {
+          "text": "Learn how to apply",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/getting-started/apply-now.html"
+         },
+         {
+          "text": "Tuition options",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html"
+         },
+         {
+          "text": "Approved learning partners",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/approved-learning-partners.html"
+         },
+         {
+          "text": "University options",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/university-options.html"
+         },
+         {
+          "text": "Free and affordable tuition",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/acca-x.html"
+         },
+         {
+          "text": "Tuition styles",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/tuition-styles.html"
+         },
+         {
+          "text": "Your career",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/your-career.html"
+         },
+         {
+          "text": "Why choose accountancy?",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/your-career/why-accountancy.html"
+         },
+         {
+          "text": "Explore sectors and roles",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/your-career/sectors-industries-roles.html"
+         },
+         {
+          "text": "Why ACCA?",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/why-acca.html"
+         },
+         {
+          "text": "Student stories and guides",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/blog.html"
+         },
+         {
+          "text": "Best careers for work-life balance",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/blog/best-careers-work-life-balance.html"
+         },
+         {
+          "text": "Unboxed. Life beyond labels",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/blog/unboxed-acca-docuseries.html"
+         },
+         {
+          "text": "Sign-up to our industry newsletter",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/discover-your-potential.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         431
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "animation",
+         "prop": "chevronBounce",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "svg.chevron-scroll"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__main-navigation-overlay"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-navigation__group-wrap"
+        }
+       ],
+       "shot": "1440-015-Begin-your-accountancy-journey-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": []
+    },
+    {
+     "name": "Our qualifications",
+     "key": "our qualifications",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(2)>a",
+     "href": "https://www.accaglobal.com/gb/en/qualifications.html",
+     "expanded": null,
+     "rect": [
+      339,
+      66,
+      160,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+         },
+         {
+          "text": "Apply to become an ACCA student",
+          "href": "https://www.accaglobal.com/acca-registration-intro.html"
+         },
+         {
+          "text": "Why choose to study ACCA?",
+          "href": "https://www.accaglobal.com/gb/en/qualifications/why-acca.html"
+         },
+         {
+          "text": "ACCA accountancy qualifications",
+          "href": "https://www.accaglobal.com/gb/en/qualifications/glance.html"
+         },
+         {
+          "text": "Getting started with ACCA",
+          "href": "https://www.accaglobal.com/gb/en/qualifications/accountancy-career.html"
+         },
+         {
+          "text": "ACCA Learning",
+          "href": "https://www.accaglobal.com/gb/en/qualifications/acca-learning.html"
+         },
+         {
+          "text": "Sign-up to our industry newsletter",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/discover-your-potential.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         536
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-016-Our-qualifications-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Why choose to study ACCA?",
+       "key": "why choose to study acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/qualifications/why-acca.html",
+       "expanded": null,
+       "rect": [
+        363,
+        268,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Getting started with ACCA",
+       "key": "getting started with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.accaglobal.com/gb/en/qualifications/accountancy-career.html",
+       "expanded": null,
+       "rect": [
+        363,
+        390,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA Learning",
+       "key": "acca learning",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/qualifications/acca-learning.html",
+       "expanded": null,
+       "rect": [
+        363,
+        439,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Employers",
+     "key": "employers",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>a",
+     "href": "https://www.accaglobal.com/gb/en/employer.html",
+     "expanded": null,
+     "rect": [
+      500,
+      66,
+      108,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "Why train your staff with ACCA?",
+          "href": "https://www.accaglobal.com/gb/en/employer/why-train-with-acca.html"
+         },
+         {
+          "text": "Recruit finance talent with ACCA Careers",
+          "href": "https://www.accaglobal.com/gb/en/employer/recruit-finance-staff.html"
+         },
+         {
+          "text": "Train and develop finance talent",
+          "href": "https://www.accaglobal.com/gb/en/employer/train-and-develop-finance-talent.html"
+         },
+         {
+          "text": "ACCA Approved Employer programme",
+          "href": "https://www.accaglobal.com/gb/en/employer/approved-employer-programme.html"
+         },
+         {
+          "text": "Employer support | Employer support services",
+          "href": "https://www.accaglobal.com/gb/en/employer/employer-help-and-guidance.html"
+         },
+         {
+          "text": "Resources to help your organisation stay one step ahead | ACCA",
+          "href": "https://www.accaglobal.com/gb/en/employer/acca-one-step-ahead.html"
+         },
+         {
+          "text": "Sector resources | ACCA Global",
+          "href": "https://www.accaglobal.com/gb/en/employer/sector-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         632
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-017-Employers-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Why train your staff with ACCA?",
+       "key": "why train your staff with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(1)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/why-train-with-acca.html",
+       "expanded": null,
+       "rect": [
+        524,
+        122,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Recruit finance talent with ACCA Careers",
+       "key": "recruit finance talent with acca careers",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/recruit-finance-staff.html",
+       "expanded": null,
+       "rect": [
+        524,
+        195,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Train and develop finance talent",
+       "key": "train and develop finance talent",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/train-and-develop-finance-talent.html",
+       "expanded": null,
+       "rect": [
+        524,
+        268,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA Approved Employer programme",
+       "key": "acca approved employer programme",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/approved-employer-programme.html",
+       "expanded": null,
+       "rect": [
+        524,
+        341,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Employer support | Employer support services",
+       "key": "employer support employer support services",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/employer-help-and-guidance.html",
+       "expanded": null,
+       "rect": [
+        524,
+        414,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Resources to help your organisation stay one step ahead | ACCA",
+       "key": "resources to help your organisation stay one step ahead acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/acca-one-step-ahead.html",
+       "expanded": null,
+       "rect": [
+        524,
+        487,
+        202,
+        72
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sector resources | ACCA Global",
+       "key": "sector resources acca global",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(7)>a",
+       "href": "https://www.accaglobal.com/gb/en/employer/sector-resources.html",
+       "expanded": null,
+       "rect": [
+        524,
+        584,
+        202,
+        48
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Learning providers",
+     "key": "learning providers",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>a",
+     "href": "https://www.accaglobal.com/gb/en/learning-provider.html",
+     "expanded": null,
+     "rect": [
+      608,
+      66,
+      168,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+         },
+         {
+          "text": "Support for Approved Learning Partners",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/support-for-approved-learning-partners.html"
+         },
+         {
+          "text": "Becoming an ACCA Approved Learning Partner",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/approved-learning-partner.html"
+         },
+         {
+          "text": "Tutor support",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources.html"
+         },
+         {
+          "text": "ACCA Study Hub for learning providers",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/studyhub.html"
+         },
+         {
+          "text": "Computer-Based Exam (CBE) centres",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/computer-based-exam-cbe-centres.html"
+         },
+         {
+          "text": "Registered Learning Partner",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/registered-learning-partner.html"
+         },
+         {
+          "text": "Exemption accreditation",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html"
+         },
+         {
+          "text": "University partnerships",
+          "href": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html"
+         },
+         {
+          "text": "Tuition options",
+          "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         707
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-018-Learning-providers-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Support for Approved Learning Partners",
+       "key": "support for approved learning partners",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/support-for-approved-learning-partners.html",
+       "expanded": null,
+       "rect": [
+        632,
+        195,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Becoming an ACCA Approved Learning Partner",
+       "key": "becoming an acca approved learning partner",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/approved-learning-partner.html",
+       "expanded": null,
+       "rect": [
+        632,
+        268,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Tutor support",
+       "key": "tutor support",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/acca-tutor-resources.html",
+       "expanded": null,
+       "rect": [
+        632,
+        341,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Computer-Based Exam (CBE) centres",
+       "key": "computerbased exam cbe centres",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/computer-based-exam-cbe-centres.html",
+       "expanded": null,
+       "rect": [
+        632,
+        463,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Exemption accreditation",
+       "key": "exemption accreditation",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(8)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/learningproviders-exemptions.html",
+       "expanded": null,
+       "rect": [
+        632,
+        585,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "University partnerships",
+       "key": "university partnerships",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(9)>a",
+       "href": "https://www.accaglobal.com/gb/en/learning-provider/why-partner-with-acca.html",
+       "expanded": null,
+       "rect": [
+        632,
+        634,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Tuition options",
+       "key": "tuition options",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(10)>a",
+       "href": "https://www.accaglobal.com/gb/en/study-with-acca/tuition-options.html",
+       "expanded": null,
+       "rect": [
+        632,
+        683,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Members",
+     "key": "members",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>a",
+     "href": "https://www.accaglobal.com/gb/en/member.html",
+     "expanded": null,
+     "rect": [
+      775,
+      66,
+      100,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "CPD events and resources",
+          "href": "https://www.accaglobal.com/learning-and-events.html"
+         },
+         {
+          "text": "Your CPD",
+          "href": "https://www.accaglobal.com/gb/en/member/cpd.html"
+         },
+         {
+          "text": "Your membership",
+          "href": "https://www.accaglobal.com/gb/en/member/membership.html"
+         },
+         {
+          "text": "Member networks",
+          "href": "https://www.accaglobal.com/gb/en/member/member-networks.html"
+         },
+         {
+          "text": "AB magazine",
+          "href": "https://abmagazine.accaglobal.com/"
+         },
+         {
+          "text": "Sectors and industries",
+          "href": "https://www.accaglobal.com/gb/en/member/sectors.html"
+         },
+         {
+          "text": "Practising certificates and licences",
+          "href": "https://www.accaglobal.com/gb/en/member/practising-certificates-and-licences.html"
+         },
+         {
+          "text": "Regulation and standards",
+          "href": "https://www.accaglobal.com/gb/en/member/regulation.html"
+         },
+         {
+          "text": "Advocacy and mentoring",
+          "href": "https://www.accaglobal.com/gb/en/member/advocacy-and-mentoring.html"
+         },
+         {
+          "text": "Council, elections and AGM",
+          "href": "https://www.accaglobal.com/gb/en/member/council-elections.html"
+         },
+         {
+          "text": "Wellbeing",
+          "href": "https://www.accaglobal.com/gb/en/member/wellbeing.html"
+         },
+         {
+          "text": "Career support services",
+          "href": "https://www.accaglobal.com/gb/en/member/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         709
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-019-Members-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Your CPD",
+       "key": "your cpd",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/cpd.html",
+       "expanded": null,
+       "rect": [
+        799,
+        171,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Your membership",
+       "key": "your membership",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/membership.html",
+       "expanded": null,
+       "rect": [
+        799,
+        220,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sectors and industries",
+       "key": "sectors and industries",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/sectors.html",
+       "expanded": null,
+       "rect": [
+        799,
+        367,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Practising certificates and licences",
+       "key": "practising certificates and licences",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(7)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/practising-certificates-and-licences.html",
+       "expanded": null,
+       "rect": [
+        799,
+        416,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Regulation and standards",
+       "key": "regulation and standards",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(8)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/regulation.html",
+       "expanded": null,
+       "rect": [
+        799,
+        489,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Advocacy and mentoring",
+       "key": "advocacy and mentoring",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(9)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/advocacy-and-mentoring.html",
+       "expanded": null,
+       "rect": [
+        799,
+        538,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Council, elections and AGM",
+       "key": "council elections and agm",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(10)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/council-elections.html",
+       "expanded": null,
+       "rect": [
+        799,
+        587,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Wellbeing",
+       "key": "wellbeing",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(11)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/wellbeing.html",
+       "expanded": null,
+       "rect": [
+        799,
+        636,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Career support services",
+       "key": "career support services",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(12)>a",
+       "href": "https://www.accaglobal.com/gb/en/member/careers-support-resources.html",
+       "expanded": null,
+       "rect": [
+        799,
+        685,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Students",
+     "key": "students",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>a",
+     "href": "https://www.accaglobal.com/gb/en/student.html",
+     "expanded": null,
+     "rect": [
+      875,
+      66,
+      97,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/students.html"
+         },
+         {
+          "text": "Getting started with ACCA",
+          "href": "https://www.accaglobal.com/gb/en/student/getting-started.html"
+         },
+         {
+          "text": "Preparing for exams",
+          "href": "https://www.accaglobal.com/gb/en/student/prepare-for-exams.html"
+         },
+         {
+          "text": "Study support resources",
+          "href": "https://www.accaglobal.com/gb/en/student/exam-support-resources.html"
+         },
+         {
+          "text": "Exams",
+          "href": "https://www.accaglobal.com/gb/en/student/exam-entry-and-administration.html"
+         },
+         {
+          "text": "Practical experience",
+          "href": "https://www.accaglobal.com/gb/en/student/practical-experience-per.html"
+         },
+         {
+          "text": "Our ethics modules",
+          "href": "https://www.accaglobal.com/gb/en/student/ethics.html"
+         },
+         {
+          "text": "Student Accountant",
+          "href": "https://www.accaglobal.com/gb/en/student/sa.html"
+         },
+         {
+          "text": "Regulation and standards for students",
+          "href": "https://www.accaglobal.com/gb/en/student/regulation-and-standards.html"
+         },
+         {
+          "text": "Wellbeing",
+          "href": "https://www.accaglobal.com/gb/en/student/wellbeing.html"
+         },
+         {
+          "text": "Career support resources",
+          "href": "https://www.accaglobal.com/gb/en/student/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         684
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-020-Students-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Getting started with ACCA",
+       "key": "getting started with acca",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/getting-started.html",
+       "expanded": null,
+       "rect": [
+        899,
+        195,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Preparing for exams",
+       "key": "preparing for exams",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/prepare-for-exams.html",
+       "expanded": null,
+       "rect": [
+        899,
+        244,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Exams",
+       "key": "exams",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/exam-entry-and-administration.html",
+       "expanded": null,
+       "rect": [
+        899,
+        342,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Practical experience",
+       "key": "practical experience",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/practical-experience-per.html",
+       "expanded": null,
+       "rect": [
+        899,
+        391,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Our ethics modules",
+       "key": "our ethics modules",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(7)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/ethics.html",
+       "expanded": null,
+       "rect": [
+        899,
+        440,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Student Accountant",
+       "key": "student accountant",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(8)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/sa.html",
+       "expanded": null,
+       "rect": [
+        899,
+        489,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Regulation and standards for students",
+       "key": "regulation and standards for students",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(9)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/regulation-and-standards.html",
+       "expanded": null,
+       "rect": [
+        899,
+        538,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Wellbeing",
+       "key": "wellbeing",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(10)>a",
+       "href": "https://www.accaglobal.com/gb/en/student/wellbeing.html",
+       "expanded": null,
+       "rect": [
+        899,
+        611,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Affiliates",
+     "key": "affiliates",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>a",
+     "href": "https://www.accaglobal.com/gb/en/affiliates.html",
+     "expanded": null,
+     "rect": [
+      972,
+      66,
+      96,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "The future ACCA Qualification",
+          "href": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+         },
+         {
+          "text": "Completing your EPSM",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/completing-your-epsm.html"
+         },
+         {
+          "text": "Completing your PER",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/completing-your-per.html"
+         },
+         {
+          "text": "Finding a great supervisor",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/finding-a-great-supervisor.html"
+         },
+         {
+          "text": "Choosing the right objectives for you",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/choosing-the-right-objectives.html"
+         },
+         {
+          "text": "Regularly recording your PER",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/recording-your-per.html"
+         },
+         {
+          "text": "The next phase of your journey",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/the-next-phase.html"
+         },
+         {
+          "text": "Apply for membership",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/affiliate-apply-membership.html"
+         },
+         {
+          "text": "Your future once qualified",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/your-future.html"
+         },
+         {
+          "text": "Mentoring and networks",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/affiliate-community.html"
+         },
+         {
+          "text": "Advance e-magazine",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/advance-ezine.html"
+         },
+         {
+          "text": "Affiliate video support",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/affiliate-video-support.html"
+         },
+         {
+          "text": "Career support resources",
+          "href": "https://www.accaglobal.com/gb/en/affiliates/careers-support-resources.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         830
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-021-Affiliates-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Completing your PER",
+       "key": "completing your per",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates/completing-your-per.html",
+       "expanded": null,
+       "rect": [
+        996,
+        244,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Finding a great supervisor",
+       "key": "finding a great supervisor",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates/finding-a-great-supervisor.html",
+       "expanded": null,
+       "rect": [
+        996,
+        293,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Choosing the right objectives for you",
+       "key": "choosing the right objectives for you",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates/choosing-the-right-objectives.html",
+       "expanded": null,
+       "rect": [
+        996,
+        342,
+        202,
+        48
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Your future once qualified",
+       "key": "your future once qualified",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(9)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates/your-future.html",
+       "expanded": null,
+       "rect": [
+        996,
+        610,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Advance e-magazine",
+       "key": "advance emagazine",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(7)>div>ul>li:nth-of-type(11)>a",
+       "href": "https://www.accaglobal.com/gb/en/affiliates/advance-ezine.html",
+       "expanded": null,
+       "rect": [
+        996,
+        708,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Policy and insights",
+     "key": "policy and insights",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>a",
+     "href": "https://www.accaglobal.com/policy-and-insights.html",
+     "expanded": null,
+     "rect": [
+      1067,
+      66,
+      167,
+      44
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://www.accaglobal.com/gb/en.html"
+         },
+         {
+          "text": "Key focus areas",
+          "href": "https://www.accaglobal.com/policy-and-insights/key-focus.html"
+         },
+         {
+          "text": "Explore ACCA policy and insights",
+          "href": "https://www.accaglobal.com/policy-and-insights/explore.html"
+         },
+         {
+          "text": "Policy and public affairs",
+          "href": "https://www.accaglobal.com/policy-and-insights/policy-public-affairs.html"
+         },
+         {
+          "text": "Policy and insights reports",
+          "href": "https://www.accaglobal.com/policy-and-insights/reports.html"
+         },
+         {
+          "text": "Our Policy and insights team",
+          "href": "https://www.accaglobal.com/policy-and-insights/our-team.html"
+         },
+         {
+          "text": "ACCA global forums",
+          "href": "https://www.accaglobal.com/policy-and-insights/global-forums.html"
+         },
+         {
+          "text": "Take part in our research",
+          "href": "https://www.accaglobal.com/policy-and-insights/take-part-in-our-research.html"
+         },
+         {
+          "text": "Sustainability reporting hub",
+          "href": "https://www.accaglobal.com/policy-and-insights/sustainability-reporting-hub.html"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         513
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-navigation__item-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--default"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.rf-country-selector-trigger__icon"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-button"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-header__logo--inverted"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.cmp-button"
+        }
+       ],
+       "shot": "1440-022-Policy-and-insights-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Key focus areas",
+       "key": "key focus areas",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(1)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights/key-focus.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        122,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and public affairs",
+       "key": "policy and public affairs",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights/policy-public-affairs.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        244,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Policy and insights reports",
+       "key": "policy and insights reports",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights/reports.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        293,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "ACCA global forums",
+       "key": "acca global forums",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights/global-forums.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        391,
+        202,
+        24
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Sustainability reporting hub",
+       "key": "sustainability reporting hub",
+       "role": "link",
+       "kind": "link",
+       "sel": "body>div:nth-of-type(2)>div>div:nth-of-type(3)>nav>ul>li:nth-of-type(8)>div>ul>li:nth-of-type(8)>a",
+       "href": "https://www.accaglobal.com/policy-and-insights/sustainability-reporting-hub.html",
+       "expanded": null,
+       "rect": [
+        1091,
+        489,
+        202,
+        24
+       ],
+       "actions": {}
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": -52,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1052,
+     "height": 162,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 162,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 110,
+     "height": 162,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 22,
+   "truncated": "depth 2 at Global > Europe",
+   "loads": 1,
+   "requests": 174,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "global"
+}

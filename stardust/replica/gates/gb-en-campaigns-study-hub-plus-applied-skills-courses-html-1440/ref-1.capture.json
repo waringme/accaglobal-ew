@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 3842,
+  "chunks": 5,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T21:17:49.558Z",
+    "contentHash": "sha256:cd220ed1bb1b47ea40bdf3d7789da6c91739f9aaacc1ca9ec74973ba9c03254a"
+  },
+  "at": "2026-12-15T21:17:53.609Z"
+}

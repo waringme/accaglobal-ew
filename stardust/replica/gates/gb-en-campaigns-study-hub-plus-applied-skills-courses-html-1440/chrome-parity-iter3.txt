@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/applied-skills-courses.html (live side from the live snapshot stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-1440/live-snapshot.json, frozen 2026-12-15T21:17:49.558Z — no live navigation)
+  build: http://127.0.0.1:8791/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  div.cmp-header — given by --region, box 0,0 1440×80
+  region build: header.cmp-header — given by --region, box 0,0 1440×80
+
+■ footer: ✓ parity — 6 paired of 6/6 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 64,3696 1312×114
+  region build: div.cmp-footer — given by --region, box 64,3696 1312×113
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

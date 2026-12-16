@@ -1,0 +1,181 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-applied-skills-courses-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-applied-skills-courses-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4438,
+    "mode": "overlap"
+  },
+  "heightDelta": 263,
+  "differingPixels": 2184802,
+  "pct": 20.41,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-applied-skills-courses-html/diff.png",
+  "masks": [
+    {
+      "yA": 4112,
+      "h": 256,
+      "yB": 4112
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 14.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 22.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 15.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 23.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 32.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 51.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4438,
+      "pct": 1.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 11.43,
+    "differingPixels": 1254633,
+    "compared": {
+      "width": 2560,
+      "height": 4287,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 21,
+        "shift": -48,
+        "cumulative": -48
+      },
+      {
+        "y": 310,
+        "shift": -8,
+        "cumulative": -56
+      },
+      {
+        "y": 2293,
+        "shift": -102,
+        "cumulative": -158
+      },
+      {
+        "y": 4526,
+        "shift": -105,
+        "cumulative": -263
+      }
+    ],
+    "maxOffset": 263,
+    "totalShift": 263,
+    "insertedRows": 0,
+    "deletedRows": 263,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.7,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 22.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 13.1,
+        "unaligned": 23.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 20.5,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 32.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 22.5,
+        "unaligned": 51.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.6,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 5.7,
+        "unaligned": null
+      },
+      {
+        "y0": 4500,
+        "y1": 4701,
+        "pct": 60,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-study-hub-plus-applied-skills-courses-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 263,
+    "pass": false
+  },
+  "reason": "pixel aligned 11.43% (unaligned 20.41%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.37%)"
+}

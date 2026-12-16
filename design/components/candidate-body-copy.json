@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-body-copy",
+  "title": "body-copy",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "article",
+      "class": "article",
+      "description": "long-form article body: every authored node moved as is into .body-copy-content (bullets, 26.67 px rhythm, red links)"
+    },
+    {
+      "name": "jumplinks",
+      "class": "jumplinks",
+      "description": "with `article`: in-page link panel: ruled top/bottom, red dot bullets, black links"
+    },
+    {
+      "name": "figure",
+      "class": "figure",
+      "description": "with `article`: Text Section: a 200px figure floated left of its 26/42 bold title and copy"
+    },
+    {
+      "name": "lead",
+      "class": "lead",
+      "description": "with `article`: hub column text section: grey bold 34px title between blank rows"
+    },
+    {
+      "name": "lead-tail",
+      "class": "lead-tail",
+      "description": "with `article`: hub column heading over the gateway cards"
+    }
+  ],
+  "properties": [
+    {
+      "name": "body",
+      "type": "richtext",
+      "required": true,
+      "part": "content"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "link-list",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "eyebrow",
+      "selector": ".t-heading-5",
+      "description": "eyebrow line"
+    },
+    {
+      "part": "title",
+      "selector": ".body-copy-title",
+      "description": "heading"
+    },
+    {
+      "part": "content",
+      "selector": ".body-copy-content",
+      "description": "paragraphs"
+    },
+    {
+      "part": "links",
+      "selector": ".rf-btn-container",
+      "description": "stacked arrow links"
+    },
+    {
+      "part": "link-list",
+      "selector": ".link-list",
+      "description": "optional second column: bordered link list"
+    }
+  ]
+}

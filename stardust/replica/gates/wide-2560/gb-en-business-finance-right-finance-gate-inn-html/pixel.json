@@ -1,0 +1,115 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-business-finance-right-finance-gate-inn-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-business-finance-right-finance-gate-inn-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2231,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 625205,
+  "pct": 12.37,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-business-finance-right-finance-gate-inn-html/diff.png",
+  "masks": [
+    {
+      "yA": 772,
+      "h": 256,
+      "yB": 772
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 26.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 18.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2231,
+      "pct": 1.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 12.37,
+    "differingPixels": 625205,
+    "compared": {
+      "width": 2560,
+      "height": 2231,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 26.7,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 18.8,
+        "unaligned": 18.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2231,
+        "pct": 1.6,
+        "unaligned": 1.6
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 12.94,
+      "steps": 2,
+      "totalShift": 20
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 12.37% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.43%)"
+}

@@ -1,0 +1,222 @@
+{
+  "a": "stardust/replica/gates/all-1440/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2058,
+    "mode": "overlap"
+  },
+  "heightDelta": -20,
+  "differingPixels": 26685,
+  "pct": 1.3,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/gb-en-learning-provider-university-partnership-programme-accelerate-resources-and-support-html/diff.png",
+  "masks": [
+    {
+      "yA": 272,
+      "h": 376,
+      "yB": 272
+    },
+    {
+      "yA": 792,
+      "h": 256,
+      "yB": 792
+    }
+  ],
+  "maskedRows": 632,
+  "textPct": 4.58,
+  "textBoxes": 89,
+  "textPixels": 254974,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2058,
+      "pct": 2.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.3,
+    "differingPixels": 26685,
+    "compared": {
+      "width": 1440,
+      "height": 2058,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2058,
+        "pct": 2.5,
+        "unaligned": 2.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 1.62,
+      "steps": 1,
+      "totalShift": 20
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "the source hero banner image rotates server-side per request (template behaviour, cluster-article part A 2026-12-16); EDS serves the captured banner — the hero band (y 272, 376 rows at 1440, measured on the source) is masked; the title is checked by content-presence; self-varying rows of the frozen reference (noise floor 1.49%)",
+  "capturesDropped": {
+    "masks": [
+      "272:376"
+    ],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support",
+      "source": "https://www.accaglobal.com/gb/en/learning-provider/university-partnership-programme-accelerate/resources-and-support.html",
+      "masks": "a5cfdabee19b5120",
+      "presence": "4f325b087967fdfc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "8a9d0203c520c6bb",
+      "reference": "b2641047c4b202f2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "16e9a38c8d02c973",
+      "instruments": "5014c7b0f991df80",
+      "page content": "c367133502770bc6",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-body-copy": "26aadcba511fb36f",
+      "block candidate-breadcrumb": "5dc8f14bb7bfe9bb",
+      "block candidate-hero-banner": "550a0decd6a3813c",
+      "block candidate-page-intro": "1ba410ddd31a2d77",
+      "block candidate-page-share": "f3c6b63986fe941e",
+      "block candidate-section-menu": "625786ae072096c0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 15,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 16,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advert-container--side-bar=.candidate-advert"
+        ],
+        "reason": "EDS renders the chrome footer as body > footer (platform convention); the source footer div.cmp-footer sits inside main#main — the served root is body so the footer links are compared (article template, same as the archetype); variable: the sidebar AdButler creative rotates per load (dynamic F-10) — compared by count only",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 70,
+          "controls": 59,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 72,
+          "controls": 62,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:25:26.837Z"
+  }
+}

@@ -1,0 +1,505 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/gb-en-html-1440/vdiff-iter5/
+source side: the live snapshot stardust/replica/gates/gb-en-html-1440/live-snapshot.json (frozen 2026-12-15T18:45:36.995Z) — no live navigation; proto-full.png = stardust/replica/gates/gb-en-html-1440/baseline.png
+
+build red flags (advisory): 
+  • SURFACE/GROUND MISMATCH: heading "Start your career in finance wit" is rgb(255, 255, 255) in build vs rgb(0, 0, 0) in source (luminance 255 vs 0). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • HEADING FACE ×12: "proxima-nova" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4222,
+  "textLen": 2954,
+  "images": [
+   {
+    "src": ";libID=5104329",
+    "natural": "728x90",
+    "rendered": "728x90",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "GettyImages-2191175673-small.jpg",
+    "natural": "350x350",
+    "rendered": "297x297",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "public-sector-award.jpg",
+    "natural": "700x700",
+    "rendered": "297x297",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "attract-engage-retain-oblong.jpg",
+    "natural": "700x350",
+    "rendered": "618x309",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ";libID=5582740",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "82x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acca-logo.png",
+    "natural": "48x48",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Accountancy redefined",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Start your career in finance wit",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What do you want to do today?",
+    "color": "rgb(26, 26, 26)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Members CPD hub",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Plan or book exams",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Make a payment",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The big stories",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The agentic shift",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AB magazine",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Employers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learning providers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Start your career in finance wit",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "26px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Insights",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Accountancy Redefined",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Award winner",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Insights",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero__content",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "cmp-generic-cta__inner",
+    "width": 1260,
+    "left": 90
+   },
+   {
+    "sel": "s10-wtd__inner",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "cmp-story-box__inner",
+    "width": 1260,
+    "left": 90
+   },
+   {
+    "sel": "panel-list__inner",
+    "width": 1320,
+    "left": 60
+   },
+   {
+    "sel": "advert-container__frame-inner",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "grid-row",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "cmp-footer__top",
+    "width": 1260,
+    "left": 90
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4221,
+  "textLen": 2949,
+  "images": [
+   {
+    "src": "ad-leaderboard-a.gif",
+    "natural": "728x90",
+    "rendered": "728x90",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-RED.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-square-WHITE.svg",
+    "natural": "112x112",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "GettyImages-2191175673-small.jpg",
+    "natural": "350x350",
+    "rendered": "297x297",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "public-sector-award.jpg",
+    "natural": "700x700",
+    "rendered": "297x297",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "attract-engage-retain-oblong.jpg",
+    "natural": "700x350",
+    "rendered": "618x309",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ad-side-a.gif",
+    "natural": "225x225",
+    "rendered": "225x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-think-ahead.svg",
+    "natural": "96x10",
+    "rendered": "82x10",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Accountancy redefined",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "64px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Start your career in finance wit",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What do you want to do today?",
+    "color": "rgb(26, 26, 26)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Members CPD hub",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Plan or book exams",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Make a payment",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "22px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The big stories",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The agentic shift",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AB magazine",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Employers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learning providers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "26px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Start your career in finance wit",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "26px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Insights",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Accountancy Redefined",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Award winner",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Insights",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "page-hero__text",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "cta-band__inner",
+    "width": 1260,
+    "left": 90
+   },
+   {
+    "sel": "s10-wtd__inner",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "story-box__stories",
+    "width": 1260,
+    "left": 90
+   },
+   {
+    "sel": "grid-row",
+    "width": 1320,
+    "left": 60
+   },
+   {
+    "sel": "advert-container__frame-inner",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "grid-row",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "cmp-footer__top",
+    "width": 1260,
+    "left": 90
+   }
+  ]
+ }
+}

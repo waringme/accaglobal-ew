@@ -1,0 +1,169 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-campaigns-tariffs-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-campaigns-tariffs-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3658,
+    "mode": "overlap"
+  },
+  "heightDelta": 339,
+  "differingPixels": 1449106,
+  "pct": 16.59,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-tariffs-html/diff.png",
+  "masks": [
+    {
+      "yA": 3412,
+      "h": 256,
+      "yB": 3412
+    }
+  ],
+  "maskedRows": 246,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 53.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 37
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.2
+    },
+    {
+      "y0": 3500,
+      "y1": 3658,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 13.89,
+    "differingPixels": 1243158,
+    "compared": {
+      "width": 2560,
+      "height": 3495,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 112,
+        "shift": -73,
+        "cumulative": -73
+      },
+      {
+        "y": 475,
+        "shift": -19,
+        "cumulative": -92
+      },
+      {
+        "y": 566,
+        "shift": -86,
+        "cumulative": -178
+      },
+      {
+        "y": 3092,
+        "shift": -160,
+        "cumulative": -338
+      },
+      {
+        "y": 3996,
+        "shift": -1,
+        "cumulative": -339
+      }
+    ],
+    "maxOffset": 339,
+    "totalShift": 339,
+    "insertedRows": 0,
+    "deletedRows": 339,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 26.8,
+        "unaligned": 53.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 19.7,
+        "unaligned": 37
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.6,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.4,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.7,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 40.9,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 3500,
+        "y1": 3997,
+        "pct": 1.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-campaigns-tariffs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 339,
+    "pass": false
+  },
+  "reason": "pixel aligned 13.89% (unaligned 16.59%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.4%)"
+}

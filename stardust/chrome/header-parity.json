@@ -1,0 +1,339 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-16T12:57:19.541Z",
+ "source": "https://www.accaglobal.com/gb/en.html",
+ "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 9,
+  "warn": 24,
+  "decided": 0,
+  "classed": 9
+ },
+ "findings": [
+  {
+   "key": "motion@390 Search Bar Open [click]",
+   "width": 390,
+   "path": "Search Bar Open",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates opacity; the build does not"
+  },
+  {
+   "key": "motion@390 Search Bar Open [click]",
+   "width": 390,
+   "path": "Search Bar Open",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates chevronBounce; the build does not"
+  },
+  {
+   "key": "motion@390 Search Bar Open > Search Bar Close [click]",
+   "width": 390,
+   "path": "Search Bar Open > Search Bar Close",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates opacity; the build does not"
+  },
+  {
+   "key": "control-missing@390 Menu Open > Menu Close",
+   "width": 390,
+   "path": "Menu Open > Menu Close",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source drawer control opens on click; the build has no control named \"Menu Close\" or of family drawer — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@390 Menu Open > Global",
+   "width": 390,
+   "path": "Menu Open > Global",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source locale control opens on click; the build has no control named \"Global\" or of family locale — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "link-text@390 (header)",
+   "width": 390,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: /gb/en (\"ACCA - Think Ahead\" on the build only)"
+  },
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@390 (build)",
+   "width": 390,
+   "path": "(build)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the build record stopped at request-budget: run the build side with --max-requests 0"
+  },
+  {
+   "key": "motion@1440 MyACCA [hover]",
+   "width": 1440,
+   "path": "MyACCA",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates chevronBounce; the build does not"
+  },
+  {
+   "key": "link-text@1440 Global > Europe [click]",
+   "width": 1440,
+   "path": "Global > Europe",
+   "action": "click",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "15 link(s) paired by address, with text on one side only: /gb/en (\"Armenia\" on the build only); /gb/en (\"Azerbaijan\" on the build only); /gb/en (\"Belarus\" on the build only); /gb/en (\"Czech Republic\" on the build only); …"
+  },
+  {
+   "key": "control-missing@1440 Global > Middle East",
+   "width": 1440,
+   "path": "Global > Middle East",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source locale control opens on click; the build has no control named \"Middle East\" or of family locale — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Global > Africa",
+   "width": 1440,
+   "path": "Global > Africa",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source locale control opens on click; the build has no control named \"Africa\" or of family locale — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Global > Asia",
+   "width": 1440,
+   "path": "Global > Asia",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source locale control opens on click; the build has no control named \"Asia\" or of family locale — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Begin your accountancy journey",
+   "width": 1440,
+   "path": "Begin your accountancy journey",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Begin your accountancy journey\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Our qualifications",
+   "width": 1440,
+   "path": "Our qualifications",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Our qualifications\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Employers",
+   "width": 1440,
+   "path": "Employers",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Employers\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Learning providers",
+   "width": 1440,
+   "path": "Learning providers",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Learning providers\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Members",
+   "width": 1440,
+   "path": "Members",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Members\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Students",
+   "width": 1440,
+   "path": "Students",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Students\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Affiliates",
+   "width": 1440,
+   "path": "Affiliates",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Affiliates\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "control-missing@1440 Policy and insights",
+   "width": 1440,
+   "path": "Policy and insights",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source link control opens on hover; the build has no control named \"Policy and insights\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "link-text@1440 (header)",
+   "width": 1440,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: /gb/en (\"ACCA - Think Ahead\" on the build only)"
+  },
+  {
+   "key": "scroll-state@1440 (header) [down]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "down",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled down: the source header is static and out of view, the build's pinned and in view",
+   "classed": {
+    "class": "instrument",
+    "reason": "Explorer state is history-dependent on the source at 1440 (header already carried scrolled--down from earlier explore steps); the build runs the lifted toggleNavOnScroll state machine verbatim and matches the source at 390 (top/down/up/back identical in header-contract.json vs header-build.json)."
+   }
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at depth 2 at Global > Europe: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@1440 (build)",
+   "width": 1440,
+   "path": "(build)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the build record stopped at request-budget: run the build side with --max-requests 0"
+  },
+  {
+   "key": "panel-visual@390 Search Bar Open [click]",
+   "width": 390,
+   "path": "Search Bar Open",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 3.1% (bar 2%; source 390×125, build 390×122; texture 33% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@390 Search Bar Open > Search Bar Close [click]",
+   "width": 390,
+   "path": "Search Bar Open > Search Bar Close",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 4.6% (bar 2%; source 48×48, build 48×48; texture 8% thick, thin-edge: glyph antialiasing, a font substitution the site owner can accept)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@390 Menu Open [click]",
+   "width": 390,
+   "path": "Menu Open",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 9.2% (bar 2%; source 390×784, build 390×784; texture 97% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@1440 link [hover]",
+   "width": 1440,
+   "path": "link",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 9.3% (bar 2%; source 64×54, build 64×49; texture 0% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Apply now [hover]",
+   "width": 1440,
+   "path": "Apply now",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 10.1% (bar 2%; source 565×54, build 570×49; texture 0% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@1440 MyACCA [hover]",
+   "width": 1440,
+   "path": "MyACCA",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 10.1% (bar 2%; source 565×54, build 570×49; texture 0% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Global [hover]",
+   "width": 1440,
+   "path": "Global",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 10.1% (bar 2%; source 565×54, build 570×49; texture 0% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Global > Europe [click]",
+   "width": 1440,
+   "path": "Global > Europe",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 9.8% (bar 2%; source 602×220, build 602×244; texture 0% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open-state crop pixel bar (2%) not met: menu panels/drawer/country panel reproduce structure, links and colours from the source CSS; remaining deltas are panel heights (+24..62px from level-1/level-2 spacing in dropdowns) and crop-size differences (54 vs 49px hover crops). Prototype-stage round cap reached."
+   }
+  }
+ ]
+}

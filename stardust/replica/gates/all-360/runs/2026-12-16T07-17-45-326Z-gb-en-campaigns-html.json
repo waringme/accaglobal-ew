@@ -1,0 +1,1012 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T07:17:45.324Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.accaglobal.com",
+    "eds": "https://main--eebdfa6c--aemcoder.aem.page",
+    "edsHostOverride": "https://main--eebdfa6c--aemcoder.aem.page",
+    "only": [
+      "gb-en-campaigns-html",
+      "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "gb-en-campaigns-accountancy-redefined-html",
+      "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "gb-en-campaigns-in-practice-html",
+      "gb-en-campaigns-study-hub-plus-applied-skills-courses-html"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 2,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 7,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 7,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 3,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/meet-your-tutors",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.89,
+      "textPct": 4.36,
+      "heightDelta": 0,
+      "originH": 3366,
+      "edsH": 3366,
+      "alignedPct": 0.94,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 443,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1279,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2799,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3009,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 34,
+      "offsetTolerance": 168,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .teaser-outline .cmp-teaser=.audience-card__box, .candidate-teaser.outline .teas — no visible unit on the origin side (0 / 0 DOM matches); .cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 3,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 2.54%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-meet-your-tutors-html",
+      "noiseFloor": 2.54,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "path": "/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.97,
+      "textPct": 14.24,
+      "heightDelta": -9,
+      "originH": 2121,
+      "edsH": 2130,
+      "alignedPct": 6.22,
+      "alignedUsed": true,
+      "totalShift": 11,
+      "steps": [
+        {
+          "y": 1554,
+          "shift": 10,
+          "cumulative": 10
+        },
+        {
+          "y": 1764,
+          "shift": -1,
+          "cumulative": 9
+        }
+      ],
+      "offsetBound": 21,
+      "offsetTolerance": 106,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 0 — 1 selector error(s): .cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 3,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 5.49%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html",
+      "noiseFloor": 5.49,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-audiences-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/audiences",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.76,
+      "textPct": 2.37,
+      "heightDelta": 0,
+      "originH": 1033,
+      "edsH": 1033,
+      "alignedPct": 0.26,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 466,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 676,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 10,
+      "offsetTolerance": 51,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .teaser-outline .cmp-teaser=.audience-card__box, .candidate-teaser.outline .teas — no visible unit on the origin side (0 / 0 DOM matches); .cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 3,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 11.91%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-audiences-html",
+      "noiseFloor": 11.91,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/exam-artefacts",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.59,
+      "textPct": 6.46,
+      "heightDelta": 5,
+      "originH": 2013,
+      "edsH": 2008,
+      "alignedPct": 3.06,
+      "alignedUsed": true,
+      "totalShift": 5,
+      "steps": [
+        {
+          "y": 1652,
+          "shift": -5,
+          "cumulative": -5
+        }
+      ],
+      "offsetBound": 20,
+      "offsetTolerance": 100,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .teaser-outline .cmp-teaser=.audience-card__box, .candidate-teaser.outline .teas — no visible unit on the origin side (0 / 0 DOM matches); .cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 3,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 4.84%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-exam-artefacts-html",
+      "noiseFloor": 4.84,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "path": "/gb/en/campaigns/accountancy-redefined/future-acca-qualification",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.84,
+      "textPct": 13.29,
+      "heightDelta": -36,
+      "originH": 7317,
+      "edsH": 7353,
+      "alignedPct": 3.81,
+      "alignedUsed": true,
+      "totalShift": 78,
+      "steps": [
+        {
+          "y": 1584,
+          "shift": 4,
+          "cumulative": 4
+        },
+        {
+          "y": 1831,
+          "shift": 4,
+          "cumulative": 8
+        },
+        {
+          "y": 3112,
+          "shift": -8,
+          "cumulative": 0
+        },
+        {
+          "y": 3694,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 3846,
+          "shift": 32,
+          "cumulative": 40
+        },
+        {
+          "y": 4792,
+          "shift": -12,
+          "cumulative": 28
+        },
+        {
+          "y": 5315,
+          "shift": 8,
+          "cumulative": 36
+        },
+        {
+          "y": 6728,
+          "shift": 1,
+          "cumulative": 37
+        },
+        {
+          "y": 6960,
+          "shift": -1,
+          "cumulative": 36
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 365,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .teaser-outline .cmp-teaser=.audience-card__box, .candidate-teaser.outline .teas — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 78px total, largest step 32px (strict bound 73px, tolerance 365px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": [
+          "#placement_389775_0=.candidate-advert"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 3,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.38%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-accountancy-redefined-future-acca-qualification-html",
+      "noiseFloor": 1.38,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:17%",
+        "4000-4500:15.6%",
+        "4500-5000:17.7%",
+        "5000-5500:27.7%",
+        "5500-6000:24.7%",
+        "6000-6500:19.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-accountancy-redefined-html",
+      "path": "/gb/en/campaigns/accountancy-redefined",
+      "template": "gb-en-campaigns-accountancy-redefined-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.52,
+      "textPct": 0.43,
+      "heightDelta": 0,
+      "originH": 6383,
+      "edsH": 6383,
+      "alignedPct": 2.46,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 5816,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 6026,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 319,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.98%)",
+      "reference": "stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360",
+      "noiseFloor": 1.98,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:18.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-html",
+      "path": "/gb/en/campaigns",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.74,
+      "textPct": 20.05,
+      "heightDelta": 65,
+      "originH": 4536,
+      "edsH": 4471,
+      "alignedPct": 3.43,
+      "alignedUsed": true,
+      "totalShift": 81,
+      "steps": [
+        {
+          "y": 414,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 582,
+          "shift": -12,
+          "cumulative": -24
+        },
+        {
+          "y": 2599,
+          "shift": -16,
+          "cumulative": -40
+        },
+        {
+          "y": 3788,
+          "shift": -32,
+          "cumulative": -72
+        },
+        {
+          "y": 4050,
+          "shift": 8,
+          "cumulative": -64
+        },
+        {
+          "y": 4179,
+          "shift": -1,
+          "cumulative": -65
+        }
+      ],
+      "offsetBound": 45,
+      "offsetTolerance": 226,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .teaser-outline .cmp-teaser=.audience-card__box, .candidate-teaser.outline .teas — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 81px total, largest step 32px (strict bound 45px, tolerance 226px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 3,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 2.67%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-html",
+      "noiseFloor": 2.67,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [
+        "500-1000:21.3%",
+        "1000-1500:19.1%",
+        "1500-2000:21%",
+        "2000-2500:21.9%",
+        "2500-3000:31.6%",
+        "3500-4000:27.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-in-practice-html",
+      "path": "/gb/en/campaigns/in-practice",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.25,
+      "textPct": 19.57,
+      "heightDelta": 142,
+      "originH": 12328,
+      "edsH": 12186,
+      "alignedPct": 4.16,
+      "alignedUsed": true,
+      "totalShift": 312,
+      "steps": [
+        {
+          "y": 572,
+          "shift": -48,
+          "cumulative": -48
+        },
+        {
+          "y": 4612,
+          "shift": -32,
+          "cumulative": -80
+        },
+        {
+          "y": 4878,
+          "shift": -49,
+          "cumulative": -129
+        },
+        {
+          "y": 5143,
+          "shift": 4,
+          "cumulative": -125
+        },
+        {
+          "y": 5548,
+          "shift": -32,
+          "cumulative": -157
+        },
+        {
+          "y": 7133,
+          "shift": -65,
+          "cumulative": -222
+        },
+        {
+          "y": 7480,
+          "shift": 16,
+          "cumulative": -206
+        },
+        {
+          "y": 7830,
+          "shift": 16,
+          "cumulative": -190
+        },
+        {
+          "y": 8117,
+          "shift": 16,
+          "cumulative": -174
+        },
+        {
+          "y": 10005,
+          "shift": 16,
+          "cumulative": -158
+        },
+        {
+          "y": 11427,
+          "shift": 16,
+          "cumulative": -142
+        },
+        {
+          "y": 11891,
+          "shift": 1,
+          "cumulative": -141
+        }
+      ],
+      "offsetBound": 123,
+      "offsetTolerance": 616,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 312px total, largest step 65px (strict bound 123px, tolerance 616px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 24,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 276,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.63%)",
+      "reference": "stardust/replica/gates/all-360/gb-en-campaigns-in-practice-html",
+      "noiseFloor": 0.63,
+      "variableRows": 276,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:25.3%",
+        "5000-5500:32.2%",
+        "7000-7500:73.1%",
+        "8500-9000:38.1%",
+        "9000-9500:34.1%",
+        "10500-11000:68%",
+        "11000-11500:28.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "path": "/gb/en/campaigns/study-hub-plus/applied-skills-courses",
+      "template": "gb-en-campaigns-study-hub-plus-applied-skills-courses-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.23,
+      "textPct": 0.33,
+      "heightDelta": -1,
+      "originH": 5870,
+      "edsH": 5871,
+      "alignedPct": 0.14,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 5547,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 293,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 17,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 256,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.9%)",
+      "reference": "stardust/replica/gates/gb-en-campaigns-study-hub-plus-applied-skills-courses-html-360",
+      "noiseFloor": 1.9,
+      "variableRows": 256,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

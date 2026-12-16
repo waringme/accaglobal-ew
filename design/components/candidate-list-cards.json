@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-list-cards",
+  "title": "Campaign band of text cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "grey",
+      "class": "grey",
+      "description": "grey band, two to a row"
+    },
+    {
+      "name": "black",
+      "class": "black",
+      "description": "black band, four to a row; cards scroll sideways below 1024"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".cards-inner"
+    },
+    {
+      "part": "headline",
+      "selector": ".cards-inner > h2",
+      "description": "the band headline (h2, accent bar)"
+    },
+    {
+      "part": "list",
+      "selector": ".cards-list"
+    },
+    {
+      "part": "card",
+      "selector": ".cards-item",
+      "description": "title (h3), description, dotted text link (.cards-link)"
+    },
+    {
+      "part": "more",
+      "selector": ".cards-more-button",
+      "description": "optional outline more button"
+    }
+  ],
+  "properties": [
+    {
+      "name": "headline",
+      "type": "text",
+      "part": "headline"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "list",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "part": "card",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "card"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "part": "card"
+        }
+      ]
+    },
+    {
+      "name": "more",
+      "type": "link",
+      "part": "more"
+    }
+  ]
+}

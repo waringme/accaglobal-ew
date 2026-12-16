@@ -1,0 +1,2775 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:58:08.690Z",
+  "width": 360,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/gb-en-campaigns-study-hub-plus-frequently-asked-questions-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:43:50.697Z",
+   "contentHash": "sha256:0a99047ea9a344266ba6f72edf8a02bfcb6f5df1dc3152e8a8a51f70e97a3177"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/frequently-asked-questions.html",
+  "at": "2026-12-16T06:43:50.697Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 2703,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-c6db0f6392 > a.cmp-image__link",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-c6db0f6392 > a.cmp-image__link > img.cmp-image__image",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__actions > div.button > a#button-64dde039e1",
+    "x": 208,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "n": 27,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-14932c0b43 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 24,
+    "y": 128,
+    "w": 312,
+    "h": 80,
+    "n": 42,
+    "level": 1,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-14932c0b43 > div.cmp-teaser__content > div.cmp-teaser__description",
+    "x": 24,
+    "y": 224,
+    "w": 312,
+    "h": 96,
+    "n": 43,
+    "text": "Got questions about Study Hub+? Find information on subscriptions, account acces"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-14932c0b43-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 288,
+    "n": 46,
+    "text": "2142797370",
+    "file": "hero-buildings-sun"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-fa911b574c > p > span.lead",
+    "x": 24,
+    "y": 404,
+    "w": 294,
+    "h": 88,
+    "n": 51,
+    "text": "Here’s everything you need to know about StudyHub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-faa260ea94 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 529,
+    "w": 312,
+    "h": 88,
+    "n": 56,
+    "level": 3,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-faa260ea94 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-faa260ea94-button",
+    "x": 24,
+    "y": 561,
+    "w": 312,
+    "h": 24,
+    "n": 57,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-faa260ea94 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-faa260ea94-button",
+    "x": 24,
+    "y": 561,
+    "w": 312,
+    "h": 24,
+    "n": 57,
+    "label": "trigger",
+    "value": "what is study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-76a42f8841 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 618,
+    "w": 312,
+    "h": 88,
+    "n": 65,
+    "level": 3,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-76a42f8841 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-76a42f8841-button",
+    "x": 24,
+    "y": 650,
+    "w": 312,
+    "h": 24,
+    "n": 66,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-76a42f8841 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-76a42f8841-button",
+    "x": 24,
+    "y": 650,
+    "w": 312,
+    "h": 24,
+    "n": 66,
+    "label": "trigger",
+    "value": "what subjects are available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-6cd6ec57ab > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 707,
+    "w": 312,
+    "h": 112,
+    "n": 86,
+    "level": 3,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-6cd6ec57ab > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-6cd6ec57ab-button",
+    "x": 24,
+    "y": 739,
+    "w": 312,
+    "h": 48,
+    "n": 87,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-6cd6ec57ab > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-6cd6ec57ab-button",
+    "x": 24,
+    "y": 739,
+    "w": 312,
+    "h": 48,
+    "n": 87,
+    "label": "trigger",
+    "value": "which regions/countries have study hub+ available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-4b2e771f90 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 820,
+    "w": 312,
+    "h": 88,
+    "n": 95,
+    "level": 3,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-4b2e771f90 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-4b2e771f90-button",
+    "x": 24,
+    "y": 852,
+    "w": 312,
+    "h": 24,
+    "n": 96,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-4b2e771f90 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-4b2e771f90-button",
+    "x": 24,
+    "y": 852,
+    "w": 312,
+    "h": 24,
+    "n": 96,
+    "label": "trigger",
+    "value": "are there live teaching classes?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-15d24434e8 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 909,
+    "w": 312,
+    "h": 112,
+    "n": 106,
+    "level": 3,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-15d24434e8 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-15d24434e8-button",
+    "x": 24,
+    "y": 941,
+    "w": 312,
+    "h": 48,
+    "n": 107,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-15d24434e8 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-15d24434e8-button",
+    "x": 24,
+    "y": 941,
+    "w": 312,
+    "h": 48,
+    "n": 107,
+    "label": "trigger",
+    "value": "what happens if i don't book the upcoming exam?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-885fec565d > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1022,
+    "w": 312,
+    "h": 136,
+    "n": 115,
+    "level": 3,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-885fec565d > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-885fec565d-button",
+    "x": 24,
+    "y": 1054,
+    "w": 312,
+    "h": 72,
+    "n": 116,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-885fec565d > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-885fec565d-button",
+    "x": 24,
+    "y": 1054,
+    "w": 312,
+    "h": 72,
+    "n": 116,
+    "label": "trigger",
+    "value": "can i join the course midway through the session or defer to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-63d0fa7c04 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1159,
+    "w": 312,
+    "h": 160,
+    "n": 124,
+    "level": 3,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-63d0fa7c04 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-63d0fa7c04-button",
+    "x": 24,
+    "y": 1191,
+    "w": 312,
+    "h": 96,
+    "n": 125,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-63d0fa7c04 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-63d0fa7c04-button",
+    "x": 24,
+    "y": 1191,
+    "w": 312,
+    "h": 96,
+    "n": 125,
+    "label": "trigger",
+    "value": "can i access study hub+ if i am already enrolled in an acca-",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-e8c4507b79 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1320,
+    "w": 312,
+    "h": 112,
+    "n": 135,
+    "level": 3,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-e8c4507b79 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-e8c4507b79-button",
+    "x": 24,
+    "y": 1352,
+    "w": 312,
+    "h": 48,
+    "n": 136,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-e8c4507b79 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-e8c4507b79-button",
+    "x": 24,
+    "y": 1352,
+    "w": 312,
+    "h": 48,
+    "n": 136,
+    "label": "trigger",
+    "value": "can i access study hub+ resources on a mobile device?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-15d4deaac8 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1433,
+    "w": 312,
+    "h": 112,
+    "n": 144,
+    "level": 3,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-15d4deaac8 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-15d4deaac8-button",
+    "x": 24,
+    "y": 1465,
+    "w": 312,
+    "h": 48,
+    "n": 145,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-15d4deaac8 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-15d4deaac8-button",
+    "x": 24,
+    "y": 1465,
+    "w": 312,
+    "h": 48,
+    "n": 145,
+    "label": "trigger",
+    "value": "how long will i have access to study hub+ resources?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-5740e71c52 > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1546,
+    "w": 312,
+    "h": 112,
+    "n": 153,
+    "level": 3,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-5740e71c52 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-5740e71c52-button",
+    "x": 24,
+    "y": 1578,
+    "w": 312,
+    "h": 48,
+    "n": 154,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-5740e71c52 > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-5740e71c52-button",
+    "x": 24,
+    "y": 1578,
+    "w": 312,
+    "h": 48,
+    "n": 154,
+    "label": "trigger",
+    "value": "can i get a refund if i can no longer do the course?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-93a19c7b2c > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1659,
+    "w": 312,
+    "h": 112,
+    "n": 162,
+    "level": 3,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-93a19c7b2c > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-93a19c7b2c-button",
+    "x": 24,
+    "y": 1691,
+    "w": 312,
+    "h": 48,
+    "n": 163,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-93a19c7b2c > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-93a19c7b2c-button",
+    "x": 24,
+    "y": 1691,
+    "w": 312,
+    "h": 48,
+    "n": 163,
+    "label": "trigger",
+    "value": "who can i contact if i have more questions or need support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-2cfefc5d3e > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1772,
+    "w": 312,
+    "h": 88,
+    "n": 172,
+    "level": 3,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-2cfefc5d3e > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-2cfefc5d3e-button",
+    "x": 24,
+    "y": 1804,
+    "w": 312,
+    "h": 24,
+    "n": 173,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-2cfefc5d3e > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-2cfefc5d3e-button",
+    "x": 24,
+    "y": 1804,
+    "w": 312,
+    "h": 24,
+    "n": 173,
+    "label": "trigger",
+    "value": "how is ai used in the study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1 > div#accordion-1c5ce193d1-item-ffeaa2bc0c > h3.cmp-accordion__header",
+    "x": 24,
+    "y": 1861,
+    "w": 312,
+    "h": 88,
+    "n": 181,
+    "level": 3,
+    "text": "what is the privacy policy?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-ffeaa2bc0c > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-ffeaa2bc0c-button",
+    "x": 24,
+    "y": 1893,
+    "w": 312,
+    "h": 24,
+    "n": 182,
+    "text": "what is the privacy policy?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#accordion-1c5ce193d1-item-ffeaa2bc0c > h3.cmp-accordion__header > button#accordion-1c5ce193d1-item-ffeaa2bc0c-button",
+    "x": 24,
+    "y": 1893,
+    "w": 312,
+    "h": 24,
+    "n": 182,
+    "label": "trigger",
+    "value": "what is the privacy policy?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 48,
+    "y": 2030,
+    "w": 264,
+    "h": 24,
+    "n": 210,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 68,
+    "y": 2070,
+    "w": 225,
+    "h": 230,
+    "n": 216,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 68,
+    "y": 2070,
+    "w": 225,
+    "h": 225,
+    "n": 217,
+    "text": "",
+    "file": ";libID=3296057"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-d374a47d46 > a.cmp-image__link",
+    "x": 132,
+    "y": 2396,
+    "w": 96,
+    "h": 10,
+    "n": 229,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-dfa3b48fae",
+    "x": 88,
+    "y": 2471,
+    "w": 24,
+    "h": 24,
+    "n": 233,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-a62391e411",
+    "x": 128,
+    "y": 2471,
+    "w": 25,
+    "h": 24,
+    "n": 237,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-46278e8e16",
+    "x": 168,
+    "y": 2471,
+    "w": 25,
+    "h": 24,
+    "n": 241,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-269d8fb06b",
+    "x": 208,
+    "y": 2471,
+    "w": 25,
+    "h": 24,
+    "n": 245,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-c60e7ea877",
+    "x": 248,
+    "y": 2471,
+    "w": 24,
+    "h": 24,
+    "n": 248,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 83,
+    "y": 2529,
+    "w": 86,
+    "h": 20,
+    "n": 257,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 181,
+    "y": 2529,
+    "w": 96,
+    "h": 20,
+    "n": 260,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 44,
+    "y": 2565,
+    "w": 181,
+    "h": 20,
+    "n": 263,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 237,
+    "y": 2565,
+    "w": 79,
+    "h": 20,
+    "n": 266,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 106,
+    "y": 2601,
+    "w": 61,
+    "h": 20,
+    "n": 269,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 179,
+    "y": 2601,
+    "w": 75,
+    "h": 20,
+    "n": 272,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 316,
+    "y": 189,
+    "w": 50,
+    "h": 44,
+    "n": 287,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 289,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 316,
+    "y": 233,
+    "w": 50,
+    "h": 185,
+    "n": 289,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 4,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 490,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 27,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/frequently-asked-questions",
+  "at": "2026-12-16T10:58:08.618Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2640,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en/campaigns/study-hub-plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 24,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-controls-right > div.cmp-header-actions > a.cmp-header-apply",
+    "x": 184,
+    "y": 14,
+    "w": 128,
+    "h": 50,
+    "text": "contact us",
+    "href": "studyhubplus@accaglobal.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#frequently-asked-questions",
+    "x": 24,
+    "y": 112,
+    "w": 312,
+    "h": 80,
+    "level": 1,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 24,
+    "y": 208,
+    "w": 312,
+    "h": 96,
+    "text": "Got questions about Study Hub+? Find information on subscriptions, account acces"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 360,
+    "h": 256,
+    "text": "2142797370",
+    "file": "media_1fb7f434d58fe196ec9a5fb3b3153fbd6e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.intro > div.text-inner > p",
+    "x": 24,
+    "y": 368,
+    "w": 312,
+    "h": 96,
+    "text": "Here’s everything you need to know about StudyHub+"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 497,
+    "w": 312,
+    "h": 88,
+    "level": 3,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-1-button",
+    "x": 24,
+    "y": 497,
+    "w": 312,
+    "h": 88,
+    "text": "what is study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-1-button",
+    "x": 24,
+    "y": 497,
+    "w": 312,
+    "h": 88,
+    "label": "trigger",
+    "value": "what is study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 586,
+    "w": 312,
+    "h": 88,
+    "level": 3,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-2-button",
+    "x": 24,
+    "y": 586,
+    "w": 312,
+    "h": 88,
+    "text": "what subjects are available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-2-button",
+    "x": 24,
+    "y": 586,
+    "w": 312,
+    "h": 88,
+    "label": "trigger",
+    "value": "what subjects are available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 675,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-3-button",
+    "x": 24,
+    "y": 675,
+    "w": 312,
+    "h": 112,
+    "text": "which regions/countries have study hub+ available?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-3-button",
+    "x": 24,
+    "y": 675,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "which regions/countries have study hub+ available?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 788,
+    "w": 312,
+    "h": 88,
+    "level": 3,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-4-button",
+    "x": 24,
+    "y": 788,
+    "w": 312,
+    "h": 88,
+    "text": "are there live teaching classes?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-4-button",
+    "x": 24,
+    "y": 788,
+    "w": 312,
+    "h": 88,
+    "label": "trigger",
+    "value": "are there live teaching classes?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 877,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-5-button",
+    "x": 24,
+    "y": 877,
+    "w": 312,
+    "h": 112,
+    "text": "what happens if i don't book the upcoming exam?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-5-button",
+    "x": 24,
+    "y": 877,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "what happens if i don't book the upcoming exam?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 990,
+    "w": 312,
+    "h": 136,
+    "level": 3,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-6-button",
+    "x": 24,
+    "y": 990,
+    "w": 312,
+    "h": 136,
+    "text": "can i join the course midway through the session or defer to a later course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-6-button",
+    "x": 24,
+    "y": 990,
+    "w": 312,
+    "h": 136,
+    "label": "trigger",
+    "value": "can i join the course midway through the session or defer to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1127,
+    "w": 312,
+    "h": 160,
+    "level": 3,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-7-button",
+    "x": 24,
+    "y": 1127,
+    "w": 312,
+    "h": 160,
+    "text": "can i access study hub+ if i am already enrolled in an acca-recognised learning "
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-7-button",
+    "x": 24,
+    "y": 1127,
+    "w": 312,
+    "h": 160,
+    "label": "trigger",
+    "value": "can i access study hub+ if i am already enrolled in an acca-",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1288,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-8-button",
+    "x": 24,
+    "y": 1288,
+    "w": 312,
+    "h": 112,
+    "text": "can i access study hub+ resources on a mobile device?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-8-button",
+    "x": 24,
+    "y": 1288,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "can i access study hub+ resources on a mobile device?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1401,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-9-button",
+    "x": 24,
+    "y": 1401,
+    "w": 312,
+    "h": 112,
+    "text": "how long will i have access to study hub+ resources?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-9-button",
+    "x": 24,
+    "y": 1401,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "how long will i have access to study hub+ resources?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1514,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-10-button",
+    "x": 24,
+    "y": 1514,
+    "w": 312,
+    "h": 112,
+    "text": "can i get a refund if i can no longer do the course?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-10-button",
+    "x": 24,
+    "y": 1514,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "can i get a refund if i can no longer do the course?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1627,
+    "w": 312,
+    "h": 112,
+    "level": 3,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-11-button",
+    "x": 24,
+    "y": 1627,
+    "w": 312,
+    "h": 112,
+    "text": "who can i contact if i have more questions or need support?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-11-button",
+    "x": 24,
+    "y": 1627,
+    "w": 312,
+    "h": 112,
+    "label": "trigger",
+    "value": "who can i contact if i have more questions or need support?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1740,
+    "w": 312,
+    "h": 88,
+    "level": 3,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-12-button",
+    "x": 24,
+    "y": 1740,
+    "w": 312,
+    "h": 88,
+    "text": "how is ai used in the study hub+?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-12-button",
+    "x": 24,
+    "y": 1740,
+    "w": 312,
+    "h": 88,
+    "label": "trigger",
+    "value": "how is ai used in the study hub+?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-group > div.accordion-item > h3.accordion-header",
+    "x": 24,
+    "y": 1829,
+    "w": 312,
+    "h": 88,
+    "level": 3,
+    "text": "what is the privacy policy?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-13-button",
+    "x": 24,
+    "y": 1829,
+    "w": 312,
+    "h": 88,
+    "text": "what is the privacy policy?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-header > div#accordion-13-button",
+    "x": 24,
+    "y": 1829,
+    "w": 312,
+    "h": 88,
+    "label": "trigger",
+    "value": "what is the privacy policy?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 48,
+    "y": 2014,
+    "w": 264,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 68,
+    "y": 2054,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 68,
+    "y": 2054,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5722185"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 132,
+    "y": 2381,
+    "w": 96,
+    "h": 10,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 88,
+    "y": 2456,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 128,
+    "y": 2456,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 168,
+    "y": 2456,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 208,
+    "y": 2456,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 248,
+    "y": 2456,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 83,
+    "y": 2514,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 181,
+    "y": 2514,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 44,
+    "y": 2550,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 237,
+    "y": 2550,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 106,
+    "y": 2586,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 179,
+    "y": 2586,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 25,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what is study hub+?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "what subjects are available?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "which regions/countries have study hub+ available?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "are there live teaching classes?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "what happens if i don't book the upcoming exam?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "can i join the course midway through the session or defer to a later course?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "can i access study hub+ if i am already enrolled in an acca-recognised learning partner programme?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "can i access study hub+ resources on a mobile device?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "how long will i have access to study hub+ resources?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "can i get a refund if i can no longer do the course?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "who can i contact if i have more questions or need support?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "how is ai used in the study hub+?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "what is the privacy policy?",
+   "variable": true,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"what is the privacy policy?\", no origin link or button",
+   "band": 14,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 233,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 128,
+    "w": 254,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 168,
+    "w": 144,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 226,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 250,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 274,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 404,
+    "w": 135,
+    "h": 24
+   },
+   {
+    "x": 159,
+    "y": 404,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 436,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 468,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 563,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 652,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 741,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 765,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 854,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 943,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 967,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1056,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1080,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1104,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1193,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1217,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1241,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1354,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1378,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1467,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1491,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1580,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1604,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1693,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1717,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1806,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1895,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2032,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 2529,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 2529,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2565,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 2565,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 2601,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 2601,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 334,
+    "y": 250,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 329,
+    "y": 281,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 209,
+    "y": 29,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 112,
+    "w": 254,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 152,
+    "w": 144,
+    "h": 39
+   },
+   {
+    "x": 24,
+    "y": 210,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 234,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 258,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 282,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 372,
+    "w": 135,
+    "h": 24
+   },
+   {
+    "x": 159,
+    "y": 372,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 404,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 436,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 531,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 620,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 709,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 733,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 822,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 911,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 935,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1024,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1048,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1072,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1161,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1185,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1209,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1233,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1322,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1346,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1435,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1459,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1548,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1572,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1661,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1685,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1774,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1863,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2016,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 2514,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 181,
+    "y": 2514,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2550,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 2550,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 106,
+    "y": 2586,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 179,
+    "y": 2586,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

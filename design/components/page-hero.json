@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "page-hero",
+  "title": "Page hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "image",
+      "selector": ".page-hero-image",
+      "description": "full-bleed photo under a 66% black overlay"
+    },
+    {
+      "part": "title",
+      "selector": ".page-hero-title",
+      "description": "h1 with the pink full stop"
+    },
+    {
+      "part": "text",
+      "selector": ".page-hero-text",
+      "description": "intro paragraph"
+    },
+    {
+      "part": "cta",
+      "selector": ".page-hero-ctas",
+      "description": "red CTA + bouncing chevron"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image",
+      "required": true
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta"
+    }
+  ]
+}

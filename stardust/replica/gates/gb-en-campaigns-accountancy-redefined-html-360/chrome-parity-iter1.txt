@@ -1,0 +1,14 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined.html (live side from the live snapshot stardust/replica/gates/gb-en-campaigns-accountancy-redefined-html-360/live-snapshot.json, frozen 2026-12-15T20:46:15.307Z — no live navigation)
+  build: http://127.0.0.1:8791/gb-en-campaigns-accountancy-redefined-html-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+  region live:  div.cmp-header — given by --region, box 0,0 360×80
+  region build: header.cmp-header — given by --region, box 0,0 360×80
+  advisory     REST STATE: 82 live / 15 build text(s) inside panels not shown at rest left out (live: opacity:0 82; build: opacity:0 15) — --strict-names counts them
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 1/1 icons
+  region live:  div.cmp-footer — given by --region, box 24,5880 312×423
+  region build: div.cmp-footer — given by --region, box 24,5880 312×422
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

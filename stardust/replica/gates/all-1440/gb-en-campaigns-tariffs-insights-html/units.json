@@ -1,0 +1,935 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T07:24:02.748Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/tariffs-insights.html",
+  "at": "2026-12-16T06:33:02.194Z",
+  "docH": 3243
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.page/gb/en/campaigns/tariffs-insights",
+  "at": "2026-12-16T07:24:02.685Z",
+  "docH": 3274
+ },
+ "results": [
+  {
+   "sel": ".cmp-footer__top-item=.cmp-footer__top-item, .cmp-footer-top-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tab=.v-tabs__tab, .candidate-tabs .tabs-tab",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".cmp-tabs__tabpanel--active .cmp-list-default__item=.cmp-tabs__tabpanel--active .course-card, .candidate-tabs .tabs-panel-active .tabs-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".teaser-outline .cmp-teaser=.outline-grid .audience-card__box, .candidate-teaser.outline.white .teaser-card-box",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-a0991d54a9"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "text:our perspective",
+       "role": "text",
+       "text": "our perspective",
+       "edsText": "our perspective",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:staying true to our values amid tariffs ",
+       "role": "heading",
+       "text": "staying true to our values amid tariffs turmoil",
+       "edsText": "staying true to our values amid tariffs turmoil",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 120
+       },
+       "eds": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 120,
+        "sel": "h3#staying-true-to-our-values-amid-tariffs-turmoil",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:helen brand, chief executive of acca, re",
+       "role": "text",
+       "text": "helen brand, chief executive of acca, responds to the recent",
+       "edsText": "helen brand, chief executive of acca, responds to the recent",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 209,
+        "w": 334,
+        "h": 72
+       },
+       "eds": {
+        "x": 41,
+        "y": 209,
+        "w": 334,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:find out more",
+       "role": "link",
+       "text": "find out more",
+       "edsText": "find out more",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 313,
+        "w": 125,
+        "h": 32
+       },
+       "eds": {
+        "x": 41,
+        "y": 313,
+        "w": 151,
+        "h": 32,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 26,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "image:helen brand, acca ceo",
+       "role": "image",
+       "text": "helen brand, acca ceo",
+       "edsText": "helen brand, acca ceo",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 409,
+        "w": 148,
+        "h": 148
+       },
+       "eds": {
+        "x": 41,
+        "y": 409,
+        "w": 148,
+        "h": 148,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 409,
+       "w": 334,
+       "h": 148,
+       "absY": 1201,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 808,
+       "w": 416,
+       "h": 598
+      },
+      "eds": {
+       "x": 64,
+       "y": 792,
+       "w": 416,
+       "h": 598
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-f71ec3dae4"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "text:insights",
+       "role": "text",
+       "text": "insights",
+       "edsText": "insights",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:tariffs explainer",
+       "role": "heading",
+       "text": "tariffs explainer",
+       "edsText": "tariffs explainer",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 40
+       },
+       "eds": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 40,
+        "sel": "h3#tariffs-explainer",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:what are tariffs and why do they matter ",
+       "role": "text",
+       "text": "what are tariffs and why do they matter for accountants?",
+       "edsText": "what are tariffs and why do they matter for accountants?",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 129,
+        "w": 334,
+        "h": 48
+       },
+       "eds": {
+        "x": 41,
+        "y": 129,
+        "w": 334,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 209,
+        "w": 102,
+        "h": 32
+       },
+       "eds": {
+        "x": 41,
+        "y": 209,
+        "w": 122,
+        "h": 32,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 20,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "image:andrea manzini addresses journalists on ",
+       "role": "image",
+       "text": "andrea manzini addresses journalists on tariffs",
+       "edsText": "andrea manzini addresses journalists on tariffs",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 305,
+        "w": 148,
+        "h": 148
+       },
+       "eds": {
+        "x": 41,
+        "y": 305,
+        "w": 148,
+        "h": 148,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 305,
+       "w": 334,
+       "h": 148,
+       "absY": 1097,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 512,
+       "y": 808,
+       "w": 416,
+       "h": 598
+      },
+      "eds": {
+       "x": 512,
+       "y": 792,
+       "w": 416,
+       "h": 598
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-d17f71ad77"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "text:ab article",
+       "role": "text",
+       "text": "ab article",
+       "edsText": "ab article",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:make your business tariff-proof",
+       "role": "heading",
+       "text": "make your business tariff-proof",
+       "edsText": "make your business tariff-proof",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 80
+       },
+       "eds": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 80,
+        "sel": "h3#make-your-business-tariff-proof",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:as the us ramps up its trade wars, under",
+       "role": "text",
+       "text": "as the us ramps up its trade wars, understanding how to miti",
+       "edsText": "as the us ramps up its trade wars, understanding how to miti",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 169,
+        "w": 334,
+        "h": 72
+       },
+       "eds": {
+        "x": 41,
+        "y": 169,
+        "w": 334,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read the article",
+       "role": "link",
+       "text": "read the article",
+       "edsText": "read the article",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 273,
+        "w": 137,
+        "h": 32
+       },
+       "eds": {
+        "x": 41,
+        "y": 273,
+        "w": 166,
+        "h": 32,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 29,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "image:andrea manzini addresses journalists on ",
+       "role": "image",
+       "text": "andrea manzini addresses journalists on tariffs",
+       "edsText": "andrea manzini addresses journalists on tariffs",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 369,
+        "w": 148,
+        "h": 148
+       },
+       "eds": {
+        "x": 41,
+        "y": 369,
+        "w": 148,
+        "h": 148,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 369,
+       "w": 334,
+       "h": 148,
+       "absY": 1161,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 960,
+       "y": 808,
+       "w": 416,
+       "h": 598
+      },
+      "eds": {
+       "x": 960,
+       "y": 792,
+       "w": 416,
+       "h": 598
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.aem-Grid.aem-Grid--12 > div.teaser-outline.teaser > div#teaser-outline-6740c41759"
+     },
+     "eds": {
+      "path": "div.teaser-inner > div.teaser-card > div.teaser-card-box"
+     },
+     "rows": [
+      {
+       "key": "text:insights",
+       "role": "text",
+       "text": "insights",
+       "edsText": "insights",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 334,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:global economic conditions survey: q1 25",
+       "role": "heading",
+       "text": "global economic conditions survey: q1 25",
+       "edsText": "global economic conditions survey: q1 25",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 120
+       },
+       "eds": {
+        "x": 41,
+        "y": 73,
+        "w": 334,
+        "h": 120,
+        "sel": "h3#global-economic-conditions-survey-q1-25",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/700",
+        "eds": "32/40/700"
+       }
+      },
+      {
+       "key": "text:confidence among accountants across the ",
+       "role": "text",
+       "text": "confidence among accountants across the globe declined for t",
+       "edsText": "confidence among accountants across the globe declined for t",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 209,
+        "w": 334,
+        "h": 72
+       },
+       "eds": {
+        "x": 41,
+        "y": 209,
+        "w": 334,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read the report",
+       "role": "link",
+       "text": "read the report",
+       "edsText": "read the report",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 313,
+        "w": 137,
+        "h": 32
+       },
+       "eds": {
+        "x": 41,
+        "y": 313,
+        "w": 165,
+        "h": 32,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 28,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "20/24/700"
+       }
+      },
+      {
+       "key": "image:cityscape reflected in water",
+       "role": "image",
+       "text": "cityscape reflected in water",
+       "edsText": "cityscape reflected in water",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 409,
+        "w": 148,
+        "h": 148
+       },
+       "eds": {
+        "x": 41,
+        "y": 409,
+        "w": 148,
+        "h": 148,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 409,
+       "w": 334,
+       "h": 148,
+       "absY": 1831,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(45, 45, 45)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 64,
+       "y": 1438,
+       "w": 416,
+       "h": 598
+      },
+      "eds": {
+       "x": 64,
+       "y": 1422,
+       "w": 416,
+       "h": 598
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 16,
+  "off": 4,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 4
+ }
+}

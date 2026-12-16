@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "icomoon",
+        "createdAt": "2026-12-15T18:38:47.709Z",
+        "reason": "Source site's own icon font (acca-icon-font) self-hosted for replica glyph parity"
+      }
+    ]
+  }
+}

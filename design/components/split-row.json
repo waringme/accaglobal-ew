@@ -1,0 +1,46 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "split-row",
+  "title": "Split row",
+  "looks": [
+    {
+      "name": "default",
+      "description": "main copy (6/12) beside side copy and video (offset 1 + 5/12) from 1024, stacked below"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "main",
+      "selector": ".split-row-col-main",
+      "description": "cell 1: main copy (paragraphs)"
+    },
+    {
+      "part": "side",
+      "selector": ".split-row-col-side",
+      "description": "cell 2: side heading and copy"
+    },
+    {
+      "part": "video",
+      "selector": ".split-row-video",
+      "description": "a lone link to a video host becomes a 16:9 embedded player titled by the link text"
+    }
+  ],
+  "properties": [
+    {
+      "name": "main",
+      "type": "richtext",
+      "part": "main",
+      "required": true
+    },
+    {
+      "name": "side",
+      "type": "richtext",
+      "part": "side"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "part": "video"
+    }
+  ]
+}

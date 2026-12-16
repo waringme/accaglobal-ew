@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2121,
+    "mode": "overlap"
+  },
+  "heightDelta": -9,
+  "differingPixels": 46794,
+  "pct": 6.97,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/diff.png",
+  "masks": [
+    {
+      "yA": 1272,
+      "h": 256,
+      "yB": 1272
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 14.24,
+  "textBoxes": 29,
+  "textPixels": 99950,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 11.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2121,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.22,
+    "differingPixels": 41968,
+    "compared": {
+      "width": 360,
+      "height": 1875,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1554,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 1764,
+        "shift": -1,
+        "cumulative": 9
+      }
+    ],
+    "maxOffset": 10,
+    "totalShift": 11,
+    "insertedRows": 10,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.6,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.1,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.2,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.3,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2121,
+        "pct": 0,
+        "unaligned": 1.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-aaa-study-hub-plus-resit-course-terms-and-conditions-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 21,
+    "totalShift": 11,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 5.49%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/aaa-study-hub-plus-resit-course/terms-and-conditions.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1443174723645c36",
+      "options": "bf5047b0a5c65691",
+      "reference": "bbb3121f7db0b4be",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b45e9ed800f13fb2",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7515422714f851e9",
+      "shared code": "f049f9b2c5f6ae59",
+      "block back-to-top": "163e1b8c4d77e482",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 20,
+          "controls": 22,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 0,
+          "textNodes": 22,
+          "controls": 24,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 3,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T10:53:57.832Z"
+  }
+}

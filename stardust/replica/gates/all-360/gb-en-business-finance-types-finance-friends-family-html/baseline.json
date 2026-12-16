@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T04:09:54.181Z",
+  "url": "https://www.accaglobal.com/gb/en/business-finance/types-finance/friends-family.html",
+  "width": 360,
+  "vh": 900,
+  "height": 5440,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 12,
+    "chains": 1,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      180000,
+      300000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5440,
+    "pct": 2.09,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5440,
+    5440
+  ],
+  "noiseFloor": 2.23,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4552,
+      "h": 256,
+      "pct": 59.2
+    }
+  ],
+  "variableShare": 4.71,
+  "maskArg": "4552:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T04:10:28.798Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T04:09:49.439Z",
+    "contentHash": "sha256:1397ef5a577b70fa0d8b9d32c6473d11a001e165ef9d73f285b8f06807435e9c"
+  }
+}

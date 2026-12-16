@@ -1,0 +1,4943 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T10:19:53.536Z",
+  "width": 1440,
+  "variable": [
+   ".advertisement"
+  ],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/gb-en-campaigns-strong-public-services-start-with-strong-public-finance-html/live-snapshot.json",
+   "capturedAt": "2026-12-16T06:26:43.502Z",
+   "contentHash": "sha256:6063aa422d0fb5d6a8cb736523c414c947616e5f7353ca93a19341939349d76c"
+  }
+ },
+ "origin": {
+  "url": "https://www.accaglobal.com/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html",
+  "at": "2026-12-16T06:26:43.502Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6335,
+  "root": "main.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header__logo--default > div#image-2df818ad5e > a.cmp-image__link",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 21,
+    "text": "acca global - logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-2df818ad5e > a.cmp-image__link > img.cmp-image__image",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "n": 22,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h1.cmp-teaser__title",
+    "x": 64,
+    "y": 352,
+    "w": 896,
+    "h": 128,
+    "n": 38,
+    "level": 1,
+    "text": "strong public services start with strong public finance"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-text-box-f9e0ea727f-image > img.cmp-image__image",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "n": 41,
+    "text": "",
+    "file": "public-service-hero"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 80,
+    "n": 44,
+    "text": "Public services depend on finance professionals who deliver accountability, inte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-text-box-f9e0ea727f-cta-64d5567875",
+    "x": 64,
+    "y": 656,
+    "w": 270,
+    "h": 58,
+    "n": 46,
+    "text": "request information",
+    "href": "/Pages/ResponsePage.aspx"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-a0c6b36b4f > p > span.lead",
+    "x": 64,
+    "y": 846,
+    "w": 786,
+    "h": 87,
+    "n": 56,
+    "text": "ACCA supports the public sector by standing behind the people who keep it runnin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-a0c6b36b4f > p",
+    "x": 64,
+    "y": 962,
+    "w": 832,
+    "h": 96,
+    "n": 57,
+    "text": "Through globally recognised standards, ethics-led training, practical learning a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-a0c6b36b4f > p",
+    "x": 64,
+    "y": 1082,
+    "w": 832,
+    "h": 32,
+    "n": 58,
+    "text": "If you’re working in public finance, building teams, or shaping your next step, "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-sequence-796ab0267f > div.cmp-teaser__title-wrapper > h2.cmp-teaser__title",
+    "x": 64,
+    "y": 1170,
+    "w": 1312,
+    "h": 64,
+    "n": 64,
+    "level": 2,
+    "text": "why acca for public sector finance?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 127,
+    "y": 1275,
+    "w": 150,
+    "h": 24,
+    "n": 69,
+    "text": "Ethics by design"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 89,
+    "y": 1327,
+    "w": 224,
+    "h": 72,
+    "n": 70,
+    "text": "Ethics embedded throughout training and professional practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 478,
+    "y": 1275,
+    "w": 156,
+    "h": 24,
+    "n": 74,
+    "text": "Global credibility"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 435,
+    "y": 1327,
+    "w": 224,
+    "h": 48,
+    "n": 75,
+    "text": "Respected by governments and public bodies worldwide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 824,
+    "y": 1275,
+    "w": 161,
+    "h": 24,
+    "n": 79,
+    "text": "Practical learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 781,
+    "y": 1327,
+    "w": 224,
+    "h": 48,
+    "n": 80,
+    "text": "Learning aligned to real public sector challenges"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cmp-teaser__item > div.cmp-teaser__item--heading > span.cmp-teaser__item--title",
+    "x": 1171,
+    "y": 1263,
+    "w": 196,
+    "h": 48,
+    "n": 84,
+    "text": "Connected community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.cmp-teaser__items > li.cmp-teaser__item > p.cmp-teaser__item--desc",
+    "x": 1127,
+    "y": 1327,
+    "w": 224,
+    "h": 72,
+    "n": 85,
+    "text": "A professional, global network so members never work in isolation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-25e6ff5fd1 > p > b",
+    "x": 282,
+    "y": 1460,
+    "w": 1094,
+    "h": 24,
+    "n": 89,
+    "text": "This is why ACCA remains a trusted professional home for public sector finance p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div#text-dd528d54d7 > h2",
+    "x": 48,
+    "y": 1592,
+    "w": 832,
+    "h": 40,
+    "n": 94,
+    "level": 2,
+    "text": "jump to content:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-dd528d54d7 > h2 > b",
+    "x": 48,
+    "y": 1592,
+    "w": 250,
+    "h": 39,
+    "n": 95,
+    "text": "Jump to content:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--link > a#button-8aaf9d4aaa",
+    "x": 48,
+    "y": 1656,
+    "w": 144,
+    "h": 40,
+    "n": 100,
+    "text": "acca members",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--link > a#button-e27a82b0db",
+    "x": 272,
+    "y": 1656,
+    "w": 95,
+    "h": 40,
+    "n": 105,
+    "text": "employers",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--link > a#button-bc19a26a3e",
+    "x": 496,
+    "y": 1656,
+    "w": 343,
+    "h": 40,
+    "n": 110,
+    "text": "members of other professional bodies",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 64,
+    "y": 1808,
+    "w": 1312,
+    "h": 48,
+    "n": 120,
+    "level": 3,
+    "text": "if you’re an acca member in the public sector."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-43915b9f97-image > img.cmp-image__image",
+    "x": 64,
+    "y": 1904,
+    "w": 551,
+    "h": 458,
+    "n": 124,
+    "text": "",
+    "file": "public-sector-member"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 1904,
+    "w": 729,
+    "h": 128,
+    "n": 127,
+    "text": "We know public sector finance professionals are facing unprecedented pressure - "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 671,
+    "y": 2048,
+    "w": 705,
+    "h": 32,
+    "n": 129,
+    "text": "tailored to public sector needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 671,
+    "y": 2092,
+    "w": 705,
+    "h": 32,
+    "n": 131,
+    "text": "to support confident, ethical decision-making"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 671,
+    "y": 2136,
+    "w": 705,
+    "h": 32,
+    "n": 133,
+    "text": "across the UK and globally"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 671,
+    "y": 2180,
+    "w": 705,
+    "h": 32,
+    "n": 135,
+    "text": "committed to public value"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 2224,
+    "w": 729,
+    "h": 64,
+    "n": 137,
+    "text": "For insights, guidance and resources for public finance professionals, visit the"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__action-container > a#teaser-default-43915b9f97-cta-c4990ac0e1",
+    "x": 647,
+    "y": 2336,
+    "w": 322,
+    "h": 58,
+    "n": 139,
+    "text": "explore public sector hub",
+    "href": "/uk/en/member/sectors/public-sector-hub.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.aem-GridColumn > div#title-cd4b4f2360 > h3.cmp-title__text",
+    "x": 64,
+    "y": 2442,
+    "w": 1312,
+    "h": 48,
+    "n": 148,
+    "level": 3,
+    "text": "key resources for acca members working in the public sector"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-ab93748ffd > h3",
+    "x": 64,
+    "y": 2522,
+    "w": 416,
+    "h": 64,
+    "n": 151,
+    "level": 3,
+    "text": "uk public and nfp sector linkedin group"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-ab93748ffd > p",
+    "x": 64,
+    "y": 2610,
+    "w": 416,
+    "h": 96,
+    "n": 152,
+    "text": "Connect and share insights with other ACCA members working in the public sector "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-ab93748ffd > p > a",
+    "x": 64,
+    "y": 2734,
+    "w": 231,
+    "h": 24,
+    "n": 154,
+    "text": "join linkedin community",
+    "href": "/groups/7434548/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.aem-GridColumn--offset--tablet-large--0 > div#text-aeecdd353c > h3",
+    "x": 512,
+    "y": 2522,
+    "w": 416,
+    "h": 32,
+    "n": 158,
+    "level": 3,
+    "text": "free cpd and events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.aem-GridColumn--offset--tablet-large--0 > div#text-aeecdd353c > p",
+    "x": 512,
+    "y": 2578,
+    "w": 416,
+    "h": 96,
+    "n": 159,
+    "text": "Learning and events designed to help public sector finance professionals navigat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-aeecdd353c > p > a",
+    "x": 512,
+    "y": 2702,
+    "w": 152,
+    "h": 24,
+    "n": 161,
+    "text": "access free cpd",
+    "href": "/learning-and-events.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-2eac7bf793 > h3",
+    "x": 960,
+    "y": 2522,
+    "w": 416,
+    "h": 32,
+    "n": 165,
+    "level": 3,
+    "text": "sector community panels"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-2eac7bf793 > p",
+    "x": 960,
+    "y": 2578,
+    "w": 416,
+    "h": 96,
+    "n": 166,
+    "text": "Connect and share insights with other ACCA members working in the public sector "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-2eac7bf793 > p > a",
+    "x": 960,
+    "y": 2702,
+    "w": 316,
+    "h": 24,
+    "n": 168,
+    "text": "discover sector community panels",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 64,
+    "y": 2898,
+    "w": 1312,
+    "h": 48,
+    "n": 176,
+    "level": 3,
+    "text": "employers, build resilient public finance teams."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-f260229e29-image > img.cmp-image__image",
+    "x": 825,
+    "y": 2994,
+    "w": 551,
+    "h": 624,
+    "n": 180,
+    "text": "",
+    "file": "person-working-outside"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 2994,
+    "w": 729,
+    "h": 64,
+    "n": 183,
+    "text": "Whether you’re looking to hire talent, build finance capability or upskill your "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > h3",
+    "x": 64,
+    "y": 3106,
+    "w": 729,
+    "h": 32,
+    "n": 184,
+    "level": 3,
+    "text": "public sector qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 3162,
+    "w": 729,
+    "h": 160,
+    "n": 185,
+    "text": "Learn about the public sector qualifications that ACCA offers, including the Cer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 64,
+    "y": 3342,
+    "w": 322,
+    "h": 24,
+    "n": 187,
+    "text": "explore public sector qualifications",
+    "href": "/gb/en/qualifications/acca-learning/courses-public-sector.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > h3",
+    "x": 64,
+    "y": 3418,
+    "w": 729,
+    "h": 32,
+    "n": 189,
+    "level": 3,
+    "text": "public sector apprenticeships"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 64,
+    "y": 3474,
+    "w": 729,
+    "h": 128,
+    "n": 190,
+    "text": "Discover ACCA’s public sector apprenticeship, a Level 4 programme specifically d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 64,
+    "y": 3622,
+    "w": 385,
+    "h": 24,
+    "n": 192,
+    "text": "learn about public sector apprenticeships",
+    "href": "/uk/en/employer/acca-apprenticeships/our-apprenticeships/england/public-sector-apprenticeship.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-d09cb078f8 > div.cmp-teaser__content > p.cmp-teaser__pretitle",
+    "x": 288,
+    "y": 3796,
+    "w": 797,
+    "h": 28,
+    "n": 197,
+    "text": "Professional insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-promo-d09cb078f8 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 288,
+    "y": 3828,
+    "w": 797,
+    "h": 40,
+    "n": 198,
+    "level": 3,
+    "text": "leading with a purpose"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 288,
+    "y": 3872,
+    "w": 797,
+    "h": 48,
+    "n": 200,
+    "text": "ACCA’s latest research explores how public sector finance leaders are navigating"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-promo-d09cb078f8-cta-947619cd0d",
+    "x": 1109,
+    "y": 3829,
+    "w": 251,
+    "h": 58,
+    "n": 202,
+    "text": "read the report",
+    "href": "/content/accaglobal/gb/en/professional-insights/global-profession/leading-with-purpose"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-promo-d09cb078f8-image > img.cmp-image__image",
+    "x": 104,
+    "y": 3786,
+    "w": 144,
+    "h": 144,
+    "n": 207,
+    "text": "",
+    "file": "tile-woman-with-neon-lights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__title-wrapper > h3.cmp-teaser__title",
+    "x": 64,
+    "y": 4098,
+    "w": 1312,
+    "h": 48,
+    "n": 214,
+    "level": 3,
+    "text": "for members of other professional bodies"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-default-71dde8c207-image > img.cmp-image__image",
+    "x": 64,
+    "y": 4194,
+    "w": 551,
+    "h": 576,
+    "n": 218,
+    "text": "",
+    "file": "person-wearing-lanyard"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 4194,
+    "w": 729,
+    "h": 64,
+    "n": 221,
+    "text": "If you’re motivated by purpose, stability and impact, public finance offers a me"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > h3",
+    "x": 647,
+    "y": 4306,
+    "w": 729,
+    "h": 32,
+    "n": 222,
+    "level": 3,
+    "text": "apply for acca membership from other bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 4362,
+    "w": 729,
+    "h": 96,
+    "n": 223,
+    "text": "If you’re a member of a recognised UK professional body, you may be able to appl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 647,
+    "y": 4478,
+    "w": 440,
+    "h": 24,
+    "n": 225,
+    "text": "learn more about direct membership admission",
+    "href": "/gb/en/member/membership/apply-from-other-bodies/uk-bodies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 647,
+    "y": 4526,
+    "w": 98,
+    "h": 24,
+    "n": 228,
+    "text": "apply now",
+    "href": "/acca-registration-intro.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > h3",
+    "x": 647,
+    "y": 4602,
+    "w": 729,
+    "h": 32,
+    "n": 230,
+    "level": 3,
+    "text": "career starters and changers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__desc-wrapper > div.cmp-teaser__description > p",
+    "x": 647,
+    "y": 4658,
+    "w": 729,
+    "h": 96,
+    "n": 231,
+    "text": "Just starting your career or considering a change? The ACCA Qualification opens "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 647,
+    "y": 4774,
+    "w": 391,
+    "h": 24,
+    "n": 233,
+    "text": "find out where your acca journey begins.",
+    "href": "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title.mb--small > div#title-6972a32647 > h3.cmp-title__text",
+    "x": 64,
+    "y": 4834,
+    "w": 1312,
+    "h": 48,
+    "n": 237,
+    "level": 3,
+    "text": "you're part of a wider public sector community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text.mb--small > div#text-222f90531c > p",
+    "x": 64,
+    "y": 4930,
+    "w": 832,
+    "h": 96,
+    "n": 240,
+    "text": "ACCA connects public sector finance professionals through a range of dedicated n"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 64,
+    "y": 5058,
+    "w": 416,
+    "h": 28,
+    "n": 251,
+    "text": "Public sector panel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 64,
+    "y": 5098,
+    "w": 416,
+    "h": 48,
+    "n": 255,
+    "text": "This page contains all you need to know about your Public sector panel including"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 64,
+    "y": 5146,
+    "w": 24,
+    "h": 54,
+    "n": 256,
+    "text": "",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels/public-sector-panel.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 512,
+    "y": 5058,
+    "w": 416,
+    "h": 28,
+    "n": 264,
+    "text": "Health sector panel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 512,
+    "y": 5098,
+    "w": 416,
+    "h": 48,
+    "n": 268,
+    "text": "This page contains all you need to know about your Health sector panel including"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 512,
+    "y": 5146,
+    "w": 24,
+    "h": 54,
+    "n": 269,
+    "text": "",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels/health-sector-panel.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__title",
+    "x": 960,
+    "y": 5058,
+    "w": 416,
+    "h": 56,
+    "n": 277,
+    "text": "The ACCA Global Forum for the Public Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default-teaser__container > div.cmp-list-default-teaser__content > div.cmp-list-default-teaser__description",
+    "x": 960,
+    "y": 5126,
+    "w": 416,
+    "h": 24,
+    "n": 281,
+    "text": "Promoting effective public financial management."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-list-default__teaser > div.cmp-list-default-teaser__container > a.cmp-list-default__anchor",
+    "x": 960,
+    "y": 5150,
+    "w": 24,
+    "h": 54,
+    "n": 282,
+    "text": "",
+    "href": "/uk/en/technical-activities/global-forums/public-sector.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#teaser-mega-cta-bc311b3f71 > div.cmp-teaser__content > h3.cmp-teaser__title",
+    "x": 432,
+    "y": 5364,
+    "w": 832,
+    "h": 128,
+    "n": 288,
+    "level": 3,
+    "text": "strengthening public service, together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 432,
+    "y": 5500,
+    "w": 832,
+    "h": 64,
+    "n": 290,
+    "text": "Whether you’re leading in the public sector, supporting teams, or planning your "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a#teaser-mega-cta-bc311b3f71-cta-530614cb1c",
+    "x": 432,
+    "y": 5604,
+    "w": 322,
+    "h": 58,
+    "n": 292,
+    "text": "request more information",
+    "href": "/Pages/ResponsePage.aspx"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cmp-teaser__image > div#teaser-mega-cta-bc311b3f71-image > img.cmp-image__image",
+    "x": 176,
+    "y": 5364,
+    "w": 192,
+    "h": 192,
+    "n": 298,
+    "text": "",
+    "file": "thumbnail-sector-advisory-services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advertisement.separator > div.cmp-advertisement > div.cmp-advertisement-holder__title",
+    "x": 104,
+    "y": 5766,
+    "w": 1232,
+    "h": 24,
+    "n": 301,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0 > div#placement_389775_0_ins > a",
+    "x": 608,
+    "y": 5806,
+    "w": 225,
+    "h": 231,
+    "n": 307,
+    "text": "",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#placement_389775_0_ins > a > img",
+    "x": 608,
+    "y": 5806,
+    "w": 225,
+    "h": 225,
+    "n": 308,
+    "text": "",
+    "file": ";libID=5724248"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__middle-logo > div#image-1de376c3c2 > a.cmp-image__link",
+    "x": 1280,
+    "y": 6196,
+    "w": 96,
+    "h": 10,
+    "n": 320,
+    "text": "acca global - footer logo",
+    "href": "/gb/en.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-e5ec65ef64",
+    "x": 64,
+    "y": 6189,
+    "w": 24,
+    "h": 24,
+    "n": 324,
+    "text": "visit acca on linkedin (opens in a new tab)",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-2640a7b668",
+    "x": 104,
+    "y": 6189,
+    "w": 25,
+    "h": 24,
+    "n": 328,
+    "text": "visit acca on x (formerly known as twitter) (opens in a new tab)",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-d321e84db7",
+    "x": 144,
+    "y": 6189,
+    "w": 25,
+    "h": 24,
+    "n": 332,
+    "text": "visit acca on youtube (opens in a new tab)",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-3316ff3b37",
+    "x": 184,
+    "y": 6189,
+    "w": 25,
+    "h": 24,
+    "n": 336,
+    "text": "visit acca on tiktok (opens in a new tab)",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer__socialfooter > div.cmp-button__socialmedia > a#button-4110a1dd67",
+    "x": 224,
+    "y": 6189,
+    "w": 24,
+    "h": 24,
+    "n": 339,
+    "text": "visit acca on facebook (opens in a new tab)",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 371,
+    "y": 6281,
+    "w": 86,
+    "h": 20,
+    "n": 348,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 481,
+    "y": 6281,
+    "w": 96,
+    "h": 20,
+    "n": 351,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 601,
+    "y": 6281,
+    "w": 181,
+    "h": 20,
+    "n": 354,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 806,
+    "y": 6281,
+    "w": 79,
+    "h": 20,
+    "n": 357,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 909,
+    "y": 6281,
+    "w": 61,
+    "h": 20,
+    "n": 360,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.cmp-list__item > a.cmp-list__item-link",
+    "x": 994,
+    "y": 6281,
+    "w": 75,
+    "h": 20,
+    "n": 363,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__dismiss",
+    "x": 1396,
+    "y": 260,
+    "w": 50,
+    "h": 44,
+    "n": 378,
+    "text": "hide recently viewed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 380,
+    "text": "9 recently viewed"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.s10-CRO-193-rv > div.s10-CRO-193-rv__edge > button.s10-CRO-193-rv__tab",
+    "x": 1396,
+    "y": 304,
+    "w": 50,
+    "h": 185,
+    "n": 380,
+    "label": "recently viewed, 9 pages",
+    "value": "9 recently viewed",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#ot-sdk-btn-floating > div.ot-floating-button__front.custom-persistent-icon > button.ot-floating-button__open",
+    "x": 14,
+    "y": 840,
+    "w": 50,
+    "h": 50,
+    "n": 581,
+    "text": "customise"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 87,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/strong-public-services-start-with-strong-public-finance",
+  "at": "2026-12-16T10:19:53.466Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6529,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-header-logo > div.cmp-header-logo-item.cmp-header-logo-item-default > a",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-logo-square-red > img",
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64,
+    "text": "acca global - logo",
+    "file": "logo-square-red"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h1#strong-public-services-start-with-strong-public-finance",
+    "x": 64,
+    "y": 352,
+    "w": 896,
+    "h": 128,
+    "level": 1,
+    "text": "strong public services start with strong public finance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 528,
+    "w": 1024,
+    "h": 80,
+    "text": "Public services depend on finance professionals who deliver accountability, inte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 64,
+    "y": 656,
+    "w": 270,
+    "h": 58,
+    "text": "request information",
+    "href": "/Pages/ResponsePage.aspx"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 400,
+    "text": "",
+    "file": "media_1150aa1759c721df953115e2f1dc4f5dc3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.intro > div.text-inner > p",
+    "x": 64,
+    "y": 842,
+    "w": 832,
+    "h": 96,
+    "text": "ACCA supports the public sector by standing behind the people who keep it runnin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 64,
+    "y": 962,
+    "w": 832,
+    "h": 96,
+    "text": "Through globally recognised standards, ethics-led training, practical learning a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.narrow > div.text-inner > p",
+    "x": 64,
+    "y": 1082,
+    "w": 832,
+    "h": 32,
+    "text": "If you’re working in public finance, building teams, or shaping your next step, "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sequence-inner > div.sequence-title > h2#why-acca-for-public-sector-finance",
+    "x": 64,
+    "y": 1170,
+    "w": 1312,
+    "h": 64,
+    "level": 2,
+    "text": "why acca for public sector finance?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#ethics-by-design",
+    "x": 127,
+    "y": 1275,
+    "w": 150,
+    "h": 24,
+    "level": 3,
+    "text": "ethics by design"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 89,
+    "y": 1327,
+    "w": 224,
+    "h": 72,
+    "text": "Ethics embedded throughout training and professional practice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#global-credibility",
+    "x": 478,
+    "y": 1275,
+    "w": 156,
+    "h": 24,
+    "level": 3,
+    "text": "global credibility"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 435,
+    "y": 1327,
+    "w": 224,
+    "h": 48,
+    "text": "Respected by governments and public bodies worldwide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#practical-learning",
+    "x": 824,
+    "y": 1275,
+    "w": 161,
+    "h": 24,
+    "level": 3,
+    "text": "practical learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 781,
+    "y": 1327,
+    "w": 224,
+    "h": 48,
+    "text": "Learning aligned to real public sector challenges"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-heading > h3#connected-community",
+    "x": 1171,
+    "y": 1267,
+    "w": 188,
+    "h": 48,
+    "level": 3,
+    "text": "connected community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.sequence-item > div.sequence-desc > p",
+    "x": 1127,
+    "y": 1327,
+    "w": 224,
+    "h": 72,
+    "text": "A professional, global network so members never work in isolation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-inner > p > strong",
+    "x": 282,
+    "y": 1460,
+    "w": 1094,
+    "h": 24,
+    "text": "This is why ACCA remains a trusted professional home for public sector finance p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.candidate-text.jump > div.text-inner > h2#jump-to-content",
+    "x": 48,
+    "y": 1592,
+    "w": 1344,
+    "h": 40,
+    "level": 2,
+    "text": "jump to content:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-inner > h2#jump-to-content > strong",
+    "x": 48,
+    "y": 1592,
+    "w": 245,
+    "h": 39,
+    "text": "Jump to content:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 48,
+    "y": 1656,
+    "w": 144,
+    "h": 40,
+    "text": "acca members",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 272,
+    "y": 1656,
+    "w": 95,
+    "h": 40,
+    "text": "employers",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 496,
+    "y": 1656,
+    "w": 343,
+    "h": 40,
+    "text": "members of other professional bodies",
+    "href": "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#if-youre-an-acca-member-in-the-public-sector",
+    "x": 64,
+    "y": 1808,
+    "w": 1312,
+    "h": 48,
+    "level": 3,
+    "text": "if you’re an acca member in the public sector."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 1904,
+    "w": 729,
+    "h": 128,
+    "text": "We know public sector finance professionals are facing unprecedented pressure - "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > ul > li",
+    "x": 671,
+    "y": 2048,
+    "w": 705,
+    "h": 32,
+    "text": "tailored to public sector needs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > ul > li",
+    "x": 671,
+    "y": 2092,
+    "w": 705,
+    "h": 32,
+    "text": "to support confident, ethical decision-making"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > ul > li",
+    "x": 671,
+    "y": 2136,
+    "w": 705,
+    "h": 32,
+    "text": "across the UK and globally"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > ul > li",
+    "x": 671,
+    "y": 2180,
+    "w": 705,
+    "h": 32,
+    "text": "committed to public value"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 2228,
+    "w": 729,
+    "h": 64,
+    "text": "For insights, guidance and resources for public finance professionals, visit the"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 647,
+    "y": 2340,
+    "w": 322,
+    "h": 58,
+    "text": "explore public sector hub",
+    "href": "/uk/en/member/sectors/public-sector-hub.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 64,
+    "y": 1904,
+    "w": 551,
+    "h": 494,
+    "text": "",
+    "file": "media_1a38220af5d823854707b0745eb71cc63c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-inner > div.cards-head > h2#key-resources-for-acca-members-working-in-the-public-sector",
+    "x": 64,
+    "y": 2446,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "key resources for acca members working in the public sector"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-title > h3#uk-public-and-nfp-sector-linkedin-group",
+    "x": 64,
+    "y": 2526,
+    "w": 416,
+    "h": 64,
+    "level": 3,
+    "text": "uk public and nfp sector linkedin group"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-description > p",
+    "x": 64,
+    "y": 2614,
+    "w": 416,
+    "h": 96,
+    "text": "Connect and share insights with other ACCA members working in the public sector "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-actions > p > a.cards-link",
+    "x": 64,
+    "y": 2734,
+    "w": 226,
+    "h": 40,
+    "text": "join linkedin community",
+    "href": "/groups/7434548/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-title > h3#free-cpd-and-events",
+    "x": 512,
+    "y": 2526,
+    "w": 416,
+    "h": 32,
+    "level": 3,
+    "text": "free cpd and events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-description > p",
+    "x": 512,
+    "y": 2582,
+    "w": 416,
+    "h": 96,
+    "text": "Learning and events designed to help public sector finance professionals navigat"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-actions > p > a.cards-link",
+    "x": 512,
+    "y": 2702,
+    "w": 150,
+    "h": 40,
+    "text": "access free cpd",
+    "href": "/learning-and-events.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-title > h3#sector-community-panels",
+    "x": 960,
+    "y": 2526,
+    "w": 416,
+    "h": 32,
+    "level": 3,
+    "text": "sector community panels"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.cards-item > div.cards-description > p",
+    "x": 960,
+    "y": 2582,
+    "w": 416,
+    "h": 96,
+    "text": "Connect and share insights with other ACCA members working in the public sector "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-actions > p > a.cards-link",
+    "x": 960,
+    "y": 2702,
+    "w": 311,
+    "h": 40,
+    "text": "discover sector community panels",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#employers-build-resilient-public-finance-teams",
+    "x": 64,
+    "y": 2902,
+    "w": 1312,
+    "h": 48,
+    "level": 3,
+    "text": "employers, build resilient public finance teams."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 2998,
+    "w": 729,
+    "h": 64,
+    "text": "Whether you’re looking to hire talent, build finance capability or upskill your "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > h3#public-sector-qualifications",
+    "x": 64,
+    "y": 3110,
+    "w": 729,
+    "h": 32,
+    "level": 3,
+    "text": "public sector qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 3166,
+    "w": 729,
+    "h": 160,
+    "text": "Learn about the public sector qualifications that ACCA offers, including the Cer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 64,
+    "y": 3346,
+    "w": 316,
+    "h": 24,
+    "text": "explore public sector qualifications",
+    "href": "/gb/en/qualifications/acca-learning/courses-public-sector.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > h3#public-sector-apprenticeships",
+    "x": 64,
+    "y": 3422,
+    "w": 729,
+    "h": 32,
+    "level": 3,
+    "text": "public sector apprenticeships"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 64,
+    "y": 3478,
+    "w": 729,
+    "h": 128,
+    "text": "Discover ACCA’s public sector apprenticeship, a Level 4 programme specifically d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 64,
+    "y": 3626,
+    "w": 379,
+    "h": 24,
+    "text": "learn about public sector apprenticeships",
+    "href": "/uk/en/employer/acca-apprenticeships/our-apprenticeships/england/public-sector-apprenticeship.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 825,
+    "y": 2998,
+    "w": 551,
+    "h": 656,
+    "text": "",
+    "file": "media_15540708591b87c063eb4d1e7d93b9f7fc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-pretitle > p",
+    "x": 288,
+    "y": 3800,
+    "w": 821,
+    "h": 28,
+    "text": "Professional insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#leading-with-a-purpose",
+    "x": 288,
+    "y": 3832,
+    "w": 821,
+    "h": 40,
+    "level": 3,
+    "text": "leading with a purpose"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 288,
+    "y": 3876,
+    "w": 821,
+    "h": 48,
+    "text": "ACCA’s latest research explores how public sector finance leaders are navigating"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 1133,
+    "y": 3833,
+    "w": 251,
+    "h": 58,
+    "text": "read the report",
+    "href": "/content/accaglobal/gb/en/professional-insights/global-profession/leading-with-purpose"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 104,
+    "y": 3790,
+    "w": 144,
+    "h": 144,
+    "text": "",
+    "file": "media_14c69960ea719486fd74b9b8fe8eefb851"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#for-members-of-other-professional-bodies",
+    "x": 64,
+    "y": 4102,
+    "w": 1312,
+    "h": 48,
+    "level": 3,
+    "text": "for members of other professional bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 4198,
+    "w": 729,
+    "h": 64,
+    "text": "If you’re motivated by purpose, stability and impact, public finance offers a me"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > h3#apply-for-acca-membership-from-other-bodies",
+    "x": 647,
+    "y": 4310,
+    "w": 729,
+    "h": 32,
+    "level": 3,
+    "text": "apply for acca membership from other bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 4366,
+    "w": 729,
+    "h": 96,
+    "text": "If you’re a member of a recognised UK professional body, you may be able to appl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 647,
+    "y": 4482,
+    "w": 432,
+    "h": 24,
+    "text": "learn more about direct membership admission",
+    "href": "/gb/en/member/membership/apply-from-other-bodies/uk-bodies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 647,
+    "y": 4530,
+    "w": 96,
+    "h": 24,
+    "text": "apply now",
+    "href": "/acca-registration-intro.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > h3#career-starters-and-changers",
+    "x": 647,
+    "y": 4606,
+    "w": 729,
+    "h": 32,
+    "level": 3,
+    "text": "career starters and changers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 647,
+    "y": 4662,
+    "w": 729,
+    "h": 96,
+    "text": "Just starting your career or considering a change? The ACCA Qualification opens "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-description > p > a",
+    "x": 647,
+    "y": 4778,
+    "w": 385,
+    "h": 24,
+    "text": "find out where your acca journey begins.",
+    "href": "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 64,
+    "y": 4198,
+    "w": 551,
+    "h": 608,
+    "text": "",
+    "file": "media_16cc4255faf40546a32606f4d3665d8106"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > h2#youre-part-of-a-wider-public-sector-community",
+    "x": 64,
+    "y": 4886,
+    "w": 1312,
+    "h": 48,
+    "level": 2,
+    "text": "you're part of a wider public sector community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-inner > div.list-head > p",
+    "x": 64,
+    "y": 4982,
+    "w": 832,
+    "h": 96,
+    "text": "ACCA connects public sector finance professionals through a range of dedicated n"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#public-sector-panel",
+    "x": 64,
+    "y": 5126,
+    "w": 416,
+    "h": 28,
+    "level": 3,
+    "text": "public sector panel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#public-sector-panel > a.list-item-anchor",
+    "x": 64,
+    "y": 5128,
+    "w": 175,
+    "h": 24,
+    "text": "public sector panel",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels/public-sector-panel.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 64,
+    "y": 5166,
+    "w": 416,
+    "h": 48,
+    "text": "This page contains all you need to know about your Public sector panel including"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#health-sector-panel",
+    "x": 512,
+    "y": 5126,
+    "w": 416,
+    "h": 28,
+    "level": 3,
+    "text": "health sector panel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#health-sector-panel > a.list-item-anchor",
+    "x": 512,
+    "y": 5128,
+    "w": 179,
+    "h": 24,
+    "text": "health sector panel",
+    "href": "/uk/en/member/member-networks/uk-networks/Sector-community-panels/health-sector-panel.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 512,
+    "y": 5166,
+    "w": 416,
+    "h": 48,
+    "text": "This page contains all you need to know about your Health sector panel including"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-title > h3#the-acca-global-forum-for-the-public-sector",
+    "x": 960,
+    "y": 5126,
+    "w": 416,
+    "h": 56,
+    "level": 3,
+    "text": "the acca global forum for the public sector"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-title > h3#the-acca-global-forum-for-the-public-sector > a.list-item-anchor",
+    "x": 960,
+    "y": 5128,
+    "w": 353,
+    "h": 52,
+    "text": "the acca global forum for the public sector",
+    "href": "/uk/en/technical-activities/global-forums/public-sector.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.list-item-content > div.list-item-description > p",
+    "x": 960,
+    "y": 5194,
+    "w": 416,
+    "h": 24,
+    "text": "Promoting effective public financial management."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-title > h3#strengthening-public-service-together",
+    "x": 432,
+    "y": 5463,
+    "w": 832,
+    "h": 128,
+    "level": 3,
+    "text": "strengthening public service, together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-content > div.teaser-description > p",
+    "x": 432,
+    "y": 5599,
+    "w": 832,
+    "h": 64,
+    "text": "Whether you’re leading in the public sector, supporting teams, or planning your "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-actions > p > a.teaser-cta-outline",
+    "x": 432,
+    "y": 5703,
+    "w": 322,
+    "h": 58,
+    "text": "request more information",
+    "href": "/Pages/ResponsePage.aspx"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 176,
+    "y": 5463,
+    "w": 192,
+    "h": 192,
+    "text": "",
+    "file": "media_1bf600d22606a845e53593869f7c556226"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert-container-frame-inner > div.advert-legend > p",
+    "x": 104,
+    "y": 5961,
+    "w": 1232,
+    "h": 24,
+    "text": "Advertisement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.advert.advert-secondary > p > a",
+    "x": 608,
+    "y": 6001,
+    "w": 225,
+    "h": 225,
+    "text": "advertisement",
+    "href": "/redirect.spark"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > a > img",
+    "x": 608,
+    "y": 6001,
+    "w": 225,
+    "h": 225,
+    "text": "",
+    "file": ";libID=5599508"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.cmp-footer-middle-content > div.cmp-footer-middle-logo > a",
+    "x": 1280,
+    "y": 6386,
+    "w": 96,
+    "h": 20,
+    "text": "acca global - logo",
+    "href": "/gb/en"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 64,
+    "y": 6384,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/company/acca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 104,
+    "y": 6384,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCAOfficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 144,
+    "y": 6384,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/user/accaofficial"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 184,
+    "y": 6384,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/@accaglobal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-social > li.cmp-footer-social-item > a",
+    "x": 224,
+    "y": 6384,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/ACCA.Official"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 371,
+    "y": 6475,
+    "w": 86,
+    "h": 20,
+    "text": "accessibility",
+    "href": "/gb/en/footertoolbar/access.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 481,
+    "y": 6475,
+    "w": 96,
+    "h": 20,
+    "text": "legal policies",
+    "href": "/gb/en/footertoolbar/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 601,
+    "y": 6475,
+    "w": 181,
+    "h": 20,
+    "text": "data protection & cookies",
+    "href": "/gb/en/footertoolbar/privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 806,
+    "y": 6475,
+    "w": 79,
+    "h": 20,
+    "text": "advertising",
+    "href": "/gb/en/footertoolbar/advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 909,
+    "y": 6475,
+    "w": 61,
+    "h": 20,
+    "text": "site map",
+    "href": "/gb/en/footertoolbar/site-map.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-footer-utility-links > li > a",
+    "x": 994,
+    "y": 6475,
+    "w": 75,
+    "h": 20,
+    "text": "contact us",
+    "href": "/gb/en/footertoolbar/contact-us.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 85,
+    "controls": 32,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "strong public services start with strong public finance",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "why acca for public sector finance?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "jump to content:",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "if you’re an acca member in the public sector.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "key resources for acca members working in the public sector",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "uk public and nfp sector linkedin group",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "free cpd and events",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "sector community panels",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "employers, build resilient public finance teams.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "public sector qualifications",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "public sector apprenticeships",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "leading with a purpose",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "for members of other professional bodies",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "apply for acca membership from other bodies",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "career starters and changers",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "you're part of a wider public sector community",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 17,
+   "heading": "strengthening public service, together",
+   "variable": true,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"connected community\" (y 1267) has no origin heading",
+   "text": "connected community"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"ethics by design\" (y 1275) has no origin heading",
+   "text": "ethics by design"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"global credibility\" (y 1275) has no origin heading",
+   "text": "global credibility"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"practical learning\" (y 1275) has no origin heading",
+   "text": "practical learning"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"public sector panel\" (y 5126) has no origin heading",
+   "text": "public sector panel"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"health sector panel\" (y 5126) has no origin heading",
+   "text": "health sector panel"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"the acca global forum for the public sector\" (y 5126) has no origin heading",
+   "text": "the acca global forum for the public sector"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"why acca for public sector finance?\": 9 origin → 5 served visible",
+   "band": 2,
+   "origin": 9,
+   "eds": 5,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"public sector panel\" served in band \"you're part of a wider public sector community\", no origin link or button",
+   "band": 16,
+   "n": 1,
+   "text": "public sector panel"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"health sector panel\" served in band \"you're part of a wider public sector community\", no origin link or button",
+   "band": 16,
+   "n": 1,
+   "text": "health sector panel"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"the acca global forum for the public sector\" served in band \"you're part of a wider public sector community\", no origin link or button",
+   "band": 16,
+   "n": 1,
+   "text": "the acca global forum for the public sector"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advertisement\" served in band \"strengthening public service, together\", no origin link or button",
+   "band": 17,
+   "n": 1,
+   "text": "advertisement"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 4,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 12,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 64,
+    "y": 349,
+    "w": 828,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 543,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 1009,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 442,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 673,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 846,
+    "w": 786,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 894,
+    "w": 400,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 966,
+    "w": 782,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 998,
+    "w": 812,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1030,
+    "w": 158,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1086,
+    "w": 824,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1167,
+    "w": 942,
+    "h": 69
+   },
+   {
+    "x": 81,
+    "y": 1267,
+    "w": 34,
+    "h": 39
+   },
+   {
+    "x": 127,
+    "y": 1275,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 1329,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1353,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1377,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 427,
+    "y": 1267,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 478,
+    "y": 1275,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 435,
+    "y": 1329,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 435,
+    "y": 1353,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 773,
+    "y": 1267,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 824,
+    "y": 1275,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 781,
+    "y": 1329,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 781,
+    "y": 1353,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 1119,
+    "y": 1267,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 1171,
+    "y": 1263,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 1171,
+    "y": 1287,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 1127,
+    "y": 1329,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 1353,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 1377,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 282,
+    "y": 1460,
+    "w": 1094,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1592,
+    "w": 250,
+    "h": 39
+   },
+   {
+    "x": 48,
+    "y": 1664,
+    "w": 144,
+    "h": 24
+   },
+   {
+    "x": 272,
+    "y": 1664,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 496,
+    "y": 1664,
+    "w": 343,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1809,
+    "w": 506,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 1908,
+    "w": 714,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1940,
+    "w": 695,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1972,
+    "w": 691,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2004,
+    "w": 539,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2052,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 876,
+    "y": 2052,
+    "w": 271,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2096,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 856,
+    "y": 2096,
+    "w": 398,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2140,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 952,
+    "y": 2140,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2184,
+    "w": 343,
+    "h": 24
+   },
+   {
+    "x": 1014,
+    "y": 2184,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2228,
+    "w": 677,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2260,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 672,
+    "y": 2353,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2443,
+    "w": 675,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2523,
+    "w": 384,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2555,
+    "w": 65,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2614,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2646,
+    "w": 383,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2678,
+    "w": 31,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2734,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2523,
+    "w": 232,
+    "h": 29
+   },
+   {
+    "x": 512,
+    "y": 2582,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2614,
+    "w": 325,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2646,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2702,
+    "w": 152,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2523,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 960,
+    "y": 2582,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2614,
+    "w": 383,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2646,
+    "w": 31,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2702,
+    "w": 316,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2899,
+    "w": 511,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2998,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3030,
+    "w": 137,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3107,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 3166,
+    "w": 649,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3198,
+    "w": 708,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3230,
+    "w": 707,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3262,
+    "w": 723,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3294,
+    "w": 393,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3342,
+    "w": 322,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3419,
+    "w": 325,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 3478,
+    "w": 695,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3510,
+    "w": 634,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3542,
+    "w": 655,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3574,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3622,
+    "w": 385,
+    "h": 24
+   },
+   {
+    "x": 288,
+    "y": 3798,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 288,
+    "y": 3828,
+    "w": 338,
+    "h": 39
+   },
+   {
+    "x": 288,
+    "y": 3874,
+    "w": 774,
+    "h": 20
+   },
+   {
+    "x": 288,
+    "y": 3898,
+    "w": 397,
+    "h": 20
+   },
+   {
+    "x": 1146,
+    "y": 3846,
+    "w": 141,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4099,
+    "w": 454,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4198,
+    "w": 647,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4230,
+    "w": 608,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4307,
+    "w": 520,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4366,
+    "w": 727,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4398,
+    "w": 722,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4430,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4478,
+    "w": 440,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4526,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4603,
+    "w": 321,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4662,
+    "w": 707,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4694,
+    "w": 700,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4726,
+    "w": 700,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4774,
+    "w": 391,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4835,
+    "w": 504,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4934,
+    "w": 706,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4966,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4998,
+    "w": 371,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5060,
+    "w": 175,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5100,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 5124,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 512,
+    "y": 5060,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 5100,
+    "w": 412,
+    "h": 20
+   },
+   {
+    "x": 512,
+    "y": 5124,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 960,
+    "y": 5060,
+    "w": 353,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 5088,
+    "w": 59,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 5128,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 432,
+    "y": 5361,
+    "w": 753,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 5425,
+    "w": 221,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 5504,
+    "w": 779,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 5536,
+    "w": 619,
+    "h": 24
+   },
+   {
+    "x": 457,
+    "y": 5621,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 5768,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6281,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 6281,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 6281,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 6281,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 6281,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 6281,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 1414,
+    "y": 321,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1409,
+    "y": 352,
+    "w": 20,
+    "h": 121
+   }
+  ],
+  "eds": [
+   {
+    "x": 64,
+    "y": 349,
+    "w": 828,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 413,
+    "w": 543,
+    "h": 69
+   },
+   {
+    "x": 64,
+    "y": 533,
+    "w": 1009,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 573,
+    "w": 442,
+    "h": 29
+   },
+   {
+    "x": 89,
+    "y": 673,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 846,
+    "w": 786,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 894,
+    "w": 392,
+    "h": 39
+   },
+   {
+    "x": 64,
+    "y": 966,
+    "w": 782,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 998,
+    "w": 812,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1030,
+    "w": 158,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1086,
+    "w": 824,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1167,
+    "w": 942,
+    "h": 69
+   },
+   {
+    "x": 81,
+    "y": 1267,
+    "w": 34,
+    "h": 39
+   },
+   {
+    "x": 127,
+    "y": 1275,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 89,
+    "y": 1329,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1353,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1377,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 427,
+    "y": 1267,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 478,
+    "y": 1275,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 435,
+    "y": 1329,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 435,
+    "y": 1353,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 773,
+    "y": 1267,
+    "w": 39,
+    "h": 39
+   },
+   {
+    "x": 824,
+    "y": 1275,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 781,
+    "y": 1329,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 781,
+    "y": 1353,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 1119,
+    "y": 1271,
+    "w": 40,
+    "h": 39
+   },
+   {
+    "x": 1171,
+    "y": 1267,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 1171,
+    "y": 1291,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 1127,
+    "y": 1329,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 1353,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 1377,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 282,
+    "y": 1460,
+    "w": 1094,
+    "h": 24
+   },
+   {
+    "x": 48,
+    "y": 1592,
+    "w": 245,
+    "h": 39
+   },
+   {
+    "x": 48,
+    "y": 1664,
+    "w": 144,
+    "h": 24
+   },
+   {
+    "x": 272,
+    "y": 1664,
+    "w": 95,
+    "h": 24
+   },
+   {
+    "x": 496,
+    "y": 1664,
+    "w": 343,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 1809,
+    "w": 506,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 1908,
+    "w": 714,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1940,
+    "w": 695,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 1972,
+    "w": 691,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2004,
+    "w": 539,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2052,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 876,
+    "y": 2052,
+    "w": 271,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2096,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 856,
+    "y": 2096,
+    "w": 398,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2140,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 952,
+    "y": 2140,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 671,
+    "y": 2184,
+    "w": 343,
+    "h": 24
+   },
+   {
+    "x": 1014,
+    "y": 2184,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2232,
+    "w": 677,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 2264,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 672,
+    "y": 2357,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2447,
+    "w": 675,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2527,
+    "w": 384,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2559,
+    "w": 65,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 2618,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2650,
+    "w": 383,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2682,
+    "w": 31,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2742,
+    "w": 226,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2527,
+    "w": 232,
+    "h": 29
+   },
+   {
+    "x": 512,
+    "y": 2586,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2618,
+    "w": 325,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2650,
+    "w": 243,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 2710,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2527,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 960,
+    "y": 2586,
+    "w": 389,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2618,
+    "w": 383,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2650,
+    "w": 31,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 2710,
+    "w": 311,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 2903,
+    "w": 511,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 3002,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3034,
+    "w": 137,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3111,
+    "w": 298,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 3170,
+    "w": 649,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3202,
+    "w": 708,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3234,
+    "w": 707,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3266,
+    "w": 723,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3298,
+    "w": 393,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3346,
+    "w": 316,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3423,
+    "w": 325,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 3482,
+    "w": 695,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3514,
+    "w": 634,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3546,
+    "w": 655,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3578,
+    "w": 444,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 3626,
+    "w": 379,
+    "h": 24
+   },
+   {
+    "x": 288,
+    "y": 3802,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 288,
+    "y": 3832,
+    "w": 338,
+    "h": 39
+   },
+   {
+    "x": 288,
+    "y": 3878,
+    "w": 800,
+    "h": 20
+   },
+   {
+    "x": 288,
+    "y": 3902,
+    "w": 371,
+    "h": 20
+   },
+   {
+    "x": 1170,
+    "y": 3850,
+    "w": 141,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4103,
+    "w": 454,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4202,
+    "w": 647,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4234,
+    "w": 608,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4311,
+    "w": 520,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4370,
+    "w": 727,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4402,
+    "w": 722,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4434,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4482,
+    "w": 432,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4530,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4607,
+    "w": 321,
+    "h": 29
+   },
+   {
+    "x": 647,
+    "y": 4666,
+    "w": 707,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4698,
+    "w": 700,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4730,
+    "w": 700,
+    "h": 24
+   },
+   {
+    "x": 647,
+    "y": 4778,
+    "w": 385,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 4887,
+    "w": 504,
+    "h": 29
+   },
+   {
+    "x": 64,
+    "y": 4986,
+    "w": 706,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5018,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5050,
+    "w": 371,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5128,
+    "w": 175,
+    "h": 24
+   },
+   {
+    "x": 64,
+    "y": 5168,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 64,
+    "y": 5192,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 512,
+    "y": 5128,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 512,
+    "y": 5168,
+    "w": 412,
+    "h": 20
+   },
+   {
+    "x": 512,
+    "y": 5192,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 960,
+    "y": 5128,
+    "w": 353,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 5156,
+    "w": 59,
+    "h": 24
+   },
+   {
+    "x": 960,
+    "y": 5196,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 432,
+    "y": 5460,
+    "w": 753,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 5524,
+    "w": 221,
+    "h": 69
+   },
+   {
+    "x": 432,
+    "y": 5603,
+    "w": 779,
+    "h": 24
+   },
+   {
+    "x": 432,
+    "y": 5635,
+    "w": 619,
+    "h": 24
+   },
+   {
+    "x": 457,
+    "y": 5720,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 669,
+    "y": 5963,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6475,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 481,
+    "y": 6475,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 6475,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 806,
+    "y": 6475,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 909,
+    "y": 6475,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 994,
+    "y": 6475,
+    "w": 75,
+    "h": 20
+   }
+  ]
+ }
+}

@@ -1,0 +1,2148 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-15T21:34:27.553Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.accaglobal.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "0190c628-ca83-7526-8943-e9b4aeffb07a"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": true,
+   "enabled": false
+  },
+  "model": "owner-decision",
+  "categories": [
+   {
+    "id": "C0004",
+    "name": "Targeting Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0001",
+    "name": "Strictly Necessary Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "C0003",
+    "name": "Functional Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0005",
+    "name": "Social Media Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "C0002",
+    "name": "Performance Cookies",
+    "status": "inactive"
+   }
+  ],
+  "ruleSets": 2,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/bd662320aaa7/98675746a2e2/launch-EN4c8bea9d45114431a8bc35a4ce50e9d9.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [
+    "C0004"
+   ],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-1",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtag/js?id=DC-9391713",
+   "boot": "gtag",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-2",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtag/js?id=AW-968628456&cx=c&gtm=4e6ce0",
+   "boot": "gtag",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-3",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtag/js?id=G-9MF1E7M2TP",
+   "boot": "gtag",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-4",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtag/js?id=G-J7W3P5MX6E",
+   "boot": "gtag",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-5",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtag/js?id=AW-968628456&cx=c&gtm=4e6ce1h2",
+   "boot": "gtag",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "adobeDataLayer",
+  "dataLayer"
+ ],
+ "tagNotes": {},
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL01db08e653c84752b8c6a7c42f9387fd",
+    "name": "PLR--accaglobal|ILA|students--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/audiences/students.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL046b12e9bf8245ed8b34efe3c8f85e37",
+    "name": "EBR--accaglobal|ProDipSust|Buynow--linkedIn|Meta--conversion--targeting",
+    "paths": [],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a",
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(10) > a",
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(2) > a",
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--11-12-at-screen960 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div.body-copy > div > div > p:nth-child(3) > a"
+    ]
+   },
+   {
+    "id": "RL06ae3c743d20483285d17941102487f8",
+    "name": "PLR\\u2014accaglobal|byallaccounts--targeting",
+    "paths": [
+     "/.*/en/study-with-acca/by-all-accounts\\\\.html\\\\?status=success"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL0836b21f28944f8497b3a90cf44c17cb",
+    "name": "EBR--ciam|createaccount--gtag--conversion--omnicom",
+    "paths": [],
+    "selectors": [
+     "#SetIsSignUpExchange"
+    ]
+   },
+   {
+    "id": "RL0960eb42963441dc8b57d6aaf57962c1",
+    "name": "PLR--accaglobal|IR--FB--Base--Targeting--Ptarmigan",
+    "paths": [
+     "/acca-registration-intro.html",
+     "/before-you-start-your-application.html",
+     "/support-from-your-organisation.html",
+     "/apply-for-apprenticeship.html",
+     "/choose-your-qualification.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL09bb6c21965d416d9ef79cc29d5a4a58",
+    "name": "PLR--accaglobal|ILA|affiliates--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/audiences/affiliates.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL0a55ada6f7334c57b728f2841ec706c2",
+    "name": "PLR--accaglobal only--marketing tags--targeting ",
+    "paths": [
+     "/*/en/study-with-acca/campaigns/see-what-i-see.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL0d944e4a16b04fb0ad7fc0c93719c272",
+    "name": "EBR--accaglobal|IR_Triage|Apprenticeship--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/acca-registration-intro.html"
+    ],
+    "selectors": [
+     "#teaser-outline-7471b19bd8"
+    ]
+   },
+   {
+    "id": "RL0f4edc10f2f348a298f633a1184bc8eb",
+    "name": "PLR--accaglobal|ILA|members--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/audiences/members.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL0f60f4a7af0541749ed4a76629a1fd26",
+    "name": "PLR--accaglobal|ILA|employers--gtag conversion--targeting--Ptarmigan ",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/audiences/employers.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL1176088f600740bd91ef6d268732fd88",
+    "name": "EBR--accaglobal|brilliance-africa--config--schbang--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/accounting-for-brilliance-africa.html"
+    ],
+    "selectors": [
+     "#teaser-text-box-c55894276e-cta-3533e7f35e"
+    ]
+   },
+   {
+    "id": "RL135359be2ba64801aa2f05a5bdd8b9d6",
+    "name": "AA - Region Selector Click",
+    "paths": [],
+    "selectors": [
+     "#header-region-select > a > span.rf-country-selector-trigger__text.country"
+    ]
+   },
+   {
+    "id": "RL154186f9ee554526ba4f221e65965d92",
+    "name": "PLR--accaglobal|OneStepAhead--DC--pageview--targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/gb/en/cam/acca-one-step-ahead.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL156c86974ee54216a4f87a8118717305",
+    "name": "AA \\u2013 IR \\u2013 Field Error",
+    "paths": [],
+    "selectors": [
+     "#mainContent > div.alert.alert-block.alert-danger"
+    ]
+   },
+   {
+    "id": "RL15dc595ec21145a1965fc193559ebb4f",
+    "name": "chatbot launch--performance",
+    "paths": [],
+    "selectors": [
+     "#webchat-launch-button"
+    ]
+   },
+   {
+    "id": "RL171e6c7e43db457696744762ef55772e",
+    "name": "EBR--accaglobal|OneStepAhead--DC--ContactTeam--targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/gb/en/cam/acca-one-step-ahead.html"
+    ],
+    "selectors": [
+     "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.columnSplitter.section > div > div > div.col-xs-12.col-sm-6.col-md-8 > div > div.linkList.section > div > ul > li > a, #main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a, #main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a > span.rf-btn__icon-container a"
+    ]
+   },
+   {
+    "id": "RL17d30871ef924999bc4404bdbc36c49e",
+    "name": "EBR--accaglobal|DiscoverYourPotential--LI--conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/discover-your-potential.html"
+    ],
+    "selectors": [
+     "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+    ]
+   },
+   {
+    "id": "RL1a6f0fe37ff7423d8dee4327ac6f837e",
+    "name": "AA - Product Card Apply Now Clicks",
+    "paths": [
+     "/choose-your-qualification.html",
+     "/apply-for-apprenticeship.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL1ad45ec49df4442cada94c88326151ac",
+    "name": "EBR--accaglobal|acca-in|register--GA4--performance--Schbang",
+    "paths": [
+     "/en/study-with-acca/campaigns/acca-in.html"
+    ],
+    "selectors": [
+     "#teaser-text-box-8546aff441-cta-0a686f4e0e"
+    ]
+   },
+   {
+    "id": "RL1b31b42295d54632ba3710f696e9852e",
+    "name": "PLR--accaglobal|changers|thankyou--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL1c85529f10c34568bf41026a445f4b8f",
+    "name": "EBR--accaglobal|ByAllAccounts|subscribetopodcast--LI--conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/by-all-accounts.html"
+    ],
+    "selectors": [
+     "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+    ]
+   },
+   {
+    "id": "RL1cdc4cee24fd4c1bb75c2b7051959dfb",
+    "name": "EBR--accaglobal|strongpublicservices---gtag--targeting--ptarmigan",
+    "paths": [
+     "/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL1d5b5171c1f84871bcd77304c3c4b3ca",
+    "name": "EBR--accaglobal|strongps|requestinfo--gtag--conversion--omnicom--targeting copy",
+    "paths": [
+     "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL1f339deb689a4f388672a827c8be7619",
+    "name": "EBR--accaglobal|affiliates_MyACCA--LI--conversion--targeting",
+    "paths": [
+     "/en/affiliates/choosing-the-right-objectives.html"
+    ],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a",
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div:nth-child(6) > div > div > p:nth-child(6) > a",
+     "#footer-top > div > div > div:nth-child(2) > ul > li:nth-child(1) > a",
+     "#header-main-right > div.rf-header-controls__buttons > a.rf-header-controls__button.rf-btn.rf-btn--hollow.rf-btn--iconed > span.rf-btn__text",
+     "#header-main-right > div.rf-header-controls__buttons > a.rf-header-controls__button.rf-btn.rf-btn--hollow.rf-btn--iconed > span.rf-btn__icon-container > span:nth-child(1)"
+    ]
+   },
+   {
+    "id": "RL26e11544735b43c8ad9dedbbd0bbb108",
+    "name": "EBR--accaglobal|EnterAnExam_BookYourExamNowButton--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/student/exam-entry-and-administration/enter-an-exam\\\\.html"
+    ],
+    "selectors": [
+     "#main > div > div.grid-row > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div > div.article-container > div.topInsertnull > div.rf-hub-trio-container > div > div > div > a > div > div"
+    ]
+   },
+   {
+    "id": "RL29e77a9fd0c94ba2bc22716067d95917",
+    "name": "PLR--accaglobal|StudentsSubs--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/student/your-subscription\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL2f10572ed05445cea018e763aca5bf2f",
+    "name": "PLR--accaglobal|seewhatisee--LI--conversion--targeting--INL",
+    "paths": [
+     "/*/en/study-with-acca/campaigns/see-what-i-see.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL2f19a87014b24075b7a6c7088db7c392",
+    "name": "EBR--accaglobal|ByAllAccounts_SubscribeUpdates--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/study-with-acca/by-all-accounts\\\\.html"
+    ],
+    "selectors": [
+     "#anchor > div.cmp-teaser__content > div > a",
+     "#list-ac020d25ec > div.cmp-episodes-list__container > button > div.cmp-episodes-list-teaser__content__container > div.cmp-episodes-list-teaser__cta > span.cmp-episodes-list-teaser__link.subscribe-action"
+    ]
+   },
+   {
+    "id": "RL30e32557d758496d9ae19325e880d2ef",
+    "name": "EBR--login.ciam--GA4--event--performance--Ptarmigan",
+    "paths": [],
+    "selectors": [
+     "#next"
+    ]
+   },
+   {
+    "id": "RL32f8cd03199e4b71ac0b37aae24596b8",
+    "name": "EBR--accaglobal|members|MyACCAbutton--gtag--conversion--omnicom--targeting",
+    "paths": [],
+    "selectors": [
+     ".button--myacca a"
+    ]
+   },
+   {
+    "id": "RL33d0a378ac264845b4fe349f82b93ff5",
+    "name": "EBR--accaglobal|psapprent|contactus--gtag--conversion--omnicom--targeting",
+    "paths": [
+     "/uk/en/employer/acca-apprenticeships/our-apprenticeships/england/public-sector-apprenticeship.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL3a442e92c2b7466997c9c55bbb7ff6bd",
+    "name": "EBR--accaglobal|IR_Choose|ACCA--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/choose-your-qualification.html"
+    ],
+    "selectors": [
+     "#product-card-c53b197262-cta-986e2e892c"
+    ]
+   },
+   {
+    "id": "RL3ad42742a49540229e93f7b859a93d7a",
+    "name": "EBR--accaglobal|affiliatesSubs|RenewNow--DC|LI--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+    ],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a"
+    ]
+   },
+   {
+    "id": "RL3d33b7a1aa594e649861adccf39fea85",
+    "name": "PLR--accaglobal|nouni|thankyou--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL3f5916a01fa1420f8813d2bb4766a601",
+    "name": "PLR\\u2014accaglobal|discoveryourpotential|thankyou--lead--targeting",
+    "paths": [
+     "/.*/en/study-with-acca/discover-your-potential/thank-you\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL4000bd50c7ff455dbeac30fa2054960e",
+    "name": "EBR--accaglobal|renewsub--gtag|FB--targeting--ptarmigan",
+    "paths": [
+     "/gb/en/campaigns/renew-your-subscription.html"
+    ],
+    "selectors": [
+     "#button-5d2830bc6d",
+     "#teaser-promo-b0d488e67c-cta-f4e7abaf45",
+     "#teaser-video-5d2793570a-cta-5ff2b0a6ad > span",
+     "#teaser-video-4b00d503b8-cta-059942ab2d > span",
+     "#teaser-mega-cta-eef924173d-cta-339a79f2d8",
+     "#teaser-hero-5b7bf4f50c > div.cmp-teaser__content > div > p:nth-child(1) > a"
+    ]
+   },
+   {
+    "id": "RL44bfb9c1fba347e09dceb5f5fbf11d5c",
+    "name": "EBR--accaglobal|ByAllAccounts_SubscribeToListen--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/study-with-acca/by-all-accounts\\\\.html"
+    ],
+    "selectors": [
+     "#new_form > div.button.aem-GridColumn.aem-GridColumn--default--12"
+    ]
+   },
+   {
+    "id": "RL48b1c9c1cb8b4c1c8aee8be3003ec602",
+    "name": "AA - IR - Payment Amount Storage ",
+    "paths": [],
+    "selectors": [
+     "#btnAdyen"
+    ]
+   },
+   {
+    "id": "RL4ae556ac29624284b3e84f2b893aa1de",
+    "name": "PLR--accaglobal|acca-x--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/student/tuition-study-options/different-tuition/acca-x-online-courses-from-acca.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL4b5aefb21486465abaa17289bbc3b63e",
+    "name": "EBR--accaglobal|IR_Choose|DipIFR--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/choose-your-qualification.html"
+    ],
+    "selectors": [
+     "#product-card-0c1dc8fabf-cta-a68db865bb"
+    ]
+   },
+   {
+    "id": "RL4c35319ab3894fe2b72db6636a644d57",
+    "name": "PLR--accaglobal|changers--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL4ce8a7555ea848f7890b640fdf6eecc3",
+    "name": "PLR--accaglobal|brilliance-africa--conversion--schbang--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/accounting-for-brilliance-africa/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL51ebae58a271469f8c3967165288c13f",
+    "name": "PLR--accaglobal|ILA|timeline--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL5300058e858b411997327ce523884120",
+    "name": "EBR--accaglobal|affiliatesSubs|ContactUs--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+    ],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div:nth-child(3) > div.related-panel__button-container.rf-btn-container > a"
+    ]
+   },
+   {
+    "id": "RL55cc96afb04f431db071636f79070a28",
+    "name": "PLR--accaglobal|EnterAnExam--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/student/exam-entry-and-administration/enter-an-exam\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL57740a9f9b95403eb4789464c9cf77a7",
+    "name": "EBR--accaglobal|acca-in|book_timeslot--Meta--targeting--Schbang",
+    "paths": [
+     "/en/study-with-acca/campaigns/acca-in.html"
+    ],
+    "selectors": [
+     "#teaser-outline-f510d7d566-cta-1a49c48cfe > span"
+    ]
+   },
+   {
+    "id": "RL5ada584d8f894db9a94c66476a30e805",
+    "name": "PLR--accaglobal|ILA|LPs--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/audiences/learning-providers.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL5bf71d99c1044698861b298486c5eb19",
+    "name": "Careernavigator rolodex skill level",
+    "paths": [],
+    "selectors": [
+     ".tabs-nav__link "
+    ]
+   },
+   {
+    "id": "RL5d6c2bc10a7f44208b9a3a6d2bb9753e",
+    "name": "PLR--accaglobal|STEM|thankyou--Targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL629087e9ea8e4543bb20b08bf61f5f42",
+    "name": "PLR--accaglobal|brilliance|thankyou--gtag|meta--conversion--schbang--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/accounting-for-brilliance/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL67d8de1bce1240b494500fec8b297a6a",
+    "name": "Careernavigator navigator social share",
+    "paths": [],
+    "selectors": [
+     ".social-share-btn"
+    ]
+   },
+   {
+    "id": "RL6d6d8947c3b043c1801c934b04cc515b",
+    "name": "EBR--accaglobal|strongps|explore--gtag--conversion--omnicom--targeting copy",
+    "paths": [
+     "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL6f948c6e757742eeb2c7233a5d69c7e5",
+    "name": "EBR--accaglobal|OneStepAhead--DC--VideoPlay--targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/gb/en/cam/acca-one-step-ahead.html"
+    ],
+    "selectors": [
+     "#main-content_hubgridblock_7398_hubGridPar_hubblockvideo_3945 > div.content > span > i"
+    ]
+   },
+   {
+    "id": "RL70956f11e34b47169be314b3eb555f61",
+    "name": "PLR--accaglobal|ADFBR_Form_Submission--FB--Conversion--WDD",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/adfbr/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL709d322ed92e4000b5fd18e62378956f",
+    "name": "EBR--accaglobal|swaccaformsubmission--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+    ],
+    "selectors": [
+     "#form-button-1905633515",
+     "#form-button-361069200",
+     "#form-button-1524334744",
+     "#form-button-1422116471",
+     "#form-button-729759342"
+    ]
+   },
+   {
+    "id": "RL72712500702f41419258fc22ba9cd3de",
+    "name": "PLR--accaglobal|accgrad|thankyou--Targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL72d5696735cb4059ad8c5ddc5f69cd3e",
+    "name": "PLR--accaglobal|strongpublicservices--gtag--targeting--ptarmigan",
+    "paths": [
+     "/*/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL76ba1d1680794f48b5b5418780d8fd79",
+    "name": "EBR--accaglobal|strongps|applynow--gtag--conversion--omnicom--targeting",
+    "paths": [
+     "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL77d2205664c8444a8f2a4014fa52d41a",
+    "name": "PLR--accaglobal|ILA|transitiontool--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/future-acca-qualification-transition-tool.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL782e8f49d0334998a7d3e1c11520c28e",
+    "name": "careernavigator homepage grid",
+    "paths": [
+     "/gb/en.html"
+    ],
+    "selectors": [
+     "div.home-grid-item"
+    ]
+   },
+   {
+    "id": "RL80dadd4ec57d429c9c92c1a101ba071e",
+    "name": "PLR--accaglobal|discoveryourpotential--DC--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/study-with-acca/discover-your-potential\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL818c2023a40b43c3ae1727d51dd52cfe",
+    "name": "EBR--accaglobal|ILA|watchpremier--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined.html"
+    ],
+    "selectors": [
+     "#teaser-hero-da0542c884-cta-bb0cca37aa"
+    ]
+   },
+   {
+    "id": "RL828a780349be45a6993f2222228a1e4d",
+    "name": "PLR--accaglobal|global passport AQ--gtag conversion--targeting--Creative Junction",
+    "paths": [
+     "/en/study-with-acca/campaigns/global-passport-acca-qualification/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL82f88a42a1b04691b5bbe53d9c33de07",
+    "name": "EBR--accaglobal|affiliates|MyACCAbutton--gtag--conversion--omnicom--targeting",
+    "paths": [],
+    "selectors": [
+     ".button--myacca a"
+    ]
+   },
+   {
+    "id": "RL8920429d8532460990a4e548bf052434",
+    "name": "PLR--accaglobal|ADFBRdiploma_Form_Submission--FB--Targeting--WDD",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/adfbr-diploma/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL8c25803ac34a490d9e9ae0ceb800f251",
+    "name": "PLR--accaglobal|unrelated|thankyou--Targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL8f9697bb138f4a89bad010b26f911255",
+    "name": "EBR--accaglobal|StudentsSubs|ContactUs--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/student/your-subscription\\\\.html"
+    ],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__right.grid-col.grid-col--5-12-at-screen1000.grid-col--4-12-at-screen1400 > div:nth-child(3) > div.related-panel__button-container.rf-btn-container > a"
+    ]
+   },
+   {
+    "id": "RL8fc11b184c3144b08a75217342d94fe1",
+    "name": "Careernavigator navigator social share copy url",
+    "paths": [],
+    "selectors": [
+     ".social-copy-url-btn"
+    ]
+   },
+   {
+    "id": "RL9325676b79ab46508a7d80f85e4df2e0",
+    "name": "EBR--accaglobal|IR_Choose|ADFBR--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/choose-your-qualification.html"
+    ],
+    "selectors": [
+     "#product-card-0b9e51acfd-cta-92467a6f33"
+    ]
+   },
+   {
+    "id": "RL97c05c148c584642aae4cf11abcd58df",
+    "name": "EBR--login.ciam--DC|FB--conversion--targeting--Ptarmigan",
+    "paths": [],
+    "selectors": [
+     "#next"
+    ]
+   },
+   {
+    "id": "RL980d34e52cc64983865d2dff22b82cef",
+    "name": "PLR--accaglobal|global passport FIA--gtag conversion--targeting--Creative Junction",
+    "paths": [
+     "/en/study-with-acca/campaigns/global-passport-fia/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL98449e604ade4a8f85dc9642727d053f",
+    "name": "PLR--accaglobal|IR_Preparation--FB|DC--Targeting--Ptarmigan",
+    "paths": [
+     "/before-you-start-your-application.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL99a052e74c874c2eb7f690c02f580a99",
+    "name": "EBR--accaglobal|grad|apply--gtag--conversion--omnicom--targeting",
+    "paths": [
+     "/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html"
+    ],
+    "selectors": [
+     "#teaser-text-box-bbcc4cbe6c-cta-961b31749b"
+    ]
+   },
+   {
+    "id": "RL9d650091d31544109e84ad65218a3807",
+    "name": "AA - Video Started - Education Hub",
+    "paths": [],
+    "selectors": [
+     ".video-js button.vjs-big-play-button"
+    ]
+   },
+   {
+    "id": "RLa131324dec1d42638aca63f1752993f5",
+    "name": "AA - Resource Link Clicks - Education Hub",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RLa2fff55cf5c74a839e97ceecdfc34add",
+    "name": "PLR--accaglobal|global passport FIA--Meta--conversion--targeting--Creative Junction",
+    "paths": [
+     "/en/study-with-acca/campaigns/global-passport-fia/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLa451e7b60a294ec7ace02cff65dc7a6c",
+    "name": "EBR--accaglobal|acca-in|book_timeslot--GA4--performance--Schbang",
+    "paths": [
+     "/en/study-with-acca/campaigns/acca-in.html"
+    ],
+    "selectors": [
+     "#teaser-outline-f510d7d566-cta-1a49c48cfe > span"
+    ]
+   },
+   {
+    "id": "RLa8568e14f438459388bbb6b96a345c84",
+    "name": "PLR--accaglobal|global passport AQ--Meta--conversion--targeting--Creative Junction",
+    "paths": [
+     "/en/study-with-acca/campaigns/global-passport-acca-qualification/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLa99ce0d265b34dc6b7a0a3781e771224",
+    "name": "EBR--accaglobal|IR_Triage|Supported---FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/acca-registration-intro.html"
+    ],
+    "selectors": [
+     "#teaser-outline-be884798a3"
+    ]
+   },
+   {
+    "id": "RLaa422ed6d7e6449193b1217f6b17bab4",
+    "name": "EBR--accaglobal|StudentsSubs|RenewNow--DC|LI--conversion--targeting",
+    "paths": [
+     "/.*/en/student/your-subscription\\\\.html",
+     "/.*/en/student/Your-2024-subscription\\\\.html"
+    ],
+    "selectors": [
+     "#main > div.page-main__content-area.grid-container > div > div.main.grid-col.grid-col--9-12-at-screen960.grid-col--10-12-at-screen1200 > div > div.main__left.grid-col.grid-col--7-12-at-screen1000.grid-col--8-12-at-screen1400 > div > div.related-panel.related-panel--additional-info > div.related-panel__button-container.rf-btn-container > a > span"
+    ]
+   },
+   {
+    "id": "RLad1f2ad9a9544d18932c5069264f7908",
+    "name": "PLR--accaglobal|accgrad--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLaec7a88c3e6d4fc38d1ebbc637143b9c",
+    "name": "AA \\u2013 IR \\u2013 Field Interaction",
+    "paths": [],
+    "selectors": [
+     "#EntityFormView input, #EntityFormView select, #EntityFormView textarea",
+     "input.fileInput"
+    ]
+   },
+   {
+    "id": "RLb12ae692cb464168ab6c8ec7c8397d1f",
+    "name": "PLR--accaglobal|IR_Triage--FB|DC--Targeting--Ptarmigan",
+    "paths": [
+     "/acca-registration-intro.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLb46abfc296ab40f396b4c630d474e632",
+    "name": "PLR--accaglobal|STEM--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLb632edeb97744ca79fd2d0a4df36b452",
+    "name": "EBR--learning.ethics|EPSM login--LI|FB--conversion",
+    "paths": [],
+    "selectors": [
+     "#j_id_1j\\\\:3\\\\:loginform\\\\:loginButton"
+    ]
+   },
+   {
+    "id": "RLb9ac521a6e14442eb59f12ffb1b3d6a3",
+    "name": "EBR--accaglobal|brilliance|register--gtag|meta--conversion--schbang--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/accounting-for-brilliance.html"
+    ],
+    "selectors": [
+     "#teaser-text-box-a0624963d2-cta-0f10994e6d"
+    ]
+   },
+   {
+    "id": "RLbd8e78fcb3e745cd8de3d5ef188ef957",
+    "name": "PLR--accaglobal|adfbr--facebook--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/adfbr.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLbef19c6c618844aea291f555d18b710e",
+    "name": "EBR--accaglobal|subscribetostayconnected--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-courses-for-stem-graduates.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/accounting-or-finance-graduate.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html",
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/career-changers-and-restarters.html"
+    ],
+    "selectors": [
+     "#teaser-text-box-11af85ff73-cta-41156db422",
+     "#teaser-text-box-8ccaaa9342-cta-da16453b73",
+     "#teaser-text-box-bbcc4cbe6c-cta-961b31749b",
+     "#teaser-text-box-d7f3add17d-cta-88e542c3f4",
+     "#teaser-text-box-80d1bdb215-cta-1fc08203f1"
+    ]
+   },
+   {
+    "id": "RLbf068f89cbcf4b28ba7ee93d23384294",
+    "name": "PLR--accaglobal|swaccahub--DC--pageview--targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/.*/en/study-with-acca\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLbfa487f8afbb46a4a1e3fcb69790c11f",
+    "name": "Registration Resumed - sessionStorage.setItem - registrationJourneyType - Continue application button",
+    "paths": [],
+    "selectors": [
+     "#btn_continueApplication"
+    ]
+   },
+   {
+    "id": "RLc2d7a6f93707456e814a797a76455f80",
+    "name": "EBR--accaglobal|OneStepAhead--LI--conversion--Ptarmigan",
+    "paths": [
+     "/gb/en/cam/acca-one-step-ahead.html"
+    ],
+    "selectors": [
+     "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.columnSplitter.section > div > div > div.col-xs-12.col-sm-6.col-md-8 > div > div.linkList.section > div > ul > li > a",
+     "#main > div.content-section.no-padding > div > div > div.col-md-10.content-main.left-border > div:nth-child(2) > div > div > div.datePromo.section > div > div > div > div > a"
+    ]
+   },
+   {
+    "id": "RLc2f9c35aec3042c4a89ba7e0481b98c1",
+    "name": "AA - Product Card Explore Clicks",
+    "paths": [
+     "/choose-your-qualification.html",
+     "/apply-for-apprenticeship.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLc50205c937114d9bb268536d392f1924",
+    "name": "PLR--accaglobal|acca-in--Conversion--GA4--Performance--Schbang",
+    "paths": [
+     "/en/study-with-acca/campaigns/acca-in/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLc7b3b88ebc934c53b73e401c4597355e",
+    "name": "chatbot exit--performance",
+    "paths": [],
+    "selectors": [
+     "#webchat-close-button"
+    ]
+   },
+   {
+    "id": "RLc918307f05294003bd5ead5d791d63bb",
+    "name": "PLR--accaglobal|affiliatesSubs--DC--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/.*/en/affiliates/your-future/your-subscription\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLcb7d47dd81e04bea85e7ca564fb88a57",
+    "name": "GoogleAnalytics Staging Only--performance",
+    "paths": [
+     "/gb/en.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLce353163e4964613bd65ec766226501a",
+    "name": "PLR--accaglobal|nouni--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/not-going-to-university.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLd0d8c5ee5003405789604c653e42f34e",
+    "name": "PLR--accaglobal|Applynow--DC--pageview--targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/.*/en/study-with-acca/getting-started/apply-now\\\\.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLd1d89e3080914d449b38e2710e5c22b7",
+    "name": "EBR--accaglobal|student|MyACCAbutton--gtag--conversion--omnicom--targeting ",
+    "paths": [],
+    "selectors": [
+     ".button--myacca a"
+    ]
+   },
+   {
+    "id": "RLd466484f81574b008a7b856c9d0b252a",
+    "name": "PLR--accaglobal|adfbr|thankyou--facebook--conversion--targeting",
+    "paths": [
+     "/gb/en/study-with-acca/campaigns/adfbr/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLd6adf709140b4e69bad92a1fbbd10080",
+    "name": "Forms outbound Link",
+    "paths": [],
+    "selectors": [
+     "a[data-clickable-id]"
+    ]
+   },
+   {
+    "id": "RLdb023cb75eb043bfa4b9895c725a3a44",
+    "name": "EBR--accaglobal|IR_Choose|FIA--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/choose-your-qualification.html"
+    ],
+    "selectors": [
+     "#product-card-8e6589b4e2-cta-914fc6b758"
+    ]
+   },
+   {
+    "id": "RLdfaeebf701984586aa5265ddae1462b3",
+    "name": "PLR--accaglobal|IR_Apprenticeship--FB|DC--Targeting--Ptarmigan",
+    "paths": [
+     "/apply-for-apprenticeship.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLe27d02be240648578b9c05be5ff7ee05",
+    "name": "EBR--accaglobal|strongps|learn--gtag--conversion--omnicom--targeting",
+    "paths": [
+     "/gb/en/campaigns/strong-public-services-start-with-strong-public-finance.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLe78130b5db39419185d8a18d75993961",
+    "name": "PLR--accaglobal|IR_Choose--FB|DC--Targeting--Ptarmigan",
+    "paths": [
+     "/choose-your-qualification.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLe791ec8941f74815be5b05d95b7a1968",
+    "name": "EBR--accaglobal|IR_Triage|Independent--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/acca-registration-intro.html"
+    ],
+    "selectors": [
+     "#teaser-outline-ac4818dff7"
+    ]
+   },
+   {
+    "id": "RLe91700919baa4ae68008920f850b0178",
+    "name": "EBR--accaglobal|otherbodies|applynow--gtag--conversion--omnicom--targeting ",
+    "paths": [
+     "/gb/en/member/membership/apply-from-other-bodies/uk-bodies.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLed3b5e5bc10e4fd1a6b21d06c7be8c0d",
+    "name": "EBR--accaglobal|IR_Preparation|Choose--FB|DC--Conversion--Targeting--Ptarmigan",
+    "paths": [
+     "/before-you-start-your-application.html"
+    ],
+    "selectors": [
+     "#teaser-8803ccef6b-cta-3efb5be793",
+     "#teaser-mega-cta-740b2ebfc5-cta-9dc56bcbde"
+    ]
+   },
+   {
+    "id": "RLef72060fb3604e5e83fcad70f113844b",
+    "name": "PLR--accaglobal|ACCAAdvantage--DC--pageview--Targeting--Ptarmigan-EEMA",
+    "paths": [
+     "/*/en/qualifications/why-acca/university-programme-acca-advantage.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLefa838127a7545baa47051c149dc74e7",
+    "name": "PLR--accaglobal|unrelated--gtag--conversion--targeting--Ptarmigan",
+    "paths": [
+     "/gb/en/study-with-acca/getting-started/plan-your-study-and-exam-journey/degree-unrelated-to-accountancy.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLf15a2c99b3464452a9901f4dbaff3408",
+    "name": "Careernavigator navigator flyout",
+    "paths": [],
+    "selectors": [
+     "button.navigator-item__nav-trigger.navigator-item__nav-trigger--sub"
+    ]
+   },
+   {
+    "id": "RLf7b0a275782b484c918bdd9a42424042",
+    "name": "spa: myACCA virtual-page-view",
+    "paths": [],
+    "selectors": [
+     "body"
+    ]
+   },
+   {
+    "id": "RLf8e6e74df5f34075bc9ed9fb7dd716cf",
+    "name": "PLR--accaglobal|acca-in--Conversion--LI|AW|Meta--Targeting--Schbang",
+    "paths": [
+     "/en/study-with-acca/campaigns/acca-in/thank-you.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLf9f870dfdd404afd9e61c12ee30a1431",
+    "name": "EBR--accaglobal|other|MyACCAbutton--gtag--conversion--omnicom--targeting",
+    "paths": [],
+    "selectors": [
+     ".button--myacca a"
+    ]
+   },
+   {
+    "id": "RLfcf611b1ac904868b2cc895d5784a7d1",
+    "name": "PLR--accaglobal|ILA|qualification--gtag conversion--targeting--Ptarmigan",
+    "paths": [
+     "/en/campaigns/accountancy-redefined/future-acca-qualification.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLfeb7504a243141c5899e2e45e94dc82f",
+    "name": "PLR--accaglobal|IR_Supported--FB|DC--Targeting--Ptarmigan",
+    "paths": [
+     "/support-from-your-organisation.html"
+    ],
+    "selectors": []
+   }
+  ],
+  "dataElements": [
+   {
+    "name": "CJS | CPD Teaser",
+    "selectors": [
+     ".teaser-hero-cpd .cmp-teaser__description"
+    ]
+   },
+   {
+    "name": "CJS | ciamJourneyState",
+    "selectors": [
+     "h1"
+    ]
+   },
+   {
+    "name": "Education Hub | Page Name",
+    "selectors": [
+     ".category-title",
+     "h2.title"
+    ]
+   },
+   {
+    "name": "CJS | MyACCA Error Type",
+    "selectors": [
+     ".xrm-attribute-value-encoded.xrm-attribute-value",
+     "h1",
+     "h2"
+    ]
+   },
+   {
+    "name": "CJS | loginStatus (accaportal)",
+    "selectors": [
+     "#navbarContent > ul > li > a"
+    ]
+   },
+   {
+    "name": "CJS | Knowledge base title",
+    "selectors": [
+     "h1"
+    ]
+   },
+   {
+    "name": "IR | DOM | Error Message (Live)",
+    "selectors": [
+     ".error-message",
+     ".field-validation-error",
+     ".text-danger",
+     "#ValidationSummaryEntityFormView",
+     "li a, li"
+    ]
+   },
+   {
+    "name": "IR | DOM | Field Name",
+    "selectors": [
+     "#ValidationSummaryEntityFormView",
+     "#mainContent > div.alert.alert-block.alert-danger"
+    ]
+   },
+   {
+    "name": "CJS | Course Name (Product Card)",
+    "selectors": [
+     ".cmp-teaser__title"
+    ]
+   },
+   {
+    "name": "Login | DOM | Field Error Message",
+    "selectors": [
+     "#localAccountForm div.error.pageLevel[role="
+    ]
+   },
+   {
+    "name": "IR | DOM | Payment Amount",
+    "selectors": [
+     "#totalAmount"
+    ]
+   },
+   {
+    "name": "IR | DOM | Error Message",
+    "selectors": [
+     ".error-message",
+     ".field-validation-error",
+     ".text-danger",
+     "#ValidationSummaryEntityFormView",
+     "li a, li"
+    ]
+   }
+  ],
+  "library": "Adobe Launch",
+  "dataLayer": [
+   {
+    "id": "RL01db08e653c84752b8c6a7c42f9387fd",
+    "name": "PLR--accaglobal|ILA|students--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL06006936e2174fcebcf6a855f324ff9c",
+    "name": "AA - CPD Keyword Searched",
+    "events": [
+     "Keyword Searched"
+    ]
+   },
+   {
+    "id": "RL06ae3c743d20483285d17941102487f8",
+    "name": "PLR\\u2014accaglobal|byallaccounts--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL0960eb42963441dc8b57d6aaf57962c1",
+    "name": "PLR--accaglobal|IR--FB--Base--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL09bb6c21965d416d9ef79cc29d5a4a58",
+    "name": "PLR--accaglobal|ILA|affiliates--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL0a55ada6f7334c57b728f2841ec706c2",
+    "name": "PLR--accaglobal only--marketing tags--targeting ",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL0e0e17fdf5ce48b7bcfaebbe173b6d67",
+    "name": "GoogleAnalytics accaglobal.com - performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL0f4edc10f2f348a298f633a1184bc8eb",
+    "name": "PLR--accaglobal|ILA|members--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL0f60f4a7af0541749ed4a76629a1fd26",
+    "name": "PLR--accaglobal|ILA|employers--gtag conversion--targeting--Ptarmigan ",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL154186f9ee554526ba4f221e65965d92",
+    "name": "PLR--accaglobal|OneStepAhead--DC--pageview--targeting--Ptarmigan-EEMA",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL16bf649d696f4060bdcdd27e4057a5b3",
+    "name": "AA - Form Field Completed",
+    "events": [
+     "Form Field Completed"
+    ]
+   },
+   {
+    "id": "RL1b31b42295d54632ba3710f696e9852e",
+    "name": "PLR--accaglobal|changers|thankyou--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL1fa864b0783540cf803bc20947df7ec1",
+    "name": "PLR--accaportal--apty--Performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL2399e0bcbbd842239be624e818130ff1",
+    "name": "PLR--accaportal | Light Registration Complete -- targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL282fd187898b49adbec180de3d07b038",
+    "name": "PLR--accaglobal|global passport AQ|global passport FIA--gtag config--targeting--Creative Junction",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL29e77a9fd0c94ba2bc22716067d95917",
+    "name": "PLR--accaglobal|StudentsSubs--DC--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL2a99ab64bbac4f8e88fdc05967c5f528",
+    "name": "AA - Calculator Started",
+    "events": [
+     "Calculator Started"
+    ]
+   },
+   {
+    "id": "RL2b6296c3b996493086a08286fbdba3a3",
+    "name": "AA - Accordion Interactions",
+    "events": [
+     "Accordion Interactions"
+    ]
+   },
+   {
+    "id": "RL2f10572ed05445cea018e763aca5bf2f",
+    "name": "PLR--accaglobal|seewhatisee--LI--conversion--targeting--INL",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL33fbb3073663479d97115186d9fca1f5",
+    "name": "AA - Calculator Step Encountered",
+    "events": [
+     "Calculator Step Encountered"
+    ]
+   },
+   {
+    "id": "RL36696edf246b4f05b5607c9e78ced0b6",
+    "name": "AA - Video Played",
+    "events": [
+     "Video Played"
+    ]
+   },
+   {
+    "id": "RL3d33b7a1aa594e649861adccf39fea85",
+    "name": "PLR--accaglobal|nouni|thankyou--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL3f31f2f93c744aadac520e2e7c0f58b1",
+    "name": "PLR--accaglobal stage--Forsta--Performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL3f5916a01fa1420f8813d2bb4766a601",
+    "name": "PLR\\u2014accaglobal|discoveryourpotential|thankyou--lead--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4342112e0fd44050ac175ec0e8784427",
+    "name": "AA - Form Field Errors",
+    "events": [
+     "Form Field Errors"
+    ]
+   },
+   {
+    "id": "RL43fe601acdcc4814bc2ade56c08a41bc",
+    "name": "AA - Progress Marker - 95",
+    "events": [
+     "Progress Marker - 95"
+    ]
+   },
+   {
+    "id": "RL44d876a725ed4971be447ba24fe80768",
+    "name": "AA - Progress Marker - 25",
+    "events": [
+     "Progress Marker - 25"
+    ]
+   },
+   {
+    "id": "RL4a45ef4dac3f4c1db80be24d7ded2a3d",
+    "name": "AA - Enrolment Click",
+    "events": [
+     "Enrolment Click"
+    ]
+   },
+   {
+    "id": "RL4ae556ac29624284b3e84f2b893aa1de",
+    "name": "PLR--accaglobal|acca-x--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4c35319ab3894fe2b72db6636a644d57",
+    "name": "PLR--accaglobal|changers--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4ce8a7555ea848f7890b640fdf6eecc3",
+    "name": "PLR--accaglobal|brilliance-africa--conversion--schbang--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4e802f99116144daa393a824bb589d87",
+    "name": "GoogleAnalytics All data OneTrustDomains--performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4ebe66f08c6747ffac89ba5a8a99acff",
+    "name": "PLR--OneTrustDomains--GoogleConsentMode",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL4ec7a17967d54129ad7e288e8c7f42c4",
+    "name": "PLR--accaglobal only--ContentSquare--performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL51ebae58a271469f8c3967165288c13f",
+    "name": "PLR--accaglobal|ILA|timeline--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL54a2d00161ee46198b5fbeffbd6eff00",
+    "name": "PLR--OneTrust domains--SiteImprove--Performance ",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL55cc96afb04f431db071636f79070a28",
+    "name": "PLR--accaglobal|EnterAnExam--DC--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL5ada584d8f894db9a94c66476a30e805",
+    "name": "PLR--accaglobal|ILA|LPs--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL5d6c2bc10a7f44208b9a3a6d2bb9753e",
+    "name": "PLR--accaglobal|STEM|thankyou--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL624be7b2670c4a01b8b37f7f9780bb2c",
+    "name": "AA - Form Completed",
+    "events": [
+     "Form Completed"
+    ]
+   },
+   {
+    "id": "RL629087e9ea8e4543bb20b08bf61f5f42",
+    "name": "PLR--accaglobal|brilliance|thankyou--gtag|meta--conversion--schbang--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL70956f11e34b47169be314b3eb555f61",
+    "name": "PLR--accaglobal|ADFBR_Form_Submission--FB--Conversion--WDD",
+    "events": [
+     " OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL72712500702f41419258fc22ba9cd3de",
+    "name": "PLR--accaglobal|accgrad|thankyou--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL72d5696735cb4059ad8c5ddc5f69cd3e",
+    "name": "PLR--accaglobal|strongpublicservices--gtag--targeting--ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL73e9faf5e20040f2b1daa4652b21788d",
+    "name": "AA - Video Interaction",
+    "events": [
+     "Video Interaction"
+    ]
+   },
+   {
+    "id": "RL74628c398e484f10bcbb3647b31f27e9",
+    "name": "PLR--accaglobal|seewhatisee--LI--targeting--INL",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL74ef46b8ab644c4883d4e4cfca430777",
+    "name": "AA - Video Completed",
+    "events": [
+     "Video Completed"
+    ]
+   },
+   {
+    "id": "RL7672c368505d46eaab963a57d6177852",
+    "name": "AA - ILA Form Submitted",
+    "events": [
+     "Form Submitted"
+    ]
+   },
+   {
+    "id": "RL76b97c897e0949aa9e0be0303e2b66b5",
+    "name": "AA - Form Step Encountered ",
+    "events": [
+     "Form Step Encountered"
+    ]
+   },
+   {
+    "id": "RL77d2205664c8444a8f2a4014fa52d41a",
+    "name": "PLR--accaglobal|ILA|transitiontool--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL784fd9f08bc546779633e75dc755ee93",
+    "name": "AA - CTA Link Clicks",
+    "events": [
+     "CTA Link Clicked"
+    ]
+   },
+   {
+    "id": "RL7ec28a8b6b1a4b9687d5b03cbde0b9bd",
+    "name": "PLR--education hub--Forsta--performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL80dadd4ec57d429c9c92c1a101ba071e",
+    "name": "PLR--accaglobal|discoveryourpotential--DC--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL80de4ce6ef8c4bca82822171b976c9e7",
+    "name": "AA - Registration Completed",
+    "events": [
+     "Registration Completed"
+    ]
+   },
+   {
+    "id": "RL827260244e754d628bd905193a206d79",
+    "name": "AA - Calculator Completed",
+    "events": [
+     "Calculator Completed"
+    ]
+   },
+   {
+    "id": "RL828a780349be45a6993f2222228a1e4d",
+    "name": "PLR--accaglobal|global passport AQ--gtag conversion--targeting--Creative Junction",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL8920429d8532460990a4e548bf052434",
+    "name": "PLR--accaglobal|ADFBRdiploma_Form_Submission--FB--Targeting--WDD",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL8bf9236b21944bf480b037cc122e7ec9",
+    "name": "AA - Navigation Link Clicked",
+    "events": [
+     "Navigation Link Clicked"
+    ]
+   },
+   {
+    "id": "RL8c25803ac34a490d9e9ae0ceb800f251",
+    "name": "PLR--accaglobal|unrelated|thankyou--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL91ed41565c2340749dd1e40c7aafdfd1",
+    "name": "AA - Product View",
+    "events": [
+     "Page Load"
+    ]
+   },
+   {
+    "id": "RL9267430b98a944fabd5bd4c1ace1d1ce",
+    "name": "PLR--accaportal | IR | purchase--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL93660baef5d447a39a30c4cf6f44cc47",
+    "name": "PLR--accaportal | IR | payment--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL980d34e52cc64983865d2dff22b82cef",
+    "name": "PLR--accaglobal|global passport FIA--gtag conversion--targeting--Creative Junction",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL98449e604ade4a8f85dc9642727d053f",
+    "name": "PLR--accaglobal|IR_Preparation--FB|DC--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RL990db882449f49119b0246df3c211e7d",
+    "name": "AA - Login Completed",
+    "events": [
+     "Login Completed"
+    ]
+   },
+   {
+    "id": "RLa005c5a1b75f4ae69fb2651267fbabb2",
+    "name": "AA - Video Started",
+    "events": [
+     "Video Started"
+    ]
+   },
+   {
+    "id": "RLa2fff55cf5c74a839e97ceecdfc34add",
+    "name": "PLR--accaglobal|global passport FIA--Meta--conversion--targeting--Creative Junction",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLa3f7ea1b104a4232b122b2dcede11b06",
+    "name": "AA - Registration Started",
+    "events": [
+     "Registration Started"
+    ]
+   },
+   {
+    "id": "RLa51abf4a9750411599fa5d3f229527c9",
+    "name": "PLR--accaportal | IR | start--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLa64e5dd73d4a4d748df132613ad55ae5",
+    "name": "AA - Site Search Performed",
+    "events": [
+     "Site Search Performed"
+    ]
+   },
+   {
+    "id": "RLa8568e14f438459388bbb6b96a345c84",
+    "name": "PLR--accaglobal|global passport AQ--Meta--conversion--targeting--Creative Junction",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLa9aacd72207346ec95eb6209208c09a4",
+    "name": "PLR--accaglobal--Forsta--Performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLad1f2ad9a9544d18932c5069264f7908",
+    "name": "PLR--accaglobal|accgrad--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLad774386dd574ec0b23c8ba216f7d5cc",
+    "name": "AA - Form Submitted",
+    "events": [
+     "Form Submitted"
+    ]
+   },
+   {
+    "id": "RLaf54365ca4474bfcb31409caff8121e0",
+    "name": "PLR--OneTrustDomains--global marketing tags--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLb08b35a53be74647bbbe840cde53e536",
+    "name": "AA - Registration Resumed",
+    "events": [
+     "Registration Resumed"
+    ]
+   },
+   {
+    "id": "RLb12ae692cb464168ab6c8ec7c8397d1f",
+    "name": "PLR--accaglobal|IR_Triage--FB|DC--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLb2ce78f34e0b4db7a0ddcc456e3e8dc6",
+    "name": "AA - Video Scrubber Interactions",
+    "events": [
+     "Video Scrubber Interactions"
+    ]
+   },
+   {
+    "id": "RLb46abfc296ab40f396b4c630d474e632",
+    "name": "PLR--accaglobal|STEM--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLb49bbb9436bf437d8c5763dfd68238a6",
+    "name": "PLR--accaportal | IR | steps--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLb85ab3f87bb34e709151208567f40826",
+    "name": "PLR--accaportal--Forsta--Performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLbc635589cd2742669fc7b290767be628",
+    "name": "AA - Add to Cart",
+    "events": [
+     "Add to Cart"
+    ]
+   },
+   {
+    "id": "RLbc788ee463ab47dd94b8652361052ada",
+    "name": "PLR--accaportal | IR | order summary--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLbd056944e590417dbd5221f07a66d0eb",
+    "name": "AA - Tab Interactions",
+    "events": [
+     "Tab Interactions"
+    ]
+   },
+   {
+    "id": "RLbd8e78fcb3e745cd8de3d5ef188ef957",
+    "name": "PLR--accaglobal|adfbr--facebook--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLbf068f89cbcf4b28ba7ee93d23384294",
+    "name": "PLR--accaglobal|swaccahub--DC--pageview--targeting--Ptarmigan-EEMA",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLc50205c937114d9bb268536d392f1924",
+    "name": "PLR--accaglobal|acca-in--Conversion--GA4--Performance--Schbang",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLc918307f05294003bd5ead5d791d63bb",
+    "name": "PLR--accaglobal|affiliatesSubs--DC--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLcb7d47dd81e04bea85e7ca564fb88a57",
+    "name": "GoogleAnalytics Staging Only--performance",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLce353163e4964613bd65ec766226501a",
+    "name": "PLR--accaglobal|nouni--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLcfe6fc6565c04240a0d837aaab809ce7",
+    "name": "AA - Video Paused",
+    "events": [
+     "Video Paused"
+    ]
+   },
+   {
+    "id": "RLd0d8c5ee5003405789604c653e42f34e",
+    "name": "PLR--accaglobal|Applynow--DC--pageview--targeting--Ptarmigan-EEMA",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLd28181142a994469a56d156dcdd615de",
+    "name": "AA - Form Exited",
+    "events": [
+     "Form Exited"
+    ]
+   },
+   {
+    "id": "RLd466484f81574b008a7b856c9d0b252a",
+    "name": "PLR--accaglobal|adfbr|thankyou--facebook--conversion--targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLd6b657877aa845b582a86d31bb14305e",
+    "name": "AA - Registration Step Encountered",
+    "events": [
+     "Registration Step Encountered"
+    ]
+   },
+   {
+    "id": "RLd85cd113a1724d02bbd535f2bed2439f",
+    "name": "AA - Progress Marker - 75",
+    "events": [
+     "Progress Marker - 75"
+    ]
+   },
+   {
+    "id": "RLd9e601adf7ed4560b7ef225084c6c281",
+    "name": "AA - Contact Us Banner Impression",
+    "events": [
+     "Contact Us Banner Impression"
+    ]
+   },
+   {
+    "id": "RLdaad59bcd32f4349804552b60cc5b3f4",
+    "name": "PLR--IR--Facebook--Targeting",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLdb971a43233c460e967532f107a20b70",
+    "name": "AA - Search Result Selected",
+    "events": [
+     "Search Result Selected"
+    ]
+   },
+   {
+    "id": "RLddf6cb8184d349eda04b84a51fc93cae",
+    "name": "PLR--accaglobal|acca-in--gtag--targeting--schbang",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLdfaeebf701984586aa5265ddae1462b3",
+    "name": "PLR--accaglobal|IR_Apprenticeship--FB|DC--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLe78130b5db39419185d8a18d75993961",
+    "name": "PLR--accaglobal|IR_Choose--FB|DC--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLe81e92289a524ca2940f0d1ed649d331",
+    "name": "AA - Form Started",
+    "events": [
+     "Form Started"
+    ]
+   },
+   {
+    "id": "RLef72060fb3604e5e83fcad70f113844b",
+    "name": "PLR--accaglobal|ACCAAdvantage--DC--pageview--Targeting--Ptarmigan-EEMA",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLefa838127a7545baa47051c149dc74e7",
+    "name": "PLR--accaglobal|unrelated--gtag--conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLf334ed315c0445d380a28448ebb566e8",
+    "name": "AA - Progress Marker - 50",
+    "events": [
+     "Progress Marker - 50"
+    ]
+   },
+   {
+    "id": "RLf355a9a494584269a39713850962cd00",
+    "name": "AA - Page Load",
+    "events": [
+     "Page Load"
+    ]
+   },
+   {
+    "id": "RLf68ebf3731ce42fdb8483713c84d220f",
+    "name": "AA - CRO Interactions",
+    "events": [
+     "croInteraction"
+    ]
+   },
+   {
+    "id": "RLf8e6e74df5f34075bc9ed9fb7dd716cf",
+    "name": "PLR--accaglobal|acca-in--Conversion--LI|AW|Meta--Targeting--Schbang",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLfcf611b1ac904868b2cc895d5784a7d1",
+    "name": "PLR--accaglobal|ILA|qualification--gtag conversion--targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLfeb7504a243141c5899e2e45e94dc82f",
+    "name": "PLR--accaglobal|IR_Supported--FB|DC--Targeting--Ptarmigan",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   },
+   {
+    "id": "RLfed7bfc638de4f67bd9f0de1cc915255",
+    "name": "PLR--accaportal|lightreg--clear cookie",
+    "events": [
+     "OneTrustGroupsUpdated"
+    ]
+   }
+  ],
+  "dataLayerPaths": [
+   "form.formStep",
+   "product.dateAndTime",
+   "videoPause.value",
+   "search.resultTitle",
+   "course.courseType",
+   "transaction.currencyCode",
+   "prodViews.value",
+   "calculatorStarts.value",
+   "searchResultSelected.value",
+   "linkInfo.linkPosition",
+   "institution.degree",
+   "product.productId",
+   "transaction.discountAmount",
+   "user.age",
+   "user.accaId",
+   "courseEnrolments.value",
+   "videoProgresses50.value",
+   "page.pageType",
+   "search.searchMethod",
+   "user.accaStatus",
+   "product.cpdId",
+   "enrolmentClicks.value",
+   "checkouts.value",
+   "croInteractionValue",
+   "form.formName",
+   "transaction.paymentAmount",
+   "exemptions",
+   "videoPlays.value",
+   "error.errorDetail",
+   "ctaLinkClicks.value",
+   "product.effortRequired",
+   "course.courseName",
+   "interaction.interactionName",
+   "search.searchTerm",
+   "product.accaPrice",
+   "form.formDetail",
+   "user.examProgress",
+   "calculatorCompletes.value",
+   "search.resultPosition",
+   "product.eventType",
+   "search.resultLink",
+   "form.formField[0].formFieldName",
+   "videoProgresses95.value",
+   "product.courseProvider",
+   "user.cpdStatus",
+   "transaction.discountCode",
+   "transaction.purchaseId",
+   "accordionInteractions.value",
+   "interaction.interactionContainer",
+   "user.perStatus",
+   "user.selectedQualification",
+   "cartAdds.value",
+   "search.searchResultsTotal",
+   "pageViews.value",
+   "institution.graduationYear",
+   "transaction.paymentMethod",
+   "video.interactionSelected",
+   "product.units",
+   "product.priceOptional",
+   "user.id",
+   "product.priceCurrency",
+   "logins.value",
+   "product.courseAccess",
+   "siteSearch.value",
+   "video.videoName",
+   "cartRemoves.value",
+   "product.productName",
+   "product.flags",
+   "user.ethicsStatus",
+   "croInteractionType",
+   "checkouts.stepName",
+   "linkInfo.linkRegion",
+   "error.errorCode",
+   "registrationCompleted.value",
+   "cartViews.value",
+   "registrationStarts.value",
+   "form.stepName",
+   "videoStarts.value",
+   "videoScrubberInteractions.value",
+   "product.title",
+   "form.formField[0].formFieldErrorMessage",
+   "video.interactionName",
+   "institution.name",
+   "search.resultCategory",
+   "videoProgresses25.value",
+   "tabInteractions.value",
+   "transaction.registrationCode",
+   "linkInfo.linkName",
+   "linkInfo.linkDestination",
+   "navigationLinkClicks.value",
+   "product.courseTopic",
+   "videoProgresses75.value",
+   "videoCompletes.value",
+   "interaction.interactionType",
+   "product.learningMode",
+   "user.feesOwed",
+   "video.playerName",
+   "user.encryptedId",
+   "product.price",
+   "error.errorType",
+   "product.productCategory"
+  ]
+ },
+ "aemMartech": null,
+ "target": {
+  "atjs": {
+   "from": "launch",
+   "extension": "adobe-target-v2"
+  },
+  "webSdk": null,
+  "enabled": false
+ }
+}

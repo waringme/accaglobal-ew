@@ -1,0 +1,152 @@
+/* ---- "What do you want to do today?" (s10-wtd, capped module R-03) ---- */
+.wtd { background: var(--c-grey-bg); padding: 32px 24px; }
+.wtd .wtd-inner { margin: 0 auto; }
+
+.wtd .wtd-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--c-ink-1a);
+}
+
+.wtd .wtd-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 2px;
+  background: #c8102e;
+}
+.wtd .wtd-filterpanel { margin-bottom: 12px; }
+.wtd .wtd-filter { position: relative; margin-top: 32px; }
+
+.wtd .wtd-filter-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(144deg, #c80000 31.5%, #e50068 100%);
+  color: #fff;
+  border: none;
+  padding: 14px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+.wtd .wtd-filter-chevron { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-left: 12px; }
+.wtd .wtd-filter-chevron svg { width: 16px; height: 9px; transition: transform .15s ease; transform-origin: center; }
+.wtd .wtd-filter-toggle[aria-expanded="true"] .wtd-filter-chevron svg { transform: rotate(180deg); }
+
+.wtd .wtd-filter-list {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  z-index: 10;
+  box-shadow: 0 8px 16px rgb(0 0 0 / 8%);
+}
+.wtd .wtd-filter-list-open { display: block; padding-bottom: 20px; }
+
+.wtd .wtd-filter-item {
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-ink-1a);
+  cursor: pointer;
+}
+.wtd .wtd-filter-item-selected { background: var(--grad-brand); color: #fff; }
+
+.wtd .wtd-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px 0;
+  color: inherit;
+  border-bottom: 1px solid #000;
+}
+.wtd .wtd-list li:last-child .wtd-item { border-bottom: none; }
+.wtd .wtd-item-icon { flex-shrink: 0; display: inline-block; }
+.wtd .wtd-item-icon :is(svg, img, .icon) { width: 48px; height: 48px; }
+
+.wtd .wtd-item-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--c-ink-1a);
+}
+.wtd .wtd-item-desc { display: block; font-size: 16px; line-height: 1.5; color: var(--c-muted-5c); font-weight: 400; }
+.wtd a.wtd-item:hover { color: #d33333; }
+
+@media (hover: hover) and (pointer: fine) {
+  .wtd .wtd-item:hover .wtd-item-title, .wtd .wtd-item:focus-visible .wtd-item-title { color: var(--c-red); }
+}
+
+@media (width >= 768px) {
+  .wtd { padding: 32px; }
+  .wtd .wtd-filter-toggle { padding: 16px 24px; }
+}
+
+@media (width >= 1024px) {
+  .wtd .wtd-inner {
+    display: grid;
+    grid-template-columns: minmax(260px, 320px) 1fr;
+    grid-template-areas: "heading heading" "filterpanel items";
+    gap: 32px;
+    align-items: start;
+  }
+  .wtd .wtd-heading { grid-area: heading; width: 100%; }
+  .wtd .wtd-filterpanel { margin-bottom: 0; grid-area: filterpanel; }
+  .wtd .wtd-filter { margin-top: 0; }
+  .wtd .wtd-filter-toggle, .wtd .wtd-filter-chevron { display: none; }
+  .wtd .wtd-filter-list { display: block; position: static; box-shadow: none; background: transparent; }
+  .wtd .wtd-filter-item { padding: 20px 24px; font-size: 20px; line-height: 1.4; }
+  .wtd .wtd-items { grid-area: items; }
+  .wtd .wtd-list li:first-child .wtd-item { padding-top: 0; }
+}
+
+@media (width >= 1024px) and (hover: hover) and (pointer: fine) {
+  .wtd .wtd-filter-item:not(.wtd-filter-item-selected):hover { text-decoration: underline; }
+}
+
+@media (width >= 1320px) {
+  .wtd { padding: 64px; }
+  .wtd .wtd-inner { gap: 64px; grid-template-columns: minmax(260px, 360px) 1fr; }
+  .wtd .wtd-heading { font-size: 24px; line-height: 1.33; }
+  .wtd .wtd-heading::after { height: 4px; }
+  .wtd .wtd-filter-item { padding: 20px 32px; font-size: 24px; line-height: 1.33; }
+  .wtd .wtd-item-title { font-size: 24px; line-height: 1.33; }
+}
+
+@media (width >= 1600px) {
+  .wtd { padding: 96px 144px; }
+  .wtd .wtd-inner { gap: 48px 64px; }
+  .wtd .wtd-heading { font-size: 32px; line-height: 1.25; }
+}
+
+
+.wtd .wtd-item-icon .icon {
+  display: block;
+}
+
+.wtd .wtd-list[hidden] {
+  display: none;
+}
+
+.wtd .wtd-heading :is(h1, h2, h3, h4, h5, h6) {
+  font: inherit;
+  color: inherit;
+}

@@ -1,0 +1,157 @@
+{
+  "a": "stardust/replica/gates/wide-2560/gb-en-learning-provider-why-partner-with-acca-benefits-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/gb-en-learning-provider-why-partner-with-acca-benefits-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3888,
+    "mode": "overlap"
+  },
+  "heightDelta": -76,
+  "differingPixels": 1282543,
+  "pct": 12.89,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/gb-en-learning-provider-why-partner-with-acca-benefits-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 39.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 40.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.6
+    },
+    {
+      "y0": 3500,
+      "y1": 3888,
+      "pct": 1.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.87,
+    "differingPixels": 1306364,
+    "compared": {
+      "width": 2560,
+      "height": 3964,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1451,
+        "shift": 17,
+        "cumulative": 17
+      },
+      {
+        "y": 2019,
+        "shift": 3,
+        "cumulative": 20
+      },
+      {
+        "y": 2691,
+        "shift": 6,
+        "cumulative": 26
+      },
+      {
+        "y": 3888,
+        "shift": 50,
+        "cumulative": 76
+      }
+    ],
+    "maxOffset": 76,
+    "totalShift": 76,
+    "insertedRows": 76,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 39.4,
+        "unaligned": 39.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 40.9,
+        "unaligned": 40.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 3500,
+        "y1": 3888,
+        "pct": 12.6,
+        "unaligned": 1.4
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/gb-en-learning-provider-why-partner-with-acca-benefits-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 39,
+    "totalShift": 76,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.87% (unaligned 12.89%) > 10%"
+}

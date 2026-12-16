@@ -1,0 +1,198 @@
+{
+  "a": "stardust/replica/gates/all-360/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/origin.png",
+  "b": "stardust/replica/gates/all-360/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1789,
+    "mode": "overlap"
+  },
+  "heightDelta": -45,
+  "differingPixels": 69244,
+  "pct": 12.55,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/diff.png",
+  "masks": [
+    {
+      "yA": 1192,
+      "h": 256,
+      "yB": 1192
+    }
+  ],
+  "maskedRows": 256,
+  "textPct": 17.01,
+  "textBoxes": 27,
+  "textPixels": 92930,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 17.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.5
+    },
+    {
+      "y0": 1500,
+      "y1": 1789,
+      "pct": 6.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.31,
+    "differingPixels": 29624,
+    "compared": {
+      "width": 360,
+      "height": 1550,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 418,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 626,
+        "shift": 12,
+        "cumulative": 28
+      },
+      {
+        "y": 1448,
+        "shift": 17,
+        "cumulative": 45
+      }
+    ],
+    "maxOffset": 45,
+    "totalShift": 45,
+    "insertedRows": 45,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.9,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.8,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.3,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 1500,
+        "y1": 1789,
+        "pct": 0,
+        "unaligned": 6.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/gb-en-campaigns-study-hub-plus-terms-and-conditions-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 18,
+    "totalShift": 45,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 45px total — +16px at y=418, +12px at y=626, +17px at y=1448 (bound 18px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 7.26%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+    "key": {
+      "v": 3,
+      "build": "https://main--eebdfa6c--aemcoder.aem.live/gb/en/campaigns/study-hub-plus/terms-and-conditions",
+      "source": "https://www.accaglobal.com/gb/en/campaigns/study-hub-plus/terms-and-conditions.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f1234de88eb8097c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "18f3740d034ca23f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "787dbb6686032e99",
+      "instruments": "5014c7b0f991df80",
+      "page content": "35e73f8ba8c47fbd",
+      "shared code": "f049f9b2c5f6ae59",
+      "block candidate-advert": "a5a359c647194aad",
+      "block candidate-teaser": "6fe67a0a7fd51a99",
+      "block candidate-text": "0527c526d610414b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          ".advertisement=.candidate-advert"
+        ],
+        "reason": "variable: the AdButler advertisement creative rotates per load (dynamic F-10) — its link text (the creative's alt) differs between captures, compared by count only (campaign template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 20,
+          "controls": 19,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 22,
+          "controls": 22,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T10:58:47.594Z"
+  }
+}
